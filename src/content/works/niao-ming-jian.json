@@ -1,0 +1,62 @@
+{
+  "id": "niao-ming-jian",
+  "title": "鸟鸣涧",
+  "authorId": "wang-wei",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山林",
+    "春夜",
+    "月色",
+    "禅意"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "以落花、出月与鸟鸣衬出春山的静。",
+  "reason": "动与静相互成就：可听见的细小声响扩大了山夜的空阔，也让人的感官变得敏锐。",
+  "lines": [
+    "人闲桂花落，",
+    "夜静春山空。",
+    "月出惊山鸟，",
+    "时鸣春涧中。"
+  ],
+  "translation": [
+    "人心闲静，能察觉桂花轻轻飘落，",
+    "宁静的春夜里，山中格外空寂。",
+    "月亮升起，惊动了山里的鸟，",
+    "鸟鸣时而响在春天的溪涧中。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "niao-ming-jian-note-1",
+      "line": 0,
+      "quote": "闲",
+      "occurrence": 0,
+      "text": "心境闲静。"
+    },
+    {
+      "id": "niao-ming-jian-note-2",
+      "line": 3,
+      "quote": "时鸣",
+      "occurrence": 0,
+      "text": "不时鸣叫。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 鸟鸣涧",
+      "url": "https://zh.wikisource.org/wiki/%E9%B8%9F%E9%B8%A3%E6%B6%A7",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

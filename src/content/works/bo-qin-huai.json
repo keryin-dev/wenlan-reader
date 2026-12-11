@@ -1,0 +1,61 @@
+{
+  "id": "bo-qin-huai",
+  "title": "泊秦淮",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "怀古",
+    "秦淮",
+    "家国"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "秦淮夜泊时的歌声，引出对历史与现实的忧思。",
+  "reason": "前两句的朦胧静景与后两句的亡国旧曲形成反差，讽意最终指向沉迷享乐的现实。",
+  "lines": [
+    "烟笼寒水月笼沙，",
+    "夜泊秦淮近酒家。",
+    "商女不知亡国恨，",
+    "隔江犹唱后庭花。"
+  ],
+  "translation": [
+    "烟雾笼着寒凉江水，月光笼着沙岸，",
+    "夜里把船泊在秦淮河边，靠近酒家。",
+    "歌女不懂亡国的哀恨，",
+    "隔着江水还唱着《玉树后庭花》。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "bo-qin-huai-note-1",
+      "line": 2,
+      "quote": "商女",
+      "occurrence": 0,
+      "text": "以歌唱为生的女子。"
+    },
+    {
+      "id": "bo-qin-huai-note-2",
+      "line": 3,
+      "quote": "后庭花",
+      "occurrence": 0,
+      "text": "《玉树后庭花》，与陈后主的亡国故事相联系。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 泊秦淮",
+      "url": "https://zh.wikisource.org/wiki/%E6%B3%8A%E7%A7%A6%E6%B7%AE",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

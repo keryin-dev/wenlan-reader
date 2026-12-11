@@ -1,0 +1,71 @@
+{
+  "id": "the-world-is-too-much-with-us",
+  "title": "The World Is Too Much with Us",
+  "authorId": "william-wordsworth",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "1807",
+  "country": "United Kingdom",
+  "yearLabel": "1807",
+  "topics": [
+    "自然",
+    "消费",
+    "异教",
+    "失落"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "批评消费生活使人失去与自然的感应。",
+  "reason": "以海风与古典神话回应工业社会的精神麻木，十四行诗形式承载现代性的忧虑。",
+  "lines": [
+    "The world is too much with us; late and soon,",
+    "Getting and spending, we lay waste our powers;",
+    "Little we see in Nature that is ours;",
+    "We have given our hearts away, a sordid boon!",
+    "",
+    "This Sea that bares her bosom to the moon;",
+    "The winds that will be howling at all hours,",
+    "And are up-gathered now like sleeping flowers;",
+    "For this, for everything, we are out of tune;",
+    "",
+    "It moves us not.—Great God! I’d rather be",
+    "A Pagan suckled in a creed outworn;",
+    "So might I, standing on this pleasant lea,",
+    "Have glimpses that would make me less forlorn;",
+    "Have sight of Proteus rising from the sea;",
+    "Or hear old Triton blow his wreathèd horn."
+  ],
+  "translation": [
+    "我们被世俗事务占据得太满；无论早晚，",
+    "不停获取、消费，耗尽了自己的力量。",
+    "我们很少真正看见自然与我们的联系，",
+    "竟把心交出去，换来卑微的好处。",
+    "",
+    "大海向月亮敞开胸怀，",
+    "狂风时时呼啸，",
+    "此刻又聚拢起来，像沉睡的花朵；",
+    "面对这些以及万物，我们都失去了共鸣。",
+    "",
+    "它们已不能触动我们。天啊，我宁愿",
+    "做一个信奉古老信仰的异教徒，",
+    "站在这片美丽草地上，",
+    "也许会看见某些景象，使我不再如此孤寂：",
+    "看见普罗透斯从海中升起，",
+    "或听见老特里同吹响盘绕的号角。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Wikisource · The World Is Too Much with Us",
+      "url": "https://en.wikisource.org/wiki/The_World_Is_Too_Much_With_Us",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

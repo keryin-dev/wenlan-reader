@@ -1,0 +1,66 @@
+{
+  "id": "hong-lou-meng",
+  "title": "红楼梦",
+  "authorId": "cao-xue-qin",
+  "form": "novel",
+  "subform": "章回小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "约18世纪中叶",
+  "topics": [
+    "家族",
+    "爱情",
+    "女性",
+    "兴衰"
+  ],
+  "mood": "rain",
+  "mode": "catalog",
+  "summary": "以贾府盛衰为背景，交织宝玉、黛玉、宝钗等人物的情感与命运。",
+  "reason": "以群像、日常细节、诗词和象征组织家族史诗，兼具社会观察与人物心理深度。",
+  "lines": [
+    "长篇目录卡：本页提供作品背景、版本提示与精选回目索引，不在此页收录全书正文。"
+  ],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 红楼梦",
+      "url": "https://zh.wikisource.org/wiki/紅樓夢",
+      "detail": "目录卡片；不同版本回目、文字及后四十回作者归属存在版本问题，正文跳转前需标明底本。"
+    }
+  ],
+  "rights": {
+    "text": "本条仅提供书目、内容提要和目录索引；不展示长篇正文。原作已进入公版，所引目录与版本仍须按来源页核验。",
+    "translation": "简介由文澜选读编写。"
+  },
+  "contents": [
+    {
+      "label": "第一回 甄士隐梦幻识通灵 贾雨村风尘怀闺秀",
+      "href": "#chapter-1"
+    },
+    {
+      "label": "第二回 贾夫人仙逝扬州城 冷子兴演说荣国府",
+      "href": "#chapter-2"
+    },
+    {
+      "label": "第三回 托内兄如海荐西宾 接外孙贾母惜孤女",
+      "href": "#chapter-3"
+    },
+    {
+      "label": "第五回 游幻境指迷十二钗 饮仙醪曲演红楼梦",
+      "href": "#chapter-5"
+    },
+    {
+      "label": "第三十三回 手足耽耽小动唇舌 不肖种种大承笞挞",
+      "href": "#chapter-33"
+    },
+    {
+      "label": "第九十七回 林黛玉焚稿断痴情 薛宝钗出闺成大礼",
+      "href": "#chapter-97"
+    }
+  ],
+  "tocLabel": "精选回目（非全目录；回目依通行本）"
+}

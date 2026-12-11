@@ -1,0 +1,61 @@
+{
+  "id": "shan-xing",
+  "title": "山行",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "秋山",
+    "红叶",
+    "行旅"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "在山行途中，为枫林晚景停驻。",
+  "reason": "以“坐爱”揭示观察者的主动选择，再用红叶胜春花的比较写出秋色的生命力。",
+  "lines": [
+    "远上寒山石径斜，",
+    "白云生处有人家。",
+    "停车坐爱枫林晚，",
+    "霜叶红于二月花。"
+  ],
+  "translation": [
+    "沿着弯曲石径登上深秋的山，",
+    "白云升起的地方隐约有人家。",
+    "停下车，只因喜爱傍晚的枫林，",
+    "经霜的红叶比二月的花还要鲜艳。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shan-xing-note-1",
+      "line": 2,
+      "quote": "坐",
+      "occurrence": 0,
+      "text": "因为。"
+    },
+    {
+      "id": "shan-xing-note-2",
+      "line": 3,
+      "quote": "红于",
+      "occurrence": 0,
+      "text": "比……更红。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 山行",
+      "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E8%A1%8C",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

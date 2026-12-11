@@ -1,0 +1,99 @@
+{
+  "id": "o-captain-my-captain",
+  "title": "O Captain! My Captain!",
+  "authorId": "walt-whitman",
+  "form": "poetry",
+  "subform": "elegy",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "1865",
+  "country": "United States",
+  "yearLabel": "1865",
+  "topics": [
+    "航海",
+    "胜利",
+    "哀悼",
+    "历史"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "胜利归航之际，叙述者为逝去的船长哀悼。",
+  "reason": "反复呼告和整齐节奏制造公共庆典与私人悲痛的强烈对照；历史寓意与悼亡情感并行。",
+  "lines": [
+    "O Captain! my Captain! our fearful trip is done,",
+    "The ship has weather’d every rack, the prize we sought is won,",
+    "The port is near, the bells I hear, the people all exulting,",
+    "While follow eyes the steady keel, the vessel grim and daring;",
+    "But O heart! heart! heart!",
+    "O the bleeding drops of red,",
+    "Where on the deck my Captain lies,",
+    "Fallen cold and dead.",
+    "",
+    "O Captain! my Captain! rise up and hear the bells;",
+    "Rise up—for you the flag is flung—for you the bugle trills,",
+    "For you bouquets and ribbon’d wreaths—for you the shores a-crowding,",
+    "For you they call, the swaying mass, their eager faces turning;",
+    "Here Captain! dear father!",
+    "This arm beneath your head!",
+    "It is some dream that on the deck,",
+    "You’ve fallen cold and dead.",
+    "",
+    "My Captain does not answer, his lips are pale and still,",
+    "My father does not feel my arm, he has no pulse nor will,",
+    "The ship is anchor’d safe and sound, its voyage closed and done,",
+    "From fearful trip the victor ship comes in with object won;",
+    "Exult O shores, and ring O bells!",
+    "But I with mournful tread,",
+    "Walk the deck my Captain lies,",
+    "Fallen cold and dead."
+  ],
+  "translation": [
+    "船长啊，我的船长！惊险的航程已结束，",
+    "船经受住风浪，我们追寻的奖赏已经到手。",
+    "港口在望，钟声响起，人群欢呼；",
+    "人们注视着稳健的龙骨和勇敢坚毅的船。",
+    "可是，心啊！心啊！心啊！",
+    "鲜红的血滴流淌，",
+    "我的船长倒在甲板上，",
+    "冰冷地死去。",
+    "",
+    "船长啊，醒来听听钟声吧！",
+    "旗帜为你升起，号角为你吹响，",
+    "花束与花环、拥挤的岸边人群都为你而来。",
+    "大家呼唤你，脸上写满期待。",
+    "船长，亲爱的父亲！",
+    "让我用手臂托住你的头。",
+    "这仿佛是一场梦，",
+    "你倒在甲板上，冰冷地死去。",
+    "",
+    "我的船长没有回答，嘴唇苍白而静止；",
+    "父亲感觉不到我的手臂，没有脉搏，也没有意志。",
+    "船安全抛锚，航程已经结束；",
+    "胜利之船从惊险旅途中满载而归。",
+    "欢呼吧，海岸！鸣响吧，钟声！",
+    "但我迈着沉痛的脚步，",
+    "走过船长躺着的甲板；",
+    "他冰冷地死去。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "o-captain-my-captain-note-1",
+      "line": 0,
+      "quote": "Captain",
+      "occurrence": 0,
+      "text": "常被解读为对林肯总统的悼念，也保留为普遍的悼亡诗。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikisource · O Captain! My Captain!",
+      "url": "https://en.wikisource.org/wiki/O_Captain!_My_Captain!",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

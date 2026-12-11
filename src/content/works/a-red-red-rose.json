@@ -1,0 +1,76 @@
+{
+  "id": "a-red-red-rose",
+  "title": "A Red, Red Rose",
+  "authorId": "robert-burns",
+  "form": "poetry",
+  "subform": "song",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "1794",
+  "country": "United Kingdom",
+  "yearLabel": "1794",
+  "topics": [
+    "爱情",
+    "誓言",
+    "离别"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "用玫瑰、旋律和极端时间尺度表达爱情誓言。",
+  "reason": "苏格兰民歌式的节奏与口语拼写保留了歌唱感，夸张誓言又在最后化为离别承诺。",
+  "lines": [
+    "O my Luve is like a red, red rose",
+    "That’s newly sprung in June;",
+    "O my Luve is like the melodie",
+    "That’s sweetly play’d in tune.",
+    "",
+    "As fair art thou, my bonnie lass,",
+    "So deep in luve am I;",
+    "And I will luve thee still, my dear,",
+    "Till a’ the seas gang dry.",
+    "",
+    "Till a’ the seas gang dry, my dear,",
+    "And the rocks melt wi’ the sun;",
+    "I will luve thee still, my dear,",
+    "While the sands o’ life shall run.",
+    "",
+    "And fare thee weel, my only Luve!",
+    "And fare thee weel awhile!",
+    "And I will come again, my Luve,",
+    "Tho’ it were ten thousand mile."
+  ],
+  "translation": [
+    "我的爱人像一朵红红的玫瑰，",
+    "在六月新鲜绽放；",
+    "我的爱人也像一支旋律，",
+    "曲调甜美而和谐。",
+    "",
+    "你如此美丽，我亲爱的姑娘，",
+    "我对你的爱如此深沉。",
+    "亲爱的，我会一直爱你，",
+    "直到海水全都干涸。",
+    "",
+    "直到海水干涸，亲爱的，",
+    "直到岩石被太阳融化；",
+    "只要生命的沙粒仍在流淌，",
+    "我就会始终爱你。",
+    "",
+    "再见了，我唯一的爱！",
+    "暂且向你道别。",
+    "我一定会回来，亲爱的，",
+    "哪怕相隔万里。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Wikisource · A Red, Red Rose",
+      "url": "https://en.wikisource.org/wiki/A_Red,_Red_Rose",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

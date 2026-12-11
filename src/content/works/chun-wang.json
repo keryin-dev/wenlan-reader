@@ -1,0 +1,77 @@
+{
+  "id": "chun-wang",
+  "title": "春望",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "家国",
+    "战乱",
+    "亲情"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "战乱中的春天，国事与家愁同落在诗人心上。",
+  "reason": "以山河、草木的长存反衬人间破败，再把宏大的忧患收束到一头白发，沉痛而具体。",
+  "lines": [
+    "国破山河在，",
+    "城春草木深。",
+    "感时花溅泪，",
+    "恨别鸟惊心。",
+    "烽火连三月，",
+    "家书抵万金。",
+    "白头搔更短，",
+    "浑欲不胜簪。"
+  ],
+  "translation": [
+    "国都遭到破坏，山河仍然存在，",
+    "春天的城中却长满深深的草木。",
+    "感伤时局，见花也落泪，",
+    "怅恨离别，闻鸟也惊心。",
+    "战火接连不断，",
+    "一封家书珍贵得抵得上万两黄金。",
+    "愁苦中搔头，白发越发稀短，",
+    "简直快要插不住发簪。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chun-wang-note-1",
+      "line": 4,
+      "quote": "烽火",
+      "occurrence": 0,
+      "text": "借指战争。"
+    },
+    {
+      "id": "chun-wang-note-2",
+      "line": 7,
+      "quote": "浑",
+      "occurrence": 0,
+      "text": "简直。"
+    },
+    {
+      "id": "chun-wang-note-3",
+      "line": 7,
+      "quote": "不胜簪",
+      "occurrence": 0,
+      "text": "头发稀少，连簪子也插不住。",
+      "reading": "bù shèng zān"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 春望",
+      "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E6%9C%9B",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

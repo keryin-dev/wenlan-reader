@@ -1,0 +1,81 @@
+{
+  "id": "hope-is-the-thing-with-feathers",
+  "title": "“Hope” is the thing with feathers",
+  "authorId": "emily-dickinson",
+  "form": "poetry",
+  "subform": "lyric poem",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "约1861",
+  "country": "United States",
+  "yearLabel": "约1861",
+  "topics": [
+    "希望",
+    "风暴",
+    "坚韧"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "把希望写成永不索取、持续歌唱的小鸟。",
+  "reason": "以轻盈的鸟鸣抵御风暴和极端处境，隐喻具体而不流于说教。",
+  "lines": [
+    "“Hope” is the thing with feathers—",
+    "That perches in the soul—",
+    "And sings the tune without the words—",
+    "And never stops—at all—",
+    "",
+    "And sweetest—in the Gale—is heard—",
+    "And sore must be the storm—",
+    "That could abash the little Bird",
+    "That kept so many warm—",
+    "",
+    "I’ve heard it in the chillest land—",
+    "And on the strangest Sea—",
+    "Yet—never—in Extremity,",
+    "It asked a crumb—of me."
+  ],
+  "translation": [
+    "“希望”是一只长着羽毛的鸟，",
+    "栖息在灵魂深处，",
+    "唱着没有歌词的曲调，",
+    "从未停歇。",
+    "",
+    "风暴中听来，它的歌声最甜；",
+    "那风暴必须多么猛烈，",
+    "才能使这只小鸟受挫，",
+    "它曾温暖过那么多人。",
+    "",
+    "我曾在最寒冷的土地听见它，",
+    "也曾在最陌生的海上听见；",
+    "然而即使身处绝境，",
+    "它也从未向我索取一粒面包屑。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "hope-is-the-thing-with-feathers-note-1",
+      "line": 1,
+      "quote": "perches",
+      "occurrence": 0,
+      "text": "栖息、停落。"
+    },
+    {
+      "id": "hope-is-the-thing-with-feathers-note-2",
+      "line": 7,
+      "quote": "abash",
+      "occurrence": 0,
+      "text": "使羞怯、使受挫。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikisource · “Hope” is the thing with feathers",
+      "url": "https://en.wikisource.org/wiki/“Hope”_is_the_thing_with_feathers",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

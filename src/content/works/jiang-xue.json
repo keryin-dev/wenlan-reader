@@ -1,0 +1,63 @@
+{
+  "id": "jiang-xue",
+  "title": "江雪",
+  "authorId": "liu-zong-yuan",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "寒江",
+    "雪",
+    "孤独",
+    "坚守"
+  ],
+  "mood": "snow",
+  "mode": "full",
+  "summary": "天地寂寥中，一位渔翁独钓风雪。",
+  "reason": "用近乎空白的广阔背景突出孤舟与独钓者，极少的字句产生强烈的视觉与精神张力。",
+  "lines": [
+    "千山鸟飞绝，",
+    "万径人踪灭。",
+    "孤舟蓑笠翁，",
+    "独钓寒江雪。"
+  ],
+  "translation": [
+    "群山之间，飞鸟的踪影都消失了，",
+    "条条小路上，也没有人的足迹。",
+    "一叶孤舟上，老人披着蓑衣、戴着斗笠，",
+    "独自在下着雪的寒江上垂钓。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jiang-xue-note-1",
+      "line": 0,
+      "quote": "绝",
+      "occurrence": 0,
+      "text": "断绝、消失。"
+    },
+    {
+      "id": "jiang-xue-note-2",
+      "line": 2,
+      "quote": "蓑笠",
+      "occurrence": 0,
+      "text": "蓑衣和斗笠，旧时防雨的用具。",
+      "reading": "suō lì"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 江雪",
+      "url": "https://zh.wikisource.org/wiki/%E6%B1%9F%E9%9B%AA",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

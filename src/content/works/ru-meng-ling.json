@@ -1,0 +1,59 @@
+{
+  "id": "ru-meng-ling",
+  "title": "如梦令·常记溪亭日暮",
+  "authorId": "li-qing-zhao",
+  "form": "poetry",
+  "subform": "词·如梦令",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "夏日",
+    "荷花",
+    "游兴"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "一次尽兴而归的迷路，化为明快的青春记忆。",
+  "reason": "反复的短句推动动作，结尾突然飞起的鸥鹭，使回忆保持着瞬间发生的鲜活。",
+  "lines": [
+    "常记溪亭日暮，沉醉不知归路。",
+    "兴尽晚回舟，误入藕花深处。",
+    "争渡，争渡，惊起一滩鸥鹭。"
+  ],
+  "translation": [
+    "常常记起溪边亭子日暮时分，饮酒尽兴，竟不辨回去的路。",
+    "游兴尽了，天晚才划船回来，不小心驶入荷花深处。",
+    "赶快划出去，赶快划出去，却惊飞了一滩水鸟。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ru-meng-ling-note-1",
+      "line": 1,
+      "quote": "藕花",
+      "occurrence": 0,
+      "text": "荷花。"
+    },
+    {
+      "id": "ru-meng-ling-note-2",
+      "line": 2,
+      "quote": "争渡",
+      "occurrence": 0,
+      "text": "怎样渡出去；也可理解为奋力划船。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 如夢令 (常記溪亭日暮)",
+      "url": "https://zh.wikisource.org/wiki/如夢令",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

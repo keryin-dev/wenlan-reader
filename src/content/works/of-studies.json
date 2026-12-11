@@ -1,0 +1,41 @@
+{
+  "id": "of-studies",
+  "title": "Of Studies",
+  "authorId": "francis-bacon",
+  "form": "essay",
+  "subform": "essay",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "1597 / 1625",
+  "country": "England",
+  "yearLabel": "1597 / 1625",
+  "topics": [
+    "阅读",
+    "学习",
+    "判断",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "培根论读书的乐趣、装饰作用与实际能力。",
+  "reason": "从阅读目的、读书方法到知识与心智训练，层层展开，格言密集而富有节奏。",
+  "lines": [
+    "STUDIES serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. For expert men can execute, and perhaps judge of particulars, one by one; but the general counsels, and the plots and marshalling of affairs, come best, from those that are learned. To spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar. They perfect nature, and are perfected by experience: for natural abilities are like natural plants, that need proyning, by study; and studies themselves, do give forth directions too much at large, except they be bounded in by experience. Crafty men contemn studies, simple men admire them, and wise men use them; for they teach not their own use; but that is a wisdom without them, and above them, won by observation. Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider. Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention. Some books also may be read by deputy, and extracts made of them by others; but that would be only in the less important arguments, and the meaner sort of books, else distilled books are like common distilled waters, flashy things. Reading maketh a full man; conference a ready man; and writing an exact man. And therefore, if a man write little, he had need have a great memory; if he confer little, he had need have a present wit: and if he read little, he had need have much cunning, to seem to know, that he doth not. Histories make men wise; poets witty; the mathematics subtile; natural philosophy deep; moral grave; logic and rhetoric able to contend. Abeunt studia in mores. Nay, there is no stond or impediment in the wit, but may be wrought out by fit studies; like as diseases of the body, may have appropriate exercises. Bowling is good for the stone and reins; shooting for the lungs and breast; gentle walking for the stomach; riding for the head; and the like. So if a man's wit be wandering, let him study the mathematics; for in demonstrations, if his wit be called away never so little, he must begin again. If his wit be not apt to distinguish or find differences, let him study the Schoolmen; for they are cymini sectores. If he be not apt to beat over matters, and to call up one thing to prove and illustrate another, let him study the lawyers' cases. So every defect of the mind, may have a special receipt."
+  ],
+  "translation": [
+    "读书足以怡情、博彩、长才：怡情最见于幽居独处，博彩最见于高谈阔论，长才最见于处世判事。练达者能处理具体细节，学问广博者则善于筹划全局。读书太久是懒惰，把学问当装饰是矫饰，只照书本规则断事则是学究气。学问完善天性，天性也由经验磨炼；天赋像植物，需要学习修剪，但学问若不受经验约束，提出的准则便太宽泛。狡黠者轻视读书，浅薄者赞美读书，明智者善用读书；因为书本不教人如何运用书本，那种智慧来自观察并高于书本。读书不要只为反驳、盲信或搜集谈资，而要权衡思考。有些书浅尝即可，有些可以囫囵吞下，少数才值得细嚼慢咽；有些读几段便够，有些略读即可，少数应认真通读。某些书可以托人代读或阅读摘要，但只适用于不重要的论题与较次要的书；否则摘要就像蒸馏水，淡而无味。读书使人充实，交谈使人机敏，写作使人准确。写得少的人需要强大的记忆，交谈少的人需要敏捷才智，读书少的人则要善于掩饰自己的无知。历史使人明智，诗歌使人灵秀，数学使人缜密，自然哲学使人深沉，道德学使人庄重，逻辑与修辞使人善辩。学问会融入性情；心智的缺陷可由适当学习弥补，如同身体疾病可用锻炼调理。保龄球有益肾脏与腰部，射箭锻炼肺胸，散步帮助胃部，骑马有益头脑。如果思维容易走神，就学数学，因为证明时稍一分心就得从头再来；若不善于辨别差异，就学经院哲学；若不善于推演论证、援引旁证，就学法律案例。心智的每种缺陷，都有合适的补方。"
+  ],
+  "translationCredit": "文澜选读简明译写（内容导读，不逐句对译）",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #575 · The Essays or Counsels, Civil and Moral",
+      "url": "https://www.gutenberg.org/ebooks/575",
+      "detail": "按该电子书所列文本提取 Of Studies / Of Truth；电子底本说明美国及多数地区可依 Gutenberg 许可使用，部署地区仍须复核。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版；所选数字底本及其许可说明见来源页。",
+    "translation": "中文译写由文澜选读独立编写；如为简明译写，页面需明确标注。"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "chun-ye-xi-yu",
+  "title": "春夜喜雨",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春雨",
+    "滋养",
+    "成都"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "一夜细雨，令诗人想到万物获得滋养。",
+  "reason": "拟人化的雨、明暗鲜明的夜景与未发生的清晨景象层层推进，喜悦始终含而不露。",
+  "lines": [
+    "好雨知时节，",
+    "当春乃发生。",
+    "随风潜入夜，",
+    "润物细无声。",
+    "野径云俱黑，",
+    "江船火独明。",
+    "晓看红湿处，",
+    "花重锦官城。"
+  ],
+  "translation": [
+    "好雨仿佛懂得季节，",
+    "在春天万物萌发时到来。",
+    "随着风悄悄进入夜里，",
+    "无声地润泽万物。",
+    "田野小路和乌云都一片昏黑，",
+    "只有江船上的灯火明亮。",
+    "清晨再看那湿润的红花，",
+    "锦官城的花朵定会饱含雨水而沉甸甸的。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chun-ye-xi-yu-note-1",
+      "line": 2,
+      "quote": "潜",
+      "occurrence": 0,
+      "text": "悄悄地。",
+      "reading": "qián"
+    },
+    {
+      "id": "chun-ye-xi-yu-note-2",
+      "line": 7,
+      "quote": "重",
+      "occurrence": 0,
+      "text": "因饱含雨水而显得沉重。",
+      "reading": "zhòng"
+    },
+    {
+      "id": "chun-ye-xi-yu-note-3",
+      "line": 7,
+      "quote": "锦官城",
+      "occurrence": 0,
+      "text": "成都的别称。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 春夜喜雨",
+      "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E5%A4%9C%E5%96%9C%E9%9B%A8",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

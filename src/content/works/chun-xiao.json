@@ -1,0 +1,61 @@
+{
+  "id": "chun-xiao",
+  "title": "春晓",
+  "authorId": "meng-hao-ran",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春日",
+    "惜春",
+    "鸟鸣"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "一场春眠与一夜风雨，写出对春光的怜惜。",
+  "reason": "先以听觉呈现清晨，再由回忆转向想象，短短二十字留下开放而含蓄的惜春意味。",
+  "lines": [
+    "春眠不觉晓，",
+    "处处闻啼鸟。",
+    "夜来风雨声，",
+    "花落知多少。"
+  ],
+  "translation": [
+    "春天睡得香甜，不知天已亮了，",
+    "到处都传来鸟儿的啼叫。",
+    "想起昨夜听见的风雨声，",
+    "不知有多少花儿已经落下。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chun-xiao-note-1",
+      "line": 0,
+      "quote": "晓",
+      "occurrence": 0,
+      "text": "天亮。"
+    },
+    {
+      "id": "chun-xiao-note-2",
+      "line": 3,
+      "quote": "知多少",
+      "occurrence": 0,
+      "text": "不知有多少，含有惋惜之意。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 春晓",
+      "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E6%99%93",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

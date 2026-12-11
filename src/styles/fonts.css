@@ -1,0 +1,15 @@
+@font-face {
+  font-display: swap;
+  font-family: 'Wenlan CJK Serif';
+  font-style: normal;
+  font-weight: 300 700;
+  src: url('/fonts/wenlan-cjk-serif.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/fonts/source-serif-regular.woff2') format('woff2');
+}

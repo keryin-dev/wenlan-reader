@@ -1,0 +1,62 @@
+{
+  "id": "deng-guan-que-lou",
+  "title": "登鹳雀楼",
+  "authorId": "wang-zhi-huan",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "登高",
+    "山河",
+    "哲理"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "登楼所见化为向更高处求索的愿望。",
+  "reason": "由辽阔的实景自然生发哲理，景与理都凝聚在“更上”这一身体动作中。",
+  "lines": [
+    "白日依山尽，",
+    "黄河入海流。",
+    "欲穷千里目，",
+    "更上一层楼。"
+  ],
+  "translation": [
+    "夕阳贴着山峦渐渐落下，",
+    "黄河奔腾着流向大海。",
+    "若想把千里远景尽收眼底，",
+    "就再登上一层楼。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "deng-guan-que-lou-note-1",
+      "line": 0,
+      "quote": "依",
+      "occurrence": 0,
+      "text": "挨着、沿着。"
+    },
+    {
+      "id": "deng-guan-que-lou-note-2",
+      "line": 2,
+      "quote": "穷",
+      "occurrence": 0,
+      "text": "穷尽；这里指望尽。",
+      "reading": "qióng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 登鹳雀楼",
+      "url": "https://zh.wikisource.org/wiki/%E7%99%BB%E9%B9%B3%E9%9B%80%E6%A5%BC",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

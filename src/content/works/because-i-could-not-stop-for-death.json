@@ -1,0 +1,112 @@
+{
+  "id": "because-i-could-not-stop-for-death",
+  "title": "Because I could not stop for Death",
+  "authorId": "emily-dickinson",
+  "form": "poetry",
+  "subform": "narrative poem",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "约1863",
+  "country": "United States",
+  "yearLabel": "约1863",
+  "topics": [
+    "死亡",
+    "旅程",
+    "时间",
+    "永恒"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "把死亡人格化为礼貌的车夫，陪伴说话者驶向永恒。",
+  "reason": "马车旅途将人生阶段压缩为一连串景象，语气平静却不断改变读者对死亡的感受。",
+  "lines": [
+    "Because I could not stop for Death—",
+    "He kindly stopped for me—",
+    "The Carriage held but just Ourselves—",
+    "And Immortality.",
+    "",
+    "We slowly drove—He knew no haste",
+    "And I had put away",
+    "My labor and my leisure too,",
+    "For His Civility—",
+    "",
+    "We passed the School, where Children strove",
+    "At Recess—in the Ring—",
+    "We passed the Fields of Gazing Grain—",
+    "We passed the Setting Sun—",
+    "",
+    "Or rather—He passed Us—",
+    "The Dews drew quivering and chill—",
+    "For only Gossamer, my Gown—",
+    "My Tippet—only Tulle—",
+    "",
+    "We paused before a House that seemed",
+    "A Swelling of the Ground—",
+    "The Roof was scarcely visible—",
+    "The Cornice—in the Ground—",
+    "",
+    "Since then—’tis Centuries—and yet",
+    "Feels shorter than the Day",
+    "I first surmised the Horses’ Heads",
+    "Were toward Eternity—"
+  ],
+  "translation": [
+    "我没能停下脚步迎接死亡，",
+    "于是祂和善地为我停了车；",
+    "车厢里只有我们两人，",
+    "还有永恒。",
+    "",
+    "我们缓缓前行——祂并不匆忙，",
+    "我也放下了",
+    "劳作与闲暇，",
+    "以回应祂的礼貌。",
+    "",
+    "我们经过孩子们嬉戏的学校，",
+    "他们在操场的圆圈里奔跑；",
+    "我们经过凝望的麦田，",
+    "又经过落日。",
+    "",
+    "或者说，是落日越过了我们——",
+    "露水颤动，冰冷；",
+    "我的裙子薄如蛛丝，",
+    "披肩也只是薄纱。",
+    "",
+    "我们停在一座房子前，它看起来",
+    "像地面隆起的一处土丘；",
+    "屋顶几乎看不见，",
+    "檐口也埋在泥土里。",
+    "",
+    "从那以后已过去几百年，然而",
+    "感觉比那一天还要短；",
+    "那天我初次察觉马头",
+    "正朝向永恒。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "because-i-could-not-stop-for-death-note-1",
+      "line": 0,
+      "quote": "Death",
+      "occurrence": 0,
+      "text": "诗中被人格化为一位绅士般的车夫。"
+    },
+    {
+      "id": "because-i-could-not-stop-for-death-note-2",
+      "line": 27,
+      "quote": "surmised",
+      "occurrence": 0,
+      "text": "推测、意识到。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikisource · Because I could not stop for Death",
+      "url": "https://en.wikisource.org/wiki/Because_I_could_not_stop_for_Death",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

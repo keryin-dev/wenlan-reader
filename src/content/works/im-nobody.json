@@ -1,0 +1,64 @@
+{
+  "id": "im-nobody",
+  "title": "I’m Nobody! Who are you?",
+  "authorId": "emily-dickinson",
+  "form": "poetry",
+  "subform": "lyric poem",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "约1861",
+  "country": "United States",
+  "yearLabel": "约1861",
+  "topics": [
+    "身份",
+    "名声",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诗人以轻快口吻讽刺公开追逐名声。",
+  "reason": "对话式开头、私密联盟和青蛙意象将社会批评转成俏皮的小品。",
+  "lines": [
+    "I’m Nobody! Who are you?",
+    "Are you—Nobody—Too?",
+    "Then there’s a pair of us!",
+    "Don’t tell! they’d advertise—you know!",
+    "",
+    "How dreary—to be—Somebody!",
+    "How public—like a Frog—",
+    "To tell one’s name—the livelong June—",
+    "To an admiring Bog!"
+  ],
+  "translation": [
+    "我不过是个无名之辈！你是谁？",
+    "你也是无名之辈吗？",
+    "那我们正好成双！",
+    "别说出去，他们会替你宣传——你知道吧！",
+    "",
+    "做个“名人”多么乏味，",
+    "像青蛙一样公开露面，",
+    "整整六月不停报上自己的名字，",
+    "只为让一片赞赏的沼泽听见。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "im-nobody-note-1",
+      "line": 8,
+      "quote": "Bog",
+      "occurrence": 0,
+      "text": "沼泽；此处带讽刺意味，指围观大众。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikisource · I’m Nobody! Who are you?",
+      "url": "https://en.wikisource.org/wiki/I’m_Nobody!_Who_are_you?",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zhu-li-guan",
+  "title": "竹里馆",
+  "authorId": "wang-wei",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "竹林",
+    "月夜",
+    "独处"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "在竹林中独坐，与琴声和月光相伴。",
+  "reason": "将月亮写成知音，既表现孤独又不陷于寂寞，声音与光线共同构成自足的精神空间。",
+  "lines": [
+    "独坐幽篁里，",
+    "弹琴复长啸。",
+    "深林人不知，",
+    "明月来相照。"
+  ],
+  "translation": [
+    "独自坐在幽深的竹林中，",
+    "弹着琴，又放声长啸。",
+    "深林里无人知道我在此，",
+    "只有明月前来相照。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zhu-li-guan-note-1",
+      "line": 0,
+      "quote": "幽篁",
+      "occurrence": 0,
+      "text": "幽深的竹林。",
+      "reading": "yōu huáng"
+    },
+    {
+      "id": "zhu-li-guan-note-2",
+      "line": 1,
+      "quote": "长啸",
+      "occurrence": 0,
+      "text": "撮口发出悠长清越的声音，古人借此抒怀。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 竹里馆",
+      "url": "https://zh.wikisource.org/wiki/%E7%AB%B9%E9%87%8C%E9%A6%86",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

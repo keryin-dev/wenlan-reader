@@ -1,0 +1,61 @@
+{
+  "id": "wang-tian-men",
+  "title": "望天门山",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "长江",
+    "山水",
+    "行舟"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "行舟视角中的江流与两岸青山。",
+  "reason": "“出”字赋予青山运动感，景物随观察者移动，构成开阔而有速度的山水画面。",
+  "lines": [
+    "天门中断楚江开，",
+    "碧水东流至此回。",
+    "两岸青山相对出，",
+    "孤帆一片日边来。"
+  ],
+  "translation": [
+    "天门山仿佛被长江劈开，",
+    "碧绿的江水流到这里转折回旋。",
+    "两岸青山迎面相对而出，",
+    "一片孤帆从太阳升起的方向驶来。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "wang-tian-men-note-1",
+      "line": 0,
+      "quote": "楚江",
+      "occurrence": 0,
+      "text": "长江流经古楚地的一段。"
+    },
+    {
+      "id": "wang-tian-men-note-2",
+      "line": 1,
+      "quote": "回",
+      "occurrence": 0,
+      "text": "回旋、转折。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 望天门山",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%A4%A9%E9%97%A8%E5%B1%B1",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

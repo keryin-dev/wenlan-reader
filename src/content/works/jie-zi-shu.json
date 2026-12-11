@@ -1,0 +1,74 @@
+{
+  "id": "jie-zi-shu",
+  "title": "诫子书",
+  "authorId": "zhuge-liang",
+  "form": "essay",
+  "subform": "家书",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "三国",
+  "country": "中国",
+  "yearLabel": "三国",
+  "topics": [
+    "修身",
+    "学习",
+    "时间",
+    "家训"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诸葛亮写给儿子的修身与求学箴言。",
+  "reason": "以短句、对偶和递进关系压缩人生经验，既讲求学方法，也提醒时间流逝不可逆。",
+  "lines": [
+    "夫君子之行，静以修身，俭以养德。",
+    "非淡泊无以明志，非宁静无以致远。",
+    "夫学须静也，才须学也，非学无以广才，非志无以成学。",
+    "淫慢则不能励精，险躁则不能治性。",
+    "年与时驰，意与日去，遂成枯落，多不接世，悲守穷庐，将复何及！"
+  ],
+  "translation": [
+    "有德行的人，应以宁静来修养身心，以节俭来培养品德。",
+    "不看淡名利就无法明确志向，不保持宁静就无法达到远大目标。",
+    "学习必须专心宁静，才能来自学习；不学习无法增长才干，没有志向也无法完成学业。",
+    "放纵懈怠就不能振奋精神，轻薄急躁就不能陶冶性情。",
+    "年华随时光飞驰，意志随岁月消磨，最后凋零衰败，不能为世所用；悲哀地困守穷屋，到那时再后悔又怎么来得及！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jie-zi-shu-note-1",
+      "line": 1,
+      "quote": "淡泊",
+      "occurrence": 0,
+      "text": "不追求名利。",
+      "reading": "dàn bó"
+    },
+    {
+      "id": "jie-zi-shu-note-2",
+      "line": 3,
+      "quote": "淫慢",
+      "occurrence": 0,
+      "text": "放纵懈怠。淫，过度；慢，懈怠。",
+      "reading": "yín màn"
+    },
+    {
+      "id": "jie-zi-shu-note-3",
+      "line": 3,
+      "quote": "险躁",
+      "occurrence": 0,
+      "text": "轻薄浮躁。",
+      "reading": "xiǎn zào"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 誡子書",
+      "url": "https://zh.wikisource.org/wiki/%E8%AA%A1%E5%AD%90%E6%9B%B8",
+      "detail": "古典原作通行文本参考。标点依现代阅读习惯整理；注释与白话译写为本项目独立撰写。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；所列正文按公版文本录入。",
+    "translation": "现代汉语译写与注释由文澜选读编写。"
+  }
+}

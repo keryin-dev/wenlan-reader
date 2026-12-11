@@ -1,0 +1,61 @@
+{
+  "id": "huan-xi-sha",
+  "title": "浣溪沙·一曲新词酒一杯",
+  "authorId": "yan-shu",
+  "form": "poetry",
+  "subform": "词·浣溪沙",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "惜春",
+    "时间",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "旧景中的花落燕归，引出对时间流逝的感受。",
+  "reason": "工整对句让消逝与重来同时出现，微妙地保留了感伤与安慰并存的复杂心绪。",
+  "lines": [
+    "一曲新词酒一杯，去年天气旧亭台。",
+    "夕阳西下几时回？",
+    "无可奈何花落去，似曾相识燕归来。",
+    "小园香径独徘徊。"
+  ],
+  "translation": [
+    "填一曲新词，饮一杯酒，天气像去年一样，仍是旧日亭台。",
+    "夕阳西沉，什么时候还能回来？",
+    "花落无可挽回，燕子归来又似曾相识。",
+    "独自在小园铺满花香的路径上来回漫步。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "huan-xi-sha-note-1",
+      "line": 2,
+      "quote": "无可奈何",
+      "occurrence": 0,
+      "text": "没有办法阻止。"
+    },
+    {
+      "id": "huan-xi-sha-note-2",
+      "line": 3,
+      "quote": "香径",
+      "occurrence": 0,
+      "text": "带着花香或落花的小径。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 浣溪沙 (一曲新詞酒一杯)",
+      "url": "https://zh.wikisource.org/wiki/浣溪沙",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

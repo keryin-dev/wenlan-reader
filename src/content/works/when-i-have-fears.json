@@ -1,0 +1,71 @@
+{
+  "id": "when-i-have-fears",
+  "title": "When I Have Fears that I May Cease to Be",
+  "authorId": "john-keats",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "1818",
+  "country": "United Kingdom",
+  "yearLabel": "1818",
+  "topics": [
+    "创作",
+    "时间",
+    "爱情",
+    "死亡"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "诗人面对早逝恐惧，思索未完成的创作、爱情与名声。",
+  "reason": "三组“当我”层层推进，最终让宏大的抱负与激情在孤独沉思中归于静默。",
+  "lines": [
+    "When I have fears that I may cease to be",
+    "Before my pen has glean’d my teeming brain,",
+    "Before high-piled books, in charactery,",
+    "Hold like rich garners the full-ripen’d grain;",
+    "",
+    "When I behold, upon the night’s starr’d face,",
+    "Huge cloudy symbols of a high romance,",
+    "And think that I may never live to trace",
+    "Their shadows, with the magic hand of chance;",
+    "",
+    "And when I feel, fair creature of an hour!",
+    "That I shall never look upon thee more,",
+    "Never have relish in the faery power",
+    "Of unreflecting love!—then on the shore",
+    "Of the wide world I stand alone, and think",
+    "Till Love and Fame to nothingness do sink."
+  ],
+  "translation": [
+    "当我害怕自己会过早消逝，",
+    "还未用笔收获满脑丰盛的思想，",
+    "还未让层层书页如谷仓般收藏",
+    "成熟饱满的诗句；",
+    "",
+    "当我凝望星光铺展的夜空，",
+    "云朵像宏大浪漫的象征，",
+    "想到自己也许再无机会描摹",
+    "它们由命运魔力投下的影子；",
+    "",
+    "当我想到，短暂而美好的你，",
+    "我可能再也无法看见；",
+    "再也不能体验那不经思量的爱情",
+    "所拥有的精灵般力量——于是我站在",
+    "广阔世界的岸边独自思索，",
+    "直到爱情与声名都沉入虚无。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Wikisource · When I Have Fears that I May Cease to Be",
+      "url": "https://en.wikisource.org/wiki/When_I_have_fears_that_I_may_cease_to_be",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

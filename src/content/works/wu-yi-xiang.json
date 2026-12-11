@@ -1,0 +1,61 @@
+{
+  "id": "wu-yi-xiang",
+  "title": "乌衣巷",
+  "authorId": "liu-yu-xi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "怀古",
+    "兴亡",
+    "金陵"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "以燕子飞入寻常人家的日常景象写历史变迁。",
+  "reason": "不正面铺陈盛衰，而让野草、夕阳和燕子承担时间，使历史兴亡有了轻巧而深沉的形式。",
+  "lines": [
+    "朱雀桥边野草花，",
+    "乌衣巷口夕阳斜。",
+    "旧时王谢堂前燕，",
+    "飞入寻常百姓家。"
+  ],
+  "translation": [
+    "朱雀桥边野草开着花，",
+    "乌衣巷口夕阳斜照。",
+    "从前王、谢世家堂前的燕子，",
+    "如今飞进普通百姓的家中。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "wu-yi-xiang-note-1",
+      "line": 2,
+      "quote": "王谢",
+      "occurrence": 0,
+      "text": "东晋王导、谢安所代表的显贵家族。"
+    },
+    {
+      "id": "wu-yi-xiang-note-2",
+      "line": 3,
+      "quote": "寻常",
+      "occurrence": 0,
+      "text": "普通、平常。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 乌衣巷",
+      "url": "https://zh.wikisource.org/wiki/%E4%B9%8C%E8%A1%A3%E5%B7%B7",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

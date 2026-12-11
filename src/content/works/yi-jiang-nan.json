@@ -1,0 +1,60 @@
+{
+  "id": "yi-jiang-nan",
+  "title": "忆江南·江南好",
+  "authorId": "bai-ju-yi",
+  "form": "poetry",
+  "subform": "词·忆江南",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "江南",
+    "春日",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "用鲜明的色彩重现记忆中的江南。",
+  "reason": "极短的词调以红、绿两色撑起宽广景象，末句反问把写景转为深切怀念。",
+  "lines": [
+    "江南好，风景旧曾谙。",
+    "日出江花红胜火，春来江水绿如蓝。",
+    "能不忆江南？"
+  ],
+  "translation": [
+    "江南真好，那里的景色我曾熟悉。",
+    "日出时江边的花红得胜过火焰，春天江水绿得如蓝草的颜色。",
+    "怎能不怀念江南？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "yi-jiang-nan-note-1",
+      "line": 0,
+      "quote": "谙",
+      "occurrence": 0,
+      "text": "熟悉。",
+      "reading": "ān"
+    },
+    {
+      "id": "yi-jiang-nan-note-2",
+      "line": 1,
+      "quote": "蓝",
+      "occurrence": 0,
+      "text": "蓝草，古代可用来制取青蓝色染料。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 憶江南",
+      "url": "https://zh.wikisource.org/wiki/%E6%86%B6%E6%B1%9F%E5%8D%97",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

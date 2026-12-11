@@ -1,0 +1,76 @@
+{
+  "id": "i-heard-a-fly-buzz",
+  "title": "I heard a Fly buzz—when I died—",
+  "authorId": "emily-dickinson",
+  "form": "poetry",
+  "subform": "lyric poem",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "约1863",
+  "country": "United States",
+  "yearLabel": "约1863",
+  "topics": [
+    "死亡",
+    "寂静",
+    "感官"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "临终者被一只苍蝇的嗡鸣打断，对死亡时刻作冷静观察。",
+  "reason": "宗教期待与日常微小声响相撞，结尾视线消失留下无法确定的空白。",
+  "lines": [
+    "I heard a Fly buzz—when I died—",
+    "The Stillness in the Room",
+    "Was like the Stillness in the Air—",
+    "Between the Heaves of Storm—",
+    "",
+    "The Eyes around—had wrung them dry—",
+    "And Breaths were gathering firm",
+    "For that last Onset—when the King",
+    "Be witnessed—in the Room—",
+    "",
+    "I willed my Keepsakes—Signed away",
+    "What portion of me be",
+    "Assignable—and then it was",
+    "There interposed a Fly—",
+    "",
+    "With Blue—uncertain stumbling Buzz—",
+    "Between the light—and me—",
+    "And then the Windows failed—and then",
+    "I could not see to see—"
+  ],
+  "translation": [
+    "我死去时听见一只苍蝇嗡嗡作响。",
+    "屋中的寂静，",
+    "如同风暴间隙的空气，",
+    "停在阵风之间。",
+    "",
+    "围在身边的眼睛已经哭干，",
+    "人们屏息凝神，",
+    "等待最后的时刻——",
+    "等待君王降临见证。",
+    "",
+    "我签字交代了纪念物，",
+    "把可以分配的部分",
+    "都安排妥当——就在这时，",
+    "一只苍蝇插入其间。",
+    "",
+    "它蓝色、摇晃，嗡嗡飞过，",
+    "隔在光与我之间。",
+    "随后窗户暗去，",
+    "我再也看不见。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Wikisource · I heard a Fly buzz—when I died—",
+      "url": "https://en.wikisource.org/wiki/I_heard_a_Fly_buzz—when_I_died—",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "aesop-hare-tortoise",
+  "title": "The Hare and the Tortoise",
+  "originalTitle": "The Hare and the Tortoise",
+  "authorId": "aesop",
+  "form": "story",
+  "subform": "fable",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊传统寓言",
+  "country": "古希腊",
+  "yearLabel": "古希腊传统寓言",
+  "topics": [
+    "坚持",
+    "比赛",
+    "勤勉"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "稳步前行的乌龟赢过了自恃速度、半途睡去的兔子。",
+  "reason": "用鲜明对照和出人意料的结果表现持续行动的价值，叙事结构简洁完整。",
+  "lines": [
+    "A HARE one day ridiculed the short feet and slow pace of the Tortoise, who replied, laughing: “Though you be swift as the wind, I will beat you in a race.” The Hare, believing her assertion to be simply impossible, assented to the proposal; and they agreed that the Fox should choose the course and fix the goal. On the day appointed for the race the two started together. The Tortoise never for a moment stopped, but went on with a slow but steady pace straight to the end of the course. The Hare, lying down by the wayside, fell fast asleep. At last waking up, and moving as fast as he could, he saw the Tortoise had reached the goal, and was comfortably dozing after her fatigue. Slow but steady wins the race."
+  ],
+  "translation": [
+    "一天，兔子嘲笑乌龟腿短、走得慢。乌龟笑着回答：“你快得像风，我也能在赛跑中胜过你。”兔子觉得这根本不可能，便答应比赛，并请狐狸选定路线和终点。比赛当天，两者一同出发。乌龟始终没有停下，以缓慢却稳定的步伐直奔终点。兔子躺在路边睡着了；醒来后尽力飞奔，却发现乌龟已到终点，正舒适地休息。慢而稳定，终能获胜。"
+  ],
+  "translationCredit": "文澜选读简明译写（内容导读，不逐句对译）",
+  "englishTranslator": "George Fyler Townsend",
+  "notes": [
+    {
+      "id": "aesop-hare-note",
+      "line": 0,
+      "quote": "Slow but steady wins the race.",
+      "occurrence": 0,
+      "text": "译者归纳的寓意句，不是故事中人物的对白。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #21 · Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "detail": "所用文本注明译者 George Fyler Townsend；文本及译文版本均已超过通常版权期限，但上线时仍按部署地区复核。"
+    }
+  ],
+  "rights": {
+    "text": "古希腊原作属于公版传统作品；英译采用 George Fyler Townsend 旧译（Project Gutenberg #21）。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

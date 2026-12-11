@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "li-bai",
+    "name": "李白",
+    "originalName": "李太白",
+    "country": "中国",
+    "era": "唐",
+    "years": "701–762",
+    "summary": "唐代诗人，以乐府、歌行和绝句见长。其诗常有奇特想象、飞动气势与鲜明个性。",
+    "bio": [
+      "李白生于唐代，早年漫游各地，后曾入长安供奉翰林，离开朝廷后继续漂泊。",
+      "他的作品题材广阔，既写山水、饮酒和友情，也常借夸张想象表达自由精神。后世将他与杜甫并称。"
+    ],
+    "timeline": [
+      {
+        "year": "701",
+        "text": "约生于蜀地。"
+      },
+      {
+        "year": "742",
+        "text": "入长安，供奉翰林。"
+      },
+      {
+        "year": "762",
+        "text": "卒于当涂。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/李白"
+      }
+    ]
+  },
+  {
+    "id": "wang-zhi-huan",
+    "name": "王之涣",
+    "originalName": "王季凌",
+    "country": "中国",
+    "era": "唐",
+    "years": "688–742",
+    "summary": "盛唐边塞诗人，现存诗作不多，《登鹳雀楼》《凉州词》传诵甚广。",
+    "bio": [
+      "王之涣曾任地方官，作品以边塞风光和开阔气象著称。",
+      "存世诗篇数量较少，但善用明朗语言勾勒山河，并将景观转化为昂扬情绪。"
+    ],
+    "timeline": [
+      {
+        "year": "688",
+        "text": "约生于太原。"
+      },
+      {
+        "year": "742",
+        "text": "卒于蓟州。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/王之涣"
+      }
+    ]
+  },
+  {
+    "id": "meng-hao-ran",
+    "name": "孟浩然",
+    "originalName": "孟浩然",
+    "country": "中国",
+    "era": "唐",
+    "years": "689–740",
+    "summary": "唐代山水田园诗人，与王维并称“王孟”。",
+    "bio": [
+      "孟浩然长期生活于襄阳一带，曾赴长安求仕，后主要以隐居和漫游为生。",
+      "他的诗善写山水田园与旅途感受，语言清淡自然，常在日常景物中含蓄寄寓人生情绪。"
+    ],
+    "timeline": [
+      {
+        "year": "689",
+        "text": "约生于襄阳。"
+      },
+      {
+        "year": "740",
+        "text": "卒于襄阳。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/孟浩然"
+      }
+    ]
+  },
+  {
+    "id": "wang-wei",
+    "name": "王维",
+    "originalName": "王摩诘",
+    "country": "中国",
+    "era": "唐",
+    "years": "701–761",
+    "summary": "唐代诗人、画家与音乐家，山水诗成就突出。",
+    "bio": [
+      "王维仕途经历安史之乱等政治变局，诗画创作并重。后世常以“诗中有画”概括其山水作品的视觉构图。",
+      "他写山林、田园和送别，也常借静景表达内在安宁；与孟浩然并称“王孟”。"
+    ],
+    "timeline": [
+      {
+        "year": "701",
+        "text": "约生于河东。"
+      },
+      {
+        "year": "721",
+        "text": "进士及第。"
+      },
+      {
+        "year": "761",
+        "text": "卒于长安。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/王维"
+      }
+    ]
+  },
+  {
+    "id": "du-fu",
+    "name": "杜甫",
+    "originalName": "杜子美",
+    "country": "中国",
+    "era": "唐",
+    "years": "712–770",
+    "summary": "唐代现实主义诗人，作品深切记录时代动荡与民生疾苦。",
+    "bio": [
+      "杜甫经历安史之乱，辗转多地，生活困顿。他的经历使诗歌兼具个人忧患与社会关怀。",
+      "其诗体裁广泛，律诗尤其严整深厚，后世称其为“诗圣”，与李白并称“李杜”。"
+    ],
+    "timeline": [
+      {
+        "year": "712",
+        "text": "生于河南巩县。"
+      },
+      {
+        "year": "755",
+        "text": "安史之乱爆发。"
+      },
+      {
+        "year": "770",
+        "text": "卒于途中。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/杜甫"
+      }
+    ]
+  },
+  {
+    "id": "liu-zong-yuan",
+    "name": "柳宗元",
+    "originalName": "柳子厚",
+    "country": "中国",
+    "era": "唐",
+    "years": "773–819",
+    "summary": "唐代文学家、思想家，唐宋古文运动倡导者之一。",
+    "bio": [
+      "柳宗元参与永贞革新，失败后长期贬居永州、柳州。贬谪经历成为其山水游记和寓言的重要背景。",
+      "他与韩愈并称“韩柳”，散文简洁峻洁，诗歌则常借清冷山水寄托孤独与坚守。"
+    ],
+    "timeline": [
+      {
+        "year": "773",
+        "text": "生于长安。"
+      },
+      {
+        "year": "805",
+        "text": "永贞革新失败，贬永州。"
+      },
+      {
+        "year": "819",
+        "text": "卒于柳州。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/柳宗元"
+      }
+    ]
+  },
+  {
+    "id": "zhang-ji",
+    "name": "张继",
+    "originalName": "张继",
+    "country": "中国",
+    "era": "唐",
+    "years": "生卒年不详，约8世纪",
+    "summary": "唐代诗人，存诗不多，以《枫桥夜泊》最为著名。",
+    "bio": [
+      "张继的生平材料有限，传统记载称其曾任官。其创作数量虽少，仍因一首江南夜泊诗而在文学史上留下鲜明印象。",
+      "《枫桥夜泊》把月落、乌啼、寒山寺钟声和客船组合成完整夜景，长期影响后世对姑苏的文学想象。"
+    ],
+    "timeline": [
+      {
+        "year": "约753",
+        "text": "登进士第的传统记载年份。"
+      },
+      {
+        "year": "约8世纪中叶",
+        "text": "活动于唐代中期；生卒年无确证。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/张继"
+      }
+    ]
+  },
+  {
+    "id": "liu-yu-xi",
+    "name": "刘禹锡",
+    "originalName": "刘梦得",
+    "country": "中国",
+    "era": "唐",
+    "years": "772–842",
+    "summary": "唐代诗人、散文家，曾参与政治改革，作品兼有讽喻、怀古与民歌风味。",
+    "bio": [
+      "刘禹锡参与永贞革新，失败后长期外放。多年地方任职让他接触各地风土，也形成了坚韧乐观的创作气质。",
+      "他的怀古诗常以眼前景象折射历史兴亡，竹枝词等作品则吸收民歌节奏。"
+    ],
+    "timeline": [
+      {
+        "year": "772",
+        "text": "生于洛阳。"
+      },
+      {
+        "year": "805",
+        "text": "永贞革新后遭贬。"
+      },
+      {
+        "year": "842",
+        "text": "卒于洛阳。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/刘禹锡"
+      }
+    ]
+  },
+  {
+    "id": "du-mu",
+    "name": "杜牧",
+    "originalName": "杜樊川",
+    "country": "中国",
+    "era": "唐",
+    "years": "803–852",
+    "summary": "晚唐诗人、散文家，诗风俊爽清丽，长于咏史与写景。",
+    "bio": [
+      "杜牧出身官宦家庭，曾任地方与中央官职，也关注军事和政治。",
+      "其诗善于以简洁场景唤起历史联想，七绝尤为流丽；后世与李商隐并称“小李杜”。"
+    ],
+    "timeline": [
+      {
+        "year": "803",
+        "text": "生于长安。"
+      },
+      {
+        "year": "828",
+        "text": "进士及第。"
+      },
+      {
+        "year": "852",
+        "text": "卒于长安。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/杜牧"
+      }
+    ]
+  },
+  {
+    "id": "bai-ju-yi",
+    "name": "白居易",
+    "originalName": "白乐天",
+    "country": "中国",
+    "era": "唐",
+    "years": "772–846",
+    "summary": "唐代现实主义诗人，倡导诗歌反映现实，语言通俗晓畅。",
+    "bio": [
+      "白居易曾任谏官与地方官，政治经历和民生关怀影响其创作。",
+      "他写讽喻诗、叙事诗和闲适诗，重视作品能否被普通读者理解；代表作包括《长恨歌》《琵琶行》。"
+    ],
+    "timeline": [
+      {
+        "year": "772",
+        "text": "生于新郑。"
+      },
+      {
+        "year": "800",
+        "text": "进士及第。"
+      },
+      {
+        "year": "846",
+        "text": "卒于洛阳。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/白居易"
+      }
+    ]
+  },
+  {
+    "id": "su-shi",
+    "name": "苏轼",
+    "originalName": "苏东坡",
+    "country": "中国",
+    "era": "北宋",
+    "years": "1037–1101",
+    "summary": "北宋文学家、书画家与政治人物，诗、词、文均有重要成就。",
+    "bio": [
+      "苏轼历经多次外放和贬谪，曾到黄州、惠州、儋州等地。他的作品常将个人遭遇转化为开阔旷达的表达。",
+      "他扩展词的题材与风格，也以议论、记叙与写景兼具的散文著称，是宋代文学的代表人物。"
+    ],
+    "timeline": [
+      {
+        "year": "1037",
+        "text": "生于眉州。"
+      },
+      {
+        "year": "1057",
+        "text": "进士及第。"
+      },
+      {
+        "year": "1080",
+        "text": "贬居黄州。"
+      },
+      {
+        "year": "1101",
+        "text": "卒于常州。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/苏轼"
+      }
+    ]
+  },
+  {
+    "id": "li-qing-zhao",
+    "name": "李清照",
+    "originalName": "易安居士",
+    "country": "中国",
+    "era": "南宋",
+    "years": "1084–约1155",
+    "summary": "宋代女词人，婉约词代表人物之一，词论亦有影响。",
+    "bio": [
+      "李清照早年生活于北宋文化环境中，婚后与赵明诚共同收藏、整理金石书画。靖康之变后，她辗转南渡。",
+      "其词风从清新明快渐趋沉郁深婉，善用口语、叠字与细密感官经验表现女性生活和时代离乱。"
+    ],
+    "timeline": [
+      {
+        "year": "1084",
+        "text": "生于济南。"
+      },
+      {
+        "year": "1127",
+        "text": "靖康之变后南渡。"
+      },
+      {
+        "year": "约1155",
+        "text": "卒年有不同考说。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/李清照"
+      }
+    ]
+  },
+  {
+    "id": "yan-shu",
+    "name": "晏殊",
+    "originalName": "晏同叔",
+    "country": "中国",
+    "era": "北宋",
+    "years": "991–1055",
+    "summary": "北宋词人、政治家，词风婉丽含蓄。",
+    "bio": [
+      "晏殊少年时以神童入仕，长期任职中央，官至宰相。政治生涯使他成为北宋文坛和士大夫文化的重要人物。",
+      "他的词多写宴饮、闺情与时序感受，语言圆润，常在明丽景色中透出对时间流逝的惆怅。"
+    ],
+    "timeline": [
+      {
+        "year": "991",
+        "text": "生于临川。"
+      },
+      {
+        "year": "1007",
+        "text": "以神童身份入仕。"
+      },
+      {
+        "year": "1055",
+        "text": "卒于开封。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/晏殊"
+      }
+    ]
+  },
+  {
+    "id": "tao-yuan-ming",
+    "name": "陶渊明",
+    "originalName": "陶潜",
+    "country": "中国",
+    "era": "东晋",
+    "years": "约365–427",
+    "summary": "东晋诗人、散文家，以田园诗和归隐书写著称。",
+    "bio": [
+      "陶渊明曾短期出仕，后辞官归隐，生活于浔阳一带。其经历常被后世概括为“不为五斗米折腰”，但具体史实应依传记材料辨析。",
+      "他以平淡自然的语言写田园生活、饮酒、读书和生命感受。《桃花源记》则创造了一个与战乱现实相对照的理想社会。"
+    ],
+    "timeline": [
+      {
+        "year": "约365",
+        "text": "生于浔阳柴桑。"
+      },
+      {
+        "year": "405",
+        "text": "辞去彭泽令，归隐田园。"
+      },
+      {
+        "year": "约427",
+        "text": "卒于家乡。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/陶渊明"
+      }
+    ]
+  },
+  {
+    "id": "fan-zhong-yan",
+    "name": "范仲淹",
+    "originalName": "范希文",
+    "country": "中国",
+    "era": "北宋",
+    "years": "989–1052",
+    "summary": "北宋政治家、军事家与文学家，以忧乐天下的政治理想闻名。",
+    "bio": [
+      "范仲淹早年家境清贫，刻苦求学，后来进入仕途，曾参与边防与政治改革。",
+      "他以士大夫责任意识著称，《岳阳楼记》将景物感受转化为公共伦理表达，是古文名篇。"
+    ],
+    "timeline": [
+      {
+        "year": "989",
+        "text": "生于徐州。"
+      },
+      {
+        "year": "1040",
+        "text": "主持西北边防事务。"
+      },
+      {
+        "year": "1052",
+        "text": "卒于徐州。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/范仲淹"
+      }
+    ]
+  },
+  {
+    "id": "zhou-dun-yi",
+    "name": "周敦颐",
+    "originalName": "周濂溪",
+    "country": "中国",
+    "era": "北宋",
+    "years": "1017–1073",
+    "summary": "北宋哲学家，宋代理学的重要先驱。",
+    "bio": [
+      "周敦颐历任地方官，重视教育与道德修养。他的哲学思想后来影响程颢、程颐等理学家。",
+      "《爱莲说》以莲花比喻君子品格，使哲学伦理通过具体植物形象呈现，成为广为传诵的短篇散文。"
+    ],
+    "timeline": [
+      {
+        "year": "1017",
+        "text": "生于道州。"
+      },
+      {
+        "year": "1073",
+        "text": "卒于庐山一带。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/周敦颐"
+      }
+    ]
+  },
+  {
+    "id": "zhuge-liang",
+    "name": "诸葛亮",
+    "originalName": "诸葛孔明",
+    "country": "中国",
+    "era": "三国",
+    "years": "181–234",
+    "summary": "三国时期蜀汉政治家、军事家，辅佐刘备建立政权。",
+    "bio": [
+      "诸葛亮早年隐居隆中，后受刘备三顾相请出仕。刘备去世后，他辅佐刘禅并主持蜀汉政务。",
+      "其形象在史书、文章和后世文学中不断发展。《诫子书》以简洁文字表达修身、学习和惜时观念。"
+    ],
+    "timeline": [
+      {
+        "year": "181",
+        "text": "生于琅琊阳都。"
+      },
+      {
+        "year": "207",
+        "text": "刘备三顾茅庐后出仕。"
+      },
+      {
+        "year": "234",
+        "text": "卒于五丈原军中。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/诸葛亮"
+      }
+    ]
+  },
+  {
+    "id": "mengzi",
+    "name": "孟子",
+    "originalName": "孟轲",
+    "country": "中国",
+    "era": "战国",
+    "years": "约前372–前289",
+    "summary": "战国思想家，儒家代表人物，后世尊为“亚圣”。",
+    "bio": [
+      "孟子周游诸侯国，倡导仁政、民本与道德修养，试图影响当时政治实践。",
+      "《孟子》由其言论和事迹汇编而成，善用类比、辩论与排比句式。《生于忧患，死于安乐》体现了其关于逆境磨炼的思想。"
+    ],
+    "timeline": [
+      {
+        "year": "约前372",
+        "text": "约生于邹地。"
+      },
+      {
+        "year": "约前289",
+        "text": "约卒于邹地。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/孟子"
+      }
+    ]
+  },
+  {
+    "id": "william-blake",
+    "name": "William Blake",
+    "originalName": "William Blake",
+    "country": "United Kingdom",
+    "era": "Romantic period",
+    "years": "1757–1827",
+    "summary": "English poet, artist, and printmaker whose illuminated books unite text and image.",
+    "bio": [
+      "Blake trained as an engraver and developed an independent method of printing and illustrating his poetry. His work often challenged religious, political, and social conventions.",
+      "Songs of Innocence and of Experience contrasts states of perception through simple lyric forms, symbolic figures, and prophetic intensity."
+    ],
+    "timeline": [
+      {
+        "year": "1757",
+        "text": "Born in London."
+      },
+      {
+        "year": "1789",
+        "text": "Published Songs of Innocence."
+      },
+      {
+        "year": "1794",
+        "text": "Published Songs of Experience."
+      },
+      {
+        "year": "1827",
+        "text": "Died in London."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/William_Blake"
+      }
+    ]
+  },
+  {
+    "id": "percy-shelley",
+    "name": "Percy Bysshe Shelley",
+    "originalName": "Percy Bysshe Shelley",
+    "country": "United Kingdom",
+    "era": "Romantic period",
+    "years": "1792–1822",
+    "summary": "English Romantic poet whose work joins political idealism with lyrical and philosophical ambition.",
+    "bio": [
+      "Shelley was educated at Oxford but was expelled after publishing a pamphlet defending atheism. He spent much of his later life abroad.",
+      "His poetry ranges from revolutionary verse to meditations on nature, power, and mortality. “Ozymandias” is a sonnet about the impermanence of political power."
+    ],
+    "timeline": [
+      {
+        "year": "1792",
+        "text": "Born in Sussex."
+      },
+      {
+        "year": "1811",
+        "text": "Expelled from Oxford."
+      },
+      {
+        "year": "1818",
+        "text": "Settled in Italy."
+      },
+      {
+        "year": "1822",
+        "text": "Died at sea off the Italian coast."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Percy_Bysshe_Shelley"
+      }
+    ]
+  },
+  {
+    "id": "emily-dickinson",
+    "name": "Emily Dickinson",
+    "originalName": "Emily Elizabeth Dickinson",
+    "country": "United States",
+    "era": "19th century",
+    "years": "1830–1886",
+    "summary": "American poet whose compact lyrics explore death, nature, faith, consciousness, and language.",
+    "bio": [
+      "Dickinson lived most of her life in Amherst, Massachusetts, and wrote nearly 1,800 poems. Only a small number appeared in print during her lifetime.",
+      "Her compressed syntax, slant rhyme, dashes, and unusual capitalization make editorial versions differ; this site should identify its chosen text edition."
+    ],
+    "timeline": [
+      {
+        "year": "1830",
+        "text": "Born in Amherst, Massachusetts."
+      },
+      {
+        "year": "1850s",
+        "text": "Began writing poems in sustained volume."
+      },
+      {
+        "year": "1886",
+        "text": "Died in Amherst."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Emily_Dickinson"
+      }
+    ]
+  },
+  {
+    "id": "henry-wadsworth-longfellow",
+    "name": "Henry Wadsworth Longfellow",
+    "originalName": "Henry Wadsworth Longfellow",
+    "country": "United States",
+    "era": "19th century",
+    "years": "1807–1882",
+    "summary": "American poet and educator whose narrative and lyric poems became widely read.",
+    "bio": [
+      "Longfellow taught modern languages at Bowdoin and Harvard and translated European literature. His career helped establish poetry as a popular literary form in the United States.",
+      "“A Psalm of Life” presents an energetic argument for purposeful action and became one of his best-known poems."
+    ],
+    "timeline": [
+      {
+        "year": "1807",
+        "text": "Born in Portland, Maine."
+      },
+      {
+        "year": "1836",
+        "text": "Joined Harvard faculty."
+      },
+      {
+        "year": "1882",
+        "text": "Died in Cambridge, Massachusetts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Henry_Wadsworth_Longfellow"
+      }
+    ]
+  },
+  {
+    "id": "walt-whitman",
+    "name": "Walt Whitman",
+    "originalName": "Walter Whitman",
+    "country": "United States",
+    "era": "19th century",
+    "years": "1819–1892",
+    "summary": "American poet, essayist, and journalist, best known for the evolving editions of Leaves of Grass.",
+    "bio": [
+      "Whitman worked as a printer, teacher, journalist, and government clerk. The Civil War and his hospital volunteer work shaped much of his later writing.",
+      "His long free-verse lines expanded the sound and scale of American poetry. “O Captain! My Captain!” is a formal elegy for Abraham Lincoln."
+    ],
+    "timeline": [
+      {
+        "year": "1819",
+        "text": "Born on Long Island, New York."
+      },
+      {
+        "year": "1855",
+        "text": "Published the first edition of Leaves of Grass."
+      },
+      {
+        "year": "1865",
+        "text": "Published “O Captain! My Captain!”"
+      },
+      {
+        "year": "1892",
+        "text": "Died in Camden, New Jersey."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Walt_Whitman"
+      }
+    ]
+  },
+  {
+    "id": "robert-burns",
+    "name": "Robert Burns",
+    "originalName": "Robert Burns",
+    "country": "Scotland",
+    "era": "18th century",
+    "years": "1759–1796",
+    "summary": "Scottish poet and lyricist who wrote in Scots and English and collected traditional songs.",
+    "bio": [
+      "Burns grew up in a tenant-farming family and worked as a farmer before his poetry brought national recognition.",
+      "His poems draw on Scots speech, song forms, rural life, political feeling, and affection. “A Red, Red Rose” adapts the cadence of popular song."
+    ],
+    "timeline": [
+      {
+        "year": "1759",
+        "text": "Born in Alloway, Ayrshire."
+      },
+      {
+        "year": "1786",
+        "text": "Published Poems, Chiefly in the Scottish Dialect."
+      },
+      {
+        "year": "1796",
+        "text": "Died in Dumfries."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Robert_Burns"
+      }
+    ]
+  },
+  {
+    "id": "william-wordsworth",
+    "name": "William Wordsworth",
+    "originalName": "William Wordsworth",
+    "country": "United Kingdom",
+    "era": "Romantic period",
+    "years": "1770–1850",
+    "summary": "English Romantic poet who made ordinary experience and nature central to lyric poetry.",
+    "bio": [
+      "Wordsworth grew up in the Lake District and later settled there with his sister Dorothy. His friendship and collaboration with Samuel Taylor Coleridge helped shape Lyrical Ballads.",
+      "His poetry explores memory, perception, nature, and social change. “The World Is Too Much with Us” criticizes materialism and spiritual disconnection from nature."
+    ],
+    "timeline": [
+      {
+        "year": "1770",
+        "text": "Born in Cockermouth."
+      },
+      {
+        "year": "1798",
+        "text": "Published Lyrical Ballads with Coleridge."
+      },
+      {
+        "year": "1843",
+        "text": "Became Poet Laureate."
+      },
+      {
+        "year": "1850",
+        "text": "Died at Rydal Mount."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/William_Wordsworth"
+      }
+    ]
+  },
+  {
+    "id": "john-keats",
+    "name": "John Keats",
+    "originalName": "John Keats",
+    "country": "United Kingdom",
+    "era": "Romantic period",
+    "years": "1795–1821",
+    "summary": "English Romantic poet whose work is noted for sensuous imagery and reflection on beauty and transience.",
+    "bio": [
+      "Keats trained in medicine before committing himself to poetry. He published three volumes during a short life marked by illness and criticism.",
+      "His odes and sonnets examine art, imagination, mortality, and desire. “When I Have Fears” condenses anxieties about unfinished work and love into a sonnet."
+    ],
+    "timeline": [
+      {
+        "year": "1795",
+        "text": "Born in London."
+      },
+      {
+        "year": "1817",
+        "text": "Published his first poetry collection."
+      },
+      {
+        "year": "1821",
+        "text": "Died in Rome."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/John_Keats"
+      }
+    ]
+  },
+  {
+    "id": "francis-bacon",
+    "name": "Francis Bacon",
+    "originalName": "Francis Bacon",
+    "country": "England",
+    "era": "Early modern",
+    "years": "1561–1626",
+    "summary": "English philosopher, statesman, and essayist associated with the development of empirical inquiry.",
+    "bio": [
+      "Bacon held senior legal and political offices, including Lord Chancellor, before a corruption conviction ended his public career.",
+      "His essays, revised across several editions, compress observations about conduct, learning, power, and public life into memorable aphorisms."
+    ],
+    "timeline": [
+      {
+        "year": "1561",
+        "text": "Born in London."
+      },
+      {
+        "year": "1601",
+        "text": "Published an early edition of the Essays."
+      },
+      {
+        "year": "1625",
+        "text": "Published an expanded edition."
+      },
+      {
+        "year": "1626",
+        "text": "Died in Highgate."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Francis_Bacon"
+      }
+    ]
+  },
+  {
+    "id": "o-henry",
+    "name": "O. Henry",
+    "originalName": "William Sydney Porter",
+    "country": "United States",
+    "era": "Early 20th century",
+    "years": "1862–1910",
+    "summary": "American short-story writer known for urban settings, conversational narration, and surprise endings.",
+    "bio": [
+      "William Sydney Porter worked in several occupations, including banking and journalism, before publishing fiction under the name O. Henry.",
+      "His stories often focus on ordinary people navigating money, loyalty, and urban life. “After Twenty Years” turns a reunion appointment into a conflict between friendship and duty."
+    ],
+    "timeline": [
+      {
+        "year": "1862",
+        "text": "Born in Greensboro, North Carolina."
+      },
+      {
+        "year": "1890s",
+        "text": "Worked as a journalist and began publishing stories."
+      },
+      {
+        "year": "1910",
+        "text": "Died in New York City."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/O._Henry"
+      }
+    ]
+  },
+  {
+    "id": "edgar-allan-poe",
+    "name": "Edgar Allan Poe",
+    "originalName": "Edgar Allan Poe",
+    "country": "United States",
+    "era": "19th century",
+    "years": "1809–1849",
+    "summary": "American poet, critic, and short-story writer who helped shape Gothic fiction and detective literature.",
+    "bio": [
+      "Poe worked as an editor and literary critic while publishing poems and tales. Financial insecurity and personal loss marked much of his adult life.",
+      "His stories use tightly controlled narration, atmosphere, and psychological pressure. “The Tell-Tale Heart” is a first-person account whose insistence on sanity undermines itself."
+    ],
+    "timeline": [
+      {
+        "year": "1809",
+        "text": "Born in Boston."
+      },
+      {
+        "year": "1839",
+        "text": "Published Tales of the Grotesque and Arabesque."
+      },
+      {
+        "year": "1843",
+        "text": "Published “The Tell-Tale Heart.”"
+      },
+      {
+        "year": "1849",
+        "text": "Died in Baltimore."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe"
+      }
+    ]
+  },
+  {
+    "id": "aesop",
+    "name": "伊索",
+    "originalName": "Aesop",
+    "country": "古希腊",
+    "era": "古希腊传统",
+    "years": "约前6世纪（传奇人物）",
+    "summary": "古希腊寓言传统中的传奇讲述者，具体生平与作品归属无法完全考实。",
+    "bio": [
+      "以伊索命名的寓言在古代口传、汇编和改写中长期流传，故事常借动物角色表达处世经验。",
+      "本项目选用 George Fyler Townsend 的19世纪英译本，明确标注译者；具体故事的古代来源和版本传承仍需谨慎说明。"
+    ],
+    "timeline": [
+      {
+        "year": "约前6世纪",
+        "text": "古代传说把伊索置于这一时期；生平细节存在传说成分。"
+      },
+      {
+        "year": "1867",
+        "text": "Townsend 英译本首次出版的传统年份，后续版本需单独核对。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Aesop"
+      }
+    ]
+  },
+  {
+    "id": "jane-austen",
+    "name": "Jane Austen",
+    "originalName": "Jane Austen",
+    "country": "United Kingdom",
+    "era": "Regency era",
+    "years": "1775–1817",
+    "summary": "English novelist whose fiction examines courtship, family, class, and women’s social choices.",
+    "bio": [
+      "Austen grew up in Hampshire in a clerical family and published her novels anonymously during her lifetime. Her fiction focuses on domestic settings without limiting its social scope.",
+      "Pride and Prejudice combines free indirect narration, irony, and tightly constructed dialogue to examine judgment, marriage, and class."
+    ],
+    "timeline": [
+      {
+        "year": "1775",
+        "text": "Born in Steventon, Hampshire."
+      },
+      {
+        "year": "1813",
+        "text": "Published Pride and Prejudice."
+      },
+      {
+        "year": "1817",
+        "text": "Died in Winchester."
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://en.wikipedia.org/wiki/Jane_Austen"
+      }
+    ]
+  },
+  {
+    "id": "cao-xue-qin",
+    "name": "曹雪芹",
+    "originalName": "曹霑",
+    "country": "中国",
+    "era": "清",
+    "years": "约1710–1764",
+    "summary": "清代小说家，《红楼梦》的主要创作者；其生平材料有限，作品版本复杂。",
+    "bio": [
+      "曹雪芹出身与清代旗人家族有关，家族经历由显赫转向衰落，后世常将其与《红楼梦》的家族书写联系起来。具体生卒年与创作过程仍有争议。",
+      "《红楼梦》以贾府为中心展开群像叙事，诗词、日常生活和人物关系交织。现存版本系统复杂，后四十回作者归属历来存在讨论。"
+    ],
+    "timeline": [
+      {
+        "year": "约1710",
+        "text": "生年存在不同考证。"
+      },
+      {
+        "year": "约1750年代",
+        "text": "通常认为《红楼梦》在此时期逐渐写成并流传。"
+      },
+      {
+        "year": "约1764",
+        "text": "约卒于北京，年份为推定。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料参考",
+        "url": "https://zh.wikipedia.org/wiki/曹雪芹"
+      }
+    ]
+  }
+]

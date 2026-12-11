@@ -1,0 +1,50 @@
+{
+  "id": "aesop-fox-grapes",
+  "title": "The Fox and the Grapes",
+  "originalTitle": "The Fox and the Grapes",
+  "authorId": "aesop",
+  "form": "story",
+  "subform": "fable",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊传统寓言",
+  "country": "古希腊",
+  "yearLabel": "古希腊传统寓言",
+  "topics": [
+    "欲望",
+    "自我安慰",
+    "寓言"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "狐狸得不到葡萄，便用贬低它来安慰自己。",
+  "reason": "短小的动作与结尾对白浓缩出自我合理化的心理机制，成为跨文化流传的寓言母题。",
+  "lines": [
+    "A FAMISHED FOX saw some clusters of ripe black grapes hanging from a trellised vine. She resorted to all her tricks to get at them, but wearied herself in vain, for she could not reach them. At last she turned away, hiding her disappointment and saying: “The Grapes are sour, and not ripe as I thought.”"
+  ],
+  "translation": [
+    "一只饥饿的狐狸看见架上挂着一串串熟透的黑葡萄。它使尽办法想够到葡萄，却徒劳地累坏了自己。最后它转身离开，掩饰失望，说：“葡萄是酸的，想必还没熟。”"
+  ],
+  "translationCredit": "文澜选读简明译写（内容导读，不逐句对译）",
+  "englishTranslator": "George Fyler Townsend",
+  "notes": [
+    {
+      "id": "aesop-fox-note",
+      "line": 0,
+      "quote": "The Grapes are sour",
+      "occurrence": 0,
+      "text": "“酸葡萄”后来成为常用的心理寓言说法：得不到的东西被贬低为不值得。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #21 · Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "detail": "所用文本注明译者 George Fyler Townsend；文本及译文版本均已超过通常版权期限，但上线时仍按部署地区复核。"
+    }
+  ],
+  "rights": {
+    "text": "古希腊原作属于公版传统作品；英译采用 George Fyler Townsend 旧译（Project Gutenberg #21）。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}

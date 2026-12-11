@@ -1,0 +1,62 @@
+{
+  "id": "song-yuan-er",
+  "title": "送元二使安西",
+  "authorId": "wang-wei",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "送别",
+    "友情",
+    "行旅"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "一杯临行酒，承载送友远行的珍重。",
+  "reason": "前两句的清新春色与后两句的辽远离情形成张力，直白的劝酒使情感有了可触的动作。",
+  "lines": [
+    "渭城朝雨浥轻尘，",
+    "客舍青青柳色新。",
+    "劝君更尽一杯酒，",
+    "西出阳关无故人。"
+  ],
+  "translation": [
+    "渭城清晨的细雨润湿了尘土，",
+    "客舍旁柳树的颜色格外清新。",
+    "请你再饮尽这一杯酒，",
+    "出了西边的阳关，就难遇旧日朋友了。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "song-yuan-er-note-1",
+      "line": 0,
+      "quote": "浥",
+      "occurrence": 0,
+      "text": "润湿。",
+      "reading": "yì"
+    },
+    {
+      "id": "song-yuan-er-note-2",
+      "line": 3,
+      "quote": "阳关",
+      "occurrence": 0,
+      "text": "唐代通往西域的重要关隘，故址在今甘肃敦煌附近。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 送元二使安西",
+      "url": "https://zh.wikisource.org/wiki/%E9%80%81%E5%85%83%E4%BA%8C%E4%BD%BF%E5%AE%89%E8%A5%BF",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

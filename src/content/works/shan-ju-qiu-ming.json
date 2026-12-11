@@ -1,0 +1,78 @@
+{
+  "id": "shan-ju-qiu-ming",
+  "title": "山居秋暝",
+  "authorId": "wang-wei",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "秋日",
+    "山居",
+    "清泉",
+    "归隐"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "雨后山居的清朗景色与平和人事。",
+  "reason": "中间两联将视觉、听觉与人物活动交织在一起，山水并非隔绝人世，而是理想生活的场所。",
+  "lines": [
+    "空山新雨后，",
+    "天气晚来秋。",
+    "明月松间照，",
+    "清泉石上流。",
+    "竹喧归浣女，",
+    "莲动下渔舟。",
+    "随意春芳歇，",
+    "王孙自可留。"
+  ],
+  "translation": [
+    "空寂的山中刚下过雨，",
+    "傍晚的天气带来了秋意。",
+    "明月从松枝间照下来，",
+    "清泉在山石上流淌。",
+    "竹林喧响，是洗衣的女子归来，",
+    "荷叶摇动，是渔船顺流而下。",
+    "任凭春天的芳华消歇，",
+    "我仍愿留在这清美的山中。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shan-ju-qiu-ming-note-1",
+      "line": 4,
+      "quote": "浣女",
+      "occurrence": 0,
+      "text": "洗衣的女子。",
+      "reading": "huàn nǚ"
+    },
+    {
+      "id": "shan-ju-qiu-ming-note-2",
+      "line": 6,
+      "quote": "歇",
+      "occurrence": 0,
+      "text": "凋谢、消歇。"
+    },
+    {
+      "id": "shan-ju-qiu-ming-note-3",
+      "line": 7,
+      "quote": "王孙",
+      "occurrence": 0,
+      "text": "此处借指隐居者，诗人自谓。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 山居秋暝",
+      "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E5%B1%85%E7%A7%8B%E6%9A%9D",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

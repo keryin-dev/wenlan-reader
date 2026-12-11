@@ -1,0 +1,54 @@
+{
+  "id": "pride-and-prejudice",
+  "title": "Pride and Prejudice",
+  "authorId": "jane-austen",
+  "form": "novel",
+  "subform": "novel of manners",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "Regency era",
+  "country": "United Kingdom",
+  "yearLabel": "1813",
+  "topics": [
+    "婚姻",
+    "阶层",
+    "家庭",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伊丽莎白·班纳特与达西先生在误解、偏见和社会礼法中重新认识彼此。",
+  "reason": "以机敏对话和自由间接引语描写婚姻市场、阶级判断与女性处境，是英国小说传统中的重要作品。",
+  "lines": [
+    "Catalog entry: this page provides a short introduction and selected chapter index for Jane Austen’s novel. The complete work is available from the linked public-domain edition."
+  ],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1342 · Pride and Prejudice",
+      "url": "https://www.gutenberg.org/ebooks/1342",
+      "detail": "目录卡片；可从 Project Gutenberg 在线阅读合法公版全文。"
+    }
+  ],
+  "rights": {
+    "text": "本条仅提供书目、内容提要和目录索引；不展示长篇正文。原作已进入公版，所引目录与版本仍须按来源页核验。",
+    "translation": "简介由文澜选读编写。"
+  },
+  "contents": [
+    {
+      "label": "Volume I · Chapters I–III",
+      "href": "#chapter-1-3"
+    },
+    {
+      "label": "Volume II · Chapters I–III",
+      "href": "#chapter-24-26"
+    },
+    {
+      "label": "Volume III · Chapters I–III",
+      "href": "#chapter-43-45"
+    }
+  ],
+  "tocLabel": "精选目录（仅列各卷开篇与代表章节，非全目录）"
+}

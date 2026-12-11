@@ -1,0 +1,62 @@
+{
+  "id": "lu-zhai",
+  "title": "鹿柴",
+  "authorId": "wang-wei",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "空山",
+    "夕照",
+    "幽静"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "空山的人声与林中的一束返照。",
+  "reason": "用无法看见的人声和难得照见的光线组织空间，虚实相映，极具画面层次。",
+  "lines": [
+    "空山不见人，",
+    "但闻人语响。",
+    "返景入深林，",
+    "复照青苔上。"
+  ],
+  "translation": [
+    "空山里看不见人，",
+    "只听见人说话的回声。",
+    "夕阳的返照深入林间，",
+    "又照到幽暗的青苔上。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "lu-zhai-note-1",
+      "line": 0,
+      "quote": "空山",
+      "occurrence": 0,
+      "text": "幽静的山中，并非完全没有人。"
+    },
+    {
+      "id": "lu-zhai-note-2",
+      "line": 2,
+      "quote": "返景",
+      "occurrence": 0,
+      "text": "夕阳返照的光；“景”通“影”，此处指日光。",
+      "reading": "fǎn yǐng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 鹿柴",
+      "url": "https://zh.wikisource.org/wiki/%E9%B9%BF%E6%9F%B4",
+      "detail": "古典作品通行本参考。正文由本项目按通行版本录入；简体与现代标点为阅读整理，异文须结合具体底本。未宣称逐字校勘。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作已进入公版；本页面不复制现代第三方注释、赏析或译文。",
+    "translation": "中文白话译写与释义由文澜选读编写，供本项目使用。"
+  }
+}

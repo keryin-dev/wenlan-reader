@@ -1,0 +1,82 @@
+{
+  "id": "ozymandias",
+  "title": "Ozymandias",
+  "authorId": "percy-shelley",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "1818",
+  "country": "United Kingdom",
+  "yearLabel": "1818",
+  "topics": [
+    "沙漠",
+    "废墟",
+    "王权",
+    "时间"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "一尊破碎雕像和傲慢铭文，映照帝国的消亡。",
+  "reason": "借旅人转述构造多重叙述距离，讽刺权力自信在时间面前的脆弱。",
+  "lines": [
+    "I met a traveller from an antique land,",
+    "Who said—“Two vast and trunkless legs of stone",
+    "Stand in the desert. . . . Near them, on the sand,",
+    "Half sunk a shattered visage lies, whose frown,",
+    "And wrinkled lip, and sneer of cold command,",
+    "Tell that its sculptor well those passions read",
+    "Which yet survive, stamped on these lifeless things,",
+    "The hand that mocked them, and the heart that fed;",
+    "And on the pedestal, these words appear:",
+    "My name is Ozymandias, King of Kings;",
+    "Look on my Works, ye Mighty, and despair!",
+    "Nothing beside remains. Round the decay",
+    "Of that colossal Wreck, boundless and bare",
+    "The lone and level sands stretch far away.”"
+  ],
+  "translation": [
+    "我遇见一位来自古国的旅人，",
+    "他说：“两条巨大而无躯干的石腿",
+    "立在沙漠里……附近的沙地上，",
+    "半埋着一张破碎的面容；那皱眉，",
+    "那紧抿的唇与冷漠的讥笑，",
+    "说明雕刻者深谙那份激情，",
+    "它仍刻在这些无生命的石头上，",
+    "那只曾嘲弄众人的手，那颗曾供养权力的心。",
+    "基座上刻着这些字：",
+    "‘我名奥兹曼迪亚斯，万王之王；",
+    "强者啊，看看我的功业，因绝望吧！’",
+    "除此之外什么也没有。围绕着那衰败、",
+    "巨大的残骸，空旷无垠、赤裸平坦的",
+    "沙地一直伸向远方。”"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ozymandias-note-1",
+      "line": 0,
+      "quote": "antique",
+      "occurrence": 0,
+      "text": "古老的、来自古代的。"
+    },
+    {
+      "id": "ozymandias-note-2",
+      "line": 9,
+      "quote": "Ozymandias",
+      "occurrence": 0,
+      "text": "古希腊文献中埃及法老拉美西斯二世的名字。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikisource · Ozymandias",
+      "url": "https://en.wikisource.org/wiki/Ozymandias",
+      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+    }
+  ],
+  "rights": {
+    "text": "原作属于公版作品；具体版本按来源页核对。",
+    "translation": "中文译写由文澜选读编写。"
+  }
+}
