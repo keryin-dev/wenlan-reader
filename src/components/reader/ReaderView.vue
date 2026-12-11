@@ -1,7 +1,6 @@
 <script setup>
 import { computed } from 'vue'
-import { formLabels } from '../../content/works.js'
-import { splitLine } from '../../lib/reading.js'
+import { countryLabels, formLabels, splitLine } from '../../lib/reading.js'
 
 const props = defineProps({
   work: { type: Object, required: true },
@@ -26,6 +25,10 @@ function chunks(line, index) {
   const pinyin = typeof line === 'string' ? props.work.pinyin?.[index] : line.pinyin
   return splitLine(text, notes.value, index, Array.isArray(pinyin) ? pinyin : [])
 }
+
+function contentLabel(entry) {
+  return typeof entry === 'string' ? entry : entry.label || entry.title || ''
+}
 </script>
 
 <template>
@@ -35,6 +38,7 @@ function chunks(line, index) {
         <div class="reader-byline">
           <span>{{ formLabels[work.form] || work.form }}</span>
           <span>{{ work.yearLabel || work.era }}</span>
+          <span>{{ countryLabels[work.country] || work.country }}</span>
         </div>
         <h1>{{ work.title }}</h1>
         <div class="reader-author-row">
@@ -67,9 +71,14 @@ function chunks(line, index) {
       <p class="catalog-scope">
         {{ work.tocLabel || '精选目录' }}
       </p>
+      <div class="catalog-source-links">
+        <a v-for="source in work.sources || []" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">在线版本：{{ source.label }} ↗</a>
+      </div>
       <ol v-if="work.contents?.length" class="contents-list">
         <li v-for="(entry, index) in work.contents" :key="entry.id || index">
-          <span>{{ String(index + 1).padStart(2, '0') }}</span>{{ entry.title || entry }}
+          <span>{{ String(index + 1).padStart(2, '0') }}</span>
+          <a v-if="entry.href?.startsWith('https://')" :href="entry.href" target="_blank" rel="noreferrer">{{ contentLabel(entry) }}</a>
+          <span v-else>{{ contentLabel(entry) }}</span>
         </li>
       </ol>
     </div>
@@ -114,10 +123,18 @@ function chunks(line, index) {
             <div v-for="(line, index) in work.lines" :key="`${work.id}-${index}`" class="text-line-wrap">
               <p class="text-line">
                 <template v-for="(segment, segmentIndex) in chunks(line, index)" :key="`${index}-${segmentIndex}`">
-                  <button v-if="segment.note" class="note-word" :title="`释义：${segment.note.text}`" @click="emit('openNote', segment.note)">
-                    <ruby v-for="(item, charIndex) in segment.chars" :key="`${charIndex}-${item.char}`"><span>{{ item.char }}</span><rt v-if="showPinyin && isChinese && /\p{Script=Han}/u.test(item.char)">{{ item.pinyin }}</rt></ruby>
-                  </button>
-                  <span v-else><ruby v-for="(item, charIndex) in segment.chars" :key="`${charIndex}-${item.char}`"><span>{{ item.char }}</span><rt v-if="showPinyin && isChinese && /\p{Script=Han}/u.test(item.char)">{{ item.pinyin }}</rt></ruby></span>
+                  <template v-if="isChinese">
+                    <button v-if="segment.note" class="note-word" :title="`释义：${segment.note.text}`" @click="emit('openNote', segment.note)">
+                      <ruby v-for="(item, charIndex) in segment.chars" :key="`${charIndex}-${item.char}`"><span>{{ item.char }}</span><rt v-if="showPinyin && /\p{Script=Han}/u.test(item.char)">{{ item.pinyin }}</rt></ruby>
+                    </button>
+                    <span v-else><ruby v-for="(item, charIndex) in segment.chars" :key="`${charIndex}-${item.char}`"><span>{{ item.char }}</span><rt v-if="showPinyin && /\p{Script=Han}/u.test(item.char)">{{ item.pinyin }}</rt></ruby></span>
+                  </template>
+                  <template v-else>
+                    <button v-if="segment.note" class="note-word" :title="`释义：${segment.note.text}`" @click="emit('openNote', segment.note)">
+                      {{ segment.text }}
+                    </button>
+                    <span v-else>{{ segment.text }}</span>
+                  </template>
                 </template>
               </p>
             </div>

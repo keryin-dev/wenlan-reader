@@ -77,6 +77,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .catalog-heading { align-items: center; display: flex; justify-content: space-between; padding: 11px 13px 9px; }
 .catalog-heading h2 { font-family: var(--serif-cn); font-size: 16px; font-weight: 500; margin: 0; }
 .catalog-count { color: var(--faint); font-family: var(--mono); font-size: 9px; }
+.recommendation-row { background: color-mix(in srgb, var(--red-soft) 48%, var(--surface)); border: 0; border-left: 2px solid var(--red); display: grid; gap: 2px; margin: 0 10px 8px; min-height: 56px; padding: 6px 8px; text-align: left; }
+.recommendation-row:hover { background: var(--red-soft); }
+.recommendation-kicker { color: var(--red); font-size: 8px; }
+.recommendation-row strong { font-family: var(--serif-cn); font-size: 11px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.recommendation-row small { color: var(--faint); font-size: 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .search-box { align-items: center; background: var(--surface); border: 1px solid var(--line); display: flex; flex: 0 0 34px; gap: 6px; margin: 0 10px 8px; padding: 0 7px; }
 .search-icon { color: var(--faint); font-family: var(--serif-en); font-size: 18px; line-height: 1; }
 .search-box input { background: transparent; border: 0; color: var(--ink); flex: 1; font-size: 11px; min-width: 0; outline: 0; }
@@ -163,9 +168,14 @@ rt { color: var(--teal); font-family: var(--sans); font-size: 8px; line-height: 
 .catalog-reading-card { display: flex; flex: 1; flex-direction: column; min-height: 0; overflow: auto; padding: 10px 0; }
 .catalog-summary { color: var(--muted); font-family: var(--serif-cn); font-size: 13px; line-height: 1.7; margin: 0 0 7px; }
 .catalog-scope { color: var(--faint); font-size: 9px; margin: 0 0 8px; }
+.catalog-source-links { display: grid; flex: 0 0 auto; gap: 5px; margin: 0 0 8px; }
+.catalog-source-links a { color: var(--blue-grey); font-size: 9px; overflow-wrap: anywhere; }
+.catalog-source-links a:hover { color: var(--green); }
 .contents-list { border-top: 1px solid var(--line); list-style: none; margin: 0; overflow: auto; padding: 4px 0 0; }
 .contents-list li { border-bottom: 1px solid var(--line); color: var(--muted); display: flex; font-family: var(--serif-cn); font-size: 11px; gap: 9px; padding: 6px 0; }
 .contents-list li span { color: var(--red); font-family: var(--mono); font-size: 8px; }
+.contents-list li a { overflow-wrap: anywhere; }
+.contents-list li a:hover { color: var(--green); }
 .reader-error { align-content: center; }
 
 .detail-backdrop, .mobile-catalog-overlay { background: #171c1882; inset: 0; overscroll-behavior: contain; position: fixed; z-index: 50; }
@@ -175,6 +185,12 @@ rt { color: var(--teal); font-family: var(--sans); font-size: 8px; line-height: 
 .drawer-body { color: var(--muted); font-family: var(--serif-cn); font-size: 12px; line-height: 1.8; margin: 16px 0 0; }
 .author-timeline { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 10px; }
 .author-timeline h3 { font-family: var(--serif-cn); font-size: 12px; font-weight: 500; margin: 0 0 8px; }
+.author-works { border-top: 1px solid var(--line); display: grid; gap: 4px; margin-top: 16px; padding-top: 10px; }
+.author-works h3 { font-family: var(--serif-cn); font-size: 12px; font-weight: 500; margin: 0 0 3px; }
+.author-work-link { align-items: baseline; background: transparent; border: 0; border-bottom: 1px solid var(--line); display: flex; gap: 8px; justify-content: space-between; padding: 6px 0; text-align: left; width: 100%; }
+.author-work-link:hover { color: var(--green); }
+.author-work-link span { font-family: var(--serif-cn); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.author-work-link small { color: var(--faint); flex: 0 0 auto; font-size: 8px; }
 .timeline-item { border-left: 1px solid var(--line-strong); display: grid; gap: 10px; grid-template-columns: 48px 1fr; padding: 0 0 8px 10px; position: relative; }
 .timeline-item::before { background: var(--red); border-radius: 50%; content: ''; height: 5px; left: -3px; position: absolute; top: 5px; width: 5px; }
 .timeline-item > span { color: var(--red); font-family: var(--mono); font-size: 8px; }
@@ -245,6 +261,7 @@ rt { color: var(--teal); font-family: var(--sans); font-size: 8px; line-height: 
   .detail-drawer > h2 { font-size: 22px; }
   .drawer-body { font-size: 11px; line-height: 1.7; margin-top: 9px; }
   .author-timeline { margin-top: 10px; padding-top: 7px; }
+  .author-works { margin-top: 10px; padding-top: 7px; }
   .timeline-item { padding-bottom: 5px; }
   .drawer-work-ref { margin-top: 9px; padding-top: 7px; }
   .settings-popover { right: -28px; }

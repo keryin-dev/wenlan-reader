@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { filterWorks, normaliseSearch, splitLine } from '../src/lib/reading.js'
+import { filterWorks, normaliseCountry, normaliseSearch, splitLine, topicGroupsForWork } from '../src/lib/reading.js'
 
 const works = [
   { id: 'moon', title: '静夜思', authorName: '李白', form: 'poetry', language: 'zh', country: '中国', era: '唐', topics: ['思乡'], mode: 'full' },
   { id: 'tyger', title: 'The Tyger', authorName: 'William Blake', form: 'poetry', language: 'en', country: '英国', era: 'Romantic', topics: ['nature'], mode: 'full' },
   { id: 'novel', title: 'Pride and Prejudice', authorName: 'Jane Austen', form: 'novel', language: 'en', country: '英国', era: 'Regency', topics: ['society'], mode: 'catalog' },
+  { id: 'short-story', title: 'The Tell-Tale Heart', authorName: 'Edgar Allan Poe', form: 'story', language: 'en', country: '美国', era: '1843', topics: ['mystery'], mode: 'catalog' },
 ]
 
 test('normaliseSearch ignores spaces and punctuation across languages', () => {
@@ -17,6 +18,17 @@ test('filters works by dynasty, type, topic, region, reading mode, and title', (
   assert.deepEqual(filterWorks(works, { query: '', form: 'poetry', language: 'zh', country: '中国', era: '唐', topic: '思乡', mode: 'full' }).map(work => work.id), ['moon'])
   assert.deepEqual(filterWorks(works, { query: 'jane austen', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'bookmark', bookmarks: ['novel'] }).map(work => work.id), ['novel'])
   assert.deepEqual(filterWorks(works, { query: 'pride and prejudice', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'all' }).map(work => work.id), ['novel'])
+  assert.deepEqual(filterWorks(works, { query: '', form: 'literature', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'all' }).map(work => work.id), ['novel', 'short-story'])
+})
+
+test('filters by author country-era and overlapping topic domains', () => {
+  const enrichedWorks = [
+    { ...works[0], authorId: 'li-bai', authorEra: '唐', topics: ['思乡', '月夜'] },
+    { ...works[1], authorId: 'william-blake', authorEra: 'Romantic period', topics: ['nature'] },
+  ]
+  assert.deepEqual(filterWorks(enrichedWorks, { query: '', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', topicGroup: 'emotion', author: 'li-bai', authorEra: '唐', mode: 'all' }).map(work => work.id), ['moon'])
+  assert.ok(topicGroupsForWork(enrichedWorks[0]).includes('life'))
+  assert.equal(normaliseCountry('Scotland'), 'United Kingdom')
 })
 
 test('splits a note phrase and keeps character pinyin aligned on both sides', () => {

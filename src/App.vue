@@ -4,13 +4,17 @@ import CatalogSidebar from './components/catalog/CatalogSidebar.vue'
 import AtmosphereLayer from './components/reader/AtmosphereLayer.vue'
 import ReaderView from './components/reader/ReaderView.vue'
 import { loadAuthor, loadWork, works } from './content/works.js'
-import { filterWorks } from './lib/reading.js'
+import { countryLabels, filterWorks, regionLabels } from './lib/reading.js'
 
 const pathWorkId = location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1]
 const preferredId = new URLSearchParams(location.search).get('work') || pathWorkId
 const selectedId = ref(works.some(work => work.id === preferredId) ? preferredId : works.find(work => work.language === 'zh' && work.form === 'poetry')?.id || works[0]?.id || '')
+const recommendationIds = ['jing-ye-si', 'the-tyger', 'tao-hua-yuan-ji', 'after-twenty-years', 'yue-yang-lou-ji']
+const now = new Date()
+const localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000)
+const recommendation = computed(() => works.find(work => work.id === recommendationIds[localDay % recommendationIds.length]) || works[0])
 const selectedWork = ref(null)
-const filters = ref({ query: '', form: 'all', language: 'all', topic: 'all', country: 'all', era: 'all', mode: 'all' })
+const filters = ref({ query: '', form: 'all', language: 'all', topic: 'all', topicGroup: 'all', country: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'all' })
 const searchDocuments = ref([])
 const catalog = ref(null)
 const mobileCatalog = ref(null)
@@ -50,6 +54,7 @@ try {
 catch { /* Private browsing may disable storage. */ }
 
 const filteredWorks = computed(() => filterWorks(works, { ...filters.value, bookmarks: bookmarks.value }, searchDocuments.value))
+const authorPanelWorks = computed(() => authorPanel.value?.id ? works.filter(work => work.authorId === authorPanel.value.id) : [])
 const moodChoice = computed(() => moodOverride.value || 'auto')
 const mood = computed(() => moodChoice.value === 'auto' ? selectedWork.value?.mood || 'still' : moodChoice.value)
 let workLoadRequest = 0
@@ -102,7 +107,7 @@ function updateFilter(key, value) {
 }
 function selectWork(id) {
   if (id !== selectedId.value)
-    window.history.pushState({}, '', `/?work=${encodeURIComponent(id)}`)
+    window.history.pushState({}, '', `/works/${encodeURIComponent(id)}/`)
   selectedId.value = id
   mobileCatalogOpen.value = false
   authorPanel.value = null
@@ -133,6 +138,16 @@ function closeOverlays() {
   selectedNote.value = null
   authorPanel.value = null
   mobileCatalogOpen.value = false
+}
+function countryLabel(country) {
+  return countryLabels[country] || country
+}
+function regionLabel(region) {
+  return regionLabels[region] || region
+}
+function selectRecommendation() {
+  if (recommendation.value)
+    selectWork(recommendation.value.id)
 }
 function toggleTheme() {
   theme.value = theme.value === 'light' ? 'dark' : 'light'
@@ -265,21 +280,29 @@ onUnmounted(() => {
           v-model:query="filters.query"
           :all-works="works"
           :works="filteredWorks"
+          :recommendation="recommendation"
           :selected-id="selectedId"
           :form="filters.form"
           :language="filters.language"
           :topic="filters.topic"
+          :topic-group="filters.topicGroup"
           :country="filters.country"
           :era="filters.era"
+          :author="filters.author"
+          :author-era="filters.authorEra"
           :mode="filters.mode"
           :search-loading="searchLoading"
           :bookmarks="bookmarks"
           @select="selectWork"
+          @recommend="selectRecommendation"
           @update-form="updateFilter('form', $event)"
           @update-language="updateFilter('language', $event)"
           @update-topic="updateFilter('topic', $event)"
+          @update-topic-group="updateFilter('topicGroup', $event)"
           @update-country="updateFilter('country', $event)"
           @update-era="updateFilter('era', $event)"
+          @update-author="updateFilter('author', $event)"
+          @update-author-era="updateFilter('authorEra', $event)"
           @update-mode="updateFilter('mode', $event)"
         />
       </div>
@@ -343,13 +366,18 @@ onUnmounted(() => {
           </div><p class="eyebrow">
             LIFE & WORK / 生平与作品
           </p><h2>{{ authorPanel.name }}</h2><p class="author-meta">
-            {{ authorPanel.country }} · {{ authorPanel.era }} · {{ authorPanel.years }}
+            {{ countryLabel(authorPanel.country) }}<span v-if="authorPanel.region"> · {{ regionLabel(authorPanel.region) }}</span> · {{ authorPanel.era }} · {{ authorPanel.years }}
           </p><p v-for="(paragraph, index) in authorPanel.bio || []" :key="index" class="drawer-body author-biography">
             {{ paragraph }}
           </p><div v-if="authorPanel.timeline?.length" class="author-timeline">
             <h3>生平小记</h3><div v-for="(item, index) in authorPanel.timeline" :key="index" class="timeline-item">
               <span>{{ item.year }}</span><p>{{ item.text }}</p>
             </div>
+          </div><div v-if="authorPanelWorks.length" class="author-works">
+            <h3>文澜收录</h3>
+            <button v-for="work in authorPanelWorks" :key="work.id" class="author-work-link" @click="selectWork(work.id)">
+              <span>{{ work.title }}</span><small>{{ work.yearLabel || work.era }} · {{ work.form === 'poetry' ? '诗歌' : work.form === 'essay' ? '散文' : work.form === 'story' ? '短篇' : '目录' }}</small>
+            </button>
           </div><div class="drawer-source-list">
             <span class="footer-label">参考资料</span><a v-for="source in authorPanel.sources || []" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">{{ source.label }} ↗</a>
           </div><div class="drawer-work-ref">
@@ -360,7 +388,7 @@ onUnmounted(() => {
     </Transition>
     <Transition name="drawer">
       <div v-if="mobileCatalogOpen" class="mobile-catalog-overlay" @click.self="closeOverlays">
-        <CatalogSidebar ref="mobileCatalog" v-model:query="filters.query" :all-works="works" :works="filteredWorks" :selected-id="selectedId" :form="filters.form" :language="filters.language" :topic="filters.topic" :country="filters.country" :era="filters.era" :mode="filters.mode" :bookmarks="bookmarks" :search-loading="searchLoading" :drawer="true" @close="closeOverlays" @select="selectWork" @update-form="updateFilter('form', $event)" @update-language="updateFilter('language', $event)" @update-topic="updateFilter('topic', $event)" @update-country="updateFilter('country', $event)" @update-era="updateFilter('era', $event)" @update-mode="updateFilter('mode', $event)" />
+        <CatalogSidebar ref="mobileCatalog" v-model:query="filters.query" :all-works="works" :works="filteredWorks" :recommendation="recommendation" :selected-id="selectedId" :form="filters.form" :language="filters.language" :topic="filters.topic" :topic-group="filters.topicGroup" :country="filters.country" :era="filters.era" :author="filters.author" :author-era="filters.authorEra" :mode="filters.mode" :bookmarks="bookmarks" :search-loading="searchLoading" :drawer="true" @close="closeOverlays" @select="selectWork" @recommend="selectRecommendation" @update-form="updateFilter('form', $event)" @update-language="updateFilter('language', $event)" @update-topic="updateFilter('topic', $event)" @update-topic-group="updateFilter('topicGroup', $event)" @update-country="updateFilter('country', $event)" @update-era="updateFilter('era', $event)" @update-author="updateFilter('author', $event)" @update-author-era="updateFilter('authorEra', $event)" @update-mode="updateFilter('mode', $event)" />
       </div>
     </Transition>
   </div>

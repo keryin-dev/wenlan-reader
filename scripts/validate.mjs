@@ -1,5 +1,5 @@
 import process from 'node:process'
-import { countText } from '../src/lib/reading.js'
+import { countText, fullTextLimit, normaliseCountry, topicGroupFor } from '../src/lib/reading.js'
 import { readContent } from './content.mjs'
 
 const { works, authors } = readContent()
@@ -37,6 +37,11 @@ for (const work of works) {
     errors.push(`${label}: 来源需要有名称和可访问 URL。`)
   if (!work.rights?.text)
     errors.push(`${label}: 缺少原文版本/权利说明。`)
+  const author = authors.find(item => item.id === work.authorId)
+  if (author && normaliseCountry(work.country) !== normaliseCountry(author.country))
+    errors.push(`${label}: 作品国家与作者国家口径不一致（${work.country} / ${author.country}）。`)
+  if (work.topics.some(topic => topicGroupFor(topic) === 'other'))
+    errors.push(`${label}: 存在未归入主题域的主题标签。`)
   if (work.translation?.length && !work.translationCredit)
     errors.push(`${label}: 有译文但没有译者/译写署名。`)
   if (work.mode === 'full' && work.translation?.length !== work.lines?.length)
@@ -53,10 +58,8 @@ for (const work of works) {
     errors.push(`${label}: 目录条目不应作为完整译文展示。`)
   if (work.mode === 'full' && work.form === 'novel')
     errors.push(`${label}: 长篇小说应采用目录模式。`)
-  if (work.mode === 'full' && work.language === 'zh' && countText(work) > 10000)
-    errors.push(`${label}: 超过约 10,000 字的中文作品应改为目录模式。`)
-  if (work.mode === 'full' && work.language === 'en' && countText(work) > 5000)
-    errors.push(`${label}: 超过约 5,000 词的英文作品应改为目录模式。`)
+  if (work.mode === 'full' && work.form !== 'poetry' && countText(work) > fullTextLimit)
+    errors.push(`${label}: 散文或短篇超过约 ${fullTextLimit.toLocaleString()} 个${work.language === 'zh' ? '汉字' : '词'}，应改为目录模式。`)
   const lines = work.lines || []
   for (const note of work.notes || []) {
     const text = typeof lines[note.line] === 'string' ? lines[note.line] : lines[note.line]?.text
@@ -72,6 +75,8 @@ for (const work of works) {
 for (const author of authors) {
   if (!author.id || !author.name || !author.country || !author.era || !Array.isArray(author.sources) || !author.sources.length)
     errors.push(`作者 ${author.id || 'unknown'} 缺少姓名、国家/地区、时期或来源。`)
+  if (normaliseCountry(author.country) === 'United Kingdom' && !author.region)
+    errors.push(`作者 ${author.id || author.name}: 英国作者需要记录英格兰、苏格兰等地区。`)
 }
 
 if (errors.length) {
