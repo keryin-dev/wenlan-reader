@@ -2,7 +2,7 @@
 
 ## 插画
 
-首页横幅文件 `public/fuchun-mountains.jpg` 为黄公望《富春山居图》局部，约 1350 年，取自浙江省博物馆藏品的数字图像。文件页将图像标为 Public Domain，并标示无需署名。本项目仍在图片下保留来源链接，方便读者核对作品与版本。
+站点标识文件 `public/fuchun-mountains.jpg` 为黄公望《富春山居图》局部，约 1350 年，取自浙江省博物馆藏品的数字图像。文件页将图像标为 Public Domain，并标示无需署名。本项目在本文保留来源链接，方便核对作品与版本。
 
 - 作品文件页：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG)
 - 数字图像署名：Huang Gongwang（黄公望）
@@ -22,4 +22,8 @@
 python3 scripts/build-cjk-font.py /path/to/NotoSerifSC.ttf
 ```
 
-该脚本从当前作品与作者 JSON 统计本地所需字符，再生成 `public/fonts/wenlan-cjk-serif.woff2` 子集。增加新的中文作品后应重新生成子集，并检查新字符没有退回到系统默认缺字方框。
+该脚本从当前内容 JSON 和界面源码统计本地所需字符，再生成 `public/fonts/wenlan-cjk-serif.woff2` 子集。增加新的中文作品、译文或界面文案后应重新生成子集；可运行 `python3 scripts/build-cjk-font.py --check` 检查当前收录字符的覆盖。原字库来源为 [Google Fonts · Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc)。
+
+## 项目许可
+
+界面代码和本站原创简介、注释及译文采用根目录的 MIT 许可证。原典文本及其他第三方资源仍按各自权利状态使用；单篇底本和英译版本记录在 `src/content/works/*.json`，来源规则见 [content-sources.md](content-sources.md)。

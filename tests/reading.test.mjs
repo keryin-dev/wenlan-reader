@@ -26,8 +26,8 @@ test('filters by author country-era and overlapping topic domains', () => {
     { ...works[0], authorId: 'li-bai', authorEra: '唐', topics: ['思乡', '月夜'] },
     { ...works[1], authorId: 'william-blake', authorEra: 'Romantic period', topics: ['nature'] },
   ]
-  assert.deepEqual(filterWorks(enrichedWorks, { query: '', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', topicGroup: 'emotion', author: 'li-bai', authorEra: '唐', mode: 'all' }).map(work => work.id), ['moon'])
-  assert.ok(topicGroupsForWork(enrichedWorks[0]).includes('life'))
+  assert.deepEqual(filterWorks(enrichedWorks, { query: '', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', topicGroup: 'relations', author: 'li-bai', authorEra: '唐', mode: 'all' }).map(work => work.id), ['moon'])
+  assert.ok(topicGroupsForWork(enrichedWorks[0]).includes('season'))
   assert.equal(normaliseCountry('Scotland'), 'United Kingdom')
 })
 

@@ -19,46 +19,46 @@
   "summary": "诗人以轻快口吻讽刺公开追逐名声。",
   "reason": "对话式开头、私密联盟和青蛙意象将社会批评转成俏皮的小品。",
   "lines": [
-    "I’m Nobody! Who are you?",
-    "Are you—Nobody—Too?",
-    "Then there’s a pair of us!",
-    "Don’t tell! they’d advertise—you know!",
+    "I’m nobody! Who are you?",
+    "Are you nobody, too?",
+    "Then there’s a pair of us—don’t tell!",
+    "They’d banish us, you know.",
     "",
-    "How dreary—to be—Somebody!",
-    "How public—like a Frog—",
-    "To tell one’s name—the livelong June—",
-    "To an admiring Bog!"
+    "How dreary to be somebody!",
+    "How public, like a frog",
+    "To tell your name the livelong day",
+    "To an admiring bog!"
   ],
   "translation": [
-    "我不过是个无名之辈！你是谁？",
-    "你也是无名之辈吗？",
-    "那我们正好成双！",
-    "别说出去，他们会替你宣传——你知道吧！",
+    "我不过是个无名小卒！你是谁？",
+    "你也默默无闻吗？",
+    "那我们正好作伴——可别声张！",
+    "他们会把我们赶走，你知道。",
     "",
-    "做个“名人”多么乏味，",
-    "像青蛙一样公开露面，",
-    "整整六月不停报上自己的名字，",
-    "只为让一片赞赏的沼泽听见。"
+    "做个“大人物”多么无趣！",
+    "像青蛙那样抛头露面，",
+    "整天报着自己的姓名，",
+    "对着那片仰慕它的泥塘！"
   ],
-  "translationCredit": "文澜选读译写",
+  "translationCredit": "文澜选读编译",
   "notes": [
     {
       "id": "im-nobody-note-1",
       "line": 8,
-      "quote": "Bog",
+      "quote": "bog",
       "occurrence": 0,
       "text": "沼泽；此处带讽刺意味，指围观大众。"
     }
   ],
   "sources": [
     {
-      "label": "Wikisource · I’m Nobody! Who are you?",
-      "url": "https://en.wikisource.org/wiki/I’m_Nobody!_Who_are_you?",
-      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+      "label": "Wikisource · The Complete Poems of Emily Dickinson (1924) · I'm nobody! Who are you?",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Poems_of_Emily_Dickinson/I%27m_nobody%21_Who_are_you%3F",
+      "detail": "底本为 The Complete Poems of Emily Dickinson (1924) 第17页，完整两节；旧编本为“banish us”“livelong day”，不同于后来的手稿恢复版“advertise”“livelong June”。"
     }
   ],
   "rights": {
-    "text": "原作属于公版作品；具体版本按来源页核对。",
-    "translation": "中文译写由文澜选读编写。"
+    "text": "原诗为公版作品；本站采用来源中注明的旧版文本，具体版本与数字底本说明见来源页。",
+    "translation": "中文译文由文澜选读独立编译，以口语节奏保留原诗的俏皮与讽刺；未复制现代译本。"
   }
 }

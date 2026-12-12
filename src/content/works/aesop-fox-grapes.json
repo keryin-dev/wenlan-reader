@@ -23,9 +23,9 @@
     "A FAMISHED FOX saw some clusters of ripe black grapes hanging from a trellised vine. She resorted to all her tricks to get at them, but wearied herself in vain, for she could not reach them. At last she turned away, hiding her disappointment and saying: “The Grapes are sour, and not ripe as I thought.”"
   ],
   "translation": [
-    "一只饥饿的狐狸看见架上挂着一串串熟透的黑葡萄。它使尽办法想够到葡萄，却徒劳地累坏了自己。最后它转身离开，掩饰失望，说：“葡萄是酸的，想必还没熟。”"
+    "一只饿极了的狐狸看见藤架上挂着一串串熟透的黑葡萄。它想尽办法去够，累得够呛，还是够不着。最后它转身离开，掩饰着失望说道：“葡萄是酸的，看来还没熟呢。”"
   ],
-  "translationCredit": "文澜选读简明译写（内容导读，不逐句对译）",
+  "translationCredit": "文澜选读编译（据 Townsend 旧英译）",
   "englishTranslator": "George Fyler Townsend",
   "notes": [
     {
@@ -40,11 +40,12 @@
     {
       "label": "Project Gutenberg #21 · Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
       "url": "https://www.gutenberg.org/ebooks/21",
-      "detail": "所用文本注明译者 George Fyler Townsend；文本及译文版本均已超过通常版权期限，但上线时仍按部署地区复核。"
+      "detail": "George Fyler Townsend 旧英译，Three Hundred Aesop’s Fables，Project Gutenberg #21；2026-12-11 已比对所选篇章的纯文本全文。"
     }
   ],
   "rights": {
     "text": "古希腊原作属于公版传统作品；英译采用 George Fyler Townsend 旧译（Project Gutenberg #21）。",
-    "translation": "中文译写由文澜选读编写。"
-  }
+    "translation": "中文译文由文澜选读依据 Townsend 旧英译独立编译；未复制现代译本。"
+  },
+  "englishEdition": "Three Hundred Aesop’s Fables · Project Gutenberg #21"
 }

@@ -22,58 +22,50 @@
   "lines": [
     "Little Lamb who made thee",
     "Dost thou know who made thee",
-    "Gave thee life & bid thee feed.",
+    "Gave thee life & bid thee feed,",
     "By the stream & o’er the mead;",
-    "",
     "Gave thee clothing of delight,",
     "Softest clothing wooly bright;",
     "Gave thee such a tender voice,",
     "Making all the vales rejoice:",
-    "",
     "Little Lamb who made thee",
     "Dost thou know who made thee",
     "",
     "Little Lamb I’ll tell thee,",
     "Little Lamb I’ll tell thee:",
-    "He is called by thy name,",
+    "He is called by thy name",
     "For he calls himself a Lamb.",
-    "",
     "He is meek & he is mild,",
     "He became a little child:",
     "I a child & thou a lamb,",
     "We are called by his name.",
-    "",
-    "Little Lamb God bless thee.",
-    "Little Lamb God bless thee."
+    "Little Lamb God bless thee",
+    "Little Lamb God bless thee"
   ],
   "translation": [
     "小羊啊，是谁创造了你？",
     "你可知道是谁创造了你？",
-    "赐你生命，吩咐你觅食，",
-    "在溪流边、草地上？",
-    "",
-    "给你可爱的衣裳，",
-    "柔软明亮的羊毛；",
+    "赐你生命，命你草间进食，",
+    "在溪流旁，在草甸上；",
+    "给你欢欣的衣裳，",
+    "披一身柔软明亮的羊毛；",
     "给你如此温柔的声音，",
-    "使山谷都欢欣。",
-    "",
+    "使山谷也欢欣：",
     "小羊啊，是谁创造了你？",
     "你可知道是谁创造了你？",
     "",
     "小羊，我来告诉你，",
     "小羊，我来告诉你：",
-    "祂与你同名，",
-    "因为祂称自己为羔羊。",
-    "",
-    "祂谦和而温柔，",
+    "祂也被称作羔羊，",
+    "因为祂自称为羔羊。",
+    "祂温良而柔顺，",
     "祂曾成为一个孩子；",
     "我是孩子，你是羔羊，",
-    "我们都以祂为名。",
-    "",
-    "小羊，愿上帝保佑你。",
-    "小羊，愿上帝保佑你。"
+    "我们都承着祂的名。",
+    "小羊，愿上帝赐福于你。",
+    "小羊，愿上帝赐福于你。"
   ],
-  "translationCredit": "文澜选读译写",
+  "translationCredit": "文澜选读编译",
   "notes": [
     {
       "id": "the-lamb-note-1",
@@ -85,13 +77,13 @@
   ],
   "sources": [
     {
-      "label": "Wikisource · Songs of Innocence / The Lamb",
-      "url": "https://en.wikisource.org/wiki/The_Lamb_(Blake)",
-      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+      "label": "Wikisource · Songs of Innocence and of Experience (1826) · The Lamb",
+      "url": "https://en.wikisource.org/wiki/Songs_of_Innocence_and_of_Experience_%281826%29/Songs_of_Innocence/The_Lamb",
+      "detail": "底本为 Blake 的 Songs of Innocence and of Experience，copy Z (1826)，第8页；完整二十行，按问与答分为两节，统一阅读标点。"
     }
   ],
   "rights": {
-    "text": "原作属于公版作品；具体版本按来源页核对。",
-    "translation": "中文译写由文澜选读编写。"
+    "text": "原诗为公版作品；本站采用来源中注明的旧版文本，具体版本与数字底本说明见来源页。",
+    "translation": "中文译文由文澜选读依据所列 Blake 英文底本独立编译，保留童声问答与羔羊象征；未复制现代译本。"
   }
 }

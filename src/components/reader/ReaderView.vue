@@ -1,6 +1,7 @@
 <script setup>
 import { computed } from 'vue'
-import { countryLabels, formLabels, splitLine } from '../../lib/reading.js'
+import { countryLabels, formLabels, moodLabels, splitLine } from '../../lib/reading.js'
+import AtmosphereLayer from './AtmosphereLayer.vue'
 
 const props = defineProps({
   work: { type: Object, required: true },
@@ -9,7 +10,7 @@ const props = defineProps({
   bookmarked: Boolean,
   mood: { type: String, default: 'auto' },
   fontSize: { type: Number, default: 24 },
-  lineHeight: { type: Number, default: 1.8 },
+  lineHeight: { type: Number, default: 2.05 },
 })
 const emit = defineEmits(['togglePinyin', 'toggleTranslation', 'openAuthor', 'openNote', 'setMood', 'toggleBookmark', 'setFontSize', 'setLineHeight', 'share'])
 
@@ -19,6 +20,8 @@ const author = computed(() => props.work.author || { name: props.work.authorName
 const notes = computed(() => props.work.notes || [])
 const proseFontSize = computed(() => Math.max(props.fontSize - 3, 17))
 const minutes = computed(() => props.work.minutes || (isChinese.value ? 1 : 2))
+const atmosphereMood = computed(() => props.mood === 'auto' ? props.work.mood || 'still' : props.mood)
+const englishVersion = computed(() => props.work.originalLanguage !== 'en' && props.work.language === 'en')
 
 function chunks(line, index) {
   const text = typeof line === 'string' ? line : line.text
@@ -32,7 +35,7 @@ function contentLabel(entry) {
 </script>
 
 <template>
-  <main class="reader-view" :lang="work.language" :style="{ '--reader-font-size': `${fontSize}px`, '--reader-prose-font-size': `${proseFontSize}px`, '--reader-line-height': lineHeight }">
+  <article class="reader-view" :lang="work.language" :style="{ '--reader-font-size': `${fontSize}px`, '--reader-prose-font-size': `${proseFontSize}px`, '--reader-line-height': lineHeight }">
     <header class="reader-header">
       <div class="reader-heading">
         <div class="reader-byline">
@@ -104,10 +107,10 @@ function contentLabel(entry) {
                 <select :value="fontSize" @change="emit('setFontSize', Number($event.target.value))"><option value="20">小</option><option value="24">中</option><option value="28">大</option><option value="32">特大</option></select>
               </label>
               <label>行距
-                <select :value="lineHeight" @change="emit('setLineHeight', Number($event.target.value))"><option value="1.6">紧</option><option value="1.8">适中</option><option value="2.1">宽</option></select>
+                <select :value="lineHeight" @change="emit('setLineHeight', Number($event.target.value))"><option value="1.7">紧</option><option value="2.05">适中</option><option value="2.4">宽</option></select>
               </label>
               <label>氛围
-                <select :value="mood" @change="emit('setMood', $event.target.value)"><option value="auto">随作品</option><option value="still">静景</option><option value="wind">风</option><option value="rain">雨</option><option value="snow">雪</option><option value="thunder">雷</option><option value="off">关闭</option></select>
+                <select :value="mood" @change="emit('setMood', $event.target.value)"><option v-for="(label, value) in moodLabels" :key="value" :value="value">{{ label }}</option></select>
               </label>
             </div>
           </details>
@@ -115,9 +118,11 @@ function contentLabel(entry) {
       </div>
 
       <section class="text-stage" :class="{ 'has-translation': showTranslation, 'short-poem': isShortPoem }">
+        <AtmosphereLayer :key="atmosphereMood" :mood="atmosphereMood" :enabled="atmosphereMood !== 'off'" />
         <div class="original-column">
           <div class="text-label">
-            {{ work.language === 'zh' ? '原文' : 'Original' }}
+            {{ isChinese ? '原文' : englishVersion ? 'English translation' : 'Original' }}
+            <span v-if="englishVersion">{{ work.englishTranslator }}</span>
           </div>
           <div class="original-text" :class="{ 'prose-text': ['essay', 'story'].includes(work.form), 'short-poem-text': isShortPoem && !showTranslation }">
             <div v-for="(line, index) in work.lines" :key="`${work.id}-${index}`" class="text-line-wrap">
@@ -144,7 +149,7 @@ function contentLabel(entry) {
           </p>
         </div>
 
-        <div v-if="showTranslation && work.translation?.length" class="translation-column">
+        <div v-if="showTranslation && work.translation?.length" class="translation-column" lang="zh-CN">
           <div class="text-label">
             {{ isChinese ? '白话译解' : '中文译文' }} <span>{{ work.translationCredit }}</span>
           </div>
@@ -162,6 +167,9 @@ function contentLabel(entry) {
         <summary>来源</summary>
         <div class="source-popover">
           <a v-for="source in work.sources || []" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">{{ source.label }} ↗</a>
+          <p v-if="englishVersion">
+            英译：{{ work.englishTranslator }} · {{ work.englishEdition }}
+          </p>
           <p>{{ work.rights?.text }}</p>
           <p v-if="work.rights?.translation">
             {{ work.rights.translation }}
@@ -169,5 +177,5 @@ function contentLabel(entry) {
         </div>
       </details>
     </footer>
-  </main>
+  </article>
 </template>

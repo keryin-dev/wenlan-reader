@@ -19,38 +19,38 @@
   "summary": "把希望写成永不索取、持续歌唱的小鸟。",
   "reason": "以轻盈的鸟鸣抵御风暴和极端处境，隐喻具体而不流于说教。",
   "lines": [
-    "“Hope” is the thing with feathers—",
-    "That perches in the soul—",
-    "And sings the tune without the words—",
-    "And never stops—at all—",
+    "Hope is the thing with feathers",
+    "That perches in the soul,",
+    "And sings the tune without the words,",
+    "And never stops at all,",
     "",
-    "And sweetest—in the Gale—is heard—",
-    "And sore must be the storm—",
-    "That could abash the little Bird",
-    "That kept so many warm—",
+    "And sweetest in the gale is heard;",
+    "And sore must be the storm",
+    "That could abash the little bird",
+    "That kept so many warm.",
     "",
-    "I’ve heard it in the chillest land—",
-    "And on the strangest Sea—",
-    "Yet—never—in Extremity,",
-    "It asked a crumb—of me."
+    "I’ve heard it in the chillest land,",
+    "And on the strangest sea;",
+    "Yet, never, in extremity.",
+    "It asked a crumb of me."
   ],
   "translation": [
-    "“希望”是一只长着羽毛的鸟，",
-    "栖息在灵魂深处，",
-    "唱着没有歌词的曲调，",
-    "从未停歇。",
+    "“希望”是一只长羽的小鸟，",
+    "栖落在灵魂深处，",
+    "唱着无词的曲调，",
+    "从不止息。",
     "",
-    "风暴中听来，它的歌声最甜；",
-    "那风暴必须多么猛烈，",
-    "才能使这只小鸟受挫，",
+    "风暴里听来，它的歌声最甜；",
+    "那风暴得猛烈到何等地步，",
+    "才足以惊退这只小鸟——",
     "它曾温暖过那么多人。",
     "",
-    "我曾在最寒冷的土地听见它，",
+    "我曾在极寒之地听见它，",
     "也曾在最陌生的海上听见；",
-    "然而即使身处绝境，",
-    "它也从未向我索取一粒面包屑。"
+    "即便身陷绝境，",
+    "它也从未向我讨过一粒面包屑。"
   ],
-  "translationCredit": "文澜选读译写",
+  "translationCredit": "文澜选读编译",
   "notes": [
     {
       "id": "hope-is-the-thing-with-feathers-note-1",
@@ -69,13 +69,13 @@
   ],
   "sources": [
     {
-      "label": "Wikisource · “Hope” is the thing with feathers",
-      "url": "https://en.wikisource.org/wiki/“Hope”_is_the_thing_with_feathers",
-      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+      "label": "Wikisource · The Complete Poems of Emily Dickinson (1924) · Hope is the thing with feathers",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Poems_of_Emily_Dickinson/Hope_is_the_thing_with_feathers",
+      "detail": "底本为 The Complete Poems of Emily Dickinson (1924) 第19–20页，完整三节；保留旧编本文字与断句。"
     }
   ],
   "rights": {
-    "text": "原作属于公版作品；具体版本按来源页核对。",
-    "translation": "中文译写由文澜选读编写。"
+    "text": "原诗为公版作品；本站采用来源中注明的旧版文本，具体版本与数字底本说明见来源页。",
+    "translation": "中文译文由文澜选读独立编译，保留原诗轻盈、坚韧的语气；未复制现代译本。"
   }
 }

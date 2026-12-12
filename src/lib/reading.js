@@ -1,27 +1,53 @@
 export const formLabels = { poetry: '诗词', essay: '散文', story: '短篇', novel: '长篇目录', literature: '文学作品' }
-export const moodLabels = { auto: '随作品', still: '静景', wind: '清风', rain: '疏雨', snow: '落雪', thunder: '远雷', off: '关闭' }
+export const moodLabels = { auto: '随作品', still: '静景', moon: '月色', wind: '清风', rain: '疏雨', snow: '落雪', thunder: '远雷', off: '关闭' }
 export const fullTextLimit = 2000
 export const countryLabels = { '中国': '中国', 'United States': '美国', 'United Kingdom': '英国', '古希腊': '古希腊' }
+export const languageLabels = { zh: '中文', en: 'English', grc: '古希腊语' }
+export const subformLabels = { 'didactic poem': '哲理诗', 'song': '抒情歌谣', 'fable': '寓言', 'story': '短篇小说', 'narrative poem': '叙事诗', 'lyric poem': '抒情诗', 'elegy': '挽歌', 'essay': '随笔', 'sonnet': '十四行诗', 'novel of manners': '风俗小说', 'political economy treatise': '政治经济论著' }
 
 export const topicGroupLabels = {
-  nature: '自然与山水',
-  emotion: '情感与关系',
-  thought: '人生与哲思',
-  society: '社会与家国',
-  literature: '文学与艺术',
-  life: '行旅与日常',
-  economy: '经济与财富',
+  nature: '山水地理',
+  flora: '花鸟生灵',
+  season: '时令天象',
+  emotion: '情绪心境',
+  relations: '亲情友情爱情',
+  psychology: '心理与欲望',
+  philosophy: '人生哲学',
+  ethics: '修身伦理',
+  faith: '信仰宗教',
+  history: '历史兴亡',
+  politics: '家国政治',
+  society: '社会阶层',
+  economy: '经济金融',
+  literature: '文学与文体',
+  learning: '读书与教育',
+  art: '创作与艺术',
+  travel: '行旅与地点',
+  life: '生活与日常',
+  time: '时间与生死',
   other: '其他主题',
 }
 
 const topicGroups = {
-  nature: new Set(['自然', '山水', '山林', '山河', '田园', '荷花', '莲花', '清泉', '潭水', '瀑布', '竹林', '红叶', '秋山', '空山', '西湖', '江南', '长江', '江月', '寒江', '春雨', '细雨', '雪', '风暴', '鸟鸣', '羔羊', '火焰', '航海', '沙漠', '滋养', '寂静', '幽静', '废墟']),
-  emotion: new Set(['爱情', '相思', '思乡', '离别', '离愁', '送别', '友情', '亲情', '家庭', '家族', '婚姻', '誓言', '孤独', '失落', '哀悼', '羁旅', '自我安慰', '回忆', '希望']),
-  thought: new Set(['人生', '哲思', '哲理', '真理', '永恒', '死亡', '信仰', '修身', '伦理', '君子', '品格', '坚守', '坚持', '坚韧', '理想社会', '欲望', '选择', '判断', '敬畏', '心理', '罪疚', '奋斗', '鼓舞', '勤勉', '家训', '忧乐', '时间', '旷达', '行动', '禅意']),
-  society: new Set(['历史', '兴亡', '兴衰', '国家', '家国', '战乱', '社会', '阶层', '王权', '逆境', '胜利', '女性', '创作', '学习', '阅读', '怀古']),
-  literature: new Set(['文学', '修辞', '咏物', '寓言', '想象', '讽刺', '幽默', '感官', '名声', '身份', '异教', '童真', '悬疑', '创造']),
-  life: new Set(['夜', '月夜', '月色', '春夜', '春日', '早春', '惜春', '夏日', '秋日', '深秋', '夕照', '成都', '旅夜', '旅程', '行旅', '行舟', '登高', '重阳', '金陵', '秦淮', '赤壁', '洞庭湖', '桃源', '居所', '山居', '饮酒', '闲适', '畅快', '游兴', '阴晴', '中秋', '归隐', '隐逸', '独处', '远行', '钟声', '比赛', '纽约']),
-  economy: new Set(['消费', '财富', '财产与继承']),
+  nature: new Set(['自然', '山水', '山林', '山河', '田园', '清泉', '潭水', '瀑布', '秋山', '空山', '西湖', '江南', '长江', '江月', '寒江', '沙漠', '洞庭湖', '废墟']),
+  flora: new Set(['荷花', '莲花', '竹林', '红叶', '鸟鸣', '羔羊']),
+  season: new Set(['夏日', '夕照', '夜', '早春', '春夜', '春日', '春雨', '月夜', '月色', '深秋', '惜春', '秋日', '中秋', '细雨', '阴晴', '雪', '风暴']),
+  emotion: new Set(['失落', '孤独', '希望', '哀悼', '离愁', '忧乐', '畅快', '旷达']),
+  relations: new Set(['爱情', '相思', '思乡', '离别', '送别', '友情', '亲情', '誓言', '家庭', '家族', '婚姻']),
+  psychology: new Set(['自我安慰', '心理', '欲望', '罪疚', '敬畏', '感官', '独处', '童真']),
+  philosophy: new Set(['人生', '哲思', '哲理', '真理', '理想社会']),
+  ethics: new Set(['修身', '伦理', '君子', '品格', '坚守', '坚持', '坚韧', '选择', '判断', '勤勉', '家训', '逆境', '鼓舞', '行动', '奋斗']),
+  faith: new Set(['信仰', '异教', '禅意']),
+  history: new Set(['历史', '兴亡', '兴衰', '怀古', '战乱', '胜利']),
+  politics: new Set(['国家', '家国', '王权']),
+  society: new Set(['社会', '阶层', '女性']),
+  economy: new Set(['消费', '财富', '财产与继承', '经济思想', '分工', '贸易', '资本', '市场', '劳动', '财政', '货币', '银行']),
+  literature: new Set(['咏物', '寓言', '讽刺', '幽默', '悬疑']),
+  learning: new Set(['阅读', '学习']),
+  art: new Set(['修辞', '想象', '创作', '创造', '名声', '身份']),
+  travel: new Set(['羁旅', '旅夜', '旅程', '行旅', '行舟', '登高', '重阳', '金陵', '秦淮', '赤壁', '成都', '远行', '纽约', '航海']),
+  life: new Set(['桃源', '居所', '山居', '饮酒', '闲适', '游兴', '归隐', '隐逸', '钟声', '比赛', '滋养', '幽静', '寂静', '火焰']),
+  time: new Set(['死亡', '永恒', '时间', '回忆']),
 }
 
 export function topicGroupFor(topic) {
@@ -71,6 +97,12 @@ export function filterWorks(works, filters, searchDocuments = []) {
       return false
     if (filters.country !== 'all' && normaliseCountry(work.country) !== filters.country)
       return false
+    if (filters.region && filters.region !== 'all' && work.authorRegion !== filters.region)
+      return false
+    if (filters.originalLanguage && filters.originalLanguage !== 'all' && work.originalLanguage !== filters.originalLanguage)
+      return false
+    if (filters.subform && filters.subform !== 'all' && work.subform !== filters.subform)
+      return false
     if (filters.era !== 'all' && work.era !== filters.era)
       return false
     if (filters.author && filters.author !== 'all' && work.authorId !== filters.author)
@@ -89,7 +121,7 @@ export function filterWorks(works, filters, searchDocuments = []) {
       return false
     if (!query)
       return true
-    return normaliseSearch([work.title, work.originalTitle, work.authorName, work.authorOriginalName, work.authorCountry, work.authorEra, work.country, work.era, work.subform, work.summary, ...work.topics, documents.get(work.id)].join(' ')).includes(query)
+    return normaliseSearch([work.title, work.originalTitle, work.authorName, work.authorOriginalName, work.authorCountry, work.authorEra, work.country, countryLabels[normaliseCountry(work.country)], regionLabels[work.authorRegion], work.era, work.subform, subformLabels[work.subform], languageLabels[work.originalLanguage], formLabels[work.form], ...topicGroupsForWork(work).map(group => topicGroupLabels[group]), work.summary, ...work.topics, documents.get(work.id)].join(' ')).includes(query)
   })
 }
 

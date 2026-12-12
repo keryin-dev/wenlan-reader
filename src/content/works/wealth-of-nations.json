@@ -1,0 +1,51 @@
+{
+  "id": "wealth-of-nations",
+  "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+  "originalTitle": "The Wealth of Nations",
+  "authorId": "adam-smith",
+  "form": "essay",
+  "subform": "political economy treatise",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "1776",
+  "country": "United Kingdom",
+  "yearLabel": "1776",
+  "topics": [
+    "经济思想",
+    "分工",
+    "贸易",
+    "资本",
+    "市场",
+    "劳动",
+    "财政"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从劳动分工与交换出发，系统考察市场、资本、贸易、税收和国家财政。",
+  "reason": "它是现代政治经济学的重要经典，也可作为经济与金融主题的入门索引；本页提供结构导览，不收录全书正文。",
+  "lines": [
+    "A catalogue entry for Adam Smith’s five-book inquiry into labour, markets, trade, public revenue, and the sources of national wealth."
+  ],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #3300 · The Wealth of Nations",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "detail": "在线英文版由 Project Gutenberg 收录；数字底本的授权与部署地区适用性请以来源页为准。"
+    }
+  ],
+  "rights": {
+    "text": "本条只提供简介、主题和精选目录，不展示长篇正文；在线版本请见所列来源。",
+    "translation": "简介与主题导读由文澜选读编写。"
+  },
+  "contents": [
+    "Book I · Of the Causes of Improvement in the Productive Powers of Labour",
+    "Book II · Of the Nature, Accumulation, and Employment of Stock",
+    "Book III · Of the Different Progress of Opulence in Different Nations",
+    "Book IV · Of Systems of Political Economy",
+    "Book V · Of the Revenue of the Sovereign or Commonwealth"
+  ],
+  "tocLabel": "五卷结构导览（精选目录，非逐章全文目录）"
+}

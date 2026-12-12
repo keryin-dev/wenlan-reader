@@ -14,7 +14,7 @@
     "timeline": [
       {
         "year": "701",
-        "text": "约生于蜀地。"
+        "text": "出生；出生地有碎叶、蜀地等不同说法。"
       },
       {
         "year": "742",
@@ -47,11 +47,11 @@
     "timeline": [
       {
         "year": "688",
-        "text": "约生于太原。"
+        "text": "生于唐代，山西人；具体籍贯说法有异。"
       },
       {
         "year": "742",
-        "text": "卒于蓟州。"
+        "text": "卒于文安县县尉任所。"
       }
     ],
     "sources": [
@@ -233,7 +233,7 @@
     "timeline": [
       {
         "year": "772",
-        "text": "生于洛阳。"
+        "text": "生于嘉兴，家族自称出自洛阳。"
       },
       {
         "year": "805",
@@ -359,7 +359,7 @@
     "name": "李清照",
     "originalName": "易安居士",
     "country": "中国",
-    "era": "南宋",
+    "era": "北宋—南宋",
     "years": "1084–约1155",
     "summary": "宋代女词人，婉约词代表人物之一，词论亦有影响。",
     "bio": [
@@ -405,8 +405,8 @@
         "text": "生于临川。"
       },
       {
-        "year": "1007",
-        "text": "以神童身份入仕。"
+        "year": "1005",
+        "text": "以神童获召试，赐同进士出身。"
       },
       {
         "year": "1055",
@@ -585,27 +585,27 @@
     "region": "England",
     "era": "Romantic period",
     "years": "1757–1827",
-    "summary": "English poet, artist, and printmaker whose illuminated books unite text and image.",
+    "summary": "英国诗人、画家与版画家，以文字和图像相互辉映的手工印制诗集闻名。",
     "bio": [
-      "Blake trained as an engraver and developed an independent method of printing and illustrating his poetry. His work often challenged religious, political, and social conventions.",
-      "Songs of Innocence and of Experience contrasts states of perception through simple lyric forms, symbolic figures, and prophetic intensity."
+      "布莱克从事雕版，逐渐发展出自行印制、着色诗集的方法。他的创作常挑战既有的宗教、政治和社会观念。",
+      "《天真与经验之歌》通过简明的抒情形式、象征形象和富于预言意味的语言，展现不同的感知与精神状态。"
     ],
     "timeline": [
       {
         "year": "1757",
-        "text": "Born in London."
+        "text": "生于伦敦。"
       },
       {
         "year": "1789",
-        "text": "Published Songs of Innocence."
+        "text": "出版《天真之歌》。"
       },
       {
         "year": "1794",
-        "text": "Published Songs of Experience."
+        "text": "出版《经验之歌》。"
       },
       {
         "year": "1827",
-        "text": "Died in London."
+        "text": "卒于伦敦。"
       }
     ],
     "sources": [
@@ -623,27 +623,27 @@
     "region": "England",
     "era": "Romantic period",
     "years": "1792–1822",
-    "summary": "English Romantic poet whose work joins political idealism with lyrical and philosophical ambition.",
+    "summary": "英国浪漫主义诗人，以政治理想、抒情激情和哲学思索相互交织的创作著称。",
     "bio": [
-      "Shelley was educated at Oxford but was expelled after publishing a pamphlet defending atheism. He spent much of his later life abroad.",
-      "His poetry ranges from revolutionary verse to meditations on nature, power, and mortality. “Ozymandias” is a sonnet about the impermanence of political power."
+      "雪莱曾就读牛津大学，因参与印发宣扬无神论的小册子而被开除。他后半生大部分时间在英国以外生活。",
+      "他的诗既有革命激情，也思考自然、权力与死亡。《奥兹曼迪亚斯》以沙漠中的残像反观政治权力的短暂。"
     ],
     "timeline": [
       {
         "year": "1792",
-        "text": "Born in Sussex."
+        "text": "生于英格兰萨塞克斯。"
       },
       {
         "year": "1811",
-        "text": "Expelled from Oxford."
+        "text": "被牛津大学开除。"
       },
       {
         "year": "1818",
-        "text": "Settled in Italy."
+        "text": "移居意大利。"
       },
       {
         "year": "1822",
-        "text": "Died at sea off the Italian coast."
+        "text": "在意大利近海遇风暴溺亡。"
       }
     ],
     "sources": [
@@ -660,23 +660,23 @@
     "country": "United States",
     "era": "19th century",
     "years": "1830–1886",
-    "summary": "American poet whose compact lyrics explore death, nature, faith, consciousness, and language.",
+    "summary": "美国诗人，以凝练的语言探索死亡、自然、信仰、意识与语言本身。",
     "bio": [
-      "Dickinson lived most of her life in Amherst, Massachusetts, and wrote nearly 1,800 poems. Only a small number appeared in print during her lifetime.",
-      "Her compressed syntax, slant rhyme, dashes, and unusual capitalization make editorial versions differ; this site should identify its chosen text edition."
+      "狄金森一生大多居住在马萨诸塞州阿默斯特，留下近一千八百首诗，生前只有少量作品公开刊印。",
+      "她善用压缩句法、近韵、破折号和非惯常的大写。早期出版者曾改动诗句与标点，因此不同版本之间存在明显差异。"
     ],
     "timeline": [
       {
         "year": "1830",
-        "text": "Born in Amherst, Massachusetts."
+        "text": "生于马萨诸塞州阿默斯特。"
       },
       {
         "year": "1850s",
-        "text": "Began writing poems in sustained volume."
+        "text": "开始持续而大量地写诗。"
       },
       {
         "year": "1886",
-        "text": "Died in Amherst."
+        "text": "卒于阿默斯特。"
       }
     ],
     "sources": [
@@ -693,23 +693,23 @@
     "country": "United States",
     "era": "19th century",
     "years": "1807–1882",
-    "summary": "American poet and educator whose narrative and lyric poems became widely read.",
+    "summary": "美国诗人、教育家与翻译家，叙事诗和抒情诗在19世纪广受欢迎。",
     "bio": [
-      "Longfellow taught modern languages at Bowdoin and Harvard and translated European literature. His career helped establish poetry as a popular literary form in the United States.",
-      "“A Psalm of Life” presents an energetic argument for purposeful action and became one of his best-known poems."
+      "朗费罗曾在鲍登学院和哈佛大学教授现代语言，也翻译欧洲文学。他的作品推动诗歌进入美国大众的日常阅读。",
+      "《人生颂》以鲜明节奏和一连串比喻倡导积极行动，成为他流传最广的诗篇之一。"
     ],
     "timeline": [
       {
         "year": "1807",
-        "text": "Born in Portland, Maine."
+        "text": "生于缅因州波特兰。"
       },
       {
         "year": "1836",
-        "text": "Joined Harvard faculty."
+        "text": "开始在哈佛大学任教。"
       },
       {
         "year": "1882",
-        "text": "Died in Cambridge, Massachusetts."
+        "text": "卒于马萨诸塞州剑桥。"
       }
     ],
     "sources": [
@@ -726,27 +726,27 @@
     "country": "United States",
     "era": "19th century",
     "years": "1819–1892",
-    "summary": "American poet, essayist, and journalist, best known for the evolving editions of Leaves of Grass.",
+    "summary": "美国诗人、散文家与记者，以不断增订的自由诗集《草叶集》闻名。",
     "bio": [
-      "Whitman worked as a printer, teacher, journalist, and government clerk. The Civil War and his hospital volunteer work shaped much of his later writing.",
-      "His long free-verse lines expanded the sound and scale of American poetry. “O Captain! My Captain!” is a formal elegy for Abraham Lincoln."
+      "惠特曼当过印刷工、教师、记者和政府职员。美国内战以及在医院照料伤员的经历深刻影响了他的后期创作。",
+      "他以自由诗的长句拓展了美国诗歌的声音与题材。《啊，船长！我的船长！》则用较整齐的形式悼念林肯。"
     ],
     "timeline": [
       {
         "year": "1819",
-        "text": "Born on Long Island, New York."
+        "text": "生于纽约州长岛。"
       },
       {
         "year": "1855",
-        "text": "Published the first edition of Leaves of Grass."
+        "text": "出版《草叶集》初版。"
       },
       {
         "year": "1865",
-        "text": "Published “O Captain! My Captain!”"
+        "text": "发表《啊，船长！我的船长！》。"
       },
       {
         "year": "1892",
-        "text": "Died in Camden, New Jersey."
+        "text": "卒于新泽西州卡姆登。"
       }
     ],
     "sources": [
@@ -764,23 +764,23 @@
     "region": "Scotland",
     "era": "18th century",
     "years": "1759–1796",
-    "summary": "Scottish poet and lyricist who wrote in Scots and English and collected traditional songs.",
+    "summary": "苏格兰诗人与歌词作家，以苏格兰语和英语创作，也整理传统歌曲。",
     "bio": [
-      "Burns grew up in a tenant-farming family and worked as a farmer before his poetry brought national recognition.",
-      "His poems draw on Scots speech, song forms, rural life, political feeling, and affection. “A Red, Red Rose” adapts the cadence of popular song."
+      "彭斯成长于佃农家庭，早年务农，后凭诗作获得广泛声誉；乡村劳动与民间歌谣始终是他创作的重要资源。",
+      "他的诗融入口语、歌谣节奏、乡村生活、政治感受与爱意。《一朵红红的玫瑰》把民歌的音调化为爱情誓言。"
     ],
     "timeline": [
       {
         "year": "1759",
-        "text": "Born in Alloway, Ayrshire."
+        "text": "生于苏格兰艾尔郡阿洛韦。"
       },
       {
         "year": "1786",
-        "text": "Published Poems, Chiefly in the Scottish Dialect."
+        "text": "出版《苏格兰方言诗集》。"
       },
       {
         "year": "1796",
-        "text": "Died in Dumfries."
+        "text": "卒于邓弗里斯。"
       }
     ],
     "sources": [
@@ -798,27 +798,27 @@
     "region": "England",
     "era": "Romantic period",
     "years": "1770–1850",
-    "summary": "English Romantic poet who made ordinary experience and nature central to lyric poetry.",
+    "summary": "英国浪漫主义诗人，将普通人的经验、记忆和自然感受置于抒情诗中心。",
     "bio": [
-      "Wordsworth grew up in the Lake District and later settled there with his sister Dorothy. His friendship and collaboration with Samuel Taylor Coleridge helped shape Lyrical Ballads.",
-      "His poetry explores memory, perception, nature, and social change. “The World Is Too Much with Us” criticizes materialism and spiritual disconnection from nature."
+      "华兹华斯成长于英国湖区，后来与妹妹多萝西返回那里定居。他与柯勒律治合作的《抒情歌谣集》对英国浪漫主义影响深远。",
+      "他的诗探索记忆、感知、自然和社会变迁。《世界使我们不堪承受》批评逐利生活使人失去与自然的感应。"
     ],
     "timeline": [
       {
         "year": "1770",
-        "text": "Born in Cockermouth."
+        "text": "生于科克茅斯。"
       },
       {
         "year": "1798",
-        "text": "Published Lyrical Ballads with Coleridge."
+        "text": "与柯勒律治合作出版《抒情歌谣集》。"
       },
       {
         "year": "1843",
-        "text": "Became Poet Laureate."
+        "text": "成为英国桂冠诗人。"
       },
       {
         "year": "1850",
-        "text": "Died at Rydal Mount."
+        "text": "卒于湖区莱达尔山庄。"
       }
     ],
     "sources": [
@@ -836,23 +836,23 @@
     "region": "England",
     "era": "Romantic period",
     "years": "1795–1821",
-    "summary": "English Romantic poet whose work is noted for sensuous imagery and reflection on beauty and transience.",
+    "summary": "英国浪漫主义诗人，以细密的感官意象和对美、艺术及生命短暂的思索著称。",
     "bio": [
-      "Keats trained in medicine before committing himself to poetry. He published three volumes during a short life marked by illness and criticism.",
-      "His odes and sonnets examine art, imagination, mortality, and desire. “When I Have Fears” condenses anxieties about unfinished work and love into a sonnet."
+      "济慈受过医学训练，随后转向诗歌创作。他在短暂而受疾病困扰的一生中出版了三部诗集，也面对过尖锐的批评。",
+      "他的颂歌与十四行诗反复探问想象、艺术、死亡和欲望。《当我害怕》把创作尚未完成与爱情将逝的焦虑凝聚于十四行中。"
     ],
     "timeline": [
       {
         "year": "1795",
-        "text": "Born in London."
+        "text": "生于伦敦。"
       },
       {
         "year": "1817",
-        "text": "Published his first poetry collection."
+        "text": "出版第一部诗集。"
       },
       {
         "year": "1821",
-        "text": "Died in Rome."
+        "text": "卒于罗马。"
       }
     ],
     "sources": [
@@ -870,27 +870,27 @@
     "region": "England",
     "era": "Early modern",
     "years": "1561–1626",
-    "summary": "English philosopher, statesman, and essayist associated with the development of empirical inquiry.",
+    "summary": "英国哲学家、政治人物与散文家，重视观察和经验对知识形成的作用。",
     "bio": [
-      "Bacon held senior legal and political offices, including Lord Chancellor, before a corruption conviction ended his public career.",
-      "His essays, revised across several editions, compress observations about conduct, learning, power, and public life into memorable aphorisms."
+      "培根曾任高级法律及政治职务，并出任大法官；1621年因受贿案被定罪后，结束了主要的公职生涯。",
+      "《随笔》经过多次增订，以简练警句观察品行、学问、权力与公共生活，其文体对英语散文传统产生了深远影响。"
     ],
     "timeline": [
       {
         "year": "1561",
-        "text": "Born in London."
+        "text": "生于伦敦。"
       },
       {
-        "year": "1601",
-        "text": "Published an early edition of the Essays."
+        "year": "1597",
+        "text": "出版《随笔》初版。"
       },
       {
         "year": "1625",
-        "text": "Published an expanded edition."
+        "text": "出版《随笔》扩充版。"
       },
       {
         "year": "1626",
-        "text": "Died in Highgate."
+        "text": "卒于伦敦海格特。"
       }
     ],
     "sources": [
@@ -907,23 +907,23 @@
     "country": "United States",
     "era": "Early 20th century",
     "years": "1862–1910",
-    "summary": "American short-story writer known for urban settings, conversational narration, and surprise endings.",
+    "summary": "美国短篇小说家，以都市生活、亲切的叙述口吻和出人意料的结尾著称。",
     "bio": [
-      "William Sydney Porter worked in several occupations, including banking and journalism, before publishing fiction under the name O. Henry.",
-      "His stories often focus on ordinary people navigating money, loyalty, and urban life. “After Twenty Years” turns a reunion appointment into a conflict between friendship and duty."
+      "欧·亨利本名威廉·西德尼·波特，曾从事银行、新闻等工作，后来以笔名写作并发表大量短篇小说。",
+      "他常写普通人在金钱、人情与都市生活之间的处境。《二十年后》把一次老友重逢写成友情与职责之间的艰难选择。"
     ],
     "timeline": [
       {
         "year": "1862",
-        "text": "Born in Greensboro, North Carolina."
+        "text": "生于北卡罗来纳州格林斯伯勒。"
       },
       {
         "year": "1890s",
-        "text": "Worked as a journalist and began publishing stories."
+        "text": "从事新闻工作，开始发表小说。"
       },
       {
         "year": "1910",
-        "text": "Died in New York City."
+        "text": "卒于纽约。"
       }
     ],
     "sources": [
@@ -940,27 +940,27 @@
     "country": "United States",
     "era": "19th century",
     "years": "1809–1849",
-    "summary": "American poet, critic, and short-story writer who helped shape Gothic fiction and detective literature.",
+    "summary": "美国诗人、评论家与短篇小说家，对哥特小说和侦探文学的发展影响深远。",
     "bio": [
-      "Poe worked as an editor and literary critic while publishing poems and tales. Financial insecurity and personal loss marked much of his adult life.",
-      "His stories use tightly controlled narration, atmosphere, and psychological pressure. “The Tell-Tale Heart” is a first-person account whose insistence on sanity undermines itself."
+      "坡一面担任编辑与文学评论家，一面发表诗歌和小说；经济困境与亲人的离世贯穿了他成年后的许多岁月。",
+      "他的短篇通过精密叙述、气氛和心理压力推进情节。《泄密的心》中的叙述者越竭力自证清醒，越暴露出自己的不可靠。"
     ],
     "timeline": [
       {
         "year": "1809",
-        "text": "Born in Boston."
+        "text": "生于波士顿。"
       },
       {
         "year": "1839",
-        "text": "Published Tales of the Grotesque and Arabesque."
+        "text": "出版《怪诞故事集》，书名页题年为1840。"
       },
       {
         "year": "1843",
-        "text": "Published “The Tell-Tale Heart.”"
+        "text": "发表《泄密的心》。"
       },
       {
         "year": "1849",
-        "text": "Died in Baltimore."
+        "text": "卒于巴尔的摩。"
       }
     ],
     "sources": [
@@ -1007,23 +1007,23 @@
     "region": "England",
     "era": "Regency era",
     "years": "1775–1817",
-    "summary": "English novelist whose fiction examines courtship, family, class, and women’s social choices.",
+    "summary": "英国小说家，以机敏的讽刺描写求偶、家庭、阶层与女性的社会选择。",
     "bio": [
-      "Austen grew up in Hampshire in a clerical family and published her novels anonymously during her lifetime. Her fiction focuses on domestic settings without limiting its social scope.",
-      "Pride and Prejudice combines free indirect narration, irony, and tightly constructed dialogue to examine judgment, marriage, and class."
+      "奥斯丁成长于汉普郡的牧师家庭，生前匿名出版小说。她以家庭生活为叙事舞台，细察其间的经济条件与社会礼法。",
+      "《傲慢与偏见》把自由间接引语、讽刺和紧凑对话结合起来，展现人如何在爱情、阶级与成见中修正自己的判断。"
     ],
     "timeline": [
       {
         "year": "1775",
-        "text": "Born in Steventon, Hampshire."
+        "text": "生于汉普郡史蒂文顿。"
       },
       {
         "year": "1813",
-        "text": "Published Pride and Prejudice."
+        "text": "出版《傲慢与偏见》。"
       },
       {
         "year": "1817",
-        "text": "Died in Winchester."
+        "text": "卒于温彻斯特。"
       }
     ],
     "sources": [
@@ -1063,6 +1063,44 @@
       {
         "label": "人物资料参考",
         "url": "https://zh.wikipedia.org/wiki/曹雪芹"
+      }
+    ]
+  },
+  {
+    "id": "adam-smith",
+    "name": "Adam Smith",
+    "originalName": "Adam Smith",
+    "country": "United Kingdom",
+    "region": "Scotland",
+    "era": "Scottish Enlightenment",
+    "years": "1723–1790",
+    "summary": "苏格兰道德哲学家与经济学思想家，《国富论》系统讨论劳动、市场、贸易与公共财政。",
+    "bio": [
+      "史密斯在格拉斯哥与牛津求学，先后讲授修辞学、逻辑学与道德哲学，并与苏格兰启蒙时期的学者交往。",
+      "《道德情操论》探讨同情与道德判断；《国富论》考察分工、交换、市场、贸易和国家财政，对后世政治经济学影响深远。"
+    ],
+    "timeline": [
+      {
+        "year": "1723",
+        "text": "生于苏格兰柯科迪。"
+      },
+      {
+        "year": "1759",
+        "text": "出版《道德情操论》。"
+      },
+      {
+        "year": "1776",
+        "text": "出版《国民财富的性质和原因的研究》（通称《国富论》）。"
+      },
+      {
+        "year": "1790",
+        "text": "卒于爱丁堡。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Adam Smith's Moral and Political Philosophy",
+        "url": "https://plato.stanford.edu/entries/smith-moral-political/"
       }
     ]
   }

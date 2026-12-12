@@ -21,51 +21,47 @@
   "reason": "以海风与古典神话回应工业社会的精神麻木，十四行诗形式承载现代性的忧虑。",
   "lines": [
     "The world is too much with us; late and soon,",
-    "Getting and spending, we lay waste our powers;",
-    "Little we see in Nature that is ours;",
+    "Getting and spending, we lay waste our powers:",
+    "Little we see in nature that is ours;",
     "We have given our hearts away, a sordid boon!",
-    "",
     "This Sea that bares her bosom to the moon;",
-    "The winds that will be howling at all hours,",
+    "The Winds that will be howling at all hours",
     "And are up-gathered now like sleeping flowers;",
-    "For this, for everything, we are out of tune;",
-    "",
-    "It moves us not.—Great God! I’d rather be",
+    "For this, for every thing, we are out of tune;",
+    "It moves us not—Great God! I’d rather be",
     "A Pagan suckled in a creed outworn;",
     "So might I, standing on this pleasant lea,",
-    "Have glimpses that would make me less forlorn;",
-    "Have sight of Proteus rising from the sea;",
-    "Or hear old Triton blow his wreathèd horn."
+    "Have glimpses that would make me less forlorn",
+    "Have sight of Proteus coming from the sea;",
+    "Or hear old Triton blow his wreathed horn."
   ],
   "translation": [
-    "我们被世俗事务占据得太满；无论早晚，",
-    "不停获取、消费，耗尽了自己的力量。",
-    "我们很少真正看见自然与我们的联系，",
-    "竟把心交出去，换来卑微的好处。",
-    "",
+    "我们被世事缠得太紧，朝朝暮暮；",
+    "汲汲于取，汲汲于花，把气力都耗尽；",
+    "自然里的一切，我们几乎再感受不到与己相亲；",
+    "竟把心拱手交出，换来这污浊的馈赠。",
     "大海向月亮敞开胸怀，",
     "狂风时时呼啸，",
-    "此刻又聚拢起来，像沉睡的花朵；",
-    "面对这些以及万物，我们都失去了共鸣。",
-    "",
+    "此刻又收敛起来，仿佛沉睡的花；",
+    "面对这一切，我们都失了感应。",
     "它们已不能触动我们。天啊，我宁愿",
-    "做一个信奉古老信仰的异教徒，",
+    "做个在过时信仰里长大的异教徒，",
     "站在这片美丽草地上，",
     "也许会看见某些景象，使我不再如此孤寂：",
     "看见普罗透斯从海中升起，",
     "或听见老特里同吹响盘绕的号角。"
   ],
-  "translationCredit": "文澜选读译写",
+  "translationCredit": "文澜选读编译",
   "notes": [],
   "sources": [
     {
-      "label": "Wikisource · The World Is Too Much with Us",
-      "url": "https://en.wikisource.org/wiki/The_World_Is_Too_Much_With_Us",
-      "detail": "原作全文与行分参考所列公版文本。不同版本的标点、大小写或行分可能不同；本条采用阅读版并应在发布前逐行校对。"
+      "label": "Wikisource · Poems, in Two Volumes (1807) · The world is too much with us; late and soon",
+      "url": "https://en.wikisource.org/wiki/Poems%2C_in_Two_Volumes_%28Wordsworth%2C_1807%29/Volume_1/The_world_is_too_much_with_us%3B_late_and_soon",
+      "detail": "底本为 Poems, in Two Volumes (1807), Volume 1 中第18首十四行诗；采用该版“coming from the sea”，保留完整十四行。"
     }
   ],
   "rights": {
-    "text": "原作属于公版作品；具体版本按来源页核对。",
-    "translation": "中文译写由文澜选读编写。"
+    "text": "原诗为公版作品；本站采用来源中注明的旧版文本，具体版本与数字底本说明见来源页。",
+    "translation": "中文译文由文澜选读独立编译，保留诗中对物质生活与自然失联的批评；未复制现代译本。"
   }
 }
