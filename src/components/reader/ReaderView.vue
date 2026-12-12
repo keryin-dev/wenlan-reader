@@ -205,6 +205,7 @@ onUnmounted(() => {
             <span v-if="englishVersion">{{ work.englishTranslator }}</span>
           </div>
           <div
+            :key="verticalMode ? 'vertical' : 'horizontal'"
             class="original-text"
             :class="{ 'prose-text': isProse, 'short-poem-text': isShortPoem && !showTranslation, 'vertical-text': verticalMode }"
             :tabindex="verticalMode ? 0 : undefined"

@@ -161,14 +161,16 @@ defineExpose({ focusSearch })
       </div>
     </details>
 
-    <div ref="list" class="catalog-list" role="list">
-      <div v-for="work in works" :key="work.id" role="listitem">
-        <button class="work-row" :class="{ selected: selectedId === work.id }" :aria-current="selectedId === work.id ? 'page' : undefined" @click="emit('select', work.id)">
-          <span class="work-row-mark" :class="`mark-${work.language}`" aria-hidden="true">{{ formMarks[work.form] || '文' }}</span>
-          <span class="work-row-copy"><strong :lang="work.language">{{ work.title }}</strong><span>{{ work.authorName }} · {{ workCountry(work) }}<template v-if="work.authorRegion"> · {{ regionLabels[work.authorRegion] || work.authorRegion }}</template> · {{ work.authorEra || work.era }}<i v-if="work.mode === 'catalog'"> · 目录</i></span></span>
-          <AppIcon v-if="bookmarks.includes(work.id)" name="star-filled" class="work-row-bookmark" />
-        </button>
-      </div>
+    <div ref="list" class="catalog-list">
+      <TransitionGroup name="row" tag="div" class="catalog-rows" role="list">
+        <div v-for="(work, index) in works" :key="work.id" role="listitem" :style="{ '--row-index': index }">
+          <button class="work-row" :class="{ selected: selectedId === work.id }" :aria-current="selectedId === work.id ? 'page' : undefined" @click="emit('select', work.id)">
+            <span class="work-row-mark" :class="`mark-${work.language}`" aria-hidden="true">{{ formMarks[work.form] || '文' }}</span>
+            <span class="work-row-copy"><strong :lang="work.language">{{ work.title }}</strong><span>{{ work.authorName }} · {{ workCountry(work) }}<template v-if="work.authorRegion"> · {{ regionLabels[work.authorRegion] || work.authorRegion }}</template> · {{ work.authorEra || work.era }}<i v-if="work.mode === 'catalog'"> · 目录</i></span></span>
+            <AppIcon v-if="bookmarks.includes(work.id)" name="star-filled" class="work-row-bookmark" />
+          </button>
+        </div>
+      </TransitionGroup>
       <div v-if="!works.length" class="empty-state">
         <p>没有匹配的作品</p>
         <button v-if="hasFilters" class="outline-button" @click="emit('reset')">

@@ -18,6 +18,9 @@ export function useReadingPreferences() {
   const verticalText = shallowRef(initial.vertical)
   const bookmarks = ref(initial.bookmarks)
 
+  watch(scenery, (value) => {
+    document.documentElement.dataset.motion = value === 'flow' ? 'full' : 'quiet'
+  }, { immediate: true })
   watch(theme, (value) => {
     document.documentElement.dataset.theme = value
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', value === 'dark' ? '#161b1c' : '#f3ede0')

@@ -10,6 +10,11 @@ const props = defineProps({
 const effects = { still: 'stream', snow: 'snow', wind: 'leaves', rain: 'drizzle', moon: 'moon', thunder: 'storm' }
 const particleCounts = { stream: 9, snow: 40, leaves: 12, drizzle: 46, moon: 14, storm: 64 }
 const durations = { stream: [9, 15], snow: [16, 30], leaves: [15, 24], drizzle: [2.4, 3.8], moon: [3, 6], storm: [1.3, 2.1] }
+const snowLayers = [
+  { share: 0.5, kind: 'flake-soft', duration: [22, 34] },
+  { share: 0.9, kind: 'flake-crystal', duration: [15, 24] },
+  { share: 1, kind: 'flake-near', duration: [10, 15] },
+]
 const sceneName = computed(() => Object.hasOwn(effects, props.scene) ? props.scene : 'still')
 const effect = computed(() => effects[sceneName.value])
 
@@ -21,10 +26,12 @@ function between(index, salt, min, max) {
   return min + noise(index, salt) * (max - min)
 }
 const particles = computed(() => Array.from({ length: particleCounts[effect.value] }, (_, index) => {
-  const [shortest, longest] = durations[effect.value]
+  const layer = effect.value === 'snow' ? snowLayers.find(item => noise(index, 8) < item.share) : null
+  const [shortest, longest] = layer?.duration || durations[effect.value]
   const duration = between(index, 1, shortest, longest)
   return {
     id: index,
+    kind: layer?.kind,
     style: {
       '--x': `${between(index, 2, 0, 100).toFixed(2)}%`,
       '--y': `${between(index, 3, 0, 100).toFixed(2)}%`,
@@ -33,6 +40,8 @@ const particles = computed(() => Array.from({ length: particleCounts[effect.valu
       '--delay': `${(-duration * noise(index, 5)).toFixed(2)}s`,
       '--sway': `${between(index, 6, 8, 34).toFixed(1)}px`,
       '--spin': `${between(index, 7, 3, 7).toFixed(2)}s`,
+      '--drift': `${between(index, 9, -3, 9).toFixed(1)}cqw`,
+      '--turn': `${(between(index, 10, 60, 200) * (noise(index, 11) < 0.5 ? -1 : 1)).toFixed(0)}deg`,
     },
   }
 }))
@@ -68,7 +77,7 @@ const particles = computed(() => Array.from({ length: particleCounts[effect.valu
               <svg v-for="bird in 3" :key="`bird-${bird}`" class="ink-bird" viewBox="0 0 20 8"><path d="M1 6.2C4 2.4 7 2.2 10 5.6c3-3.4 6-3.2 9 .6" /></svg>
             </span>
           </template>
-          <i v-for="particle in particles" :key="particle.id" class="weather-particle" :style="particle.style"><b /></i>
+          <i v-for="particle in particles" :key="particle.id" class="weather-particle" :class="particle.kind" :style="particle.style"><b /></i>
         </div>
       </div>
     </Transition>

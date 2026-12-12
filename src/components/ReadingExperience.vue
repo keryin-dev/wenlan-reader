@@ -168,7 +168,13 @@ function selectRecommendation() {
   if (recommendation.value)
     selectWork(recommendation.value.id)
 }
+let themeFadeTimer = 0
 function toggleTheme() {
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('theme-fading')
+    window.clearTimeout(themeFadeTimer)
+    themeFadeTimer = window.setTimeout(() => document.documentElement.classList.remove('theme-fading'), 1000)
+  }
   theme.value = theme.value === 'light' ? 'dark' : 'light'
 }
 function focusSearch() {
@@ -275,6 +281,7 @@ onUnmounted(() => {
   window.removeEventListener('keydown', handleKeydown)
   window.removeEventListener('popstate', handlePopstate)
   window.clearTimeout(shareNoticeTimer)
+  window.clearTimeout(themeFadeTimer)
   document.body.style.overflow = originalBodyOverflow
   setBackgroundInert(false)
 })
