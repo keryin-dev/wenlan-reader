@@ -9,6 +9,8 @@
 - 原作藏地：浙江省博物馆
 - 数字图像权利声明：Public Domain（Commons 文件页标注）
 
+全站山水背景 `public/ink-landscape.webp` 由同一图像派生：裁去左侧题跋与右侧锦边，去除朱印，只保留墨色明暗作为透明蒙版，再由样式着色和淡化。原图更换后运行 `python3 scripts/build-ink-backdrop.py` 重新生成（需要 Pillow）。
+
 ## 字体
 
 - `wenlan-cjk-serif.woff2`：基于 Google Fonts 的 Noto Serif SC 子集，字体本体按 SIL Open Font License 1.1 分发。原许可证副本保存在 `public/fonts/OFL-NotoSerifSC.txt`。

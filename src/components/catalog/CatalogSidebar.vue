@@ -1,7 +1,8 @@
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { formLabels } from '../../content/works.js'
 import { countryLabels, languageLabels, normaliseCountry, regionLabels, subformLabels, topicGroupFor, topicGroupLabels, topicGroupsForWork } from '../../lib/reading.js'
+import AppIcon from '../ui/AppIcon.vue'
 
 const props = defineProps({
   allWorks: { type: Array, required: true },
@@ -23,10 +24,14 @@ const props = defineProps({
   bookmarks: { type: Array, default: () => [] },
   searchLoading: Boolean,
   drawer: Boolean,
+  shortcutLabel: { type: String, default: '⌘K' },
 })
 const emit = defineEmits(['select', 'recommend', 'close', 'reset', 'updateForm', 'updateSubform', 'updateLanguage', 'updateOriginalLanguage', 'updateTopic', 'updateTopicGroup', 'updateCountry', 'updateRegion', 'updateEra', 'updateAuthor', 'updateAuthorEra', 'updateMode'])
 const query = defineModel('query', { type: String, default: '' })
 const searchInput = ref(null)
+const list = ref(null)
+const formMarks = { poetry: '诗', essay: '文', story: '说', novel: '书' }
+const advancedFilterKeys = ['originalLanguage', 'subform', 'topicGroup', 'topic', 'region', 'author', 'authorEra', 'era', 'mode']
 
 const topics = computed(() => [...new Set(props.allWorks.flatMap(work => work.topics || []))].sort((a, b) => a.localeCompare(b, 'zh-CN')))
 const countries = computed(() => [...new Set(props.allWorks.map(work => normaliseCountry(work.authorCountry || work.country)).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'zh-CN')))
@@ -54,10 +59,27 @@ const groupedTopics = computed(() => Object.entries(topicGroupLabels)
 const topLevelForms = ['poetry', 'essay', 'literature']
 const resultLabel = computed(() => `${props.works.length}/${props.allWorks.length}`)
 const hasFilters = computed(() => query.value || ['form', 'subform', 'language', 'originalLanguage', 'topic', 'topicGroup', 'country', 'region', 'era', 'author', 'authorEra', 'mode'].some(key => props[key] !== 'all'))
+const advancedFilterCount = computed(() => advancedFilterKeys.filter(key => props[key] !== 'all').length)
 
+function workCountry(work) {
+  const country = normaliseCountry(work.authorCountry || work.country)
+  return countryLabels[country] || country
+}
 function focusSearch() {
   searchInput.value?.focus()
 }
+async function revealSelected() {
+  await nextTick()
+  const row = list.value?.querySelector('.work-row.selected')
+  if (!row)
+    return
+  const top = row.offsetTop
+  const bottom = top + row.offsetHeight
+  if (top < list.value.scrollTop || bottom > list.value.scrollTop + list.value.clientHeight)
+    list.value.scrollTop = top - (list.value.clientHeight - row.offsetHeight) / 2
+}
+watch(() => props.selectedId, revealSelected)
+onMounted(revealSelected)
 defineExpose({ focusSearch })
 </script>
 
@@ -70,24 +92,26 @@ defineExpose({ focusSearch })
       </button>
       <span class="catalog-count">{{ resultLabel }}</span>
       <button v-if="drawer" class="catalog-close" aria-label="关闭目录" @click="emit('close')">
-        ×
+        <AppIcon name="close" />
       </button>
     </div>
 
-    <button v-if="recommendation" class="recommendation-row" @click="emit('recommend')">
+    <button v-if="recommendation" class="recommendation-row" :class="{ selected: selectedId === recommendation.id }" @click="emit('recommend')">
       <span class="recommendation-kicker">今日荐读</span>
-      <strong>{{ recommendation.title }}</strong>
-      <small>{{ recommendation.summary }}</small>
+      <strong :lang="recommendation.language">{{ recommendation.title }}</strong>
+      <small>{{ recommendation.authorName }} · {{ recommendation.authorEra || recommendation.era }}</small>
+      <em :lang="recommendation.language">{{ recommendation.preview || recommendation.summary }}</em>
     </button>
 
     <label class="search-box">
-      <span class="search-icon">⌕</span>
-      <input ref="searchInput" v-model="query" type="search" placeholder="搜索作品、作者">
+      <AppIcon name="search" class="search-icon" />
+      <input ref="searchInput" v-model="query" type="search" placeholder="搜索作品、作者、诗句" aria-label="搜索作品、作者、诗句">
       <span v-if="searchLoading" class="search-loading" aria-label="正在载入正文索引" />
-      <kbd>⌘K</kbd>
+      <kbd v-else-if="!query">{{ shortcutLabel }}</kbd>
     </label>
 
     <div class="filter-row" role="group" aria-label="作品体裁">
+      <span class="filter-row-label">体裁</span>
       <button class="filter-chip" :class="{ active: form === 'all' }" :aria-pressed="form === 'all'" @click="emit('updateForm', 'all')">
         全部
       </button>
@@ -121,7 +145,7 @@ defineExpose({ focusSearch })
     </div>
 
     <details class="catalog-filters">
-      <summary>筛选</summary>
+      <summary><span>更多筛选</span><span v-if="advancedFilterCount" class="filter-count">{{ advancedFilterCount }}</span><AppIcon name="chevron-down" /></summary>
       <div class="filter-select-grid">
         <label>语言<select :value="language" @change="emit('updateLanguage', $event.target.value)"><option value="all">全部</option><option value="zh">中文</option><option value="en">English</option></select></label>
         <label>原作语言<select :value="originalLanguage" @change="emit('updateOriginalLanguage', $event.target.value)"><option value="all">全部</option><option v-for="item in originalLanguages" :key="item" :value="item">{{ languageLabels[item] || item }}</option></select></label>
@@ -137,16 +161,20 @@ defineExpose({ focusSearch })
       </div>
     </details>
 
-    <div class="catalog-list" role="list">
+    <div ref="list" class="catalog-list" role="list">
       <div v-for="work in works" :key="work.id" role="listitem">
         <button class="work-row" :class="{ selected: selectedId === work.id }" :aria-current="selectedId === work.id ? 'page' : undefined" @click="emit('select', work.id)">
-          <span class="work-row-mark" :class="`mark-${work.language}`">{{ work.language === 'en' ? 'EN' : '文' }}</span>
-          <span class="work-row-copy"><strong>{{ work.title }}</strong><span>{{ work.authorName }} · {{ countryLabels[normaliseCountry(work.authorCountry || work.country)] || normaliseCountry(work.authorCountry || work.country) }}<template v-if="work.authorRegion"> · {{ regionLabels[work.authorRegion] || work.authorRegion }}</template> · {{ work.authorEra || work.era }}<i v-if="work.mode === 'catalog'"> · 目录</i></span></span>
+          <span class="work-row-mark" :class="`mark-${work.language}`" aria-hidden="true">{{ formMarks[work.form] || '文' }}</span>
+          <span class="work-row-copy"><strong :lang="work.language">{{ work.title }}</strong><span>{{ work.authorName }} · {{ workCountry(work) }}<template v-if="work.authorRegion"> · {{ regionLabels[work.authorRegion] || work.authorRegion }}</template> · {{ work.authorEra || work.era }}<i v-if="work.mode === 'catalog'"> · 目录</i></span></span>
+          <AppIcon v-if="bookmarks.includes(work.id)" name="star-filled" class="work-row-bookmark" />
         </button>
       </div>
-      <p v-if="!works.length" class="empty-state">
-        没有匹配作品
-      </p>
+      <div v-if="!works.length" class="empty-state">
+        <p>没有匹配的作品</p>
+        <button v-if="hasFilters" class="outline-button" @click="emit('reset')">
+          清除筛选
+        </button>
+      </div>
     </div>
   </aside>
 </template>

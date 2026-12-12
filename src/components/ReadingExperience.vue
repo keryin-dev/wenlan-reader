@@ -4,7 +4,9 @@ import { useReadingPreferences } from '../composables/useReadingPreferences.js'
 import { loadAuthor, loadWork, works } from '../content/works.js'
 import { countryLabels, filterWorks, regionLabels, topicGroupFor } from '../lib/reading.js'
 import CatalogSidebar from './catalog/CatalogSidebar.vue'
+import InkScenery from './InkScenery.vue'
 import ReaderView from './reader/ReaderView.vue'
+import AppIcon from './ui/AppIcon.vue'
 
 const pathWorkId = location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1]
 const preferredId = new URLSearchParams(location.search).get('work') || pathWorkId
@@ -16,16 +18,19 @@ const localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getD
 const recommendation = computed(() => works.find(work => work.id === recommendationIds[localDay % recommendationIds.length]) || works[0])
 const selectedWork = ref(null)
 const emptyFilters = { query: '', form: 'all', subform: 'all', language: 'zh', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'all' }
-const filters = ref({ ...emptyFilters })
+const initialWork = works.find(work => work.id === selectedId.value)
+const filters = ref({ ...emptyFilters, language: initialWork?.language || emptyFilters.language })
 const searchDocuments = ref([])
 const catalog = ref(null)
 const mobileCatalog = ref(null)
 const showTranslation = ref(false)
-const { showPinyin, theme, fontSize, lineHeight, moodChoice, bookmarks } = useReadingPreferences()
+const { showPinyin, theme, fontSize, lineHeight, moodChoice, scenery, verticalText, bookmarks } = useReadingPreferences()
+const shortcutLabel = /Mac|iPhone|iPad/i.test(navigator.userAgentData?.platform || navigator.platform || navigator.userAgent) ? '⌘K' : 'Ctrl K'
 const selectedNote = ref(null)
 const authorPanel = ref(null)
 const mobileCatalogOpen = ref(false)
 const searchLoading = ref(false)
+const workLoading = ref(false)
 const loadError = ref('')
 const shareNotice = ref('')
 let focusReturnTarget = null
@@ -42,6 +47,11 @@ function setBackgroundInert(value) {
 
 const filteredWorks = computed(() => filterWorks(works, { ...filters.value, bookmarks: bookmarks.value }, searchDocuments.value))
 const authorPanelWorks = computed(() => authorPanel.value?.id ? works.filter(work => work.authorId === authorPanel.value.id) : [])
+const neighbours = computed(() => {
+  const list = filteredWorks.value.some(work => work.id === selectedId.value) ? filteredWorks.value : works
+  const index = list.findIndex(work => work.id === selectedId.value)
+  return { previous: index > 0 ? list[index - 1] : null, next: index >= 0 ? list[index + 1] || null : null }
+})
 let workLoadRequest = 0
 let authorLoadRequest = 0
 
@@ -51,11 +61,11 @@ async function fetchWork(id) {
   const requestId = ++workLoadRequest
   selectedNote.value = null
   loadError.value = ''
-  selectedWork.value = null
-  showTranslation.value = false
+  workLoading.value = true
   try {
     const nextWork = await loadWork(id)
     if (requestId === workLoadRequest) {
+      showTranslation.value = false
       selectedWork.value = nextWork
       document.title = `${nextWork.title} · ${nextWork.author?.name || '文澜选读'} — 文澜选读`
     }
@@ -63,6 +73,10 @@ async function fetchWork(id) {
   catch (error) {
     if (requestId === workLoadRequest)
       loadError.value = error.message
+  }
+  finally {
+    if (requestId === workLoadRequest)
+      workLoading.value = false
   }
 }
 watch(selectedId, fetchWork, { immediate: true })
@@ -91,8 +105,14 @@ function updateFilter(key, value) {
 function resetFilters() {
   filters.value = { ...emptyFilters }
 }
+function revealInCatalog(id) {
+  const language = works.find(work => work.id === id)?.language
+  if (language && filters.value.language !== 'all' && filters.value.language !== language)
+    filters.value.language = language
+}
 function selectWork(id) {
   authorLoadRequest++
+  revealInCatalog(id)
   if (id !== selectedId.value)
     window.history.pushState({}, '', `/works/${encodeURIComponent(id)}/`)
   selectedId.value = id
@@ -163,6 +183,14 @@ async function focusVisibleSearch() {
     focusSearch()
   }
 }
+let shareNoticeTimer = 0
+function notify(message) {
+  shareNotice.value = message
+  window.clearTimeout(shareNoticeTimer)
+  shareNoticeTimer = window.setTimeout(() => {
+    shareNotice.value = ''
+  }, 2200)
+}
 async function shareWork() {
   const url = new URL(`/works/${selectedId.value}/`, location.origin).href
   try {
@@ -171,25 +199,25 @@ async function shareWork() {
     }
     else {
       await navigator.clipboard.writeText(url)
-      shareNotice.value = '作品链接已复制'
-      window.setTimeout(() => {
-        shareNotice.value = ''
-      }, 2200)
+      notify('作品链接已复制')
     }
   }
   catch (error) {
-    if (error.name !== 'AbortError') {
-      shareNotice.value = '暂时无法分享链接'
-      window.setTimeout(() => {
-        shareNotice.value = ''
-      }, 2200)
-    }
+    if (error.name !== 'AbortError')
+      notify('暂时无法分享链接')
   }
+}
+function toggleBookmarkWithNotice() {
+  const adding = !bookmarks.value.includes(selectedId.value)
+  toggleBookmark(selectedId.value)
+  notify(adding ? '已收入书签' : '已移出书签')
 }
 function handlePopstate() {
   const id = new URLSearchParams(location.search).get('work') || location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1] || defaultWork?.id
-  if (works.some(work => work.id === id))
+  if (works.some(work => work.id === id)) {
+    revealInCatalog(id)
     selectedId.value = id
+  }
 }
 function handleKeydown(event) {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
@@ -245,6 +273,7 @@ onMounted(() => {
 onUnmounted(() => {
   window.removeEventListener('keydown', handleKeydown)
   window.removeEventListener('popstate', handlePopstate)
+  window.clearTimeout(shareNoticeTimer)
   document.body.style.overflow = originalBodyOverflow
   setBackgroundInert(false)
 })
@@ -252,20 +281,21 @@ onUnmounted(() => {
 
 <template>
   <div class="site-shell">
+    <InkScenery :mode="scenery" />
     <header class="site-header">
       <a class="brand" href="/" aria-label="文澜选读首页" @click.prevent="goHome">
         <span class="brand-art-mark"><img src="/fuchun-mountains.jpg" alt=""><i>澜</i></span>
-        <span class="brand-wordmark"><strong>文澜选读</strong></span>
+        <span class="brand-wordmark"><strong>文澜选读</strong><small>中外诗文 · 慢读</small></span>
       </a>
       <div class="header-actions">
         <button class="mobile-catalog-open" aria-label="打开作品目录" @click="openMobileCatalog">
-          目录
+          <AppIcon name="list" /><span>目录</span>
         </button>
-        <button class="header-icon-button" aria-label="搜索作品" title="搜索作品 · ⌘K" @click="focusVisibleSearch">
-          ⌕
+        <button class="header-icon-button" aria-label="搜索作品" :title="`搜索作品 · ${shortcutLabel}`" @click="focusVisibleSearch">
+          <AppIcon name="search" />
         </button>
-        <button class="header-icon-button theme-toggle" :aria-label="theme === 'light' ? '切换夜读模式' : '切换日间模式'" @click="toggleTheme">
-          {{ theme === 'light' ? '☾' : '☼' }}
+        <button class="header-icon-button theme-toggle" :aria-label="theme === 'light' ? '切换夜读模式' : '切换日间模式'" :title="theme === 'light' ? '夜读' : '日间'" @click="toggleTheme">
+          <AppIcon :name="theme === 'light' ? 'moon' : 'sun'" />
         </button>
       </div>
     </header>
@@ -293,6 +323,7 @@ onUnmounted(() => {
           :mode="filters.mode"
           :search-loading="searchLoading"
           :bookmarks="bookmarks"
+          :shortcut-label="shortcutLabel"
           @select="selectWork"
           @recommend="selectRecommendation"
           @update-form="updateFilter('form', $event)"
@@ -315,42 +346,51 @@ onUnmounted(() => {
           重试
         </button>
       </section>
-      <section v-else-if="selectedWork" class="reader-frame" :class="{ 'reader-frame-prose': ['essay', 'story'].includes(selectedWork.form) }">
+      <section v-else-if="selectedWork" class="reader-frame" :class="{ 'reader-frame-prose': ['essay', 'story'].includes(selectedWork.form), 'is-loading': workLoading }" :aria-busy="workLoading">
         <ReaderView
-          :key="selectedId"
+          :key="selectedWork.id"
           :work="selectedWork"
           :show-pinyin="showPinyin"
           :show-translation="showTranslation"
-          :bookmarked="bookmarks.includes(selectedId)"
+          :bookmarked="bookmarks.includes(selectedWork.id)"
           :mood="moodChoice"
           :font-size="fontSize"
           :line-height="lineHeight"
+          :vertical="verticalText"
+          :scenery="scenery"
+          :previous-work="neighbours.previous"
+          :next-work="neighbours.next"
           @toggle-pinyin="showPinyin = !showPinyin"
           @toggle-translation="showTranslation = !showTranslation"
+          @toggle-vertical="verticalText = !verticalText"
           @open-author="openAuthor"
           @open-note="openNote"
           @set-mood="moodChoice = $event"
+          @set-scenery="scenery = $event"
           @set-font-size="fontSize = $event"
           @set-line-height="lineHeight = $event"
-          @toggle-bookmark="toggleBookmark(selectedId)"
+          @toggle-bookmark="toggleBookmarkWithNotice"
           @share="shareWork"
+          @select="selectWork"
         />
       </section>
       <section v-else class="reader-frame reader-loading" role="status">
-        正在打开作品…
+        <span class="loading-seal" aria-hidden="true">澜</span>正在打开作品…
       </section>
     </main>
-    <p v-if="shareNotice" class="share-toast" role="status">
-      {{ shareNotice }}
-    </p>
+    <Transition name="toast">
+      <p v-if="shareNotice" class="share-toast" role="status">
+        {{ shareNotice }}
+      </p>
+    </Transition>
 
     <Transition name="drawer">
       <div v-if="selectedNote" class="detail-backdrop" @click.self="selectedNote = null">
         <aside class="detail-drawer note-drawer" role="dialog" aria-modal="true" aria-label="词语注释">
           <button class="drawer-close" aria-label="关闭" @click="selectedNote = null">
-            ×
+            <AppIcon name="close" />
           </button><p class="eyebrow">
-            WORD NOTE / 词语注释
+            词语注释 · WORD NOTE
           </p><h2>{{ selectedNote.quote }}</h2><p v-if="selectedNote.reading" class="note-reading">
             {{ selectedNote.reading }}
           </p><p class="drawer-body">
@@ -367,11 +407,11 @@ onUnmounted(() => {
       <div v-if="authorPanel" class="detail-backdrop" @click.self="closeOverlays">
         <aside class="detail-drawer author-drawer" role="dialog" aria-modal="true" aria-label="作者生平">
           <button class="drawer-close" aria-label="关闭" @click="closeOverlays">
-            ×
-          </button><div class="drawer-author-mark">
+            <AppIcon name="close" />
+          </button><div class="drawer-author-mark" aria-hidden="true">
             {{ authorPanel.name?.slice(0, 1) }}
           </div><p class="eyebrow">
-            LIFE & WORK / 生平与作品
+            生平与作品 · LIFE & WORK
           </p><h2>{{ authorPanel.name }}</h2><p class="author-meta">
             {{ countryLabel(authorPanel.country) }}<span v-if="authorPanel.region"> · {{ regionLabel(authorPanel.region) }}</span> · {{ authorPanel.era }} · {{ authorPanel.years }}
           </p><p v-for="(paragraph, index) in authorPanel.bio || []" :key="index" class="drawer-body author-biography">
@@ -395,7 +435,7 @@ onUnmounted(() => {
     </Transition>
     <Transition name="drawer">
       <div v-if="mobileCatalogOpen" class="mobile-catalog-overlay" @click.self="closeOverlays">
-        <CatalogSidebar ref="mobileCatalog" v-model:query="filters.query" :all-works="works" :works="filteredWorks" :recommendation="recommendation" :selected-id="selectedId" :form="filters.form" :subform="filters.subform" :language="filters.language" :original-language="filters.originalLanguage" :topic="filters.topic" :topic-group="filters.topicGroup" :country="filters.country" :region="filters.region" :era="filters.era" :author="filters.author" :author-era="filters.authorEra" :mode="filters.mode" :bookmarks="bookmarks" :search-loading="searchLoading" :drawer="true" @close="closeOverlays" @select="selectWork" @recommend="selectRecommendation" @update-form="updateFilter('form', $event)" @update-subform="updateFilter('subform', $event)" @update-language="updateFilter('language', $event)" @update-original-language="updateFilter('originalLanguage', $event)" @update-topic="updateFilter('topic', $event)" @update-topic-group="updateFilter('topicGroup', $event)" @update-country="updateFilter('country', $event)" @update-region="updateFilter('region', $event)" @update-era="updateFilter('era', $event)" @update-author="updateFilter('author', $event)" @update-author-era="updateFilter('authorEra', $event)" @update-mode="updateFilter('mode', $event)" @reset="resetFilters" />
+        <CatalogSidebar ref="mobileCatalog" v-model:query="filters.query" :all-works="works" :works="filteredWorks" :recommendation="recommendation" :selected-id="selectedId" :form="filters.form" :subform="filters.subform" :language="filters.language" :original-language="filters.originalLanguage" :topic="filters.topic" :topic-group="filters.topicGroup" :country="filters.country" :region="filters.region" :era="filters.era" :author="filters.author" :author-era="filters.authorEra" :mode="filters.mode" :bookmarks="bookmarks" :search-loading="searchLoading" :shortcut-label="shortcutLabel" :drawer="true" @close="closeOverlays" @select="selectWork" @recommend="selectRecommendation" @update-form="updateFilter('form', $event)" @update-subform="updateFilter('subform', $event)" @update-language="updateFilter('language', $event)" @update-original-language="updateFilter('originalLanguage', $event)" @update-topic="updateFilter('topic', $event)" @update-topic-group="updateFilter('topicGroup', $event)" @update-country="updateFilter('country', $event)" @update-region="updateFilter('region', $event)" @update-era="updateFilter('era', $event)" @update-author="updateFilter('author', $event)" @update-author-era="updateFilter('authorEra', $event)" @update-mode="updateFilter('mode', $event)" @reset="resetFilters" />
       </div>
     </Transition>
   </div>
