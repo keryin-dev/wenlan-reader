@@ -3,7 +3,6 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { fontSizes, lineHeights, sceneryModes } from '../../lib/preferences.js'
 import { countryLabels, formLabels, moodLabels, splitLine } from '../../lib/reading.js'
 import AppIcon from '../ui/AppIcon.vue'
-import AtmosphereLayer from './AtmosphereLayer.vue'
 
 const props = defineProps({
   work: { type: Object, required: true },
@@ -35,7 +34,6 @@ const author = computed(() => props.work.author || { name: props.work.authorName
 const notes = computed(() => props.work.notes || [])
 const proseFontSize = computed(() => Math.max(props.fontSize - 3, 17))
 const minutes = computed(() => props.work.minutes || (isChinese.value ? 1 : 2))
-const atmosphereMood = computed(() => props.mood === 'auto' ? props.work.mood || 'still' : props.mood)
 const englishVersion = computed(() => props.work.originalLanguage !== 'en' && props.work.language === 'en')
 const linesAlign = computed(() => props.work.translation?.length === props.work.lines?.length)
 
@@ -201,7 +199,6 @@ onUnmounted(() => {
       </div>
 
       <section class="text-stage" :class="{ 'has-translation': showTranslation, 'short-poem': isShortPoem, 'is-vertical': verticalMode }">
-        <AtmosphereLayer :key="atmosphereMood" :mood="atmosphereMood" :enabled="atmosphereMood !== 'off'" />
         <div class="original-column">
           <div class="text-label">
             {{ isChinese ? '原文' : englishVersion ? 'English translation' : 'Original' }}

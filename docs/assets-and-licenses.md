@@ -9,7 +9,20 @@
 - 原作藏地：浙江省博物馆
 - 数字图像权利声明：Public Domain（Commons 文件页标注）
 
-全站山水背景 `public/ink-landscape.webp` 由同一图像派生：裁去左侧题跋与右侧锦边，去除朱印，只保留墨色明暗作为透明蒙版，再由样式着色和淡化。原图更换后运行 `python3 scripts/build-ink-backdrop.py` 重新生成（需要 Pillow）。
+## 意境山水背景
+
+`public/scenery/*.webp` 是按作品意境切换的背景蒙版。脚本裁去题跋、锦边，去除朱印和绢色，只保留墨色明暗作为透明蒙版，再由样式着色、淡化。运行 `python3 scripts/build-scenery.py [scene ...]` 重新生成（需要 Pillow；远程原图从 Wikimedia Commons 下载并缓存在系统临时目录）。
+
+| 文件 | 意境 | 原作 | 文件页与权利 |
+|---|---|---|---|
+| `still.webp` | 静景（通用） | 黄公望《富春山居图》局部，元，浙江省博物馆藏 | 同上方插画，Public Domain |
+| `snow.webp` | 落雪 | 马远《寒江独钓图》，南宋，东京国立博物馆藏 | [Commons](https://commons.wikimedia.org/wiki/File:Angler_on_a_Wintry_Lake,_by_Ma_Yuan,_1195.jpg)，Public Domain |
+| `wind.webp` | 清风 | 郭熙《窠石平远图》，北宋，故宫博物院藏 | [Commons](https://commons.wikimedia.org/wiki/File:%E9%83%AD%E7%86%99%E7%AA%A0%E7%9F%B3%E5%B9%B3%E8%BF%9C%E5%9B%BE%E8%BD%B4.png)，Public Domain |
+| `rain.webp` | 疏雨 | 戴进《风雨归舟图》，明，台北故宫博物院藏 | [Commons](https://commons.wikimedia.org/wiki/File:%E9%A3%8E%E9%9B%A8%E5%BD%92%E8%88%9F%E5%9B%BE%E8%BD%B4.%E6%98%8E.%E6%88%B4%E8%BF%9B%E7%BB%98.%E7%BB%A2%E6%9C%AC%E6%B5%85%E8%AE%BE%E8%89%B2.%E5%8F%B0%E5%8C%97%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2%E8%97%8F.tif)，Public Domain |
+| `moon.webp` | 月色 | 马远《月下赏梅图》团扇，南宋，大都会艺术博物馆藏 | [Commons](https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%8B_%E9%A6%AC%E9%81%A0_%E6%9C%88%E4%B8%8B%E8%B3%9E%E6%A2%85%E5%9C%96_%E5%9C%98%E6%89%87-Viewing_plum_blossoms_by_moonlight_MET_DP160432.jpg)，大都会艺术博物馆 Open Access，CC0 |
+| `thunder.webp` | 远雷 | 米友仁《云山图》卷，南宋，大都会艺术博物馆藏 | [Commons](https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%8B_%E7%B1%B3%E5%8F%8B%E4%BB%81_%E9%9B%B2%E5%B1%B1%E5%9C%96_%E5%8D%B7-Cloudy_Mountains_MET_DP212993.jpg)，大都会艺术博物馆 Open Access，CC0 |
+
+落雪、细雨、落叶、月晕、水纹等动效由样式绘制，不使用外部素材。
 
 ## 字体
 

@@ -47,6 +47,7 @@ function setBackgroundInert(value) {
 
 const filteredWorks = computed(() => filterWorks(works, { ...filters.value, bookmarks: bookmarks.value }, searchDocuments.value))
 const authorPanelWorks = computed(() => authorPanel.value?.id ? works.filter(work => work.authorId === authorPanel.value.id) : [])
+const sceneMood = computed(() => moodChoice.value === 'auto' ? works.find(work => work.id === selectedId.value)?.mood || 'still' : moodChoice.value)
 const neighbours = computed(() => {
   const list = filteredWorks.value.some(work => work.id === selectedId.value) ? filteredWorks.value : works
   const index = list.findIndex(work => work.id === selectedId.value)
@@ -281,7 +282,7 @@ onUnmounted(() => {
 
 <template>
   <div class="site-shell">
-    <InkScenery :mode="scenery" />
+    <InkScenery :mode="scenery" :scene="sceneMood === 'off' ? 'still' : sceneMood" :weather="sceneMood !== 'off'" />
     <header class="site-header">
       <a class="brand" href="/" aria-label="文澜选读首页" @click.prevent="goHome">
         <span class="brand-art-mark"><img src="/fuchun-mountains.jpg" alt=""><i>澜</i></span>
