@@ -8,8 +8,9 @@ const props = defineProps({
 })
 
 const effects = { still: 'stream', snow: 'snow', wind: 'leaves', rain: 'drizzle', moon: 'moon', thunder: 'storm' }
-const particleCounts = { stream: 9, snow: 40, leaves: 12, drizzle: 46, moon: 14, storm: 64 }
-const durations = { stream: [9, 15], snow: [16, 30], leaves: [15, 24], drizzle: [2.4, 3.8], moon: [3, 6], storm: [1.3, 2.1] }
+const particleCounts = { stream: 9, snow: 40, leaves: 14, drizzle: 46, moon: 14, storm: 64 }
+const durations = { stream: [9, 15], snow: [16, 30], leaves: [18, 30], drizzle: [2.4, 3.8], moon: [3, 6], storm: [1.3, 2.1] }
+const leafKinds = ['leaf-oval', 'leaf-willow', 'leaf-maple']
 const snowLayers = [
   { share: 0.5, kind: 'flake-soft', duration: [22, 34] },
   { share: 0.9, kind: 'flake-crystal', duration: [15, 24] },
@@ -27,11 +28,12 @@ function between(index, salt, min, max) {
 }
 const particles = computed(() => Array.from({ length: particleCounts[effect.value] }, (_, index) => {
   const layer = effect.value === 'snow' ? snowLayers.find(item => noise(index, 8) < item.share) : null
+  const leafKind = effect.value === 'leaves' ? `${leafKinds[Math.floor(noise(index, 12) * leafKinds.length)]}${noise(index, 13) < 0.18 ? ' leaf-near' : ''}` : null
   const [shortest, longest] = layer?.duration || durations[effect.value]
   const duration = between(index, 1, shortest, longest)
   return {
     id: index,
-    kind: layer?.kind,
+    kind: layer?.kind || leafKind,
     style: {
       '--x': `${between(index, 2, 0, 100).toFixed(2)}%`,
       '--y': `${between(index, 3, 0, 100).toFixed(2)}%`,
@@ -68,9 +70,6 @@ const particles = computed(() => Array.from({ length: particleCounts[effect.valu
           </template>
           <template v-else-if="effect === 'drizzle'">
             <span v-for="ripple in 6" :key="`ripple-${ripple}`" class="rain-ripple" />
-          </template>
-          <template v-else-if="effect === 'leaves'">
-            <svg v-for="streak in 3" :key="`streak-${streak}`" class="wind-streak" viewBox="0 0 240 24"><path d="M2 16C52 4 94 22 146 12s70-8 92-2" /></svg>
           </template>
           <template v-else-if="effect === 'stream'">
             <span class="ink-birds">
