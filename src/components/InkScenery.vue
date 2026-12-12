@@ -8,16 +8,26 @@ const props = defineProps({
 })
 
 const effects = { still: 'stream', snow: 'snow', wind: 'leaves', rain: 'drizzle', moon: 'moon', thunder: 'storm' }
-const particleCounts = { stream: 9, snow: 40, leaves: 14, drizzle: 46, moon: 14, storm: 64 }
+const frontEffects = new Set(['snow', 'drizzle', 'storm', 'leaves'])
+const particleCounts = { stream: 9, snow: 64, leaves: 14, drizzle: 72, moon: 14, storm: 84 }
 const durations = { stream: [9, 15], snow: [16, 30], leaves: [18, 30], drizzle: [2.4, 3.8], moon: [3, 6], storm: [1.3, 2.1] }
-const leafKinds = ['leaf-oval', 'leaf-willow', 'leaf-maple']
 const snowLayers = [
   { share: 0.5, kind: 'flake-soft', duration: [22, 34] },
-  { share: 0.9, kind: 'flake-crystal', duration: [15, 24] },
+  { share: 0.88, kind: 'flake-crystal', duration: [15, 24] },
   { share: 1, kind: 'flake-near', duration: [10, 15] },
 ]
+const leafKinds = ['leaf-oval', 'leaf-willow', 'leaf-maple']
+const flockPlans = [
+  { count: 7, top: 15, scale: 1, delay: 0 },
+  { count: 5, top: 23, scale: 0.72, delay: -24 },
+  { count: 9, top: 13, scale: 0.86, delay: -48 },
+]
+const lights = { moon: 'moon', still: 'sun' }
 const sceneName = computed(() => Object.hasOwn(effects, props.scene) ? props.scene : 'still')
 const effect = computed(() => effects[sceneName.value])
+const isFront = computed(() => frontEffects.has(effect.value))
+const light = computed(() => lights[sceneName.value] || '')
+const hasGeese = computed(() => ['stream', 'leaves'].includes(effect.value))
 
 function noise(index, salt) {
   const value = Math.sin(index * 127.1 + salt * 311.7) * 43758.5453
@@ -47,38 +57,83 @@ const particles = computed(() => Array.from({ length: particleCounts[effect.valu
     },
   }
 }))
+const flocks = flockPlans.map((plan, flock) => ({
+  id: flock,
+  style: { '--top': `${plan.top}%`, '--goose-scale': plan.scale, '--delay': `${plan.delay}s`, '--rise': `${between(flock, 20, -7, 3).toFixed(1)}cqh` },
+  geese: Array.from({ length: plan.count }, (_, index) => {
+    const seed = flock * 10 + index
+    const rank = Math.ceil(index / 2)
+    const side = index === 0 ? 0 : index % 2 ? -1 : 1
+    return {
+      id: index,
+      style: {
+        '--gx': (rank * 1.1 + noise(seed, 21) * 0.2).toFixed(2),
+        '--gy': (side * rank * 0.36 + (noise(seed, 22) - 0.5) * 0.12).toFixed(2),
+        '--flap': `${(-noise(seed, 23) * 1.2).toFixed(2)}s`,
+        '--bob': `${(-noise(seed, 24) * 4).toFixed(2)}s`,
+      },
+    }
+  }),
+}))
 </script>
 
 <template>
-  <div v-if="mode !== 'off'" class="ink-scenery" :class="`ink-scenery-${mode}`" aria-hidden="true">
-    <Transition name="scene">
-      <div :key="sceneName" class="ink-scene" :class="`scene-${sceneName}`">
-        <div class="ink-pan">
-          <span class="ink-painting" />
+  <template v-if="mode !== 'off'">
+    <div class="ink-scenery" :class="`ink-scenery-${mode}`" aria-hidden="true">
+      <Transition name="scene">
+        <div :key="sceneName" class="ink-scene" :class="`scene-${sceneName}`">
+          <div class="ink-pan">
+            <span class="ink-painting" />
+          </div>
+          <span class="ink-mist ink-mist-high" />
+          <span class="ink-mist ink-mist-middle" />
+          <span class="ink-mist ink-mist-low" />
+          <div v-if="weather" class="ink-sky" :class="`weather-${effect}`">
+            <template v-if="effect === 'moon'">
+              <span class="moon-disc" />
+              <span v-for="cloud in 3" :key="`cloud-${cloud}`" class="moon-cloud" />
+            </template>
+            <template v-else-if="effect === 'storm'">
+              <span class="storm-cloud" />
+              <span class="storm-flash" />
+            </template>
+            <template v-if="!isFront">
+              <i v-for="particle in particles" :key="particle.id" class="weather-particle" :class="particle.kind" :style="particle.style"><b /></i>
+            </template>
+          </div>
         </div>
-        <span class="ink-mist ink-mist-high" />
-        <span class="ink-mist ink-mist-middle" />
-        <span class="ink-mist ink-mist-low" />
-        <div v-if="weather" class="ink-weather" :class="`weather-${effect}`">
-          <template v-if="effect === 'moon'">
-            <span class="moon-disc" />
-            <span v-for="cloud in 3" :key="`cloud-${cloud}`" class="moon-cloud" />
+      </Transition>
+    </div>
+    <div v-if="weather" class="ink-front" :class="`ink-scenery-${mode}`" aria-hidden="true">
+      <Transition name="scene">
+        <div :key="sceneName" class="ink-weather" :class="[`scene-${sceneName}`, `weather-${effect}`]">
+          <div v-if="light" class="light-source" :class="`light-${light}`">
+            <span class="light-rays light-rays-a" />
+            <span class="light-rays light-rays-b" />
+            <template v-if="light === 'moon'">
+              <span class="light-halo" />
+              <span class="light-spark" />
+            </template>
+          </div>
+          <template v-if="hasGeese">
+            <div v-for="flock in flocks" :key="`flock-${flock.id}`" class="goose-flock" :style="flock.style">
+              <svg v-for="goose in flock.geese" :key="goose.id" class="goose" viewBox="0 0 40 20" :style="goose.style">
+                <path class="goose-body" d="M2.4 10.9c1.2-.9 2.6-1.3 4-1.2l1.3-.7c.6-.3 1.3-.3 2-.1 2 .4 3.9.7 5.9.7 3.4 0 6.8 0 10.1.8l4.4-1.5c-.6.9-1.3 1.7-2 2.4 1 .4 1.9.9 2.7 1.5-1.7-.1-3.4-.2-5-.1-3.7.5-7.5.6-11.1.1-1.8-.3-3.6-.8-5.3-1.1-.9-.2-1.9-.2-2.8-.2-1.2 0-2.5-.2-4.2-.6Z" />
+                <g class="goose-wings">
+                  <path class="goose-wing-far" d="M18.2 10.1c2.9-2.9 6.6-5.1 11.2-6.5-2.1 1.9-3.7 4.1-4.9 6.8Z" />
+                  <path d="M14.5 10.4c1.2-3.7 3.8-7 8.2-9.4-1.2 2.7-2 5.8-2.2 9.2Z" />
+                </g>
+              </svg>
+            </div>
           </template>
-          <template v-else-if="effect === 'storm'">
-            <span class="storm-cloud" />
-            <span class="storm-flash" />
-          </template>
-          <template v-else-if="effect === 'drizzle'">
+          <template v-if="effect === 'drizzle'">
             <span v-for="ripple in 6" :key="`ripple-${ripple}`" class="rain-ripple" />
           </template>
-          <template v-else-if="effect === 'stream'">
-            <span class="ink-birds">
-              <svg v-for="bird in 3" :key="`bird-${bird}`" class="ink-bird" viewBox="0 0 20 8"><path d="M1 6.2C4 2.4 7 2.2 10 5.6c3-3.4 6-3.2 9 .6" /></svg>
-            </span>
+          <template v-if="isFront">
+            <i v-for="particle in particles" :key="particle.id" class="weather-particle" :class="particle.kind" :style="particle.style"><b /></i>
           </template>
-          <i v-for="particle in particles" :key="particle.id" class="weather-particle" :class="particle.kind" :style="particle.style"><b /></i>
         </div>
-      </div>
-    </Transition>
-  </div>
+      </Transition>
+    </div>
+  </template>
 </template>
