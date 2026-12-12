@@ -8,13 +8,14 @@ import ReaderView from './reader/ReaderView.vue'
 
 const pathWorkId = location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1]
 const preferredId = new URLSearchParams(location.search).get('work') || pathWorkId
-const selectedId = ref(works.some(work => work.id === preferredId) ? preferredId : works.find(work => work.language === 'zh' && work.form === 'poetry')?.id || works[0]?.id || '')
+const defaultWork = works.find(work => work.language === 'zh' && work.form === 'poetry') || works[0]
+const selectedId = ref(works.some(work => work.id === preferredId) ? preferredId : defaultWork?.id || '')
 const recommendationIds = ['jing-ye-si', 'the-tyger', 'tao-hua-yuan-ji', 'after-twenty-years', 'yue-yang-lou-ji']
 const now = new Date()
 const localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000)
 const recommendation = computed(() => works.find(work => work.id === recommendationIds[localDay % recommendationIds.length]) || works[0])
 const selectedWork = ref(null)
-const emptyFilters = { query: '', form: 'all', subform: 'all', language: 'all', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'all' }
+const emptyFilters = { query: '', form: 'all', subform: 'all', language: 'zh', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'all' }
 const filters = ref({ ...emptyFilters })
 const searchDocuments = ref([])
 const catalog = ref(null)
@@ -98,6 +99,16 @@ function selectWork(id) {
   mobileCatalogOpen.value = false
   authorPanel.value = null
 }
+function goHome() {
+  const homeWorkId = defaultWork?.id
+  if (!homeWorkId)
+    return
+  window.history.pushState({}, '', '/')
+  resetFilters()
+  selectedId.value = homeWorkId
+  mobileCatalogOpen.value = false
+  authorPanel.value = null
+}
 function openNote(note) {
   focusReturnTarget = document.activeElement
   selectedNote.value = note
@@ -176,7 +187,7 @@ async function shareWork() {
   }
 }
 function handlePopstate() {
-  const id = new URLSearchParams(location.search).get('work') || location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1] || works.find(work => work.language === 'zh' && work.form === 'poetry')?.id
+  const id = new URLSearchParams(location.search).get('work') || location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1] || defaultWork?.id
   if (works.some(work => work.id === id))
     selectedId.value = id
 }
@@ -242,7 +253,7 @@ onUnmounted(() => {
 <template>
   <div class="site-shell">
     <header class="site-header">
-      <a class="brand" href="/" aria-label="文澜选读首页" @click.prevent="selectRecommendation">
+      <a class="brand" href="/" aria-label="文澜选读首页" @click.prevent="goHome">
         <span class="brand-art-mark"><img src="/fuchun-mountains.jpg" alt=""><i>澜</i></span>
         <span class="brand-wordmark"><strong>文澜选读</strong></span>
       </a>

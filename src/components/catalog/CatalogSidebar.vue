@@ -29,7 +29,7 @@ const query = defineModel('query', { type: String, default: '' })
 const searchInput = ref(null)
 
 const topics = computed(() => [...new Set(props.allWorks.flatMap(work => work.topics || []))].sort((a, b) => a.localeCompare(b, 'zh-CN')))
-const countries = computed(() => [...new Set(props.allWorks.map(work => normaliseCountry(work.country)).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'zh-CN')))
+const countries = computed(() => [...new Set(props.allWorks.map(work => normaliseCountry(work.authorCountry || work.country)).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'zh-CN')))
 const regions = computed(() => [...new Set(props.allWorks.filter(work => props.country === 'all' || normaliseCountry(work.country) === props.country).map(work => work.authorRegion).filter(Boolean))])
 const originalLanguages = computed(() => [...new Set(props.allWorks.map(work => work.originalLanguage).filter(Boolean))])
 const subforms = computed(() => [...new Set(props.allWorks.filter(work => props.form === 'all' || (props.form === 'literature' ? ['story', 'novel'].includes(work.form) : props.form === work.form)).map(work => work.subform).filter(Boolean))].sort((a, b) => (subformLabels[a] || a).localeCompare(subformLabels[b] || b, 'zh-CN')))
@@ -87,13 +87,37 @@ defineExpose({ focusSearch })
       <kbd>⌘K</kbd>
     </label>
 
-    <div class="filter-row" aria-label="体裁">
-      <button class="filter-chip" :class="{ active: form === 'all' }" @click="emit('updateForm', 'all')">
+    <div class="filter-row" role="group" aria-label="作品体裁">
+      <button class="filter-chip" :class="{ active: form === 'all' }" :aria-pressed="form === 'all'" @click="emit('updateForm', 'all')">
         全部
       </button>
-      <button v-for="key in topLevelForms" :key="key" class="filter-chip" :class="{ active: form === key }" @click="emit('updateForm', key)">
+      <button v-for="key in topLevelForms" :key="key" class="filter-chip" :class="{ active: form === key }" :aria-pressed="form === key" @click="emit('updateForm', key)">
         {{ formLabels[key] }}
       </button>
+    </div>
+
+    <div class="catalog-quick-filters">
+      <div class="filter-row" role="group" aria-label="作品语言">
+        <span class="filter-row-label">语种</span>
+        <button class="filter-chip" :class="{ active: language === 'zh' }" :aria-pressed="language === 'zh'" @click="emit('updateLanguage', 'zh')">
+          中文
+        </button>
+        <button class="filter-chip" :class="{ active: language === 'en' }" :aria-pressed="language === 'en'" @click="emit('updateLanguage', 'en')">
+          English
+        </button>
+        <button class="filter-chip" :class="{ active: language === 'all' }" :aria-pressed="language === 'all'" @click="emit('updateLanguage', 'all')">
+          全部语种
+        </button>
+      </div>
+      <div class="filter-row author-country-filters" role="group" aria-label="作者国家或地区">
+        <span class="filter-row-label">作者国别</span>
+        <button class="filter-chip" :class="{ active: country === 'all' }" :aria-pressed="country === 'all'" @click="emit('updateCountry', 'all')">
+          全部
+        </button>
+        <button v-for="item in countries" :key="item" class="filter-chip" :class="{ active: country === item }" :aria-pressed="country === item" @click="emit('updateCountry', item)">
+          {{ countryLabels[item] || item }}
+        </button>
+      </div>
     </div>
 
     <details class="catalog-filters">
@@ -104,7 +128,7 @@ defineExpose({ focusSearch })
         <label>细分体裁<select :value="subform" @change="emit('updateSubform', $event.target.value)"><option value="all">全部</option><option v-for="item in subforms" :key="item" :value="item">{{ subformLabels[item] || item }}</option></select></label>
         <label>主题域<select :value="topicGroup" @change="emit('updateTopicGroup', $event.target.value)"><option value="all">全部</option><option v-for="([key, label]) in availableTopicGroups" :key="key" :value="key">{{ label }}</option></select></label>
         <label>主题<select :value="topic" @change="emit('updateTopic', $event.target.value)"><option value="all">全部</option><optgroup v-for="group in groupedTopics" :key="group.id" :label="group.label"><option v-for="item in group.topics" :key="item" :value="item">{{ item }}</option></optgroup></select></label>
-        <label>国家/地区<select :value="country" @change="emit('updateCountry', $event.target.value)"><option value="all">全部</option><option v-for="item in countries" :key="item" :value="item">{{ countryLabels[item] || item }}</option></select></label>
+        <label>作者国家/地区<select :value="country" @change="emit('updateCountry', $event.target.value)"><option value="all">全部</option><option v-for="item in countries" :key="item" :value="item">{{ countryLabels[item] || item }}</option></select></label>
         <label>作者地区<select :value="region" @change="emit('updateRegion', $event.target.value)"><option value="all">全部</option><option v-for="item in regions" :key="item" :value="item">{{ regionLabels[item] || item }}</option></select></label>
         <label>作者<select :value="author" @change="emit('updateAuthor', $event.target.value)"><option value="all">全部</option><option v-for="item in authors" :key="item.id" :value="item.id">{{ item.name }} · {{ countryLabels[item.country] || item.country }}<template v-if="item.region"> · {{ regionLabels[item.region] || item.region }}</template><template v-if="item.era"> · {{ item.era }}</template></option></select></label>
         <label>朝代/时代<select :value="authorEra" @change="emit('updateAuthorEra', $event.target.value)"><option value="all">全部</option><option v-for="item in authorEras" :key="item" :value="item">{{ item }}</option></select></label>

@@ -27,3 +27,19 @@ test('Chinese country and economic-domain search terms find matching works', () 
   assert.ok(economy.some(work => work.id === 'wealth-of-nations'))
   assert.ok(filterWorks(works, { ...all, query: '苏格兰' }).some(work => work.id === 'a-red-red-rose'))
 })
+
+test('language and author-country filters support Chinese-first browsing', () => {
+  const chineseWorks = filterWorks(works, { ...all, language: 'zh' })
+  const englishWorks = filterWorks(works, { ...all, language: 'en' })
+  assert.equal(chineseWorks.length, 41)
+  assert.ok(chineseWorks.every(work => work.language === 'zh'))
+  assert.equal(englishWorks.length, 20)
+  assert.ok(englishWorks.every(work => work.language === 'en'))
+
+  const authorshipCases = [
+    { ...works[0], authorCountry: 'United Kingdom', country: 'Scotland' },
+    { ...works[1], authorCountry: '中国', country: 'United Kingdom' },
+  ]
+  assert.deepEqual(filterWorks(authorshipCases, { ...all, country: 'United Kingdom' }).map(work => work.id), [works[0].id])
+  assert.deepEqual(filterWorks(authorshipCases, { ...all, country: '中国' }).map(work => work.id), [works[1].id])
+})

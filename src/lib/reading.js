@@ -95,7 +95,7 @@ export function filterWorks(works, filters, searchDocuments = []) {
       return false
     if (filters.language !== 'all' && work.language !== filters.language)
       return false
-    if (filters.country !== 'all' && normaliseCountry(work.country) !== filters.country)
+    if (filters.country !== 'all' && normaliseCountry(work.authorCountry || work.country) !== filters.country)
       return false
     if (filters.region && filters.region !== 'all' && work.authorRegion !== filters.region)
       return false
