@@ -1,8 +1,12 @@
 # 本地资源与许可证
 
+## 站点标识
+
+`public/icons/wenlan.svg` 是为文澜选读绘制的朱印，取“文”字、月轮与水纹为形，按项目 MIT 许可证使用。页面通过 `#seal` 引用同一份图形，印色随日间与夜读主题切换。浏览器标签使用 SVG 和 `public/favicon.ico`（16、32、48 像素）。`public/icons/` 下的 PNG 均由 SVG 导出，其中 180 像素版用于 Apple 主屏幕。
+
 ## 插画
 
-站点标识文件 `public/fuchun-mountains.jpg` 为黄公望《富春山居图》局部，约 1350 年，取自浙江省博物馆藏品的数字图像。文件页将图像标为 Public Domain，并标示无需署名。本项目在本文保留来源链接，方便核对作品与版本。
+静景底图 `public/fuchun-mountains.jpg` 为黄公望《富春山居图》局部，约 1350 年，取自浙江省博物馆藏品的数字图像。文件页将图像标为 Public Domain，并标示无需署名。本项目在本文保留来源链接，方便核对作品与版本。
 
 - 作品文件页：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG)
 - 数字图像署名：Huang Gongwang（黄公望）

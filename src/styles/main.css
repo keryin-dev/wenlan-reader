@@ -247,10 +247,9 @@ html[data-theme='dark'] ::selection { background: #55492f; color: #f4ecd8; }
 /* 页眉 */
 .site-header { align-items: center; background: color-mix(in srgb, var(--paper) 60%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--line) 85%, transparent); display: flex; height: 54px; justify-content: space-between; padding: 0 18px; position: relative; z-index: 20; }
 .brand { align-items: center; display: inline-flex; gap: 10px; }
-.brand-art-mark { border-radius: 3px; box-shadow: 0 0 0 1px color-mix(in srgb, var(--red) 35%, transparent); height: 32px; overflow: hidden; position: relative; transition: transform .6s var(--ease-soft); width: 32px; }
+.wenlan-seal { color: var(--seal-text); display: block; fill: var(--red); flex: none; }
+.brand-art-mark { height: 32px; transition: transform .6s var(--ease-soft); width: 32px; }
 .brand:hover .brand-art-mark { transform: rotate(-4deg); }
-.brand-art-mark img { filter: saturate(.7) sepia(.14); height: 100%; object-fit: cover; width: 100%; }
-.brand-art-mark i { align-items: center; background: #a4412ee8; box-shadow: inset 0 0 0 2px #fbf3e455; color: #fbf3e4; display: flex; font-family: var(--serif-cn); font-size: 17px; font-style: normal; inset: 0; justify-content: center; position: absolute; }
 .brand-wordmark { display: grid; gap: 1px; line-height: 1.2; }
 .brand-wordmark strong { font-family: var(--serif-cn); font-size: 16px; font-weight: 600; letter-spacing: .2em; }
 .brand-wordmark small { color: var(--faint); font-size: 10px; letter-spacing: .32em; }
@@ -418,7 +417,7 @@ html[data-theme='dark'] ::selection { background: #55492f; color: #f4ecd8; }
 .note-word:hover, .note-word:focus-visible { background: var(--red-soft); color: var(--red); text-decoration-color: currentColor; }
 rt { animation: fade-in .6s ease both; color: var(--teal); font-family: var(--sans); font-size: max(9px, .4em); letter-spacing: 0; line-height: 1; opacity: .9; padding: 0 .14em 2px; ruby-align: center; }
 .colophon { align-items: center; color: var(--faint); display: flex; font-size: 13px; gap: .7em; justify-content: flex-end; letter-spacing: .2em; line-height: 1.4; margin: 1.2em 0 0; text-align: start; text-indent: 0; }
-.seal { --seal-tilt: -3deg; background: var(--red); border-radius: 2px; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--seal-text) 70%, transparent); color: var(--seal-text); display: inline-block; font-family: var(--serif-cn); font-size: 12px; font-weight: 600; height: 2.6em; letter-spacing: 0; line-height: 1.08; padding: .2em .18em; text-align: center; transform: rotate(var(--seal-tilt)); word-break: break-all; writing-mode: vertical-rl; }
+.seal { --seal-tilt: -3deg; height: 20px; transform: rotate(var(--seal-tilt)); width: 20px; }
 .pinyin-hint { color: var(--faint); font-size: 12px; margin: 4px 0; }
 .translation-column { animation: rise-in .7s var(--ease-soft) both; border-inline-start: 1px solid var(--line); padding-inline-start: clamp(14px, 2vw, 26px); }
 @keyframes fade-in { from { opacity: 0; } }
@@ -471,7 +470,7 @@ rt { animation: fade-in .6s ease both; color: var(--teal); font-family: var(--sa
 .reader-error h2 { font-family: var(--serif-cn); font-weight: 500; margin: 0; }
 .reader-error p { color: var(--muted); }
 .reader-loading { align-content: center; color: var(--muted); display: grid; font-family: var(--serif-cn); gap: 14px; justify-items: center; letter-spacing: .12em; }
-.loading-seal { animation: seal-breathe 1.6s ease-in-out infinite alternate; background: var(--red); border-radius: 3px; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--seal-text) 45%, transparent); color: var(--seal-text); display: grid; font-size: 22px; height: 44px; place-items: center; width: 44px; }
+.loading-seal { animation: seal-breathe 1.6s ease-in-out infinite alternate; height: 44px; width: 44px; }
 @keyframes seal-breathe { from { opacity: .45; transform: scale(.96); } to { opacity: 1; transform: none; } }
 
 /* 抽屉：信笺 */
@@ -492,7 +491,7 @@ rt { animation: fade-in .6s ease both; color: var(--teal); font-family: var(--sa
 .drawer-body { color: var(--ink); font-family: var(--serif-cn); font-size: 15px; line-height: 1.95; margin: 18px 0 0; }
 .drawer-source { color: var(--faint); font-size: 12px; line-height: 1.6; margin: 12px 0 0; }
 .drawer-work-ref { align-items: center; border-top: 1px solid var(--line); color: var(--faint); display: flex; font-size: 12px; gap: 9px; margin-top: 22px; padding-top: 12px; }
-.tiny-seal { background: var(--red); border-radius: 2px; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--seal-text) 45%, transparent); color: var(--seal-text); display: inline-grid; flex: 0 0 auto; font-family: var(--serif-cn); font-size: 12px; height: 22px; place-items: center; width: 22px; }
+.tiny-seal { height: 22px; width: 22px; }
 .drawer-author-mark { background: var(--red); border-radius: 3px; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--seal-text) 55%, transparent); color: var(--seal-text); display: grid; font-family: var(--serif-cn); font-size: 26px; height: 50px; margin-bottom: 14px; place-items: center; transform: rotate(-3deg); width: 50px; }
 .author-meta { color: var(--muted); font-size: 12px; letter-spacing: .06em; line-height: 1.6; margin: 4px 0 0; }
 .author-biography + .author-biography { margin-top: 10px; }
@@ -579,6 +578,7 @@ html[data-motion='quiet'] .row-enter-active { transition: none; }
 @media (max-width: 760px) {
   .site-header { height: 50px; padding: 0 10px 0 12px; }
   .brand-art-mark { height: 28px; width: 28px; }
+  .seal { height: 18px; width: 18px; }
   .brand-wordmark small { display: none; }
   .brand-wordmark strong { font-size: 15px; }
   .reading-layout { display: block; height: calc(100% - 50px); padding: 6px; }

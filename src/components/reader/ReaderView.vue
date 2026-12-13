@@ -3,6 +3,7 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { fontSizes, lineHeights, sceneryModes } from '../../lib/preferences.js'
 import { countryLabels, formLabels, groupReadingLines, moodLabels, readingLineText, splitLine } from '../../lib/reading.js'
 import AppIcon from '../ui/AppIcon.vue'
+import WenlanSeal from '../ui/WenlanSeal.vue'
 
 const props = defineProps({
   work: { type: Object, required: true },
@@ -243,7 +244,7 @@ onUnmounted(() => {
               </template>
               <p v-if="isChinese" class="colophon">
                 <span>{{ work.era }} · {{ author.name }}</span>
-                <span class="seal" aria-hidden="true">文澜选读</span>
+                <WenlanSeal class="seal" />
               </p>
             </div>
           </div>

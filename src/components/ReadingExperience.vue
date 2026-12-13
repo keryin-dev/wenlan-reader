@@ -7,6 +7,7 @@ import CatalogSidebar from './catalog/CatalogSidebar.vue'
 import InkScenery from './InkScenery.vue'
 import ReaderView from './reader/ReaderView.vue'
 import AppIcon from './ui/AppIcon.vue'
+import WenlanSeal from './ui/WenlanSeal.vue'
 
 const pathWorkId = location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1]
 const preferredId = new URLSearchParams(location.search).get('work') || pathWorkId
@@ -291,7 +292,7 @@ onUnmounted(() => {
     <InkScenery :mode="scenery" :scene="sceneMood === 'off' ? 'still' : sceneMood" :show-sunlight="selectedId !== 'feng-qiao-ye-bo'" :weather="sceneMood !== 'off'" />
     <header class="site-header">
       <a class="brand" href="/" aria-label="文澜选读首页" @click.prevent="goHome">
-        <span class="brand-art-mark"><img src="/fuchun-mountains.jpg" alt=""><i>澜</i></span>
+        <WenlanSeal class="brand-art-mark" />
         <span class="brand-wordmark"><strong>文澜选读</strong><small>中外诗文 · 慢读</small></span>
       </a>
       <div class="header-actions">
@@ -384,7 +385,7 @@ onUnmounted(() => {
         />
       </section>
       <section v-else class="reader-frame reader-loading" role="status">
-        <span class="loading-seal" aria-hidden="true">澜</span>正在打开作品…
+        <WenlanSeal class="loading-seal" />正在打开作品…
       </section>
     </main>
     <Transition name="toast">
@@ -407,7 +408,7 @@ onUnmounted(() => {
           </p><p v-if="selectedNote.source" class="drawer-source">
             出处：{{ selectedNote.source }}
           </p><div class="drawer-work-ref">
-            <span class="tiny-seal">澜</span><span>{{ selectedWork?.title }} · {{ selectedWork?.author?.name }}</span>
+            <WenlanSeal class="tiny-seal" /><span>{{ selectedWork?.title }} · {{ selectedWork?.author?.name }}</span>
           </div>
         </aside>
       </div>
@@ -437,7 +438,7 @@ onUnmounted(() => {
           </div><div class="drawer-source-list">
             <span class="footer-label">参考资料</span><a v-for="source in authorPanel.sources || []" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">{{ source.label }} ↗</a>
           </div><div class="drawer-work-ref">
-            <span class="tiny-seal">澜</span><span>文澜选读 · 作者小传</span>
+            <WenlanSeal class="tiny-seal" /><span>文澜选读 · 作者小传</span>
           </div>
         </aside>
       </div>
