@@ -43,3 +43,13 @@ test('language and author-country filters support Chinese-first browsing', () =>
   assert.deepEqual(filterWorks(authorshipCases, { ...all, country: 'United Kingdom' }).map(work => work.id), [works[0].id])
   assert.deepEqual(filterWorks(authorshipCases, { ...all, country: '中国' }).map(work => work.id), [works[1].id])
 })
+
+test('default catalog shows readable Chinese works and explicitly reveals recommendations', () => {
+  const defaultWorks = filterWorks(works)
+  assert.equal(defaultWorks.length, 40)
+  assert.ok(defaultWorks.every(work => work.language === 'zh' && work.mode === 'full'))
+  assert.deepEqual(filterWorks(works, { mode: 'catalog' }).map(work => work.id), ['hong-lou-meng'])
+  const recommendations = filterWorks(works, { language: 'all', mode: 'catalog' })
+  assert.ok(recommendations.some(work => work.id === 'wealth-of-nations'))
+  assert.ok(recommendations.every(work => work.mode === 'catalog'))
+})

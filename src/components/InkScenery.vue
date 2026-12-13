@@ -1,12 +1,15 @@
 <script setup>
-import { computed } from 'vue'
+import { computed, useId } from 'vue'
 
 const props = defineProps({
   scene: { type: String, default: 'still' },
+  showSunlight: { type: Boolean, default: true },
   weather: { type: Boolean, default: true },
   mode: { type: String, default: 'flow' },
 })
 
+const snowCrystalId = `snow-crystal-${useId()}`
+const snowBranch = 'M32 28V3M29 6l3 3 3-3M25 9l7 6 7-6M28 11.6V8.5M36 11.6V8.5M26 15l6 6 6-6M29 18h-3M35 18h3'
 const effects = { still: 'stream', snow: 'snow', wind: 'leaves', rain: 'drizzle', moon: 'moon', thunder: 'storm' }
 const frontEffects = new Set(['snow', 'drizzle', 'storm', 'leaves'])
 const particleCounts = { stream: 9, snow: 64, leaves: 14, drizzle: 72, moon: 14, storm: 84 }
@@ -26,7 +29,7 @@ const lights = { moon: 'moon', still: 'sun' }
 const sceneName = computed(() => Object.hasOwn(effects, props.scene) ? props.scene : 'still')
 const effect = computed(() => effects[sceneName.value])
 const isFront = computed(() => frontEffects.has(effect.value))
-const light = computed(() => lights[sceneName.value] || '')
+const light = computed(() => sceneName.value === 'still' && !props.showSunlight ? '' : lights[sceneName.value] || '')
 const hasGeese = computed(() => ['stream', 'leaves'].includes(effect.value))
 
 function noise(index, salt) {
@@ -79,6 +82,14 @@ const flocks = flockPlans.map((plan, flock) => ({
 
 <template>
   <template v-if="mode !== 'off'">
+    <svg v-if="weather" class="weather-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <g :id="snowCrystalId">
+          <path v-for="angle in [0, 60, 120, 180, 240, 300]" :key="angle" :d="snowBranch" :transform="`rotate(${angle} 32 32)`" />
+          <path d="M32 27l3.54 1.46L37 32l-1.46 3.54L32 37l-3.54-1.46L27 32l1.46-3.54Z" />
+        </g>
+      </defs>
+    </svg>
     <div class="ink-scenery" :class="`ink-scenery-${mode}`" aria-hidden="true">
       <Transition name="scene">
         <div :key="sceneName" class="ink-scene" :class="`scene-${sceneName}`">
@@ -108,8 +119,10 @@ const flocks = flockPlans.map((plan, flock) => ({
       <Transition name="scene">
         <div :key="sceneName" class="ink-weather" :class="[`scene-${sceneName}`, `weather-${effect}`]">
           <div v-if="light" class="light-source" :class="`light-${light}`">
-            <span class="light-rays light-rays-a" />
-            <span class="light-rays light-rays-b" />
+            <template v-if="light === 'sun'">
+              <span class="light-rays light-rays-a" />
+              <span class="light-rays light-rays-b" />
+            </template>
             <template v-if="light === 'moon'">
               <span class="light-halo" />
               <span class="light-spark" />
@@ -130,7 +143,14 @@ const flocks = flockPlans.map((plan, flock) => ({
             <span v-for="ripple in 6" :key="`ripple-${ripple}`" class="rain-ripple" />
           </template>
           <template v-if="isFront">
-            <i v-for="particle in particles" :key="particle.id" class="weather-particle" :class="particle.kind" :style="particle.style"><b /></i>
+            <i v-for="particle in particles" :key="particle.id" class="weather-particle" :class="particle.kind" :style="particle.style">
+              <b>
+                <svg v-if="effect === 'snow' && particle.kind !== 'flake-soft'" class="snow-crystal" viewBox="0 0 64 64" focusable="false">
+                  <use :href="`#${snowCrystalId}`" class="snow-crystal-edge" />
+                  <use :href="`#${snowCrystalId}`" class="snow-crystal-core" />
+                </svg>
+              </b>
+            </i>
           </template>
         </div>
       </Transition>

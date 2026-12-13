@@ -1,7 +1,7 @@
 <script setup>
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { fontSizes, lineHeights, sceneryModes } from '../../lib/preferences.js'
-import { countryLabels, formLabels, moodLabels, splitLine } from '../../lib/reading.js'
+import { countryLabels, formLabels, groupReadingLines, moodLabels, readingLineText, splitLine } from '../../lib/reading.js'
 import AppIcon from '../ui/AppIcon.vue'
 
 const props = defineProps({
@@ -27,7 +27,7 @@ const root = ref(null)
 const linkedLine = ref(-1)
 const isChinese = computed(() => props.work.language === 'zh')
 const isProse = computed(() => ['essay', 'story'].includes(props.work.form))
-const isShortPoem = computed(() => props.work.form === 'poetry' && (props.work.lines?.length || 0) <= 8)
+const isPoem = computed(() => props.work.form === 'poetry')
 const verticalMode = computed(() => props.vertical && isChinese.value)
 const rubyMode = computed(() => isChinese.value && props.showPinyin && Boolean(props.work.pinyin?.length))
 const author = computed(() => props.work.author || { name: props.work.authorName || '佚名' })
@@ -36,13 +36,11 @@ const proseFontSize = computed(() => Math.max(props.fontSize - 3, 17))
 const minutes = computed(() => props.work.minutes || (isChinese.value ? 1 : 2))
 const englishVersion = computed(() => props.work.originalLanguage !== 'en' && props.work.language === 'en')
 const linesAlign = computed(() => props.work.translation?.length === props.work.lines?.length)
+const lineGroups = computed(() => groupReadingLines(props.work, { pairPoetry: !verticalMode.value }))
 
-function lineText(line) {
-  return typeof line === 'string' ? line : line.text || ''
-}
 function chunks(line, index) {
   const pinyin = typeof line === 'string' ? props.work.pinyin?.[index] : line.pinyin
-  return splitLine(lineText(line), notes.value, index, Array.isArray(pinyin) ? pinyin : [])
+  return splitLine(readingLineText(line), notes.value, index, Array.isArray(pinyin) ? pinyin : [])
 }
 function contentLabel(entry) {
   return typeof entry === 'string' ? entry : entry.label || entry.title || ''
@@ -125,6 +123,9 @@ onUnmounted(() => {
     </details>
 
     <div v-if="work.mode === 'catalog'" class="catalog-reading-card">
+      <p class="catalog-recommendation-notice">
+        <span class="work-recommendation-badge">荐</span>目录推荐 · 本站提供简介与目录，全文请见在线版本。
+      </p>
       <p class="catalog-summary">
         {{ work.summary }}
       </p>
@@ -198,7 +199,7 @@ onUnmounted(() => {
         </details>
       </div>
 
-      <section class="text-stage" :class="{ 'has-translation': showTranslation, 'short-poem': isShortPoem, 'is-vertical': verticalMode }">
+      <section class="text-stage" :class="{ 'has-translation': showTranslation, 'is-vertical': verticalMode }">
         <div class="original-column">
           <div class="text-label">
             {{ isChinese ? '原文' : englishVersion ? 'English translation' : 'Original' }}
@@ -207,34 +208,37 @@ onUnmounted(() => {
           <div
             :key="verticalMode ? 'vertical' : 'horizontal'"
             class="original-text"
-            :class="{ 'prose-text': isProse, 'short-poem-text': isShortPoem && !showTranslation, 'vertical-text': verticalMode }"
+            :class="{ 'prose-text': isProse, 'poetry-text': isPoem, 'vertical-text': verticalMode }"
             :tabindex="verticalMode ? 0 : undefined"
             :aria-label="verticalMode ? '竖排原文' : undefined"
             @wheel="handleVerticalWheel"
           >
             <div class="text-body">
-              <template v-for="(line, index) in work.lines" :key="`${work.id}-${index}`">
-                <div v-if="!lineText(line).trim()" class="stanza-break" aria-hidden="true" />
-                <div
-                  v-else
-                  class="text-line-wrap"
-                  :class="{ 'is-linked': showTranslation && linkedLine === index }"
-                  :style="{ '--line-index': Math.min(index, 14) }"
-                  @pointerenter="linkLine(index, $event)"
-                  @pointerleave="unlinkLine(index)"
-                >
-                  <p class="text-line">
-                    <span
-                      v-for="(segment, segmentIndex) in chunks(line, index)"
-                      :key="`${index}-${segmentIndex}`"
-                      :class="{ 'note-word': segment.note }"
-                      :role="segment.note ? 'button' : undefined"
-                      :tabindex="segment.note ? 0 : undefined"
-                      :title="segment.note ? `释义：${segment.note.text}` : undefined"
-                      @click="openSegmentNote(segment)"
-                      @keydown.enter.space.prevent="openSegmentNote(segment)"
-                    ><template v-if="rubyMode"><ruby v-for="(item, charIndex) in segment.chars" :key="`${charIndex}-${item.char}`">{{ item.char }}<rt v-if="/\p{Script=Han}/u.test(item.char)">{{ item.pinyin }}</rt></ruby></template><template v-else>{{ segment.text }}</template></span>
-                  </p>
+              <template v-for="group in lineGroups" :key="`${work.id}-${group[0].index}`">
+                <div v-if="!readingLineText(group[0].line).trim()" class="stanza-break" aria-hidden="true" />
+                <div v-else class="text-line-group" :class="{ 'poem-couplet': group.length === 2 }">
+                  <div
+                    v-for="{ line, index } in group"
+                    :key="index"
+                    class="text-line-wrap"
+                    :class="{ 'is-linked': showTranslation && linkedLine === index }"
+                    :style="{ '--line-index': Math.min(index, 14) }"
+                    @pointerenter="linkLine(index, $event)"
+                    @pointerleave="unlinkLine(index)"
+                  >
+                    <p class="text-line">
+                      <span
+                        v-for="(segment, segmentIndex) in chunks(line, index)"
+                        :key="`${index}-${segmentIndex}`"
+                        :class="{ 'note-word': segment.note }"
+                        :role="segment.note ? 'button' : undefined"
+                        :tabindex="segment.note ? 0 : undefined"
+                        :title="segment.note ? `释义：${segment.note.text}` : undefined"
+                        @click="openSegmentNote(segment)"
+                        @keydown.enter.space.prevent="openSegmentNote(segment)"
+                      ><template v-if="rubyMode"><ruby v-for="(item, charIndex) in segment.chars" :key="`${charIndex}-${item.char}`">{{ item.char }}<rt v-if="/\p{Script=Han}/u.test(item.char)">{{ item.pinyin }}</rt></ruby></template><template v-else>{{ segment.text }}</template></span>
+                    </p>
+                  </div>
                 </div>
               </template>
               <p v-if="isChinese" class="colophon">

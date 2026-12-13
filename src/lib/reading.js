@@ -64,6 +64,30 @@ export function topicGroupsForWork(work) {
 
 export const regionLabels = { England: '英格兰', Scotland: '苏格兰' }
 
+export const defaultCatalogFilters = Object.freeze({ query: '', form: 'all', subform: 'all', language: 'zh', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'full', collection: 'all' })
+
+export function readingLineText(line) {
+  return typeof line === 'string' ? line : line.text || ''
+}
+
+export function groupReadingLines(work, { pairPoetry = true } = {}) {
+  const lines = (work.lines || []).map((line, index) => ({ line, index }))
+  const verseLengths = lines.filter(({ line }) => readingLineText(line).trim()).map(({ line }) => {
+    const verse = readingLineText(line).replace(/[\p{P}\s]/gu, '')
+    return /^\p{Script=Han}+$/u.test(verse) ? Array.from(verse).length : 0
+  })
+  const canPair = pairPoetry && work.language === 'zh' && work.form === 'poetry'
+    && [5, 7].includes(verseLengths[0]) && verseLengths.every(length => length === verseLengths[0])
+  const groups = []
+  for (let index = 0; index < lines.length; index++) {
+    const group = [lines[index]]
+    if (canPair && readingLineText(lines[index].line).trim() && lines[index + 1] && readingLineText(lines[index + 1].line).trim())
+      group.push(lines[++index])
+    groups.push(group)
+  }
+  return groups
+}
+
 export function countText(work) {
   const text = (work.lines || []).join(' ')
   return work.language === 'zh' ? (text.match(/\p{Script=Han}/gu) || []).length : (text.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu) || []).length
@@ -85,7 +109,8 @@ export function normaliseCountry(country) {
   return country || ''
 }
 
-export function filterWorks(works, filters, searchDocuments = []) {
+export function filterWorks(works, selectedFilters = {}, searchDocuments = []) {
+  const filters = { ...defaultCatalogFilters, ...selectedFilters }
   const query = normaliseSearch(filters.query)
   const documents = new Map(searchDocuments.map(doc => [doc.id, doc.text]))
   return works.filter((work) => {
@@ -117,7 +142,7 @@ export function filterWorks(works, filters, searchDocuments = []) {
       return false
     if (filters.mode === 'catalog' && work.mode !== 'catalog')
       return false
-    if (filters.mode === 'bookmark' && !(filters.bookmarks || []).includes(work.id))
+    if (filters.collection === 'bookmark' && !(filters.bookmarks || []).includes(work.id))
       return false
     if (!query)
       return true

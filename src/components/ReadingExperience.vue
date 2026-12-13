@@ -2,7 +2,7 @@
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useReadingPreferences } from '../composables/useReadingPreferences.js'
 import { loadAuthor, loadWork, works } from '../content/works.js'
-import { countryLabels, filterWorks, regionLabels, topicGroupFor } from '../lib/reading.js'
+import { countryLabels, defaultCatalogFilters, filterWorks, regionLabels, topicGroupFor } from '../lib/reading.js'
 import CatalogSidebar from './catalog/CatalogSidebar.vue'
 import InkScenery from './InkScenery.vue'
 import ReaderView from './reader/ReaderView.vue'
@@ -17,9 +17,8 @@ const now = new Date()
 const localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000)
 const recommendation = computed(() => works.find(work => work.id === recommendationIds[localDay % recommendationIds.length]) || works[0])
 const selectedWork = ref(null)
-const emptyFilters = { query: '', form: 'all', subform: 'all', language: 'zh', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'all' }
 const initialWork = works.find(work => work.id === selectedId.value)
-const filters = ref({ ...emptyFilters, language: initialWork?.language || emptyFilters.language })
+const filters = ref({ ...defaultCatalogFilters, language: initialWork?.language || defaultCatalogFilters.language })
 const searchDocuments = ref([])
 const catalog = ref(null)
 const mobileCatalog = ref(null)
@@ -104,7 +103,7 @@ function updateFilter(key, value) {
     filters.value.subform = 'all'
 }
 function resetFilters() {
-  filters.value = { ...emptyFilters }
+  filters.value = { ...defaultCatalogFilters }
 }
 function revealInCatalog(id) {
   const language = works.find(work => work.id === id)?.language
@@ -289,7 +288,7 @@ onUnmounted(() => {
 
 <template>
   <div class="site-shell">
-    <InkScenery :mode="scenery" :scene="sceneMood === 'off' ? 'still' : sceneMood" :weather="sceneMood !== 'off'" />
+    <InkScenery :mode="scenery" :scene="sceneMood === 'off' ? 'still' : sceneMood" :show-sunlight="selectedId !== 'feng-qiao-ye-bo'" :weather="sceneMood !== 'off'" />
     <header class="site-header">
       <a class="brand" href="/" aria-label="文澜选读首页" @click.prevent="goHome">
         <span class="brand-art-mark"><img src="/fuchun-mountains.jpg" alt=""><i>澜</i></span>
@@ -329,6 +328,7 @@ onUnmounted(() => {
           :author="filters.author"
           :author-era="filters.authorEra"
           :mode="filters.mode"
+          :collection="filters.collection"
           :search-loading="searchLoading"
           :bookmarks="bookmarks"
           :shortcut-label="shortcutLabel"
@@ -346,6 +346,7 @@ onUnmounted(() => {
           @update-author="updateFilter('author', $event)"
           @update-author-era="updateFilter('authorEra', $event)"
           @update-mode="updateFilter('mode', $event)"
+          @update-collection="updateFilter('collection', $event)"
           @reset="resetFilters"
         />
       </div>
@@ -443,7 +444,7 @@ onUnmounted(() => {
     </Transition>
     <Transition name="drawer">
       <div v-if="mobileCatalogOpen" class="mobile-catalog-overlay" @click.self="closeOverlays">
-        <CatalogSidebar ref="mobileCatalog" v-model:query="filters.query" :all-works="works" :works="filteredWorks" :recommendation="recommendation" :selected-id="selectedId" :form="filters.form" :subform="filters.subform" :language="filters.language" :original-language="filters.originalLanguage" :topic="filters.topic" :topic-group="filters.topicGroup" :country="filters.country" :region="filters.region" :era="filters.era" :author="filters.author" :author-era="filters.authorEra" :mode="filters.mode" :bookmarks="bookmarks" :search-loading="searchLoading" :shortcut-label="shortcutLabel" :drawer="true" @close="closeOverlays" @select="selectWork" @recommend="selectRecommendation" @update-form="updateFilter('form', $event)" @update-subform="updateFilter('subform', $event)" @update-language="updateFilter('language', $event)" @update-original-language="updateFilter('originalLanguage', $event)" @update-topic="updateFilter('topic', $event)" @update-topic-group="updateFilter('topicGroup', $event)" @update-country="updateFilter('country', $event)" @update-region="updateFilter('region', $event)" @update-era="updateFilter('era', $event)" @update-author="updateFilter('author', $event)" @update-author-era="updateFilter('authorEra', $event)" @update-mode="updateFilter('mode', $event)" @reset="resetFilters" />
+        <CatalogSidebar ref="mobileCatalog" v-model:query="filters.query" :all-works="works" :works="filteredWorks" :recommendation="recommendation" :selected-id="selectedId" :form="filters.form" :subform="filters.subform" :language="filters.language" :original-language="filters.originalLanguage" :topic="filters.topic" :topic-group="filters.topicGroup" :country="filters.country" :region="filters.region" :era="filters.era" :author="filters.author" :author-era="filters.authorEra" :mode="filters.mode" :collection="filters.collection" :bookmarks="bookmarks" :search-loading="searchLoading" :shortcut-label="shortcutLabel" :drawer="true" @close="closeOverlays" @select="selectWork" @recommend="selectRecommendation" @update-form="updateFilter('form', $event)" @update-subform="updateFilter('subform', $event)" @update-language="updateFilter('language', $event)" @update-original-language="updateFilter('originalLanguage', $event)" @update-topic="updateFilter('topic', $event)" @update-topic-group="updateFilter('topicGroup', $event)" @update-country="updateFilter('country', $event)" @update-region="updateFilter('region', $event)" @update-era="updateFilter('era', $event)" @update-author="updateFilter('author', $event)" @update-author-era="updateFilter('authorEra', $event)" @update-mode="updateFilter('mode', $event)" @update-collection="updateFilter('collection', $event)" @reset="resetFilters" />
       </div>
     </Transition>
   </div>

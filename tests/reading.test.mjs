@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { filterWorks, normaliseCountry, normaliseSearch, splitLine, topicGroupsForWork } from '../src/lib/reading.js'
+import { defaultCatalogFilters, filterWorks, groupReadingLines, normaliseCountry, normaliseSearch, readingLineText, splitLine, topicGroupsForWork } from '../src/lib/reading.js'
 
 const works = [
   { id: 'moon', title: '静夜思', authorName: '李白', form: 'poetry', language: 'zh', country: '中国', era: '唐', topics: ['思乡'], mode: 'full' },
@@ -16,9 +16,73 @@ test('normaliseSearch ignores spaces and punctuation across languages', () => {
 
 test('filters works by dynasty, type, topic, region, reading mode, and title', () => {
   assert.deepEqual(filterWorks(works, { query: '', form: 'poetry', language: 'zh', country: '中国', era: '唐', topic: '思乡', mode: 'full' }).map(work => work.id), ['moon'])
-  assert.deepEqual(filterWorks(works, { query: 'jane austen', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'bookmark', bookmarks: ['novel'] }).map(work => work.id), ['novel'])
+  assert.deepEqual(filterWorks(works, { query: 'jane austen', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'all', collection: 'bookmark', bookmarks: ['novel'] }).map(work => work.id), ['novel'])
   assert.deepEqual(filterWorks(works, { query: 'pride and prejudice', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'all' }).map(work => work.id), ['novel'])
   assert.deepEqual(filterWorks(works, { query: '', form: 'literature', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'all' }).map(work => work.id), ['novel', 'short-story'])
+})
+
+test('catalog defaults and reset exclude recommendations, including search results', () => {
+  assert.deepEqual(filterWorks(works).map(work => work.id), ['moon'])
+  assert.deepEqual(filterWorks(works, { language: 'all' }).map(work => work.id), ['moon', 'tyger'])
+  assert.deepEqual(filterWorks(works, { language: 'all', query: 'pride' }), [])
+  const filters = { ...defaultCatalogFilters, mode: 'catalog', language: 'all' }
+  assert.deepEqual(filterWorks(works, filters).map(work => work.id), ['novel', 'short-story'])
+  Object.assign(filters, defaultCatalogFilters)
+  assert.deepEqual(filterWorks(works, filters).map(work => work.id), ['moon'])
+})
+
+test('recommendation choices combine with language, genre, search, and bookmarks', () => {
+  const filters = { language: 'all', mode: 'all', collection: 'bookmark', bookmarks: ['moon', 'novel'] }
+  assert.deepEqual(filterWorks(works, filters).map(work => work.id), ['moon', 'novel'])
+  assert.deepEqual(filterWorks(works, { ...filters, mode: 'full' }).map(work => work.id), ['moon'])
+  assert.deepEqual(filterWorks(works, { ...filters, mode: 'catalog' }).map(work => work.id), ['novel'])
+  assert.deepEqual(filterWorks(works, { ...filters, mode: 'catalog', language: 'zh' }), [])
+  assert.deepEqual(filterWorks(works, { ...filters, mode: 'catalog', form: 'poetry' }), [])
+  assert.deepEqual(filterWorks(works, { ...filters, mode: 'catalog', query: 'Jane Austen' }).map(work => work.id), ['novel'])
+  assert.deepEqual(filterWorks(works, { ...filters, mode: 'catalog', bookmarks: [] }), [])
+})
+
+test('pairs five- and seven-character poems while preserving original line indices', () => {
+  for (const lines of [
+    ['床前明月光，', '疑是地上霜。', '举头望明月，', '低头思故乡。'],
+    ['风急天高猿啸哀，', '渚清沙白鸟飞回。', '无边落木萧萧下，', '不尽长江滚滚来。'],
+  ]) {
+    const groups = groupReadingLines({ language: 'zh', form: 'poetry', lines })
+    assert.deepEqual(groups.map(group => group.map(({ index }) => index)), [[0, 1], [2, 3]])
+    assert.deepEqual(groups.flat().map(({ line }) => line), lines)
+  }
+})
+
+test('keeps stanza breaks and unpaired final verses without joining across stanzas', () => {
+  const lines = ['床前明月光，', '', '疑是地上霜。', '举头望明月，', '低头思故乡。', '']
+  const groups = groupReadingLines({ language: 'zh', form: 'poetry', lines })
+  assert.deepEqual(groups.map(group => group.map(({ index }) => index)), [[0], [1], [2, 3], [4], [5]])
+  assert.deepEqual(groups.flat().map(({ line }) => line), lines)
+})
+
+test('preserves standalone lines for vertical text, prose, English, and irregular verse', () => {
+  const poem = { language: 'zh', form: 'poetry', lines: ['床前明月光，', '疑是地上霜。'] }
+  assert.deepEqual(groupReadingLines(poem, { pairPoetry: false }).map(group => group.length), [1, 1])
+  for (const work of [
+    { ...poem, form: 'essay' },
+    { ...poem, language: 'en', lines: ['Tyger Tyger, burning bright,', 'In the forests of the night;'] },
+    { ...poem, lines: ['明月几时有？把酒问青天。', '不知天上宫阙，今夕是何年。'] },
+    { ...poem, lines: ['床前明月光，', '疑是地上霜。', '风急天高猿啸哀，'] },
+  ]) {
+    assert.ok(groupReadingLines(work).every(group => group.length === 1))
+  }
+  assert.deepEqual(groupReadingLines({ language: 'zh', form: 'poetry' }), [])
+})
+
+test('paired verses retain their notes and pinyin on the second original line', () => {
+  const lines = ['床前明月光，', { text: '疑是地上霜。', pinyin: ['yí', 'shì', 'dì', 'shàng', 'shuāng', ''] }]
+  const [{ line, index }] = groupReadingLines({ language: 'zh', form: 'poetry', lines })[0].slice(1)
+  const note = { line: 1, quote: '疑', text: '这里指恍惚间以为。' }
+  const segments = splitLine(readingLineText(line), [note], index, line.pinyin)
+  assert.equal(segments[0].note, note)
+  assert.equal(segments[0].chars[0].pinyin, 'yí')
+  assert.equal(segments[1].chars[0].pinyin, 'shì')
+  assert.equal(index, 1)
 })
 
 test('filters by author country-era and overlapping topic domains', () => {
