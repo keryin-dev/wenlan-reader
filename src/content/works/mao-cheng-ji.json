@@ -1,0 +1,58 @@
+{
+  "id": "mao-cheng-ji",
+  "title": "猫城记",
+  "authorId": "lao-she",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1932 年起连载",
+  "topics": [
+    "讽刺",
+    "社会",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个落到火星的地球人在猫国旅行，在种种荒唐见闻中照见熟悉的现实。",
+  "idea": "猫国人把习惯当成了天经地义的规矩，旁观者从教育、饮食和公共生活中看出危机。",
+  "reason": "从迷叶怎样流通读起，陌生星球上的荒唐事会彼此连起来，形成一幅有现实指向的社会漫画。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 猫城记",
+      "url": "https://zh.wikisource.org/wiki/%E8%B2%93%E5%9F%8E%E8%A8%98",
+      "detail": "目录据修订版 11131972，正文按所选篇章从维基文库载入。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "貓城記/自序",
+      "貓城記/1",
+      "貓城記/2",
+      "貓城記/3",
+      "貓城記/4",
+      "貓城記/5",
+      "貓城記/6",
+      "貓城記/7",
+      "貓城記/8",
+      "貓城記/9",
+      "貓城記/10"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "降落火星与迷叶",
+    "学校和公共生活",
+    "猫国的危机"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

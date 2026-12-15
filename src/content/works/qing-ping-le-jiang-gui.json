@@ -1,0 +1,41 @@
+{
+  "id": "qing-ping-le-jiang-gui",
+  "title": "清平乐·蒋桂战争",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·清平乐",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1929",
+  "topics": [
+    "历史",
+    "山河"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "词从蒋桂之间的纷争写起，转到闽西的行军和田地。",
+  "idea": "上片写局势纷乱，下片写乡村土地的变化，两个层次共同表达词人对当时社会走向的判断。",
+  "reason": "词的前半写远处的人物，后半转向脚下的田地。少数几个动作就完成了从时事到日常的转换。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 清平乐·蒋桂战争",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#4",
+      "detail": "《毛泽东诗词选》第 4 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gitanjali-11",
+  "title": "Gitanjali · 11",
+  "authorId": "tagore",
+  "form": "poetry",
+  "subform": "散文诗",
+  "language": "en",
+  "originalLanguage": "bn",
+  "era": "十九至二十世纪",
+  "country": "印度",
+  "yearLabel": "1912 年英译本",
+  "topics": [
+    "信仰",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一道紧闭的庙门，把祈祷的人和田地、石路上的人隔开。",
+  "reason": "",
+  "lines": [
+    "Leave this chanting and singing and telling of beads! Whom dost thou worship in this lonely dark corner of a temple with doors all shut? Open thine eyes and see thy God is not before thee!",
+    "He is there where the tiller is tilling the hard ground and where the pathmaker is breaking stones. He is with them in sun and in shower, and his garment is covered with dust. Put of thy holy mantle and even like him come down on the dusty soil!",
+    "Deliverance? Where is this deliverance to be found? Our master himself has joyfully taken upon him the bonds of creation; he is bound with us all for ever.",
+    "Come out of thy meditations and leave aside thy flowers and incense! What harm is there if thy clothes become tattered and stained? Meet him and stand by him in toil and in sweat of thy brow."
+  ],
+  "translation": [
+    "别再诵经、歌唱、数念珠了！庙门紧闭，你在这幽暗无人的角落里敬拜谁呢？睁眼看看吧，你的神并不在你面前！",
+    "他在农夫翻耕坚硬泥土的地方，在筑路人敲碎石块的地方。日晒雨淋，他都同他们在一起，他的衣裳沾满尘土。脱下你神圣的外袍，像他那样，下来踏上这片风尘仆仆的土地吧！",
+    "解脱？到哪里寻找解脱呢？我们的主人自己也欣然担起了创造的羁绊，他同我们大家永远系在一起。",
+    "走出你的冥想，搁下鲜花与熏香！衣裳弄破弄脏了又有何妨？到劳作中去，在额头淌下的汗水里遇见他，站在他身边。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "gitanjali-11-note-1",
+      "line": 0,
+      "quote": "telling of beads",
+      "text": "一颗颗数念珠。"
+    },
+    {
+      "id": "gitanjali-11-note-2",
+      "line": 1,
+      "quote": "tiller",
+      "text": "耕种土地的人。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #7164 · Gitanjali",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "detail": "第 11 篇，按作者英文自译本分段，合并排版换行。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "Rabindranath Tagore",
+  "englishEdition": "Gitanjali (Song Offerings) · Project Gutenberg #7164",
+  "chineseTitle": "吉檀迦利 · 11"
+}

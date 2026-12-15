@@ -1,0 +1,67 @@
+{
+  "id": "guo-ling-ding-yang",
+  "title": "过零丁洋",
+  "authorId": "wen-tian-xiang",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "家国",
+    "坚守",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "两个地名写尽身世浮沉，最后以一问一答作出选择。",
+  "reason": "",
+  "lines": [
+    "辛苦遭逢起一经，",
+    "干戈寥落四周星。",
+    "山河破碎风飘絮，",
+    "身世浮沉雨打萍。",
+    "惶恐滩头说惶恐，",
+    "零丁洋里叹零丁。",
+    "人生自古谁无死？",
+    "留取丹心照汗青。"
+  ],
+  "translation": [
+    "苦读经书使我得以入仕，",
+    "起兵抗元以来已经四年。",
+    "破碎的山河像风中飞絮，",
+    "浮沉的身世像雨打浮萍。",
+    "惶恐滩头曾诉说惶恐，",
+    "零丁洋里又叹息孤零。",
+    "自古人生有谁能免一死？",
+    "愿留一颗赤心照亮史册。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "guo-ling-ding-yang-note-1",
+      "line": 1,
+      "quote": "周星",
+      "text": "这里指年。"
+    },
+    {
+      "id": "guo-ling-ding-yang-note-2",
+      "line": 7,
+      "quote": "汗青",
+      "text": "古时用火烤青竹制成竹简，后借指史册。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 过零丁洋",
+      "url": "https://zh.wikisource.org/wiki/%E9%81%8E%E9%9B%B6%E4%B8%81%E6%B4%8B",
+      "detail": "《过零丁洋》全文，依通行本整理简体与标点，参见修订版 2391000。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

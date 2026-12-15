@@ -1,0 +1,97 @@
+{
+  "id": "xuan-zhou-xie-tiao",
+  "title": "宣州谢朓楼饯别校书叔云",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "歌行",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "离愁",
+    "饮酒",
+    "送别"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一场楼上饯行，让昨日、今日和明朝的心事涌到一处。",
+  "reason": "高楼与明月向上，流水和扁舟向远，诗意随之跌宕。",
+  "lines": [
+    "弃我去者，昨日之日不可留；",
+    "乱我心者，今日之日多烦忧。",
+    "长风万里送秋雁，",
+    "对此可以酣高楼。",
+    "蓬莱文章建安骨，",
+    "中间小谢又清发。",
+    "俱怀逸兴壮思飞，",
+    "欲上青天揽明月。",
+    "抽刀断水水更流，",
+    "举杯销愁愁更愁。",
+    "人生在世不称意，",
+    "明朝散发弄扁舟。"
+  ],
+  "translation": [
+    "弃我而去的昨日，怎么也留不住，",
+    "扰乱我心的今日，又有这么多烦忧。",
+    "万里长风送走南飞的秋雁，",
+    "对着这风光，正好登楼痛饮。",
+    "你的文章自有建安风骨，",
+    "其间又有小谢的清新俊秀。",
+    "我们都逸兴勃发，壮思飞扬，",
+    "想直上青天把明月揽在怀里。",
+    "抽刀截水，水流得更急，",
+    "举杯消愁，愁上又添愁。",
+    "人活在世上总有不如意，",
+    "明早就披散头发，驾一叶小舟去吧。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "xuan-zhou-xie-tiao-note-1",
+      "line": 5,
+      "quote": "小谢",
+      "text": "指南朝诗人谢朓。"
+    },
+    {
+      "id": "xuan-zhou-xie-tiao-note-2",
+      "line": 6,
+      "quote": "逸兴",
+      "text": "超脱尘俗的兴致。",
+      "reading": "yì xìng"
+    },
+    {
+      "id": "xuan-zhou-xie-tiao-note-3",
+      "line": 10,
+      "quote": "称意",
+      "text": "合心如意。",
+      "reading": "chèn yì"
+    },
+    {
+      "id": "xuan-zhou-xie-tiao-note-4",
+      "line": 11,
+      "quote": "扁舟",
+      "text": "小船。",
+      "reading": "piān zhōu"
+    },
+    {
+      "id": "xuan-zhou-xie-tiao-note-5",
+      "line": 11,
+      "quote": "明朝",
+      "text": "明天早晨。",
+      "reading": "míng zhāo"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 宣州谢朓楼饯别校书叔云",
+      "url": "https://zh.wikisource.org/wiki/%E5%AE%A3%E5%B7%9E%E8%AC%9D%E6%9C%93%E6%A8%93%E9%A4%9E%E5%88%A5%E6%A0%A1%E6%9B%B8%E5%8F%94%E9%9B%B2",
+      "detail": "《宣州谢朓楼饯别校书叔云》全文，依通行本整理简体与标点，参见修订版 2643898。“销愁”亦作“消愁”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

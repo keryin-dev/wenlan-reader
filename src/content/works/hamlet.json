@@ -1,0 +1,61 @@
+{
+  "id": "hamlet",
+  "title": "Hamlet",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "文艺复兴时期",
+  "topics": [
+    "伦理",
+    "选择",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "丹麦王子哈姆雷特从父亲的幽灵口中听到一项指控。他请戏班在宫中重演相似的场面，试探新王，也把亲近的人卷入风波。",
+  "idea": "当真相只能靠间接证据辨认，复仇的义务与判断的责任便互相牵制。",
+  "reason": "戏中戏把看客变成被观察的人。沿着谁在偷听、谁在表演读下去，几段独白也会有新的意味。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Hamlet",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/hamlet",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #1524 · Hamlet",
+      "url": "https://www.gutenberg.org/ebooks/1524",
+      "detail": "《哈姆雷特》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "william-shakespeare_hamlet",
+    "chapters": [
+      "dramatis-personae",
+      "act-1",
+      "act-2",
+      "act-3",
+      "act-4",
+      "act-5"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "城堡夜巡",
+    "戏中戏的检验",
+    "墓园的对话",
+    "最后的决斗"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "哈姆雷特"
+}

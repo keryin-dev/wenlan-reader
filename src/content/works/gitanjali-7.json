@@ -1,0 +1,57 @@
+{
+  "id": "gitanjali-7",
+  "title": "Gitanjali · 7",
+  "authorId": "tagore",
+  "form": "poetry",
+  "subform": "散文诗",
+  "language": "en",
+  "originalLanguage": "bn",
+  "era": "十九至二十世纪",
+  "country": "印度",
+  "yearLabel": "1912 年英译本",
+  "topics": [
+    "创作",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "歌声卸下首饰，一支空空的芦笛等待音乐将它充满。",
+  "reason": "",
+  "lines": [
+    "My song has put off her adornments. She has no pride of dress and decoration. Ornaments would mar our union; they would come between thee and me; their jingling would drown thy whispers.",
+    "My poet’s vanity dies in shame before thy sight. O master poet, I have sat down at thy feet. Only let me make my life simple and straight, like a flute of reed for thee to fill with music."
+  ],
+  "translation": [
+    "我的歌卸下了她的妆饰。她不以衣裳和佩饰为荣。那些装饰会损害我们的相契，会横在你我之间，它们的叮当声会淹没你的低语。",
+    "我身为诗人的虚荣，在你眼前羞愧而死。啊，诗艺的大师，我已在你脚边坐下。只求让我把生命过得简单而笔直，像一支芦笛，等你用音乐将它填满。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "gitanjali-7-note-1",
+      "line": 0,
+      "quote": "mar",
+      "text": "损害，破坏。"
+    },
+    {
+      "id": "gitanjali-7-note-2",
+      "line": 1,
+      "quote": "vanity",
+      "text": "虚荣心。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #7164 · Gitanjali",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "detail": "第 7 篇，按作者英文自译本分段，合并排版换行。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "Rabindranath Tagore",
+  "englishEdition": "Gitanjali (Song Offerings) · Project Gutenberg #7164",
+  "chineseTitle": "吉檀迦利 · 7"
+}

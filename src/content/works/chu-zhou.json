@@ -1,0 +1,59 @@
+{
+  "id": "chu-zhou",
+  "title": "滁州西涧",
+  "authorId": "wei-ying-wu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春雨",
+    "幽静",
+    "行舟"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "春潮挟雨来得急，野渡的小舟却无人过问。",
+  "reason": "",
+  "lines": [
+    "独怜幽草涧边生，",
+    "上有黄鹂深树鸣。",
+    "春潮带雨晚来急，",
+    "野渡无人舟自横。"
+  ],
+  "translation": [
+    "偏爱溪边生长的幽草，",
+    "上方密林里有黄鹂啼叫。",
+    "傍晚春潮挟雨来得急，",
+    "野外渡口无人小船独自横着。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chu-zhou-note-1",
+      "line": 0,
+      "quote": "怜",
+      "text": "喜爱。"
+    },
+    {
+      "id": "chu-zhou-note-2",
+      "line": 3,
+      "quote": "野渡",
+      "text": "郊野的渡口。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 滁州西涧",
+      "url": "https://zh.wikisource.org/wiki/%E6%BB%81%E5%B7%9E%E8%A5%BF%E6%BE%97",
+      "detail": "《滁州西涧》全文，依通行本整理简体与标点，参见修订版 1981825。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

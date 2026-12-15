@@ -1,0 +1,62 @@
+{
+  "id": "liao-zhai",
+  "title": "聊斋志异",
+  "authorId": "pu-song-ling",
+  "form": "story",
+  "subform": "文言小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "想象",
+    "讽刺",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "狐鬼花妖走进书房与庭院，一篇篇异闻写出人世的痴情和不平。",
+  "idea": "狐鬼世界让现实中难以直说的欲望、不平和情义获得表达，也常让人重新判断何谓人情。",
+  "reason": "选《婴宁》《促织》《画皮》对读，同是奇异故事，结尾的议论却分别把笑声、悲凉和惊惧引向不同地方。",
+  "lines": [],
+  "catalogReason": "collection",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 聊斋志异",
+      "url": "https://zh.wikisource.org/wiki/%E8%81%8A%E9%BD%8B%E5%BF%97%E7%95%B0",
+      "detail": "目录据修订版 8738508，正文按所选篇章从维基文库载入。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "聊齋志異/第01卷",
+      "聊齋志異/第02卷",
+      "聊齋志異/第03卷",
+      "聊齋志異/第04卷",
+      "聊齋志異/第05卷",
+      "聊齋志異/第06卷",
+      "聊齋志異/第07卷",
+      "聊齋志異/第08卷",
+      "聊齋志異/第09卷",
+      "聊齋志異/第10卷",
+      "聊齋志異/第11卷",
+      "聊齋志異/第12卷"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "画皮",
+    "婴宁",
+    "聂小倩",
+    "促织",
+    "香玉"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

@@ -1,6 +1,7 @@
 {
   "id": "the-tell-tale-heart",
   "title": "The Tell-Tale Heart",
+  "chineseTitle": "泄密的心",
   "authorId": "edgar-allan-poe",
   "form": "story",
   "subform": "story",
@@ -17,23 +18,36 @@
   ],
   "mood": "thunder",
   "mode": "catalog",
-  "summary": "一位叙述者竭力证明自己没有发疯，却被内心的声音击溃。",
-  "reason": "不可靠叙述、重复句式与听觉意象逐步加重压迫感，适合作为心理短篇与声音氛围的示例。",
-  "lines": [
-    "Catalog entry: this page provides a short introduction and selected scene index. The complete public-domain text is available from the linked edition."
-  ],
+  "summary": "一位叙述者坚称自己神志清醒，向听众细说他如何连续七夜窥看一位老人。警察登门后，屋里似乎传来一阵愈来愈响的心跳。",
+  "idea": "讲述者越想证明自己神志清醒，越把恐惧和罪疚暴露在自己的言语中。",
+  "reason": "不妨把最后几段读出声。标点、重复和愈来愈短的停顿，会让那个声音仿佛出现在读者耳边。",
+  "lines": [],
+  "catalogReason": "length",
+  "sourceCount": 2146,
   "translation": [],
   "translationCredit": "",
   "notes": [],
   "sources": [
     {
+      "label": "Standard Ebooks · The Tell-Tale Heart",
+      "url": "https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction",
+      "detail": "在线阅读版，依电子书书脊顺序分章。取合集中对应单篇。"
+    },
+    {
       "label": "Project Gutenberg #2148 · The Works of Edgar Allan Poe, Volume 2",
       "url": "https://www.gutenberg.org/ebooks/2148",
-      "detail": "目录卡：完整原作见 The Works of Edgar Allan Poe, Volume 2 中 THE TELL-TALE HEART 篇，至下一篇 BERENICE 标题前；本站不展示长篇原文或译文。"
+      "detail": "篇幅统计取自 The Works of Edgar Allan Poe, Volume 2 中 THE TELL-TALE HEART 篇，至下一篇 BERENICE 标题前。在线阅读采用 Standard Ebooks 单篇。"
     }
   ],
+  "edition": {
+    "type": "standard",
+    "repo": "edgar-allan-poe_short-fiction",
+    "chapters": [
+      "the-telltale-heart"
+    ]
+  },
   "rights": {
-    "text": "原作属于公版；所选数字底本及其许可说明见来源页。",
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。",
     "translation": "作品简介与场景导览由文澜选读独立编写；本条不展示译文。"
   },
   "contents": [
@@ -54,5 +68,5 @@
       "href": "#scene-4"
     }
   ],
-  "tocLabel": "精选场景目录（不在本站展示全文）"
+  "tocLabel": "场景导读（本站编写）"
 }

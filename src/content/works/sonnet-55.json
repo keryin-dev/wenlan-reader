@@ -1,0 +1,80 @@
+{
+  "id": "sonnet-55",
+  "title": "Sonnet 55",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": [
+    "创作",
+    "永恒",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "石碑会倒，读诗的眼睛却能让一个人一代代活下去。",
+  "reason": "",
+  "lines": [
+    "Not marble, nor the gilded monuments",
+    "Of princes, shall outlive this powerful rhyme;",
+    "But you shall shine more bright in these contents",
+    "Than unswept stone, besmear’d with sluttish time.",
+    "When wasteful war shall statues overturn,",
+    "And broils root out the work of masonry,",
+    "Nor Mars his sword, nor war’s quick fire shall burn",
+    "The living record of your memory.",
+    "’Gainst death, and all-oblivious enmity",
+    "Shall you pace forth; your praise shall still find room",
+    "Even in the eyes of all posterity",
+    "That wear this world out to the ending doom.",
+    "So, till the judgement that yourself arise,",
+    "You live in this, and dwell in lovers’ eyes."
+  ],
+  "translation": [
+    "大理石也好，君王那些镀金的",
+    "纪念碑也好，都活不过这铿锵的诗行。",
+    "你将在字里行间放出更明亮的光，",
+    "胜过疏于拂拭、被邋遢岁月弄脏的石像。",
+    "当毁灭一切的战争推翻雕像，",
+    "当纷争连根拔去砖石的建筑，",
+    "战神马尔斯的剑和战争的烈火",
+    "都毁不了这份生动的记忆。",
+    "你将迎着死亡和要抹去一切的敌意",
+    "大步向前，你的赞歌总能找到地方，",
+    "就在人世尽头之前，世世代代",
+    "走过这世界的人们眼中。",
+    "直到审判日你亲自起身，",
+    "你都活在诗中，住在有情人的眼睛里。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "sonnet-55-note-1",
+      "line": 6,
+      "quote": "Mars",
+      "text": "古罗马神话中的战神。"
+    },
+    {
+      "id": "sonnet-55-note-2",
+      "line": 11,
+      "quote": "ending doom",
+      "text": "指末日审判。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets",
+      "url": "https://www.gutenberg.org/ebooks/1041",
+      "detail": "第 LV 首全篇，末联左对齐。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十四行诗第55首"
+}

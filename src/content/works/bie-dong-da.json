@@ -1,0 +1,60 @@
+{
+  "id": "bie-dong-da",
+  "title": "别董大二首·其一",
+  "authorId": "gao-shi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "送别",
+    "友情",
+    "雪"
+  ],
+  "mood": "snow",
+  "mode": "full",
+  "summary": "漫天风雪里，临别的人送出一句响亮的宽慰。",
+  "reason": "",
+  "lines": [
+    "千里黄云白日曛，",
+    "北风吹雁雪纷纷。",
+    "莫愁前路无知己，",
+    "天下谁人不识君？"
+  ],
+  "translation": [
+    "千里黄云遮得日光昏暗，",
+    "北风吹着雁群大雪纷飞。",
+    "别担心前路遇不到知己，",
+    "天下谁会不认识你呢？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "bie-dong-da-note-1",
+      "line": 0,
+      "quote": "曛",
+      "text": "日光昏黄。",
+      "reading": "xūn"
+    },
+    {
+      "id": "bie-dong-da-note-2",
+      "line": 3,
+      "quote": "君",
+      "text": "这里指琴师董庭兰。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 别董大二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E5%88%A5%E8%91%A3%E5%A4%A7",
+      "detail": "《别董大二首·其一》全文，依通行本整理简体与标点，参见修订版 2674006。录“千里黄云白日曛”一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

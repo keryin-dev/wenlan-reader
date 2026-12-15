@@ -1,0 +1,59 @@
+{
+  "id": "gitanjali-8",
+  "title": "Gitanjali · 8",
+  "authorId": "tagore",
+  "form": "poetry",
+  "subform": "散文诗",
+  "language": "en",
+  "originalLanguage": "bn",
+  "era": "十九至二十世纪",
+  "country": "印度",
+  "yearLabel": "1912 年英译本",
+  "topics": [
+    "童真",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "衣服越是华贵，孩子越不敢走到尘土里去。",
+  "reason": "",
+  "lines": [
+    "The child who is decked with prince’s robes and who has jewelled chains round his neck loses all pleasure in his play; his dress hampers him at every step.",
+    "In fear that it may be frayed, or stained with dust he keeps himself from the world, and is afraid even to move.",
+    "Mother, it is no gain, thy bondage of finery, if it keep one shut off from the healthful dust of the earth, if it rob one of the right of entrance to the great fair of common human life."
+  ],
+  "translation": [
+    "给孩子穿上王子的袍子，颈上挂起宝石项链，他就失去了游戏的一切快乐。每走一步，衣服都要绊住他。",
+    "生怕衣服磨破，或沾上泥尘，他把自己隔在世界之外，连动一动也害怕。",
+    "母亲啊，你用华服把人束缚，若是将人隔绝于大地有益身心的尘土之外，若是夺去一个人走进寻常人生这座大集市的权利，那又有什么好处呢？"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "gitanjali-8-note-1",
+      "line": 2,
+      "quote": "finery",
+      "text": "华美的衣饰。"
+    },
+    {
+      "id": "gitanjali-8-note-2",
+      "line": 2,
+      "quote": "fair",
+      "text": "这里指集市。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #7164 · Gitanjali",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "detail": "按作者英文自译本第 8 篇完整分段，合并纯文本硬换行。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "Rabindranath Tagore",
+  "englishEdition": "Gitanjali (Song Offerings) · Project Gutenberg #7164",
+  "chineseTitle": "吉檀迦利 · 8"
+}

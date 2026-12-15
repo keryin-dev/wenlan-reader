@@ -1,0 +1,59 @@
+{
+  "id": "importance-earnest",
+  "title": "The Importance of Being Earnest",
+  "authorId": "wilde",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "爱尔兰",
+  "yearLabel": "十九世纪",
+  "topics": [
+    "身份",
+    "婚姻",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两名青年各自虚构了另一个身份，姓名的双关让求婚变得格外困难。",
+  "idea": "社会一面要求人诚实，一面又拿姓名、出身和财产衡量婚姻，体面由此成了表演。",
+  "reason": "英文题名把人名 Ernest 和表示认真的 earnest 叠在一起，这个双关一路推动剧情，直到最后一句。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Importance of Being Earnest",
+      "url": "https://standardebooks.org/ebooks/oscar-wilde/the-importance-of-being-earnest",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #844 · The Importance of Being Earnest",
+      "url": "https://www.gutenberg.org/ebooks/844",
+      "detail": "《认真的重要性》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "oscar-wilde_the-importance-of-being-earnest",
+    "chapters": [
+      "dramatis-personae",
+      "the-scenes-of-the-play",
+      "act-1",
+      "act-2",
+      "act-3"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "伦敦的来客",
+    "乡间的两个欧内斯特",
+    "手提包之谜"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "认真的重要性"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "jia",
+  "title": "家",
+  "authorId": "ba-jin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1931 年起连载",
+  "topics": [
+    "家族",
+    "选择",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "成都高公馆里，觉新、觉民、觉慧三兄弟在家族安排与个人愿望之间走出不同的路。",
+  "idea": "家族秩序要求年轻人服从，三兄弟的不同选择显出妥协和反抗各自的代价。",
+  "reason": "把觉新与觉慧面对婚事和长辈时的反应并读，也别错过鸣凤等人在同一座宅子里更有限的选择。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 家",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%B6_(%E5%B0%8F%E8%AF%B4)",
+      "detail": "《家》书目与背景资料，参见修订版 84478155。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "觉新的顺从",
+    "鸣凤的处境",
+    "觉民抗婚",
+    "觉慧出走"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

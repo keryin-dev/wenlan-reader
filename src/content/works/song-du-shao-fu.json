@@ -1,0 +1,66 @@
+{
+  "id": "song-du-shao-fu",
+  "title": "送杜少府之任蜀州",
+  "authorId": "wang-bo",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "友情",
+    "送别"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "从长安望向友人上任的蜀地，临别时谈的却是相知相近。",
+  "reason": "",
+  "lines": [
+    "城阙辅三秦，",
+    "风烟望五津。",
+    "与君离别意，",
+    "同是宦游人。",
+    "海内存知己，",
+    "天涯若比邻。",
+    "无为在歧路，",
+    "儿女共沾巾。"
+  ],
+  "translation": [
+    "三秦之地拱卫长安城，",
+    "隔着烟雾遥望蜀中五津。",
+    "我懂得与你分别的心情，",
+    "我们都为做官客居在外。",
+    "四海之内有个知己，",
+    "远在天边也如近邻。",
+    "不必在分手的岔路口，",
+    "像多情儿女那样一起哭湿手巾。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "song-du-shao-fu-note-1",
+      "line": 1,
+      "quote": "五津",
+      "text": "岷江上的五处渡口，代指蜀地。"
+    },
+    {
+      "id": "song-du-shao-fu-note-2",
+      "line": 3,
+      "quote": "宦游",
+      "text": "离乡在外做官。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 送杜少府之任蜀州",
+      "url": "https://zh.wikisource.org/wiki/%E6%9D%9C%E5%B0%91%E5%BA%9C%E4%B9%8B%E4%BB%BB%E8%9C%80%E5%B7%9E",
+      "detail": "《送杜少府之任蜀州》全文，依通行本整理简体与标点，参见修订版 2439758。蜀州一作蜀川。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

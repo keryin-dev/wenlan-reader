@@ -1,0 +1,41 @@
+{
+  "id": "yu-jia-ao-di-er-ci",
+  "title": "渔家傲·反第二次大“围剿”",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·渔家傲",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1931",
+  "topics": [
+    "历史",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "从白云山的一段山路写到横贯闽赣的行程，时间与距离彼此呼应。",
+  "idea": "眼前的山水与迅速变化的行程交替出现，词人借此写出身处变局时的振奋。",
+  "reason": "从开头山林里的细响到下片横越多地的叙述，留意词句推进的速度如何随着空间一起改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 渔家傲·反第二次大“围剿”",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#10",
+      "detail": "《毛泽东诗词选》第 10 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

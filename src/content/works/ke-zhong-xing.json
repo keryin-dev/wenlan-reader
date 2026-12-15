@@ -1,0 +1,59 @@
+{
+  "id": "ke-zhong-xing",
+  "title": "客中行",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "饮酒",
+    "羁旅"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一碗酒把异乡变成了故乡。",
+  "reason": "先写香气与颜色，再从主人待客的情意落笔。",
+  "lines": [
+    "兰陵美酒郁金香，",
+    "玉碗盛来琥珀光。",
+    "但使主人能醉客，",
+    "不知何处是他乡。"
+  ],
+  "translation": [
+    "兰陵的美酒有郁金草的香气，",
+    "盛在玉碗里泛着琥珀的光。",
+    "只要主人肯让客人尽兴喝醉，",
+    "哪里还分得清什么地方是他乡。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ke-zhong-xing-note-1",
+      "line": 0,
+      "quote": "郁金",
+      "text": "芳香植物，可用来浸酒。"
+    },
+    {
+      "id": "ke-zhong-xing-note-2",
+      "line": 1,
+      "quote": "盛来",
+      "text": "把酒装入碗中。",
+      "reading": "chéng lái"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 客中行",
+      "url": "https://zh.wikisource.org/wiki/%E5%AE%A2%E4%B8%AD%E8%A1%8C",
+      "detail": "《客中行》全文，依通行本整理简体与标点，参见修订版 1748045。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

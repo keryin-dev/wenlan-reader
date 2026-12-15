@@ -1,0 +1,59 @@
+{
+  "id": "qiu-ci",
+  "title": "秋词二首·其一",
+  "authorId": "liu-yu-xi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "秋日",
+    "旷达"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一只鹤破云而上，带走了千百年的悲秋成见。",
+  "reason": "",
+  "lines": [
+    "自古逢秋悲寂寥，",
+    "我言秋日胜春朝。",
+    "晴空一鹤排云上，",
+    "便引诗情到碧霄。"
+  ],
+  "translation": [
+    "自古遇到秋天人们就为冷清而伤感，",
+    "我却说秋日胜过春晨。",
+    "晴空中一只鹤推开云层直上，",
+    "便把我的诗兴引到了青天。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    { "id": "qiu-ci-spring", "line": 1, "quote": "春朝", "reading": "chūn zhāo", "text": "春日，与上文的秋日相对。" },
+    {
+      "id": "qiu-ci-note-1",
+      "line": 2,
+      "quote": "排",
+      "text": "推开。"
+    },
+    {
+      "id": "qiu-ci-note-2",
+      "line": 3,
+      "quote": "碧霄",
+      "text": "青天。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 秋词二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E8%A9%9E_(%E5%8A%89%E7%A6%B9%E9%8C%AB)",
+      "detail": "《秋词二首·其一》全文，依通行本整理简体与标点，参见修订版 1983596。选“自古逢秋悲寂寥”一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

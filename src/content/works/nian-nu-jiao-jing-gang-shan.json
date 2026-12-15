@@ -1,0 +1,36 @@
+{
+  "id": "nian-nu-jiao-jing-gang-shan",
+  "title": "念奴娇·井冈山",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·念奴娇",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1965",
+  "topics": [
+    "山河",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "重访井冈山时写下的另一阕词，由山间道路追忆当年的人和事。",
+  "idea": "重回旧地，词人衡量的是记忆与眼前景物之间的距离，也在追问哪些事物能够留存。",
+  "reason": "可以和同年写的《水调歌头·重上井冈山》并读，对比两首词里的道路、山峰和旧日同伴。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

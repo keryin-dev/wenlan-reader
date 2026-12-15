@@ -1,0 +1,67 @@
+{
+  "id": "chi-le-ge",
+  "title": "敕勒歌",
+  "authorId": "bei-chao",
+  "form": "poetry",
+  "subform": "民歌",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南北朝",
+  "country": "中国",
+  "yearLabel": "南北朝",
+  "topics": [
+    "自然",
+    "山河"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "阴山下的草原像一座大帐，风来才看清草里的牛羊。",
+  "reason": "末句让静止的远景动了起来。",
+  "lines": [
+    "敕勒川，阴山下。",
+    "天似穹庐，笼盖四野。",
+    "天苍苍，野茫茫。",
+    "风吹草低见牛羊。"
+  ],
+  "translation": [
+    "敕勒人的平川在阴山脚下。",
+    "天空像圆顶毡帐，罩住四方原野。",
+    "天青苍苍，原野茫茫。",
+    "风吹草伏，露出一群群牛羊。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chi-le-ge-note-1",
+      "line": 0,
+      "quote": "敕勒",
+      "text": "古代北方族名。",
+      "reading": "chì lè"
+    },
+    {
+      "id": "chi-le-ge-note-2",
+      "line": 1,
+      "quote": "穹庐",
+      "text": "圆顶的毡帐。",
+      "reading": "qióng lú"
+    },
+    {
+      "id": "chi-le-ge-note-3",
+      "line": 3,
+      "quote": "见",
+      "text": "同现，显露。",
+      "reading": "xiàn"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 敕勒歌",
+      "url": "https://zh.wikisource.org/wiki/%E6%95%95%E5%8B%92%E6%AD%8C",
+      "detail": "《敕勒歌》全文，依通行本整理简体与标点，参见修订版 12232684。传唱背景见来源页，录汉语传本。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

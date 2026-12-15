@@ -1,0 +1,52 @@
+{
+  "id": "min-nong-er",
+  "title": "悯农二首·其二",
+  "authorId": "li-shen",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "劳动",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "从田里的一滴汗，追到盘里的一粒饭。",
+  "reason": "",
+  "lines": [
+    "锄禾日当午，",
+    "汗滴禾下土。",
+    "谁知盘中餐，",
+    "粒粒皆辛苦。"
+  ],
+  "translation": [
+    "正午烈日下在禾田锄草，",
+    "汗珠滴进禾苗下的泥土。",
+    "谁能体会盘中的饭食，",
+    "每一粒都凝着辛苦？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "min-nong-er-note-1",
+      "line": 0,
+      "quote": "锄禾",
+      "text": "给禾苗松土除草。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 悯农二首·其二",
+      "url": "https://zh.wikisource.org/wiki/%E6%86%AB%E8%BE%B2_(%E6%9D%8E%E7%B4%B3)",
+      "detail": "《悯农二首·其二》全文，依通行本整理简体与标点，参见修订版 1777155。选“锄禾日当午”一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

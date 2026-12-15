@@ -1,0 +1,74 @@
+{
+  "id": "you-shan-xi-cun",
+  "title": "游山西村",
+  "authorId": "lu-you",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "田园",
+    "游兴",
+    "闲适"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一顿农家饭，一路山水，一场春社，让人想要拄杖踏月再来。",
+  "reason": "",
+  "lines": [
+    "莫笑农家腊酒浑，",
+    "丰年留客足鸡豚。",
+    "山重水复疑无路，",
+    "柳暗花明又一村。",
+    "箫鼓追随春社近，",
+    "衣冠简朴古风存。",
+    "从今若许闲乘月，",
+    "拄杖无时夜叩门。"
+  ],
+  "translation": [
+    "别笑农家腊月酿的酒浑浊，",
+    "丰年留客有足够的鸡肉猪肉。",
+    "山水重重让人疑心已无路可走，",
+    "忽见柳荫浓花色明又是一座村庄。",
+    "箫鼓声相随春社快到了，",
+    "衣冠朴素还保留着古风。",
+    "往后若许我趁着月色来闲游，",
+    "我会随时拄杖夜里来敲门。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "you-shan-xi-cun-note-1",
+      "line": 1,
+      "quote": "鸡豚",
+      "text": "鸡和猪，指待客菜肴。"
+    },
+    {
+      "id": "you-shan-xi-cun-note-2",
+      "line": 4,
+      "quote": "春社",
+      "text": "春季祭祀土地神的日子。"
+    },
+    {
+      "id": "you-shan-xi-cun-note-3",
+      "line": 2,
+      "quote": "山重",
+      "text": "山峦重叠。",
+      "reading": "shān chóng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 游山西村",
+      "url": "https://zh.wikisource.org/wiki/%E9%81%8A%E5%B1%B1%E8%A5%BF%E6%9D%91",
+      "detail": "《游山西村》全文，依通行本整理简体与标点，参见修订版 902696。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

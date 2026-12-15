@@ -1,0 +1,59 @@
+{
+  "id": "za-shi",
+  "title": "杂诗三首·其二",
+  "authorId": "wang-wei",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "思乡",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "遇上故乡来人，只问窗前那一树梅花。",
+  "reason": "",
+  "lines": [
+    "君自故乡来，",
+    "应知故乡事。",
+    "来日绮窗前，",
+    "寒梅著花未？"
+  ],
+  "translation": [
+    "你从我的故乡来，",
+    "想必知道家乡的事。",
+    "你来的那天雕花窗前，",
+    "那株寒梅开花了没有？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "za-shi-note-1",
+      "line": 2,
+      "quote": "绮窗",
+      "text": "雕饰精美的窗。"
+    },
+    {
+      "id": "za-shi-note-2",
+      "line": 3,
+      "quote": "著花",
+      "text": "开花。",
+      "reading": "zhuó huā"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 杂诗三首·其二",
+      "url": "https://zh.wikisource.org/wiki/%E9%9B%9C%E8%A9%A9_(%E5%90%9B%E8%87%AA%E6%95%85%E9%84%89%E4%BE%86)",
+      "detail": "《杂诗三首·其二》全文，依通行本整理简体与标点，参见修订版 2172055。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

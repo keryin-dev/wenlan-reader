@@ -1,0 +1,27 @@
+{
+  "id": "qing-ping-le-hui-chang",
+  "title": "清平乐·会昌",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·清平乐",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1934",
+  "topics": ["登高", "山河", "行旅"],
+  "mood": "still",
+  "mode": "online",
+  "summary": "天还没亮，行路人已经上山。越过一道道山岭，视线才从会昌伸向更远的南方。",
+  "idea": "天还未亮就登山远望，朝霞和层峦带来一刻开阔，也让行路人重新看待前方的路。",
+  "reason": "从东方渐亮的天空看到南方群山，词中方位的变化清楚地留下了登临者转身的轨迹。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["晨光未明时的出发", "上片怎样把山路写成行人的感受", "下片由一峰望向南粤群山"],
+  "sources": [
+    { "label": "中华诗库 · 清平乐·会昌", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#12", "detail": "《毛泽东诗词选》第 12 篇，署 1934 年夏。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ye-yu-ji-bei",
+  "title": "夜雨寄北",
+  "authorId": "li-shang-yin",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "相思",
+    "旅夜",
+    "细雨"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "此夜的巴山雨，在想象中已成了来日相聚时的谈资。",
+  "reason": "",
+  "lines": [
+    "君问归期未有期，",
+    "巴山夜雨涨秋池。",
+    "何当共剪西窗烛，",
+    "却话巴山夜雨时。"
+  ],
+  "translation": [
+    "你问我何时回去我还没有定期，",
+    "巴山的夜雨涨满了秋池。",
+    "何时能和你在西窗下一同剪烛花，",
+    "再说起今日巴山夜雨的光景。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ye-yu-ji-bei-note-1",
+      "line": 2,
+      "quote": "何当",
+      "text": "什么时候才能。"
+    },
+    {
+      "id": "ye-yu-ji-bei-note-2",
+      "line": 3,
+      "quote": "却话",
+      "text": "回头再谈。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 夜雨寄北",
+      "url": "https://zh.wikisource.org/wiki/%E5%A4%9C%E9%9B%A8%E5%AF%84%E5%8C%97",
+      "detail": "《夜雨寄北》全文，依通行本整理简体与标点，参见修订版 1566402。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

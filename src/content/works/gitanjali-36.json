@@ -1,0 +1,59 @@
+{
+  "id": "gitanjali-36",
+  "title": "Gitanjali · 36",
+  "authorId": "tagore",
+  "form": "poetry",
+  "subform": "散文诗",
+  "language": "en",
+  "originalLanguage": "bn",
+  "era": "十九至二十世纪",
+  "country": "印度",
+  "yearLabel": "1912 年英译本",
+  "topics": [
+    "信仰",
+    "品格"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "说话者祈求获得力量，也祈求懂得交出自己的力量。",
+  "reason": "",
+  "lines": [
+    "This is my prayer to thee, my lord—strike, strike at the root of penury in my heart.",
+    "Give me the strength lightly to bear my joys and sorrows.",
+    "Give me the strength to make my love fruitful in service.",
+    "Give me the strength never to disown the poor or bend my knees before insolent might.",
+    "Give me the strength to raise my mind high above daily trifles.",
+    "And give me the strength to surrender my strength to thy will with love."
+  ],
+  "translation": [
+    "我的主，这是我向你的祷告，劈下去吧，劈向我心中贫乏的根。",
+    "赐我力量，让我轻轻担起自己的悲欢。",
+    "赐我力量，让我的爱在为人效力时结出果实。",
+    "赐我力量，使我永不背弃穷人，也不在傲慢的强权前屈膝。",
+    "赐我力量，使我的心远远高过日常琐事。",
+    "也赐我力量，让我怀着爱，把自己的力量交给你的意旨。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "gitanjali-36-note-1",
+      "line": 0,
+      "quote": "penury",
+      "text": "贫乏、困窘。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #7164 · Gitanjali",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "detail": "按作者英文自译本第 36 篇完整分段，合并纯文本硬换行。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "Rabindranath Tagore",
+  "englishEdition": "Gitanjali (Song Offerings) · Project Gutenberg #7164",
+  "chineseTitle": "吉檀迦利 · 36"
+}

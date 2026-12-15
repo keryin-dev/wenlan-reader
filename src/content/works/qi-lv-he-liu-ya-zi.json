@@ -1,0 +1,41 @@
+{
+  "id": "qi-lv-he-liu-ya-zi",
+  "title": "七律·和柳亚子先生",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1949",
+  "topics": [
+    "友情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "从广州旧识写到北平重逢，再用昆明湖和富春江回应友人的归隐之意。",
+  "idea": "诗人以故交的口吻劝朋友放宽眼界，在旧日情谊中安放对方眼下的失意。",
+  "reason": "结尾把眼前的昆明湖同严子陵隐居的富春江并列，地名之间藏着一句委婉而亲切的劝说。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 七律·和柳亚子先生",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#20",
+      "detail": "《毛泽东诗词选》第 20 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

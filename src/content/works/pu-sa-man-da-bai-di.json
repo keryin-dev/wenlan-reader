@@ -1,0 +1,27 @@
+{
+  "id": "pu-sa-man-da-bai-di",
+  "title": "菩萨蛮·大柏地",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·菩萨蛮",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1933",
+  "topics": ["夕照", "回忆", "山河"],
+  "mood": "still",
+  "mode": "online",
+  "summary": "夏日阵雨刚过，一道彩虹横在山前。词人的目光从天边落到村墙，旧战场的痕迹在暮色里显现。",
+  "idea": "旧日的创伤没有消失，重访者却从雨后山色中看到了新的生机。",
+  "reason": "先记住彩虹的颜色，再看末尾墙上的痕迹。两处相隔数年的景象在一场雨后叠在了一起。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["开篇七种颜色的排列", "雨后斜阳里的山峰", "从村墙上的旧痕回看今昔"],
+  "sources": [
+    { "label": "中华诗库 · 菩萨蛮·大柏地", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#11", "detail": "《毛泽东诗词选》第 11 篇，署 1933 年夏。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

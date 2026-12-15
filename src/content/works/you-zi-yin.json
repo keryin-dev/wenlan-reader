@@ -1,0 +1,62 @@
+{
+  "id": "you-zi-yin",
+  "title": "游子吟",
+  "authorId": "meng-jiao",
+  "form": "poetry",
+  "subform": "乐府",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "亲情",
+    "远行"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "儿子即将远行，母亲把归期的牵挂缝进针脚。",
+  "reason": "",
+  "lines": [
+    "慈母手中线，",
+    "游子身上衣。",
+    "临行密密缝，",
+    "意恐迟迟归。",
+    "谁言寸草心，",
+    "报得三春晖。"
+  ],
+  "translation": [
+    "慈母手里的针线，",
+    "缝成游子身上的衣裳。",
+    "临走前一针一针缝得密密，",
+    "只怕孩子要很久才能回来。",
+    "谁说小草这样的一点心意，",
+    "能报答整个春天的阳光？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "you-zi-yin-note-1",
+      "line": 5,
+      "quote": "三春",
+      "text": "春季三个月。"
+    },
+    {
+      "id": "you-zi-yin-note-2",
+      "line": 5,
+      "quote": "晖",
+      "text": "阳光。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 游子吟",
+      "url": "https://zh.wikisource.org/wiki/%E9%81%8A%E5%AD%90%E5%90%9F_(%E5%AD%9F%E9%83%8A)",
+      "detail": "《游子吟》全文，依通行本整理简体与标点，参见修订版 1982411。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

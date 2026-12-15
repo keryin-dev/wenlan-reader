@@ -1,0 +1,52 @@
+{
+  "id": "shi-hui-yin",
+  "title": "石灰吟",
+  "authorId": "yu-qian",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "明",
+  "country": "中国",
+  "yearLabel": "明",
+  "topics": [
+    "咏物",
+    "坚守"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "写石灰从山中开凿到烧成白灰的一生，落脚在清白二字。",
+  "reason": "",
+  "lines": [
+    "千锤万凿出深山，",
+    "烈火焚烧若等闲。",
+    "粉骨碎身全不怕，",
+    "要留清白在人间。"
+  ],
+  "translation": [
+    "经千锤万凿才走出深山，",
+    "熊熊烈火烧来只当平常。",
+    "浑身碎成粉末也毫不惧怕，",
+    "要把一片清白留在人间。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shi-hui-yin-note-1",
+      "line": 1,
+      "quote": "等闲",
+      "text": "寻常、平常。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 石灰吟",
+      "url": "https://zh.wikisource.org/wiki/%E8%A9%A0%E7%9F%B3%E7%81%B0",
+      "detail": "《石灰吟》全文，依通行本整理简体与标点，参见修订版 2554888。亦题《咏石灰》，取“万凿”“粉骨碎身”“全不怕”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

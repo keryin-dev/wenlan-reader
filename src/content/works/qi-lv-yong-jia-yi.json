@@ -1,0 +1,36 @@
+{
+  "id": "qi-lv-yong-jia-yi",
+  "title": "七律·咏贾谊",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "年代未详",
+  "topics": [
+    "历史",
+    "怀古"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "从贾谊的政论和经历评说汉代君臣。与同题材的七绝分列。",
+  "idea": "诗人从贾谊的才华与失意谈到个人遭际和政治抱负之间的落差。",
+  "reason": "同李商隐《贾生》对读，一首着眼君王问了什么，一首回顾才士的一生，两种写法各有锋芒。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

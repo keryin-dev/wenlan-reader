@@ -1,0 +1,59 @@
+{
+  "id": "yuan-ri",
+  "title": "元日",
+  "authorId": "wang-an-shi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "春日",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "爆竹、酒香、朝日与新桃符，合成元日的清晨。",
+  "reason": "",
+  "lines": [
+    "爆竹声中一岁除，",
+    "春风送暖入屠苏。",
+    "千门万户曈曈日，",
+    "总把新桃换旧符。"
+  ],
+  "translation": [
+    "爆竹声中旧年过去，",
+    "春风把暖意送进屠苏酒。",
+    "初升的太阳照遍千家万户，",
+    "家家都换下旧桃符贴上新的。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "yuan-ri-note-1",
+      "line": 1,
+      "quote": "屠苏",
+      "text": "旧俗新年所饮的酒。"
+    },
+    {
+      "id": "yuan-ri-note-2",
+      "line": 2,
+      "quote": "曈曈",
+      "text": "日初出时明亮的样子。",
+      "reading": "tóng tóng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 元日",
+      "url": "https://zh.wikisource.org/wiki/%E5%85%83%E6%97%A5_(%E7%8E%8B%E5%AE%89%E7%9F%B3)",
+      "detail": "《元日》全文，依通行本整理简体与标点，参见修订版 2026880。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

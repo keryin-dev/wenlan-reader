@@ -1,0 +1,91 @@
+{
+  "id": "wu-liu-xian-sheng-zhuan",
+  "title": "五柳先生传",
+  "authorId": "tao-yuan-ming",
+  "form": "essay",
+  "subform": "传记",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东晋",
+  "country": "中国",
+  "yearLabel": "东晋",
+  "topics": [
+    "阅读",
+    "饮酒",
+    "品格"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "先生的姓名和籍贯都无从得知，唯独读书、饮酒、写作时的样子格外清楚。",
+  "reason": "",
+  "lines": [
+    "先生不知何许人也，亦不详其姓字。宅边有五柳树，因以为号焉。",
+    "闲静少言，不慕荣利。好读书，不求甚解，每有会意，便欣然忘食。性嗜酒，家贫不能常得。亲旧知其如此，或置酒而招之。造饮辄尽，期在必醉，既醉而退，曾不吝情去留。环堵萧然，不蔽风日；短褐穿结，箪瓢屡空——晏如也。常著文章自娱，颇示己志。忘怀得失，以此自终。",
+    "赞曰：黔娄之妻有言：“不戚戚于贫贱，不汲汲于富贵。”极其言，兹若人之俦乎？酣觞赋诗，以乐其志。无怀氏之民欤！葛天氏之民欤！"
+  ],
+  "translation": [
+    "先生不知是哪里人，也不清楚他的姓和字。住宅旁有五棵柳树，便用它们作了自己的别号。",
+    "他安静少言，不羡慕荣华利禄。喜欢读书，不在一字一句上深究，每逢领会了书里的意思，就高兴得忘了吃饭。生性喜爱饮酒，家里穷，不能常有酒喝。亲友知道他这个脾性，有时就备酒请他。到了便把酒喝光，非醉不可，醉了就走，去留从不牵挂。四壁空空，挡不住风和日头，粗布短衣破了又补，饭篮和水瓢常常是空的，他却安然自若。时常写文章自娱，也颇能表明自己的心志。他忘却得失，就这样过完一生。",
+    "赞语说，黔娄的妻子曾说：“不为贫贱忧愁，不为富贵奔忙。”推究这番话，先生大概与黔娄是同一类人吧？尽兴喝酒，吟诗作赋，借此使自己的心志得到欢悦。他是无怀氏治下的百姓吗？还是葛天氏治下的百姓呢？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "wu-liu-xian-sheng-zhuan-note-1",
+      "line": 0,
+      "quote": "何许",
+      "text": "什么地方。"
+    },
+    {
+      "id": "wu-liu-xian-sheng-zhuan-note-2",
+      "line": 1,
+      "quote": "好读书",
+      "text": "爱好读书。",
+      "reading": "hào dú shū"
+    },
+    {
+      "id": "wu-liu-xian-sheng-zhuan-note-3",
+      "line": 1,
+      "quote": "造",
+      "text": "到，往。"
+    },
+    {
+      "id": "wu-liu-xian-sheng-zhuan-note-4",
+      "line": 1,
+      "quote": "曾不",
+      "text": "竟不。",
+      "reading": "zēng bù"
+    },
+    {
+      "id": "wu-liu-xian-sheng-zhuan-note-5",
+      "line": 1,
+      "quote": "短褐",
+      "text": "粗布短衣。",
+      "reading": "duǎn hè"
+    },
+    {
+      "id": "wu-liu-xian-sheng-zhuan-note-6",
+      "line": 1,
+      "quote": "晏如",
+      "text": "安然自若。"
+    },
+    {
+      "id": "wu-liu-xian-sheng-zhuan-note-7",
+      "line": 2,
+      "quote": "俦",
+      "text": "同类。",
+      "reading": "chóu"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 五柳先生传",
+      "url": "https://zh.wikisource.org/wiki/%E4%BA%94%E6%9F%B3%E5%85%88%E7%94%9F%E5%82%B3",
+      "detail": "《五柳先生传》全文，依通行本整理简体与标点，参见修订版 14009482。含篇末赞语。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

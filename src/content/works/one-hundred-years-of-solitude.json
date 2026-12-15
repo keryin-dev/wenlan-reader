@@ -1,0 +1,31 @@
+{
+  "id": "one-hundred-years-of-solitude",
+  "title": "One Hundred Years of Solitude",
+  "chineseTitle": "百年孤独",
+  "originalTitle": "Cien años de soledad",
+  "authorId": "garcia-marquez",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "es",
+  "englishTranslator": "Gregory Rabassa",
+  "englishEdition": "Penguin · One Hundred Years of Solitude · ISBN 9780241968581",
+  "era": "二十世纪",
+  "country": "哥伦比亚",
+  "yearLabel": "1967",
+  "topics": ["家族", "孤独", "历史"],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "布恩迪亚家族在马孔多落脚。几代人重复着相似的名字与愿望，小镇也从与世隔绝走到铁路通达，再被漫长的雨水冲刷。",
+  "idea": "布恩迪亚家的人反复使用祖辈的名字，也常常重演他们的孤独。小镇的记忆同样面临消失。",
+  "reason": "记下几位同名人物各自着迷的事，会比单记辈分更有帮助。冰块、金鱼与羊皮卷都是辨认时间的线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["马孔多的建立与吉卜赛人的来访", "反复出现的姓名和战争", "铁路、香蕉公司与大雨", "羊皮卷上的家族往事"],
+  "sources": [
+    { "label": "Penguin · One Hundred Years of Solitude", "url": "https://www.penguin.co.uk/books/482987/one-hundred-years-of-solitude-by-marquez-gabriel-garcia/9780241968581", "detail": "西班牙语原作出版于 1967 年。英文书目采用 Gregory Rabassa 译本，ISBN 9780241968581。", "type": "reference" }
+  ],
+  "rights": { "pending": "both", "text": "仅提供书目信息和文澜选读编写的导读，不收录原作或第三方译文。" }
+}

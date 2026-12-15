@@ -1,0 +1,79 @@
+{
+  "id": "qing-yu-an-yuan-xi",
+  "title": "青玉案·元夕",
+  "authorId": "xin-qi-ji",
+  "form": "poetry",
+  "subform": "词·青玉案",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "夜",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "元夕灯市人潮如织，词人却把目光停在灯火稀疏处。",
+  "reason": "上片写满一城声光，下片用一次回头收住。",
+  "lines": [
+    "东风夜放花千树，",
+    "更吹落、星如雨。",
+    "宝马雕车香满路。",
+    "凤箫声动，玉壶光转，",
+    "一夜鱼龙舞。",
+    "",
+    "蛾儿雪柳黄金缕，",
+    "笑语盈盈暗香去。",
+    "众里寻他千百度，",
+    "蓦然回首，那人却在，",
+    "灯火阑珊处。"
+  ],
+  "translation": [
+    "一夜东风吹开千树灯花，",
+    "又吹落满天星火，如雨纷纷。",
+    "骏马拉着雕花车，香气满街。",
+    "凤箫声起，明月流转，",
+    "鱼龙花灯舞了一夜。",
+    "",
+    "女子们戴着闹蛾、雪柳和金线饰物，",
+    "一路轻声说笑，留下一缕幽香。",
+    "我在人群里找了那人千百遍，",
+    "猛然回头，那人竟站在",
+    "灯火已渐稀落的地方。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "qing-yu-an-yuan-xi-note-1",
+      "line": 3,
+      "quote": "玉壶",
+      "text": "这里常解作明月。"
+    },
+    {
+      "id": "qing-yu-an-yuan-xi-note-2",
+      "line": 9,
+      "quote": "蓦然",
+      "text": "忽然。",
+      "reading": "mò rán"
+    },
+    {
+      "id": "qing-yu-an-yuan-xi-note-3",
+      "line": 10,
+      "quote": "阑珊",
+      "text": "将尽、稀疏。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 青玉案·元夕",
+      "url": "https://zh.wikisource.org/wiki/%E9%9D%92%E7%8E%89%E6%A1%88_(%E8%BE%9B%E6%A3%84%E7%96%BE)",
+      "detail": "《青玉案·元夕》全文，依通行本整理简体与标点，参见修订版 12969983。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

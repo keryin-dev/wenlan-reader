@@ -1,0 +1,73 @@
+{
+  "id": "chang-xiang-si",
+  "title": "长相思·山一程",
+  "authorId": "na-lan",
+  "form": "poetry",
+  "subform": "词·长相思",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "思乡",
+    "雪",
+    "旅夜"
+  ],
+  "mood": "snow",
+  "mode": "full",
+  "summary": "白天山水一程程，入夜风雪一更更，故乡从声音里浮现。",
+  "reason": "",
+  "lines": [
+    "山一程，水一程，",
+    "身向榆关那畔行，",
+    "夜深千帐灯。",
+    "",
+    "风一更，雪一更，",
+    "聒碎乡心梦不成，",
+    "故园无此声。"
+  ],
+  "translation": [
+    "翻过一程山，又渡一程水，",
+    "一路向山海关那边走去，",
+    "深夜千万座帐篷还亮着灯。",
+    "",
+    "风刮过一更，雪又下了一更，",
+    "嘈杂声搅碎乡思，难以成梦，",
+    "故乡从没有这样的声音。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chang-xiang-si-note-1",
+      "line": 1,
+      "quote": "榆关",
+      "text": "山海关。"
+    },
+    {
+      "id": "chang-xiang-si-note-2",
+      "line": 4,
+      "quote": "更",
+      "text": "旧时夜间计时单位。",
+      "reading": "gēng"
+    },
+    {
+      "id": "chang-xiang-si-note-3",
+      "line": 5,
+      "quote": "聒",
+      "text": "声响嘈杂。",
+      "reading": "guō"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 长相思·山一程",
+      "url": "https://zh.wikisource.org/wiki/%E9%95%B7%E7%9B%B8%E6%80%9D_(%E7%B4%8D%E8%98%AD%E6%80%A7%E5%BE%B7)",
+      "detail": "《长相思·山一程》全文，依通行本整理简体与标点，参见修订版 2070325。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

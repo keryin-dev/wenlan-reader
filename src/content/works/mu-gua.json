@@ -1,0 +1,67 @@
+{
+  "id": "mu-gua",
+  "title": "木瓜",
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "友情",
+    "誓言"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "收到一枚果子，回赠一块美玉。",
+  "reason": "三次说起回报，又三次申明心意远超过回报。",
+  "lines": [
+    "投我以木瓜，报之以琼琚。",
+    "匪报也，永以为好也！",
+    "",
+    "投我以木桃，报之以琼瑶。",
+    "匪报也，永以为好也！",
+    "",
+    "投我以木李，报之以琼玖。",
+    "匪报也，永以为好也！"
+  ],
+  "translation": [
+    "你送我一枚木瓜，我回赠一块佩玉。",
+    "哪里只为答谢，愿我们永远相好！",
+    "",
+    "你送我一枚木桃，我回赠一块美玉。",
+    "哪里只为答谢，愿我们永远相好！",
+    "",
+    "你送我一枚木李，我回赠一块玉石。",
+    "哪里只为答谢，愿我们永远相好！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "mu-gua-note-1",
+      "line": 0,
+      "quote": "琼琚",
+      "text": "精美的佩玉。",
+      "reading": "qióng jū"
+    },
+    {
+      "id": "mu-gua-note-2",
+      "line": 1,
+      "quote": "匪",
+      "text": "同非。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 木瓜",
+      "url": "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E6%9C%A8%E7%93%9C",
+      "detail": "《木瓜》全文，依通行本整理简体与标点，参见修订版 2387058。《国风·卫风》，三章。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ti-xi-lin-bi",
+  "title": "题西林壁",
+  "authorId": "su-shi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "山水",
+    "哲理"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "看山的位置变了，山的模样也随之改变。",
+  "reason": "",
+  "lines": [
+    "横看成岭侧成峰，",
+    "远近高低各不同。",
+    "不识庐山真面目，",
+    "只缘身在此山中。"
+  ],
+  "translation": [
+    "横看是连绵山岭侧看是高峰，",
+    "远近高低看去各有不同。",
+    "认不清庐山的真正面貌，",
+    "只因自己正在这山中。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ti-xi-lin-bi-note-1",
+      "line": 3,
+      "quote": "缘",
+      "text": "因为。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 题西林壁",
+      "url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%A5%BF%E6%9E%97%E5%A3%81_(%E8%98%87%E8%BB%BE)",
+      "detail": "《题西林壁》全文，依通行本整理简体与标点，参见修订版 8732088。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

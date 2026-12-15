@@ -1,0 +1,67 @@
+{
+  "id": "bo-chuan-gua-zhou",
+  "title": "泊船瓜洲",
+  "authorId": "wang-an-shi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "江南",
+    "思乡",
+    "月色"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "故乡隔着几重山，春风已先一步绿遍江岸。",
+  "reason": "",
+  "lines": [
+    "京口瓜洲一水间，",
+    "钟山只隔数重山。",
+    "春风又绿江南岸，",
+    "明月何时照我还？"
+  ],
+  "translation": [
+    "京口与瓜洲只隔一江水，",
+    "钟山也不过隔着几重山。",
+    "春风又吹绿了江南两岸，",
+    "明月什么时候能照我回家？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "bo-chuan-gua-zhou-note-1",
+      "line": 1,
+      "quote": "钟山",
+      "text": "在今南京。"
+    },
+    {
+      "id": "bo-chuan-gua-zhou-note-2",
+      "line": 1,
+      "quote": "数重山",
+      "text": "几层山。",
+      "reading": "shù chóng shān"
+    },
+    {
+      "id": "bo-chuan-gua-zhou-note-3",
+      "line": 3,
+      "quote": "还",
+      "text": "回去。",
+      "reading": "huán"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 泊船瓜洲",
+      "url": "https://zh.wikisource.org/wiki/%E6%B3%8A%E8%88%B9%E7%93%9C%E6%B4%B2",
+      "detail": "《泊船瓜洲》全文，依通行本整理简体与标点，参见修订版 2546238。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

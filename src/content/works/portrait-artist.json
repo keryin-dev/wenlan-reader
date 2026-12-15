@@ -1,0 +1,61 @@
+{
+  "id": "portrait-artist",
+  "title": "A Portrait of the Artist as a Young Man",
+  "authorId": "joyce",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "二十世纪",
+  "topics": [
+    "创作",
+    "信仰",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "斯蒂芬从童年的感官印象走到青年时期的艺术选择，叙述语言也随他成长。",
+  "idea": "斯蒂芬在家庭、信仰与民族的召唤之间寻找自己的语言，逐渐决定怎样成为艺术家。",
+  "reason": "开头的句子像孩子刚刚学会讲故事，往后的语言随人物一起长大，末尾日记的口气又与前面不同。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · A Portrait of the Artist as a Young Man",
+      "url": "https://standardebooks.org/ebooks/james-joyce/a-portrait-of-the-artist-as-a-young-man",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #4217 · A Portrait of the Artist as a Young Man",
+      "url": "https://www.gutenberg.org/ebooks/4217",
+      "detail": "《一个青年艺术家的画像》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "james-joyce_a-portrait-of-the-artist-as-a-young-man",
+    "chapters": [
+      "epigraph",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "家庭与学校",
+    "布道与恐惧",
+    "海边的顿悟",
+    "日记与离开"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "一个青年艺术家的画像"
+}

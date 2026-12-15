@@ -1,0 +1,50 @@
+{
+  "id": "qi-lv-chang-zheng",
+  "title": "七律·长征",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": [
+    "山河",
+    "行旅",
+    "坚韧"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "诗从长征途中翻山渡水的经历写起，沿五岭、乌蒙、金沙江和大渡河一路推进。到岷山雪后，镜头从沿途险境转向同行者的笑脸。",
+  "idea": "行军者用自己的脚步重新衡量山河。原本巨大的险阻在回望中缩小，走过险境的感受却依然鲜明。",
+  "reason": "先看五岭和乌蒙被比成多小的事物，再读金沙江与大渡河带来的冷暖。七律的两组对仗，分别写出了眼中所见和身上所感。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 七律·长征",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#15",
+      "detail": "《毛泽东诗词选》第 15 篇，题作七律《长征》。"
+    },
+    {
+      "label": "维基百科 · 七律·长征",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%83%E5%BE%8B%C2%B7%E9%95%BF%E5%BE%81",
+      "detail": "《七律·长征》书目与背景资料，参见修订版 92693686。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "首联总写远行",
+    "五岭与乌蒙的大小对照",
+    "金沙江与大渡河的冷暖",
+    "越过雪山后的心情"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

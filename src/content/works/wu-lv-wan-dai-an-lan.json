@@ -1,0 +1,42 @@
+{
+  "id": "wu-lv-wan-dai-an-lan",
+  "title": "五律·挽戴安澜将军",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1943",
+  "topics": [
+    "哀悼",
+    "家国"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "追挽在缅甸作战殉国的戴安澜将军。有关代拟与修改的记载需结合编者说明阅读。",
+  "idea": "诗人从远征经历中追念戴安澜抵御外侮的志向，末联以壮志未改寄托哀思。",
+  "reason": "开篇用《诗经·采薇》的典故写远征，随后落到缅甸的具体地名。古代戍边人的经历与近代将领的命运由此相连。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    },
+    {
+      "label": "中共中央党史和文献研究院 · 版本研究",
+      "type": "reference",
+      "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423964-30916615.html",
+      "detail": "参阅副编作品的编校资料。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

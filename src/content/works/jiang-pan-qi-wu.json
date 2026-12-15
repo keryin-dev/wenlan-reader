@@ -1,0 +1,58 @@
+{
+  "id": "jiang-pan-qi-wu",
+  "title": "江畔独步寻花七绝句·其五",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春日",
+    "行旅"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "春风里有些困倦的行人停下脚步，忽然被一枝无人照看的桃花难住。",
+  "reason": "",
+  "lines": [
+    "黄师塔前江水东，",
+    "春光懒困倚微风。",
+    "桃花一簇开无主，",
+    "可爱深红爱浅红？"
+  ],
+  "translation": [
+    "黄师塔前江水向东流，",
+    "春日里我困倦地倚着微风。",
+    "一丛桃花自在开放无人做主，",
+    "我该爱那深红还是浅红呢？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jiang-pan-qi-wu-note-1",
+      "line": 0,
+      "quote": "黄师塔",
+      "text": "相传为成都一位僧人的墓塔。"
+    },
+    {
+      "id": "jiang-pan-qi-wu-note-2",
+      "line": 3,
+      "quote": "可",
+      "text": "这里有发问的语气。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 江畔独步寻花七绝句·其五",
+      "url": "https://zh.wikisource.org/wiki/%E6%B1%9F%E7%95%94%E7%8D%A8%E6%AD%A5%E5%B0%8B%E8%8A%B1%E4%B8%83%E7%B5%B6%E5%8F%A5",
+      "detail": "《江畔独步寻花七绝句·其五》全文，依通行本整理简体与标点，参见修订版 2608717。组诗第五首，与第六首分列。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

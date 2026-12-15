@@ -32,6 +32,7 @@
   ],
   "translationCredit": "文澜选读译写",
   "notes": [
+    { "id": "song-yuan-er-rain", "line": 0, "quote": "朝雨", "reading": "zhāo yǔ", "text": "清晨的雨。" },
     {
       "id": "song-yuan-er-note-1",
       "line": 0,

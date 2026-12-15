@@ -1,0 +1,71 @@
+{
+  "id": "chou-nu-er",
+  "title": "丑奴儿·书博山道中壁",
+  "authorId": "xin-qi-ji",
+  "form": "poetry",
+  "subform": "词·丑奴儿",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "人生",
+    "回忆",
+    "秋日"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "少年时登楼说愁，后来尝尽滋味，却只谈天气。",
+  "reason": "两片的重句相互映照，话到嘴边又咽下。",
+  "lines": [
+    "少年不识愁滋味，",
+    "爱上层楼。",
+    "爱上层楼，",
+    "为赋新词强说愁。",
+    "",
+    "而今识尽愁滋味，",
+    "欲说还休。",
+    "欲说还休，",
+    "却道“天凉好个秋”！"
+  ],
+  "translation": [
+    "年少时不懂愁是什么滋味，",
+    "总爱登上高楼。",
+    "总爱登上高楼，",
+    "为了填一首新词，硬要说自己忧愁。",
+    "",
+    "如今把愁的滋味尝了个遍，",
+    "想说，却又住口。",
+    "想说，却又住口，",
+    "只说了一句“天凉了，好一个秋天！”"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chou-nu-er-note-1",
+      "line": 3,
+      "quote": "强说愁",
+      "text": "勉强说些愁苦的话。",
+      "reading": "qiǎng shuō chóu"
+    },
+    {
+      "id": "chou-nu-er-note-2",
+      "line": 6,
+      "quote": "还休",
+      "text": "又停下来。",
+      "reading": "hái xiū"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 丑奴儿·书博山道中壁",
+      "url": "https://zh.wikisource.org/wiki/%E9%87%87%E6%A1%91%E5%AD%90_(%E8%BE%9B%E6%A3%84%E7%96%BE)",
+      "detail": "《丑奴儿·书博山道中壁》全文，依通行本整理简体与标点，参见修订版 2084803。选“少年不识愁滋味”一首，词牌又名采桑子。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

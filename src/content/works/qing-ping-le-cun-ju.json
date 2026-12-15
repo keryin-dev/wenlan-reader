@@ -1,0 +1,76 @@
+{
+  "id": "qing-ping-le-cun-ju",
+  "title": "清平乐·村居",
+  "authorId": "xin-qi-ji",
+  "form": "poetry",
+  "subform": "词·清平乐",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "田园",
+    "家庭",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "小溪边一家五口，老两口说着吴音，孩子们各有各的忙碌。",
+  "reason": "最后一个“卧”字，留住小儿的自在神态。",
+  "lines": [
+    "茅檐低小，溪上青青草。",
+    "醉里吴音相媚好，",
+    "白发谁家翁媪？",
+    "",
+    "大儿锄豆溪东，",
+    "中儿正织鸡笼。",
+    "最喜小儿亡赖，",
+    "溪头卧剥莲蓬。"
+  ],
+  "translation": [
+    "茅屋的檐又低又小，溪边草色青青。",
+    "带着醉意，用吴地方言亲热地交谈，",
+    "这是哪家的白发老两口？",
+    "",
+    "大儿子在溪东豆田锄草，",
+    "二儿子正忙着编鸡笼。",
+    "最惹人爱的是调皮的小儿子，",
+    "趴在溪头剥着莲蓬。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "qing-ping-le-cun-ju-note-1",
+      "line": 2,
+      "quote": "翁媪",
+      "text": "老翁和老妇。",
+      "reading": "wēng ǎo"
+    },
+    {
+      "id": "qing-ping-le-cun-ju-note-2",
+      "line": 6,
+      "quote": "亡赖",
+      "text": "同无赖，这里是顽皮的意思。",
+      "reading": "wú lài"
+    },
+    {
+      "id": "qing-ping-le-cun-ju-note-3",
+      "line": 7,
+      "quote": "剥",
+      "text": "去掉外皮。",
+      "reading": "bāo"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 清平乐·村居",
+      "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%B9%B3%E6%A8%82_(%E8%BE%9B%E6%A3%84%E7%96%BE)",
+      "detail": "《清平乐·村居》全文，依通行本整理简体与标点，参见修订版 263220。选“茅檐低小”一首。“亡赖”底本作“无赖”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

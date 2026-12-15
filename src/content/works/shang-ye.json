@@ -1,0 +1,64 @@
+{
+  "id": "shang-ye",
+  "title": "上邪",
+  "authorId": "han-yuefu",
+  "form": "poetry",
+  "subform": "乐府",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "汉",
+  "country": "中国",
+  "yearLabel": "汉",
+  "topics": [
+    "爱情",
+    "誓言"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "向天起誓的人，说出一个接一个不可能的条件。",
+  "reason": "直等到天地合拢，才肯说出那一个“绝”字。",
+  "lines": [
+    "上邪！",
+    "我欲与君相知，",
+    "长命无绝衰。",
+    "山无陵，江水为竭，",
+    "冬雷震震，夏雨雪，",
+    "天地合，乃敢与君绝！"
+  ],
+  "translation": [
+    "上天啊！",
+    "我愿同你相爱相知，",
+    "让这情意永远不衰不绝。",
+    "除非山峰夷平，江水干涸，",
+    "冬天雷声滚滚，夏天下雪，",
+    "天地合到一处，我才敢与你断绝！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shang-ye-note-1",
+      "line": 0,
+      "quote": "上邪",
+      "text": "呼告上天，邪为语气词。",
+      "reading": "shàng yé"
+    },
+    {
+      "id": "shang-ye-note-2",
+      "line": 4,
+      "quote": "雨雪",
+      "text": "落雪，雨用作动词。",
+      "reading": "yù xuě"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 上邪",
+      "url": "https://zh.wikisource.org/wiki/%E4%B8%8A%E9%82%AA",
+      "detail": "《上邪》全文，依通行本整理简体与标点，参见修订版 5978349。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

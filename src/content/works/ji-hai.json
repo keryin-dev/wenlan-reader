@@ -1,0 +1,59 @@
+{
+  "id": "ji-hai",
+  "title": "己亥杂诗·其五",
+  "authorId": "gong-zi-zhen",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "离愁",
+    "品格",
+    "惜春"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "辞官离京途中，落花也有了自己的归宿。",
+  "reason": "",
+  "lines": [
+    "浩荡离愁白日斜，",
+    "吟鞭东指即天涯。",
+    "落红不是无情物，",
+    "化作春泥更护花。"
+  ],
+  "translation": [
+    "夕阳西斜离愁无边，",
+    "我吟诗扬鞭向东从此远去天涯。",
+    "落花并非没有情意，",
+    "化为春泥还能滋养新花。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ji-hai-note-1",
+      "line": 1,
+      "quote": "吟鞭",
+      "text": "吟诗人手中的马鞭。"
+    },
+    {
+      "id": "ji-hai-note-2",
+      "line": 2,
+      "quote": "落红",
+      "text": "落花。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 己亥杂诗·其五",
+      "url": "https://zh.wikisource.org/wiki/%E5%B7%B1%E4%BA%A5%E9%9B%9C%E8%A9%A9",
+      "detail": "《己亥杂诗·其五》全文，依通行本整理简体与标点，参见修订版 2371331。第五首，起句“浩荡离愁白日斜”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

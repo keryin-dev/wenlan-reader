@@ -1,0 +1,42 @@
+{
+  "id": "wu-lv-zhang-guan-dao-zhong",
+  "title": "五律·张冠道中",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1947",
+  "topics": [
+    "行旅",
+    "逆境"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "陕北夜行，到了清晨，山路笼在雾里。马在北风中嘶鸣，衣服和须眉都结了冰。诗人驻足张冠道，恍若置身塞上。",
+  "idea": "诗人从骑行者的切身感受写出旅途的严寒，也写出艰苦行程中观察山野的兴味。",
+  "reason": "先听马嘶，再看霜中的鸦群。诗的视线从天地间的晨雾收近到衣服与须眉，末尾又突然放远到塞上。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    },
+    {
+      "label": "中共中央党史和文献研究院 · 版本研究",
+      "type": "reference",
+      "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423964-30916615.html",
+      "detail": "关于《张冠道中》《喜闻捷报》两首五律的传抄、用韵与写作背景，参见文中关于陕北夜行晓宿及季节的考察。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

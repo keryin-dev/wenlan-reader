@@ -1,0 +1,27 @@
+{
+  "id": "qi-lv-dong-yun",
+  "title": "七律·冬云",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1962",
+  "topics": ["雪", "咏物", "坚韧"],
+  "mood": "snow",
+  "mode": "online",
+  "summary": "层云、飞雪与寒流占满开篇的天空，诗人却在严寒中寻找暖意。末尾的梅花让视线从高空落到枝头。",
+  "idea": "严冬中的花木与风雪寄托着诗人对逆境中不同选择的判断。",
+  "reason": "诗中几次把寒冷写成可以感觉到的压力。对照末联的梅花与苍蝇，可以读出咏物中带着的讽意。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["首联的云雪与花木", "颔联一高一低的两股气流", "比较尾联的梅花与《卜算子·咏梅》中的形象"],
+  "sources": [
+    { "label": "中华诗库 · 七律·冬云", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#33", "detail": "《毛泽东诗词选》第 33 篇，署 1962 年 12 月 26 日。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

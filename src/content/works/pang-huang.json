@@ -1,0 +1,61 @@
+{
+  "id": "pang-huang",
+  "title": "彷徨",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "社会",
+    "女性",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "回乡的知识者、离家的青年与被排斥的妇女，在困境里寻找自己的说法。",
+  "idea": "一些人已经看见旧生活的问题，却很难找到持续改变它的力量，清醒有时也带来孤立。",
+  "reason": "把《在酒楼上》和《孤独者》中的重逢并读，注意讲述者同故人之间那些没有说完的话。",
+  "lines": [],
+  "catalogReason": "collection",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 彷徨",
+      "url": "https://zh.wikisource.org/wiki/%E5%BD%B7%E5%BE%A8",
+      "detail": "目录据修订版 5977069，正文按所选篇章从维基文库载入。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "祝福",
+      "弟兄",
+      "離婚",
+      "幸福的家庭",
+      "傷逝 (魯迅)",
+      "長明燈",
+      "孤獨者",
+      "高老夫子",
+      "示衆",
+      "肥皂",
+      "在酒樓上"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "祝福",
+    "在酒楼上",
+    "孤独者",
+    "伤逝",
+    "离婚"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

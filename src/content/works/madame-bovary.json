@@ -1,0 +1,96 @@
+{
+  "id": "madame-bovary",
+  "title": "Madame Bovary",
+  "authorId": "flaubert",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "十九世纪",
+  "topics": [
+    "婚姻",
+    "欲望",
+    "消费"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "爱玛在外省的婚姻生活里追逐读物许诺的浪漫，账单却一天比一天真实。",
+  "idea": "爱玛借小说和商品想象另一种生活，浪漫的许诺却在小城的人情与债务中逐一落空。",
+  "reason": "农业展览会上，情话与颁奖词交替出现。读这一场，便能体会福楼拜怎样不动声色地写出讽刺。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Madame Bovary",
+      "url": "https://standardebooks.org/ebooks/gustave-flaubert/madame-bovary/eleanor-marx-aveling",
+      "detail": "在线阅读版，依电子书书脊顺序分章。英译者 Eleanor Marx Aveling。"
+    },
+    {
+      "label": "Project Gutenberg #2413 · Madame Bovary",
+      "url": "https://www.gutenberg.org/ebooks/2413",
+      "detail": "《包法利夫人》对应英文版本。英译者 Eleanor Marx Aveling。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "gustave-flaubert_madame-bovary_eleanor-marx-aveling",
+    "chapters": [
+      "dedication",
+      "part-1",
+      "chapter-1-1",
+      "chapter-1-2",
+      "chapter-1-3",
+      "chapter-1-4",
+      "chapter-1-5",
+      "chapter-1-6",
+      "chapter-1-7",
+      "chapter-1-8",
+      "chapter-1-9",
+      "part-2",
+      "chapter-2-1",
+      "chapter-2-2",
+      "chapter-2-3",
+      "chapter-2-4",
+      "chapter-2-5",
+      "chapter-2-6",
+      "chapter-2-7",
+      "chapter-2-8",
+      "chapter-2-9",
+      "chapter-2-10",
+      "chapter-2-11",
+      "chapter-2-12",
+      "chapter-2-13",
+      "chapter-2-14",
+      "chapter-2-15",
+      "part-3",
+      "chapter-3-1",
+      "chapter-3-2",
+      "chapter-3-3",
+      "chapter-3-4",
+      "chapter-3-5",
+      "chapter-3-6",
+      "chapter-3-7",
+      "chapter-3-8",
+      "chapter-3-9",
+      "chapter-3-10",
+      "chapter-3-11"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "englishTranslator": "Eleanor Marx Aveling",
+  "englishEdition": "Standard Ebooks · Madame Bovary",
+  "contents": [
+    "修道院的阅读",
+    "舞会后的想象",
+    "恋人与商人",
+    "债务危机"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "包法利夫人"
+}

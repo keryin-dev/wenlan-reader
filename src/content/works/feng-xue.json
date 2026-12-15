@@ -1,0 +1,52 @@
+{
+  "id": "feng-xue",
+  "title": "逢雪宿芙蓉山主人",
+  "authorId": "liu-chang-qing",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "雪",
+    "旅夜"
+  ],
+  "mood": "snow",
+  "mode": "full",
+  "summary": "暮色中先见一间白屋，入夜从犬吠听到有人归来。",
+  "reason": "",
+  "lines": [
+    "日暮苍山远，",
+    "天寒白屋贫。",
+    "柴门闻犬吠，",
+    "风雪夜归人。"
+  ],
+  "translation": [
+    "日落时青山显得遥远，",
+    "天寒更显茅屋简陋。",
+    "柴门边传来狗叫声，",
+    "风雪之夜有人归来。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "feng-xue-note-1",
+      "line": 1,
+      "quote": "白屋",
+      "text": "未经涂饰的简陋房屋。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 逢雪宿芙蓉山主人",
+      "url": "https://zh.wikisource.org/wiki/%E9%80%A2%E9%9B%AA%E5%AE%BF%E8%8A%99%E8%93%89%E5%B1%B1%E4%B8%BB%E4%BA%BA",
+      "detail": "《逢雪宿芙蓉山主人》全文，依通行本整理简体与标点，参见修订版 1990520。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "na-han",
+  "title": "呐喊",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1923",
+  "topics": [
+    "社会",
+    "讽刺",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从鲁镇的酒铺到故乡的田野，小说里有人发出疑问，有人在旁边看热闹。",
+  "idea": "小说写出旁观者的麻木、求变者的孤独，也保留了唤醒他人的微弱希望。",
+  "reason": "先读《自序》中的铁屋比喻，再看《药》的坟场和《故乡》的路，能理解鲁迅为何反复斟酌小说的结尾。",
+  "lines": [],
+  "catalogReason": "collection",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 呐喊",
+      "url": "https://zh.wikisource.org/wiki/%E5%90%B6%E5%96%8A",
+      "detail": "目录据修订版 11120768，正文按所选篇章从维基文库载入。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "吶喊",
+      "狂人日記",
+      "孔乙己",
+      "藥",
+      "明天",
+      "一件小事",
+      "頭髮的故事",
+      "風波",
+      "故鄉",
+      "阿Q正傳",
+      "端午節",
+      "白光",
+      "兔和貓",
+      "鴨的喜劇",
+      "社戲"
+    ],
+    "opening": "自序"
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "自序",
+    "狂人日记",
+    "孔乙己",
+    "药",
+    "故乡",
+    "阿Q正传",
+    "社戏"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

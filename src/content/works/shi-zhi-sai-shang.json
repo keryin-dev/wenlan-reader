@@ -1,0 +1,75 @@
+{
+  "id": "shi-zhi-sai-shang",
+  "title": "使至塞上",
+  "authorId": "wang-wei",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "远行",
+    "沙漠",
+    "夕照"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "出使途中，诗人用一条直线与一轮落日勾出塞外的辽阔。",
+  "reason": "",
+  "lines": [
+    "单车欲问边，",
+    "属国过居延。",
+    "征蓬出汉塞，",
+    "归雁入胡天。",
+    "大漠孤烟直，",
+    "长河落日圆。",
+    "萧关逢候骑，",
+    "都护在燕然。"
+  ],
+  "translation": [
+    "轻车简从前去边地慰问，",
+    "我这使者经过居延。",
+    "像飘飞的蓬草出了汉塞，",
+    "又像归雁飞入北方天空。",
+    "大漠中一缕孤烟笔直上升，",
+    "长河上落日一轮浑圆。",
+    "在萧关遇到侦察的骑兵，",
+    "说都护还在燕然前线。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    { "id": "shi-zhi-sai-shang-frontier", "line": 2, "quote": "汉塞", "reading": "hàn sài", "text": "汉代的边塞，这里借指唐代边境。" },
+    {
+      "id": "shi-zhi-sai-shang-note-1",
+      "line": 1,
+      "quote": "属国",
+      "text": "借汉代官名指代出使者。"
+    },
+    {
+      "id": "shi-zhi-sai-shang-note-2",
+      "line": 6,
+      "quote": "候骑",
+      "text": "侦察的骑兵。"
+    },
+    {
+      "id": "shi-zhi-sai-shang-note-3",
+      "line": 7,
+      "quote": "燕然",
+      "text": "山名，借指前线。",
+      "reading": "yān rán"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 使至塞上",
+      "url": "https://zh.wikisource.org/wiki/%E4%BD%BF%E8%87%B3%E5%A1%9E%E4%B8%8A",
+      "detail": "《使至塞上》全文，依通行本整理简体与标点，参见修订版 1982320。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

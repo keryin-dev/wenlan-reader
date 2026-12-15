@@ -1,0 +1,41 @@
+{
+  "id": "huan-xi-sha-he-liu-ya-zi",
+  "title": "浣溪沙·和柳亚子先生",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·浣溪沙",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1950年10月",
+  "topics": [
+    "历史",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "国庆观演时写下的和词，以过去的长夜衬托眼前的歌舞。与同年十一月的和词分列。",
+  "idea": "词人把国庆晚会上的歌舞放在漫长的历史记忆中，写出他对时代变化的感受。",
+  "reason": "上片的寂静和下片的乐声形成反差。留意中间的转折，眼前一台演出怎样容纳了过去与现在。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 浣溪沙·和柳亚子先生",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#21",
+      "detail": "《毛泽东诗词选》第 21 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

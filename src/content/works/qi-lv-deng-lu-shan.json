@@ -1,0 +1,27 @@
+{
+  "id": "qi-lv-deng-lu-shan",
+  "title": "七律·登庐山",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1959",
+  "topics": ["登高", "长江", "怀古"],
+  "mood": "wind",
+  "mode": "online",
+  "summary": "沿盘山公路而上，云雨中的长江与村庄次第入眼。诗的最后，登山人隔着时代向陶渊明发问。",
+  "idea": "登临者从山路和江流想到世事的推移，眼前景色也引来与古代隐士的隔空对话。",
+  "reason": "末联请出庐山脚下的陶渊明，前面铺开的江山由此多了一位想象中的观看者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["首联的山势与盘山路", "颔联对照云雨和江流的动势", "尾联的桃源典故与《桃花源记》"],
+  "sources": [
+    { "label": "中华诗库 · 七律·登庐山", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#27", "detail": "《毛泽东诗词选》第 27 篇，署 1959 年 7 月 1 日。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

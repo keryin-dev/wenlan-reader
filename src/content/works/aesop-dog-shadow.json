@@ -1,0 +1,49 @@
+{
+  "id": "aesop-dog-shadow",
+  "title": "The Dog and the Shadow",
+  "authorId": "aesop",
+  "form": "story",
+  "subform": "fable",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊传统",
+  "country": "古希腊",
+  "yearLabel": "古希腊传统寓言",
+  "topics": [
+    "寓言",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "过桥的狗看见了水里的另一块肉。",
+  "reason": "",
+  "lines": [
+    "A DOG, crossing a bridge over a stream with a piece of flesh in his mouth, saw his own shadow in the water and took it for that of another Dog, with a piece of meat double his own in size. He immediately let go of his own, and fiercely attacked the other Dog to get his larger piece from him. He thus lost both: that which he grasped at in the water, because it was a shadow; and his own, because the stream swept it away."
+  ],
+  "translation": [
+    "一只狗嘴里叼着一块肉，走过溪上的一座桥。它看见自己在水里的影子，以为那是另一只狗，叼着一块比自己的大一倍的肉。它立刻松开嘴里的肉，猛扑向那只狗，要抢走那块更大的。结果它两头落空，水里想抢的那块只是个影子，自己原来那块又被溪水冲走了。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "aesop-dog-shadow-note-1",
+      "line": 0,
+      "quote": "shadow",
+      "text": "这里指水中的倒影。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #21 · Three Hundred Aesop’s Fables",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "detail": "按 Townsend 英译本 The Dog and the Shadow 单篇的段落录入，含篇末寓意。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "George Fyler Townsend",
+  "englishEdition": "Three Hundred Aesop’s Fables · Project Gutenberg #21",
+  "chineseTitle": "狗和倒影"
+}

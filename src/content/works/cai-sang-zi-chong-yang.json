@@ -1,0 +1,27 @@
+{
+  "id": "cai-sang-zi-chong-yang",
+  "title": "采桑子·重阳",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·采桑子",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1929",
+  "topics": ["重阳", "秋日", "时间"],
+  "mood": "wind",
+  "mode": "online",
+  "summary": "重阳年年如期而至，人的年岁却一去不回。词人从一簇黄花写到天边的秋色，重新衡量春与秋的意味。",
+  "idea": "重阳年年如约而至，人的年华却一去不返。眼前的秋色让词人从岁月流逝中重新感到欣喜。",
+  "reason": "上片两次提到重阳，下片两次拿秋色同春光相比。留意重复处换了哪几个字，感情也跟着转了弯。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["上片两次点出重阳，分别落在岁月与眼前", "黄花的香气把节日带进战地", "下片用两次春景作比，转出秋天的开阔"],
+  "sources": [
+    { "label": "中华诗库 · 采桑子·重阳", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#5", "detail": "《毛泽东诗词选》第 5 篇，署 1929 年 10 月。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

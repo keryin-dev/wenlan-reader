@@ -1,0 +1,79 @@
+{
+  "id": "tiao-tiao",
+  "title": "迢迢牵牛星",
+  "authorId": "gu-shi",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东汉",
+  "country": "中国",
+  "yearLabel": "东汉",
+  "topics": [
+    "相思",
+    "离别",
+    "夜"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "银河并不宽，两颗星却只能隔水相望。",
+  "reason": "织机的响声与无声的相望形成反差。",
+  "lines": [
+    "迢迢牵牛星，",
+    "皎皎河汉女。",
+    "纤纤擢素手，",
+    "札札弄机杼。",
+    "终日不成章，",
+    "泣涕零如雨。",
+    "河汉清且浅，",
+    "相去复几许？",
+    "盈盈一水间，",
+    "脉脉不得语。"
+  ],
+  "translation": [
+    "遥远的是牵牛星，",
+    "明亮的是银河边的织女。",
+    "她伸出纤细白净的双手，",
+    "札札地拨弄织机。",
+    "织了一天也织不成花纹，",
+    "泪水像雨一样落下。",
+    "银河清澈又浅，",
+    "两人相隔又有多远？",
+    "只隔着一湾清水，",
+    "含情相望却不能说话。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "tiao-tiao-note-1",
+      "line": 2,
+      "quote": "擢",
+      "text": "伸出。",
+      "reading": "zhuó"
+    },
+    {
+      "id": "tiao-tiao-note-2",
+      "line": 4,
+      "quote": "章",
+      "text": "织物的纹样。"
+    },
+    {
+      "id": "tiao-tiao-note-3",
+      "line": 9,
+      "quote": "脉脉",
+      "text": "含情凝望的样子。",
+      "reading": "mò mò"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 迢迢牵牛星",
+      "url": "https://zh.wikisource.org/wiki/%E8%BF%A2%E8%BF%A2%E7%89%BD%E7%89%9B%E6%98%9F",
+      "detail": "《迢迢牵牛星》全文，依通行本整理简体与标点，参见修订版 2326087。《古诗十九首》第十首，作者未定。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

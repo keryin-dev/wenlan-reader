@@ -1,0 +1,59 @@
+{
+  "id": "e-mei-shan-yue-ge",
+  "title": "峨眉山月歌",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "月色",
+    "行舟",
+    "离愁"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "一弯秋月的倒影随船出了蜀地。",
+  "reason": "五处地名一路相接，读来却只觉江水流动。",
+  "lines": [
+    "峨眉山月半轮秋，",
+    "影入平羌江水流。",
+    "夜发清溪向三峡，",
+    "思君不见下渝州。"
+  ],
+  "translation": [
+    "峨眉山头挂着半轮秋月，",
+    "月影落入平羌江中随水流。",
+    "夜里从清溪出发驶向三峡，",
+    "想你却见不到你就顺流到了渝州。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "e-mei-shan-yue-ge-note-1",
+      "line": 1,
+      "quote": "平羌江",
+      "text": "今青衣江。"
+    },
+    {
+      "id": "e-mei-shan-yue-ge-note-2",
+      "line": 3,
+      "quote": "渝州",
+      "text": "治所在今重庆一带。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 峨眉山月歌",
+      "url": "https://zh.wikisource.org/wiki/%E5%B3%A8%E7%9C%89%E5%B1%B1%E6%9C%88%E6%AD%8C",
+      "detail": "《峨眉山月歌》全文，依通行本整理简体与标点，参见修订版 482607。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

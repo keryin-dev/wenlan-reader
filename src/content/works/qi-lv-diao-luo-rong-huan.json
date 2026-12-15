@@ -1,0 +1,36 @@
+{
+  "id": "qi-lv-diao-luo-rong-huan",
+  "title": "七律·吊罗荣桓同志",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1963",
+  "topics": [
+    "哀悼",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "从共同走过的路写起，追忆罗荣桓生前在要紧时刻作出的判断。",
+  "idea": "共同经历的年月使悼念带着强烈的个人记忆，痛惜尤其落在失去一位可以商量事情的朋友上。",
+  "reason": "先读诗中回忆的具体场面，再看结尾为何改用问句，能体会谈论往事的语调怎样转成哀声。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

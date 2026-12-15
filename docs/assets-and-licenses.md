@@ -30,7 +30,7 @@
 
 ## 字体
 
-- `wenlan-cjk-serif.woff2`：基于 Google Fonts 的 Noto Serif SC 子集，字体本体按 SIL Open Font License 1.1 分发。原许可证副本保存在 `public/fonts/OFL-NotoSerifSC.txt`。
+- `wenlan-cjk-serif.woff2` 与 `wenlan-cjk-text.woff2` 均为 Google Fonts 的 Noto Serif SC 子集，字体本体按 SIL Open Font License 1.1 分发。原许可证副本保存在 `public/fonts/OFL-NotoSerifSC.txt`。
 - `source-serif-regular.woff2`：Adobe Fonts 的 Source Serif 4 Regular 网页字体，按 SIL Open Font License 1.1 分发。许可证副本保存在 `public/fonts/OFL-SourceSerif.md`。
 - `public/fonts/OFL-SourceHanSerif.txt`：Source Han Serif 字体文件页返回的 OFL 许可证副本；当前构建使用 Noto Serif SC 与 Source Serif 4 的子集。
 - `OFL-NotoSansSC.txt`：Noto Sans SC 字体许可证副本，当前界面优先使用设备系统无衬线字体，未打包这款完整字体。
@@ -41,7 +41,9 @@
 python3 scripts/build-cjk-font.py /path/to/NotoSerifSC.ttf
 ```
 
-该脚本从当前内容 JSON 和界面源码统计本地所需字符，再生成 `public/fonts/wenlan-cjk-serif.woff2` 子集。增加新的中文作品、译文或界面文案后应重新生成子集；可运行 `python3 scripts/build-cjk-font.py --check` 检查当前收录字符的覆盖。原字库来源为 [Google Fonts · Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc)。
+脚本从作品、作者资料和界面源码统计用字，生成两个互补的字库。`wenlan-cjk-serif.woff2` 在页面中预加载，覆盖界面、作品标题、首页作品及其作者姓名、今日荐读的首行预览。其余字形放入 `wenlan-cjk-text.woff2`，由浏览器在正文、译文或作者介绍需要时加载。首页和荐读列表取自 `src/content/featured.json`。
+
+增改作品、作者、选篇或界面文案后，运行 `python3 scripts/build-cjk-font.py --check`。该命令分别检查首屏字符和剩余字符，避免首页因个别缺字下载补充字库。缺字时用上述命令重新生成两个文件。原字库来源为 [Google Fonts · Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc)。
 
 ## 项目许可
 

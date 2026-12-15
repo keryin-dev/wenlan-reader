@@ -1,0 +1,44 @@
+{
+  "id": "zai-xi-yu-zhong",
+  "title": "在细雨中呼喊",
+  "authorId": "yu-hua",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1991",
+  "topics": [
+    "童真",
+    "家庭",
+    "回忆"
+  ],
+  "mood": "rain",
+  "mode": "catalog",
+  "summary": "孙光林从一个雨夜的呼喊回望童年，在两个家庭和几段友谊之间拼接往事。",
+  "idea": "孩子对陪伴和归属的渴望没有随长大消失，成年后的回忆仍在追问当初的孤独从何而来。",
+  "reason": "从雨夜那声呼喊出发，留心小说如何跳过年岁又回到同一件事，记忆的次序比日历更能解释人物。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 在细雨中呼喊",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%A8%E7%BB%86%E9%9B%A8%E4%B8%AD%E5%91%BC%E5%96%8A",
+      "detail": "《在细雨中呼喊》书目与背景资料，参见修订版 83360784。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "夜雨中的声音",
+    "南门的家与寄养生活",
+    "伙伴的离散和记忆的次序"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

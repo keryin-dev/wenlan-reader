@@ -1,0 +1,67 @@
+{
+  "id": "fu-de-gu-yuan",
+  "title": "赋得古原草送别",
+  "authorId": "bai-ju-yi",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "送别",
+    "春日",
+    "坚韧"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "原上草一岁一枯荣，末了才点出送行人的别情。",
+  "reason": "",
+  "lines": [
+    "离离原上草，",
+    "一岁一枯荣。",
+    "野火烧不尽，",
+    "春风吹又生。",
+    "远芳侵古道，",
+    "晴翠接荒城。",
+    "又送王孙去，",
+    "萋萋满别情。"
+  ],
+  "translation": [
+    "原野上的青草繁茂，",
+    "每年枯萎一回又繁盛一回。",
+    "野火也烧不尽它，",
+    "春风一吹又长了出来。",
+    "远处芳草蔓上古道，",
+    "阳光下的翠色连到荒城。",
+    "又一次送朋友远去，",
+    "茂盛的草丛里满是离情。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "fu-de-gu-yuan-note-1",
+      "line": 0,
+      "quote": "离离",
+      "text": "草木茂盛的样子。"
+    },
+    {
+      "id": "fu-de-gu-yuan-note-2",
+      "line": 6,
+      "quote": "王孙",
+      "text": "这里指远行的朋友。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 赋得古原草送别",
+      "url": "https://zh.wikisource.org/wiki/%E8%B3%A6%E5%BE%97%E5%8F%A4%E5%8E%9F%E8%8D%89%E9%80%81%E5%88%A5",
+      "detail": "《赋得古原草送别》全文，依通行本整理简体与标点，参见修订版 1981926。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "sonnet-12",
+  "title": "Sonnet 12",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": [
+    "时间",
+    "自然",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "钟声、暮色、白发、麦捆，一个个意象让时间有了形状。",
+  "reason": "",
+  "lines": [
+    "When I do count the clock that tells the time,",
+    "And see the brave day sunk in hideous night;",
+    "When I behold the violet past prime,",
+    "And sable curls, all silvered o’er with white;",
+    "When lofty trees I see barren of leaves,",
+    "Which erst from heat did canopy the herd,",
+    "And summer’s green all girded up in sheaves,",
+    "Borne on the bier with white and bristly beard,",
+    "Then of thy beauty do I question make,",
+    "That thou among the wastes of time must go,",
+    "Since sweets and beauties do themselves forsake",
+    "And die as fast as they see others grow;",
+    "And nothing ’gainst Time’s scythe can make defence",
+    "Save breed, to brave him when he takes thee hence."
+  ],
+  "translation": [
+    "当我数着报时钟一下下的敲响，",
+    "看明丽的白昼沉入骇人的黑夜，",
+    "当我看见紫罗兰已过盛时，",
+    "乌黑的鬈发也染遍了银霜，",
+    "当我看见高树落尽了叶子，",
+    "那枝叶曾为畜群张起避暑的篷帐，",
+    "夏日的青绿被束成一捆捆，",
+    "白须刺刺，躺在送葬的架子上，",
+    "这时我不免想到你的美貌，",
+    "它也要随岁月摧折的一切消逝，",
+    "芬芳和美色终究都要离开自己，",
+    "看别人长得多快，自己就凋零得多快。",
+    "没有什么抵挡得住时光的镰刀，",
+    "唯有后人在它带走你时，敢于迎战。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "sonnet-12-note-1",
+      "line": 7,
+      "quote": "bier",
+      "text": "抬送遗体的架子，诗中比作运送熟麦的车架。"
+    },
+    {
+      "id": "sonnet-12-note-2",
+      "line": 13,
+      "quote": "breed",
+      "text": "这里指子孙后代。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets",
+      "url": "https://www.gutenberg.org/ebooks/1041",
+      "detail": "第 XII 首全篇，末联左对齐。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十四行诗第12首"
+}

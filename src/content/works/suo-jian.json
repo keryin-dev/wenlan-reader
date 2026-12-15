@@ -1,0 +1,53 @@
+{
+  "id": "suo-jian",
+  "title": "所见",
+  "authorId": "yuan-mei",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "童真",
+    "夏日"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "牧童响亮的歌声忽然断了，枝头有一只蝉。",
+  "reason": "",
+  "lines": [
+    "牧童骑黄牛，",
+    "歌声振林樾。",
+    "意欲捕鸣蝉，",
+    "忽然闭口立。"
+  ],
+  "translation": [
+    "放牛娃骑着黄牛，",
+    "歌声震响了林荫。",
+    "他想捉那只鸣叫的蝉，",
+    "忽然闭上嘴站住了。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "suo-jian-note-1",
+      "line": 1,
+      "quote": "林樾",
+      "text": "树荫。",
+      "reading": "lín yuè"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 所见",
+      "url": "https://zh.wikisource.org/wiki/%E6%89%80%E8%A6%8B(%E8%A2%81%E6%9E%9A)",
+      "detail": "《所见》全文，依通行本整理简体与标点，参见修订版 1653332。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "qi-lv-nan-jing",
+  "title": "七律·人民解放军占领南京",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1949",
+  "topics": [
+    "金陵",
+    "历史",
+    "长江"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "金陵的山川与旧典相互映照，八句之间从眼前时事写到历史变迁。",
+  "idea": "南京易手使诗人重新评说历史人物的抉择，进而思考在转折关头怎样判断时机。",
+  "reason": "从钟山和长江的实景读到楚汉旧事，再看结尾如何回到历史变迁本身，四联的视野逐步扩大。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 七律·人民解放军占领南京",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#19",
+      "detail": "《毛泽东诗词选》第 19 篇，写于 1949 年 4 月。"
+    },
+    {
+      "label": "维基百科 · 七律·人民解放军占领南京",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%83%E5%BE%8B%C2%B7%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E5%8D%A0%E9%A2%86%E5%8D%97%E4%BA%AC",
+      "detail": "《七律·人民解放军占领南京》书目与背景资料，参见修订版 94508752。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "长江两岸与钟山",
+    "帝王旧都的今昔",
+    "楚汉典故和末联的时间尺度"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

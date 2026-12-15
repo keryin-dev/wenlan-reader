@@ -1,0 +1,45 @@
+{
+  "id": "xian-shi-yi-zhong",
+  "title": "现实一种",
+  "authorId": "yu-hua",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1988",
+  "topics": [
+    "家族",
+    "伦理",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从孩子之间的一次意外开始，兄弟两家的报复层层升级，叙述的语调却始终冷静。",
+  "idea": "家庭成员把伤害视为必须偿还的债，报复便在亲人之间不断扩大，最终吞没了日常生活。",
+  "reason": "叙述者很少直接判断人物。留意平淡语气与事件严重程度之间的距离，会更清楚地感到小说的冷峻。",
+  "lines": [],
+  "catalogReason": "novella",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 现实一种",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8E%B0%E5%AE%9E%E4%B8%80%E7%A7%8D",
+      "detail": "《现实一种》书目与背景资料，参见修订版 86251489。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "意外与误解",
+    "家族内部的重复",
+    "冷静叙述与读者感受"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

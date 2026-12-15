@@ -1,0 +1,73 @@
+{
+  "id": "lost-world",
+  "title": "The Lost World",
+  "authorId": "conan-doyle",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九至二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1912",
+  "topics": [
+    "自然",
+    "想象",
+    "旅程"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "记者马隆跟随查林杰教授前往南美洲，在一座高原上寻找学界争论不休的证据。",
+  "idea": "探索未知要经受证据的检验，探险者的雄心也暴露出他们对陌生世界的偏见。",
+  "reason": "记者马隆既要说服读者，又急于证明自己。留意他的报道口吻怎样随着新发现不断改变。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Lost World",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-lost-world",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #139 · The Lost World",
+      "url": "https://www.gutenberg.org/ebooks/139",
+      "detail": "据英文版编写探险行程导读。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "arthur-conan-doyle_the-lost-world",
+    "chapters": [
+      "epigraph",
+      "foreword",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15",
+      "chapter-16"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "伦敦的争论",
+    "沿河深入南美洲",
+    "与世隔绝的高原",
+    "返回伦敦后的报告"
+  ],
+  "tocLabel": "阅读线索（文澜选读编写）",
+  "chineseTitle": "失落的世界"
+}

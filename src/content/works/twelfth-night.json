@@ -1,0 +1,60 @@
+{
+  "id": "twelfth-night",
+  "title": "Twelfth Night",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "文艺复兴时期",
+  "topics": [
+    "身份",
+    "爱情",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海难后的薇奥拉换装求职，一场代人传情的差事渐渐变成错综的爱情喜剧。",
+  "idea": "身份错认让人看见自己爱上的究竟是眼前的人，还是心里编织的形象。",
+  "reason": "对照薇奥拉的传话与马伏里奥的读信，一封信或一句话落到不同人耳中，能引出完全不同的喜剧。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Twelfth Night",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/twelfth-night",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #1526 · Twelfth Night",
+      "url": "https://www.gutenberg.org/ebooks/1526",
+      "detail": "《第十二夜》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "william-shakespeare_twelfth-night",
+    "chapters": [
+      "dramatis-personae",
+      "act-1",
+      "act-2",
+      "act-3",
+      "act-4",
+      "act-5"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "海难与乔装",
+    "伯爵府的情书",
+    "孪生兄妹相认"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "第十二夜"
+}

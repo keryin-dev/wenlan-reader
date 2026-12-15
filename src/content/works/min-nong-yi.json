@@ -1,0 +1,53 @@
+{
+  "id": "min-nong-yi",
+  "title": "悯农二首·其一",
+  "authorId": "li-shen",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "劳动",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "满田庄稼和挨饿的农民，被放进同一幅丰收图。",
+  "reason": "",
+  "lines": [
+    "春种一粒粟，",
+    "秋收万颗子。",
+    "四海无闲田，",
+    "农夫犹饿死。"
+  ],
+  "translation": [
+    "春天种下一粒谷子，",
+    "秋天收得上万颗粮食。",
+    "天下没有一块田闲着，",
+    "种地的人却仍会饿死。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "min-nong-yi-note-1",
+      "line": 0,
+      "quote": "粟",
+      "text": "谷物，这里泛指谷种。",
+      "reading": "sù"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 悯农二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E6%86%AB%E8%BE%B2_(%E6%9D%8E%E7%B4%B3)",
+      "detail": "《悯农二首·其一》全文，依通行本整理简体与标点，参见修订版 1777155。选“春种一粒粟”一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

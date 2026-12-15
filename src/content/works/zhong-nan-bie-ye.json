@@ -1,0 +1,75 @@
+{
+  "id": "zhong-nan-bie-ye",
+  "title": "终南别业",
+  "authorId": "wang-wei",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山居",
+    "闲适"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "走到溪流尽头便坐看云起，偶遇老人就谈到忘了回家。",
+  "reason": "",
+  "lines": [
+    "中岁颇好道，",
+    "晚家南山陲。",
+    "兴来每独往，",
+    "胜事空自知。",
+    "行到水穷处，",
+    "坐看云起时。",
+    "偶然值林叟，",
+    "谈笑无还期。"
+  ],
+  "translation": [
+    "中年很喜爱修道，",
+    "晚年安家在终南山边。",
+    "兴致一来常常独自出游，",
+    "种种妙处只有自己知道。",
+    "走到溪水的尽头，",
+    "坐下看云朵升起。",
+    "偶然遇上林间老人，",
+    "说说笑笑忘了什么时候回家。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zhong-nan-bie-ye-note-1",
+      "line": 0,
+      "quote": "好道",
+      "text": "喜好修道。",
+      "reading": "hào dào"
+    },
+    {
+      "id": "zhong-nan-bie-ye-note-2",
+      "line": 1,
+      "quote": "陲",
+      "text": "边缘。",
+      "reading": "chuí"
+    },
+    {
+      "id": "zhong-nan-bie-ye-note-3",
+      "line": 2,
+      "quote": "兴来",
+      "text": "兴致到来。",
+      "reading": "xìng lái"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 终南别业",
+      "url": "https://zh.wikisource.org/wiki/%E7%B5%82%E5%8D%97%E5%88%A5%E6%A5%AD",
+      "detail": "《终南别业》全文，依通行本整理简体与标点，参见修订版 1982349。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

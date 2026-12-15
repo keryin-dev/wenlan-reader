@@ -1,0 +1,27 @@
+{
+  "id": "lang-tao-sha-bei-dai-he",
+  "title": "浪淘沙·北戴河",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·浪淘沙",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1954",
+  "topics": ["风暴", "怀古", "时间"],
+  "mood": "rain",
+  "mode": "online",
+  "summary": "海边暴雨挡住视线，渔船忽隐忽现。下片沿着同一片海岸回望曹操当年登临的碣石。",
+  "idea": "面对同一片海，词人想起曹操登临碣石的往事，在海天依旧与人世变迁之间感受时间。",
+  "reason": "可以和《观沧海》并读。先看雨中渔船怎样从视野里消失，再看下片怎样让千年前的身影出现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["从大片雨幕中找寻小船", "上片结尾的问句把目光带回海岸", "与曹操《观沧海》对读，比较两次临海的时间感"],
+  "sources": [
+    { "label": "中华诗库 · 浪淘沙·北戴河", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#22", "detail": "《毛泽东诗词选》第 22 篇，署 1954 年夏。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "jiang-nan-chun",
+  "title": "江南春",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "江南",
+    "春雨",
+    "怀古"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "江南春色铺向千里，画面深处是烟雨里的南朝楼台。",
+  "reason": "",
+  "lines": [
+    "千里莺啼绿映红，",
+    "水村山郭酒旗风。",
+    "南朝四百八十寺，",
+    "多少楼台烟雨中。"
+  ],
+  "translation": [
+    "千里江南莺声处处绿叶映红花，",
+    "水村山城酒旗迎风。",
+    "南朝留下许许多多寺院，",
+    "多少楼台掩在迷蒙烟雨中。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jiang-nan-chun-note-1",
+      "line": 1,
+      "quote": "山郭",
+      "text": "依山而筑的城镇。"
+    },
+    {
+      "id": "jiang-nan-chun-note-2",
+      "line": 2,
+      "quote": "四百八十",
+      "text": "极言数量之多。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 江南春",
+      "url": "https://zh.wikisource.org/wiki/%E6%B1%9F%E5%8D%97%E6%98%A5",
+      "detail": "《江南春》全文，依通行本整理简体与标点，参见修订版 2391458。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

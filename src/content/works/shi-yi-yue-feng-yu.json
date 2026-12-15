@@ -1,0 +1,83 @@
+{
+  "id": "shi-yi-yue-feng-yu",
+  "title": "十一月四日风雨大作二首",
+  "authorId": "lu-you",
+  "form": "poetry",
+  "subform": "七言绝句（组诗）",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "1192",
+  "topics": [
+    "家国",
+    "风暴",
+    "夜"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "同一场风雨写成两首诗，先是炉火边的猫和人，接着是梦里的马与冰河。",
+  "reason": "",
+  "lines": [
+    "风卷江湖雨暗村，",
+    "四山声作海涛翻。",
+    "溪柴火软蛮毡暖，",
+    "我与狸奴不出门。",
+    "",
+    "僵卧孤村不自哀，",
+    "尚思为国戍轮台。",
+    "夜阑卧听风吹雨，",
+    "铁马冰河入梦来。"
+  ],
+  "translation": [
+    "风卷江湖，大雨使村子一片昏暗，",
+    "四面山声如大海翻腾。",
+    "溪边拾来的柴烧得温和，毡子也暖，",
+    "我和猫儿都不出门。",
+    "",
+    "僵卧在孤村里，我并不自怜，",
+    "还想着替国家去戍守边关。",
+    "深夜躺着听风吹雨打，",
+    "披甲的战马踏过冰河，奔进我的梦来。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shi-yi-yue-feng-yu-note-1",
+      "line": 3,
+      "quote": "狸奴",
+      "text": "古人对家猫的昵称。"
+    },
+    {
+      "id": "shi-yi-yue-feng-yu-note-2",
+      "line": 6,
+      "quote": "戍",
+      "text": "驻守。",
+      "reading": "shù"
+    },
+    {
+      "id": "shi-yi-yue-feng-yu-note-3",
+      "line": 6,
+      "quote": "轮台",
+      "text": "汉代西域地名，这里借指边防重地。"
+    },
+    {
+      "id": "shi-yi-yue-feng-yu-note-4",
+      "line": 7,
+      "quote": "夜阑",
+      "text": "夜深。",
+      "reading": "yè lán"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 十一月四日风雨大作二首",
+      "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E6%9C%88%E5%9B%9B%E6%97%A5%E9%A2%A8%E9%9B%A8%E5%A4%A7%E4%BD%9C",
+      "detail": "《十一月四日风雨大作二首》全文，依通行本整理简体与标点，参见修订版 2520248。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

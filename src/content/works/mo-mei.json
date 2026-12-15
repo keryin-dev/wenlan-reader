@@ -1,0 +1,53 @@
+{
+  "id": "mo-mei",
+  "title": "墨梅",
+  "authorId": "wang-mian",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "咏物",
+    "品格"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "画纸上浅浅的墨痕，写到末句有了清香。",
+  "reason": "",
+  "lines": [
+    "我家洗砚池头树，",
+    "朵朵花开淡墨痕。",
+    "不要人夸好颜色，",
+    "只留清气满乾坤。"
+  ],
+  "translation": [
+    "我家洗砚池边的梅树，",
+    "每朵花都是淡淡的墨痕。",
+    "不求人们夸赞颜色漂亮，",
+    "只愿清香充满天地。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "mo-mei-note-1",
+      "line": 3,
+      "quote": "乾坤",
+      "text": "天地。",
+      "reading": "qián kūn"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 墨梅",
+      "url": "https://zh.wikisource.org/wiki/%E5%A2%A8%E6%A2%85",
+      "detail": "《墨梅》全文，依通行本整理简体与标点，参见修订版 1336380。采用“我家”“朵朵”“好颜色”读法。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

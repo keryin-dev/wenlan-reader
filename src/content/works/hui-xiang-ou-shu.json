@@ -1,0 +1,58 @@
+{
+  "id": "hui-xiang-ou-shu",
+  "title": "回乡偶书二首·其一",
+  "authorId": "he-zhi-zhang",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "思乡",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "归乡人说着乡音，却被家乡的孩子当成陌生客。",
+  "reason": "",
+  "lines": [
+    "少小离家老大回，",
+    "乡音无改鬓毛衰。",
+    "儿童相见不相识，",
+    "笑问客从何处来。"
+  ],
+  "translation": [
+    "年少时离家到老了才回来，",
+    "乡音没变两鬓的头发却稀疏了。",
+    "孩子们见了我都不认识，",
+    "笑着问这位客人打哪里来。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "hui-xiang-ou-shu-note-1",
+      "line": 1,
+      "quote": "鬓毛",
+      "text": "两鬓的头发。"
+    },
+    {
+      "id": "hui-xiang-ou-shu-note-2",
+      "line": 1,
+      "quote": "衰",
+      "text": "稀疏，旧读与回、来押韵。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 回乡偶书二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E5%9B%9E%E9%84%89%E5%81%B6%E6%9B%B8_(%E5%B0%91%E5%B0%8F%E9%9B%A2%E5%AE%B6%E8%80%81%E5%A4%A7%E5%9B%9E)",
+      "detail": "《回乡偶书二首·其一》全文，依通行本整理简体与标点，参见修订版 12232674。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

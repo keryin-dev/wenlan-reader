@@ -1,0 +1,44 @@
+{
+  "id": "yu-mei-ren-zhen-shang",
+  "title": "虞美人·枕上",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·虞美人",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1921",
+  "topics": [
+    "相思",
+    "夜"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "枕上的人听着夜声，心事从深夜一直延续到清晨。又题《虞美人·赠杨开慧》。",
+  "idea": "分别后的思念使睡眠断断续续，夜里的每一点动静都像在提醒两人相隔很远。",
+  "reason": "从枕边的动作读到窗外的天色，时间由一声声听觉细节推移。这首词也能让人读到作者私人生活的一面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 虞美人·枕上",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#35",
+      "detail": "《毛泽东诗词选》第 35 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  },
+  "aliases": [
+    "虞美人·赠杨开慧"
+  ]
+}

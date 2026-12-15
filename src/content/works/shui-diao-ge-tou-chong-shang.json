@@ -1,0 +1,37 @@
+{
+  "id": "shui-diao-ge-tou-chong-shang",
+  "title": "水调歌头·重上井冈山",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·水调歌头",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1965",
+  "topics": [
+    "山河",
+    "登高",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "重游井冈山，眼前新路把旧日的险关和三十八年的岁月连在一起。",
+  "idea": "旧地重游使词人相信，原以为难以抵达的地方，也可以通过持久的行动一步步走近。",
+  "reason": "上片重走山路，下片的想象伸向天空和大海。把两个空间接起来，结尾那句近乎口语的判断便更有来历。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

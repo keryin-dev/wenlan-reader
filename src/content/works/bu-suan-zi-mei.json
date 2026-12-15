@@ -1,0 +1,61 @@
+{
+  "id": "bu-suan-zi-mei",
+  "title": "卜算子·咏梅",
+  "authorId": "lu-you",
+  "form": "poetry",
+  "subform": "词·卜算子",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "咏物",
+    "品格"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "驿外断桥旁，梅花从独自开放写到只剩香气。",
+  "reason": "",
+  "lines": [
+    "驿外断桥边，寂寞开无主。",
+    "已是黄昏独自愁，更著风和雨。",
+    "",
+    "无意苦争春，一任群芳妒。",
+    "零落成泥碾作尘，只有香如故。"
+  ],
+  "translation": [
+    "驿站外断桥边，梅花孤单开放无人照管。",
+    "已在黄昏独自发愁，又遭风吹雨打。",
+    "",
+    "无心费力去争春，任凭百花嫉妒。",
+    "花瓣落入泥土碾成尘，只有香气还和从前一样。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "bu-suan-zi-mei-note-1",
+      "line": 1,
+      "quote": "更著",
+      "text": "又加上。",
+      "reading": "gèng zhuó"
+    },
+    {
+      "id": "bu-suan-zi-mei-note-2",
+      "line": 3,
+      "quote": "一任",
+      "text": "全由、听凭。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 卜算子·咏梅",
+      "url": "https://zh.wikisource.org/wiki/%E5%8D%9C%E7%AE%97%E5%AD%90_(%E9%99%B8%E6%B8%B8)",
+      "detail": "《卜算子·咏梅》全文，依通行本整理简体与标点，参见修订版 2288552。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

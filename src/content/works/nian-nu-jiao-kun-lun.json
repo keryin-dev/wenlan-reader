@@ -1,0 +1,27 @@
+{
+  "id": "nian-nu-jiao-kun-lun",
+  "title": "念奴娇·昆仑",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·念奴娇",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": ["山河", "想象", "理想社会"],
+  "mood": "snow",
+  "mode": "online",
+  "summary": "昆仑的积雪与消融牵连山下无数人的生活。下片把高山当作可以交谈的对象，设想怎样把凉热分给人间。",
+  "idea": "雪山既有壮丽的一面，也关系着山下人们的生计。词人由此想象不同地域的人能共享冷暖。",
+  "reason": "上片写冰雪消融后水流的去向，下片把想象铺到世界地图上。留意两片之间那个直接呼唤山名的转折。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["上片的高寒与夏日融雪", "换片后直呼山名，语气如何变化", "结尾将一座山的尺度放大到世界"],
+  "sources": [
+    { "label": "中华诗库 · 念奴娇·昆仑", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#16", "detail": "《毛泽东诗词选》第 16 篇，署 1935 年 10 月。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

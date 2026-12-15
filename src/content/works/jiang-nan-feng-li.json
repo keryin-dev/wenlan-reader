@@ -1,0 +1,59 @@
+{
+  "id": "jiang-nan-feng-li",
+  "title": "江南逢李龟年",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "江南",
+    "回忆",
+    "兴衰"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "在落花时节重逢旧日歌者，隔着一个时代的盛衰。",
+  "reason": "前两句只用两个地名唤起整个旧京。",
+  "lines": [
+    "岐王宅里寻常见，",
+    "崔九堂前几度闻。",
+    "正是江南好风景，",
+    "落花时节又逢君。"
+  ],
+  "translation": [
+    "当年常在岐王府中见到你，",
+    "也曾几次在崔九堂前听你歌唱。",
+    "眼下正是江南的好风光，",
+    "花落的时节又与你相逢。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jiang-nan-feng-li-note-1",
+      "line": 1,
+      "quote": "崔九",
+      "text": "指排行第九的崔涤。"
+    },
+    {
+      "id": "jiang-nan-feng-li-note-2",
+      "line": 0,
+      "quote": "寻常",
+      "text": "平常、经常。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 江南逢李龟年",
+      "url": "https://zh.wikisource.org/wiki/%E6%B1%9F%E5%8D%97%E9%80%A2%E6%9D%8E%E9%BE%9C%E5%B9%B4",
+      "detail": "《江南逢李龟年》全文，依通行本整理简体与标点，参见修订版 1534428。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

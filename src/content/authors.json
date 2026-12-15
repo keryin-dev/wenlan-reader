@@ -1,6 +1,39 @@
 [
   {
     "id": "li-bai",
+    "readingList": [
+      "梦游天姥吟留别",
+      "登金陵凤凰台",
+      "长干行·其一",
+      "关山月",
+      "行路难三首·其二",
+      "行路难三首·其三",
+      "春思",
+      "把酒问月",
+      "庐山谣寄卢侍御虚舟",
+      "金陵酒肆留别",
+      "山中问答",
+      "清平调三首",
+      "菩萨蛮·平林漠漠烟如织（传）",
+      "忆秦娥·箫声咽（传）",
+      "秋登宣城谢脁北楼",
+      "访戴天山道士不遇",
+      "早春寄王汉阳",
+      "听蜀僧濬弹琴",
+      "塞下曲六首",
+      "长相思三首",
+      "上李邕",
+      "沙丘城下寄杜甫",
+      "侠客行",
+      "秋浦歌十七首·其十四",
+      "子夜吴歌·春歌",
+      "子夜吴歌·夏歌",
+      "子夜吴歌·冬歌",
+      "古风五十九首",
+      "独漉篇",
+      "北风行",
+      "梁甫吟"
+    ],
     "name": "李白",
     "originalName": "李太白",
     "country": "中国",
@@ -34,6 +67,11 @@
   },
   {
     "id": "wang-zhi-huan",
+    "readingList": [
+      "凉州词二首·其二",
+      "宴词",
+      "送别·杨柳东风树"
+    ],
     "name": "王之涣",
     "originalName": "王季凌",
     "country": "中国",
@@ -63,6 +101,17 @@
   },
   {
     "id": "meng-hao-ran",
+    "readingList": [
+      "望洞庭湖赠张丞相",
+      "早寒江上有怀",
+      "宿业师山房期丁大不至",
+      "夏日南亭怀辛大",
+      "夜归鹿门歌",
+      "岁暮归南山",
+      "与诸子登岘山",
+      "宿桐庐江寄广陵故人",
+      "清明日宴梅道士房"
+    ],
     "name": "孟浩然",
     "originalName": "孟浩然",
     "country": "中国",
@@ -92,6 +141,26 @@
   },
   {
     "id": "wang-wei",
+    "readingList": [
+      "山中送别",
+      "送别·下马饮君酒",
+      "渭川田家",
+      "终南山",
+      "汉江临泛",
+      "积雨辋川庄作",
+      "辛夷坞",
+      "山中·荆溪白石出",
+      "观猎",
+      "少年行四首",
+      "辋川闲居赠裴秀才迪",
+      "酬张少府",
+      "青溪",
+      "送梓州李使君",
+      "送綦毋潜落第还乡",
+      "桃源行",
+      "过香积寺",
+      "老将行"
+    ],
     "name": "王维",
     "originalName": "王摩诘",
     "country": "中国",
@@ -125,6 +194,36 @@
   },
   {
     "id": "du-fu",
+    "readingList": [
+      "兵车行",
+      "新安吏",
+      "潼关吏",
+      "新婚别",
+      "垂老别",
+      "无家别",
+      "秋兴八首",
+      "咏怀古迹五首",
+      "江村",
+      "客至",
+      "羌村三首",
+      "赠卫八处士",
+      "野望",
+      "阁夜",
+      "登兖州城楼",
+      "天末怀李白",
+      "春日忆李白",
+      "梦李白二首",
+      "绝句二首·其二",
+      "江畔独步寻花七绝句·其七",
+      "绝句漫兴九首",
+      "饮中八仙歌",
+      "丽人行",
+      "自京赴奉先县咏怀五百字",
+      "北征",
+      "哀江头",
+      "曲江二首",
+      "江上值水如海势聊短述"
+    ],
     "name": "杜甫",
     "originalName": "杜子美",
     "country": "中国",
@@ -158,6 +257,19 @@
   },
   {
     "id": "liu-zong-yuan",
+    "readingList": [
+      "捕蛇者说",
+      "黔之驴",
+      "小石城山记",
+      "始得西山宴游记",
+      "钴鉧潭记",
+      "钴鉧潭西小丘记",
+      "渔翁",
+      "溪居",
+      "登柳州城楼寄漳汀封连四州",
+      "种树郭橐驼传",
+      "愚溪诗序"
+    ],
     "name": "柳宗元",
     "originalName": "柳子厚",
     "country": "中国",
@@ -191,6 +303,9 @@
   },
   {
     "id": "zhang-ji",
+    "readingList": [
+      "阊门即事"
+    ],
     "name": "张继",
     "originalName": "张继",
     "country": "中国",
@@ -220,6 +335,17 @@
   },
   {
     "id": "liu-yu-xi",
+    "readingList": [
+      "竹枝词二首·其一",
+      "西塞山怀古",
+      "石头城",
+      "浪淘沙九首·其一",
+      "酬乐天咏老见示",
+      "秋词二首·其二",
+      "再游玄都观",
+      "赏牡丹",
+      "和乐天春词"
+    ],
     "name": "刘禹锡",
     "originalName": "刘梦得",
     "country": "中国",
@@ -253,6 +379,18 @@
   },
   {
     "id": "du-mu",
+    "readingList": [
+      "阿房宫赋",
+      "寄扬州韩绰判官",
+      "过华清宫绝句三首",
+      "遣怀",
+      "赠别二首",
+      "题宣州开元寺水阁阁下宛溪夹溪居人",
+      "金谷园",
+      "早雁",
+      "旅宿",
+      "秋浦途中"
+    ],
     "name": "杜牧",
     "originalName": "杜樊川",
     "country": "中国",
@@ -286,6 +424,26 @@
   },
   {
     "id": "bai-ju-yi",
+    "readingList": [
+      "琵琶行",
+      "长恨歌",
+      "卖炭翁",
+      "观刈麦",
+      "大林寺桃花",
+      "池上二绝",
+      "夜雪",
+      "村夜",
+      "邯郸冬至夜思家",
+      "忆江南·江南忆，最忆是杭州",
+      "忆江南·江南忆，其次忆吴宫",
+      "花非花",
+      "放言五首",
+      "采莲曲",
+      "燕诗示刘叟",
+      "新丰折臂翁",
+      "与元九书",
+      "井底引银瓶"
+    ],
     "name": "白居易",
     "originalName": "白乐天",
     "country": "中国",
@@ -319,6 +477,33 @@
   },
   {
     "id": "su-shi",
+    "readingList": [
+      "后赤壁赋",
+      "浣溪沙·游蕲水清泉寺",
+      "蝶恋花·春景",
+      "卜算子·黄州定慧院寓居作",
+      "临江仙·夜归临皋",
+      "望江南·超然台作",
+      "水龙吟·次韵章质夫杨花词",
+      "西江月·世事一场大梦",
+      "鹧鸪天·林断山明竹隐墙",
+      "和子由渑池怀旧",
+      "六月二十七日望湖楼醉书五绝",
+      "惠崇春江晚景二首·其二",
+      "饮湖上初晴后雨二首·其一",
+      "海棠",
+      "春宵",
+      "东栏梨花",
+      "书李世南所画秋景二首",
+      "石钟山记",
+      "喜雨亭记",
+      "超然台记",
+      "文与可画筼筜谷偃竹记",
+      "答谢民师书",
+      "荔枝叹",
+      "放鹤亭记",
+      "贾谊论"
+    ],
     "name": "苏轼",
     "originalName": "苏东坡",
     "country": "中国",
@@ -356,6 +541,19 @@
   },
   {
     "id": "li-qing-zhao",
+    "readingList": [
+      "夏日绝句",
+      "醉花阴·薄雾浓云愁永昼",
+      "渔家傲·天接云涛连晓雾",
+      "减字木兰花·卖花担上",
+      "点绛唇·蹴罢秋千",
+      "永遇乐·落日熔金",
+      "清平乐·年年雪里",
+      "凤凰台上忆吹箫·香冷金猊",
+      "蝶恋花·暖雨晴风初破冻",
+      "金石录后序",
+      "词论"
+    ],
     "name": "李清照",
     "originalName": "易安居士",
     "country": "中国",
@@ -389,6 +587,13 @@
   },
   {
     "id": "yan-shu",
+    "readingList": [
+      "蝶恋花·槛菊愁烟兰泣露",
+      "破阵子·燕子来时新社",
+      "浣溪沙·一向年光有限身",
+      "清平乐·红笺小字",
+      "玉楼春·春恨"
+    ],
     "name": "晏殊",
     "originalName": "晏同叔",
     "country": "中国",
@@ -422,6 +627,19 @@
   },
   {
     "id": "tao-yuan-ming",
+    "readingList": [
+      "归去来兮辞并序",
+      "归园田居·其二",
+      "归园田居·其四",
+      "归园田居·其五",
+      "饮酒二十首·其七",
+      "杂诗·人生无根蒂",
+      "读山海经十三首·其十",
+      "移居二首",
+      "咏荆轲",
+      "与子俨等疏",
+      "桃花源诗"
+    ],
     "name": "陶渊明",
     "originalName": "陶潜",
     "country": "中国",
@@ -455,6 +673,12 @@
   },
   {
     "id": "fan-zhong-yan",
+    "readingList": [
+      "苏幕遮·碧云天",
+      "御街行·秋日怀旧",
+      "江上渔者",
+      "严先生祠堂记"
+    ],
     "name": "范仲淹",
     "originalName": "范希文",
     "country": "中国",
@@ -488,6 +712,10 @@
   },
   {
     "id": "zhou-dun-yi",
+    "readingList": [
+      "太极图说",
+      "通书"
+    ],
     "name": "周敦颐",
     "originalName": "周濂溪",
     "country": "中国",
@@ -517,6 +745,11 @@
   },
   {
     "id": "zhuge-liang",
+    "readingList": [
+      "隆中对（《三国志》所载）",
+      "诫外甥书",
+      "后出师表（署名有争议）"
+    ],
     "name": "诸葛亮",
     "originalName": "诸葛孔明",
     "country": "中国",
@@ -550,6 +783,15 @@
   },
   {
     "id": "mengzi",
+    "readingList": [
+      "鱼我所欲也",
+      "寡人之于国也",
+      "得道多助，失道寡助",
+      "富贵不能淫",
+      "齐桓晋文之事",
+      "庄暴见孟子",
+      "王顾左右而言他"
+    ],
     "name": "孟子",
     "originalName": "孟轲",
     "country": "中国",
@@ -579,7 +821,16 @@
   },
   {
     "id": "william-blake",
+    "readingList": [
+      "London（伦敦）",
+      "A Poison Tree（毒树）",
+      "The Chimney Sweeper（扫烟囱的孩子，两首）",
+      "The Sick Rose（病玫瑰）",
+      "Auguries of Innocence（天真的预兆）",
+      "The Garden of Love（爱之园）"
+    ],
     "name": "William Blake",
+    "chineseName": "威廉·布莱克",
     "originalName": "William Blake",
     "country": "United Kingdom",
     "region": "England",
@@ -617,7 +868,16 @@
   },
   {
     "id": "percy-shelley",
+    "readingList": [
+      "Ode to the West Wind（西风颂）",
+      "To a Skylark（致云雀）",
+      "Love’s Philosophy（爱的哲学）",
+      "The Cloud（云）",
+      "Adonais（阿多尼斯）",
+      "Prometheus Unbound（解放了的普罗米修斯）"
+    ],
     "name": "Percy Bysshe Shelley",
+    "chineseName": "珀西·比希·雪莱",
     "originalName": "Percy Bysshe Shelley",
     "country": "United Kingdom",
     "region": "England",
@@ -655,7 +915,16 @@
   },
   {
     "id": "emily-dickinson",
+    "readingList": [
+      "A Bird, came down the Walk（鸟儿走下小径）",
+      "A narrow Fellow in the Grass（草丛中的小家伙）",
+      "I felt a Funeral, in my Brain（我感到脑中有一场葬礼）",
+      "Success is counted sweetest（成功的滋味）",
+      "Tell all the truth but tell it slant（说出全部真相，却要迂回）",
+      "Wild nights – Wild nights!（狂野的夜）"
+    ],
     "name": "Emily Dickinson",
+    "chineseName": "艾米莉·狄金森",
     "originalName": "Emily Elizabeth Dickinson",
     "country": "United States",
     "era": "19th century",
@@ -688,7 +957,15 @@
   },
   {
     "id": "henry-wadsworth-longfellow",
+    "readingList": [
+      "The Arrow and the Song（箭与歌）",
+      "The Rainy Day（雨天）",
+      "Evangeline（伊凡吉林）",
+      "The Song of Hiawatha（海华沙之歌）",
+      "Paul Revere’s Ride（保罗·里维尔夜行）"
+    ],
     "name": "Henry Wadsworth Longfellow",
+    "chineseName": "亨利·沃兹沃思·朗费罗",
     "originalName": "Henry Wadsworth Longfellow",
     "country": "United States",
     "era": "19th century",
@@ -721,7 +998,15 @@
   },
   {
     "id": "walt-whitman",
+    "readingList": [
+      "Song of Myself（自我之歌）",
+      "I Hear America Singing（我听见美国在歌唱）",
+      "When Lilacs Last in the Dooryard Bloom’d（当紫丁香最近在庭园中开放的时候）",
+      "Crossing Brooklyn Ferry（过布鲁克林渡口）",
+      "A Noiseless Patient Spider（一只沉默而耐心的蜘蛛）"
+    ],
     "name": "Walt Whitman",
+    "chineseName": "沃尔特·惠特曼",
     "originalName": "Walter Whitman",
     "country": "United States",
     "era": "19th century",
@@ -758,7 +1043,15 @@
   },
   {
     "id": "robert-burns",
+    "readingList": [
+      "Auld Lang Syne（友谊地久天长）",
+      "To a Mouse（致一只田鼠）",
+      "A Man’s a Man for A’ That（不管那一套）",
+      "Tam o’ Shanter（汤姆·奥尚特）",
+      "Scots Wha Hae（苏格兰人）"
+    ],
     "name": "Robert Burns",
+    "chineseName": "罗伯特·彭斯",
     "originalName": "Robert Burns",
     "country": "United Kingdom",
     "region": "Scotland",
@@ -792,7 +1085,16 @@
   },
   {
     "id": "william-wordsworth",
+    "readingList": [
+      "I Wandered Lonely as a Cloud（水仙）",
+      "The Solitary Reaper（孤独的割麦女）",
+      "Tintern Abbey（丁登寺）",
+      "My Heart Leaps Up（我心雀跃）",
+      "The Prelude（序曲）",
+      "Composed upon Westminster Bridge（西敏寺桥上）"
+    ],
     "name": "William Wordsworth",
+    "chineseName": "威廉·华兹华斯",
     "originalName": "William Wordsworth",
     "country": "United Kingdom",
     "region": "England",
@@ -830,7 +1132,16 @@
   },
   {
     "id": "john-keats",
+    "readingList": [
+      "Ode to a Nightingale（夜莺颂）",
+      "Ode on a Grecian Urn（希腊古瓮颂）",
+      "To Autumn（秋颂）",
+      "La Belle Dame sans Merci（无情的美人）",
+      "Bright Star（灿烂的星）",
+      "On First Looking into Chapman’s Homer（初读查普曼译荷马史诗）"
+    ],
     "name": "John Keats",
+    "chineseName": "约翰·济慈",
     "originalName": "John Keats",
     "country": "United Kingdom",
     "region": "England",
@@ -864,7 +1175,17 @@
   },
   {
     "id": "francis-bacon",
+    "readingList": [
+      "Of Friendship（论友谊）",
+      "Of Beauty（论美）",
+      "Of Travel（论旅行）",
+      "Of Revenge（论复仇）",
+      "Of Marriage and Single Life（论婚姻与独身）",
+      "Novum Organum（新工具）",
+      "New Atlantis（新大西岛）"
+    ],
     "name": "Francis Bacon",
+    "chineseName": "弗朗西斯·培根",
     "originalName": "Francis Bacon",
     "country": "United Kingdom",
     "region": "England",
@@ -902,7 +1223,16 @@
   },
   {
     "id": "o-henry",
+    "readingList": [
+      "The Last Leaf（最后一片叶子）",
+      "The Ransom of Red Chief（红酋长的赎金）",
+      "A Retrieved Reformation（重新做人）",
+      "The Furnished Room（带家具出租的房间）",
+      "The Green Door（绿色门）",
+      "The Romance of a Busy Broker（忙碌经纪人的浪漫史）"
+    ],
     "name": "O. Henry",
+    "chineseName": "欧·亨利",
     "originalName": "William Sydney Porter",
     "country": "United States",
     "era": "Early 20th century",
@@ -935,7 +1265,19 @@
   },
   {
     "id": "edgar-allan-poe",
+    "readingList": [
+      "The Raven（乌鸦）",
+      "Annabel Lee（安娜贝尔·李）",
+      "A Dream Within a Dream（梦中之梦）",
+      "The Black Cat（黑猫）",
+      "The Fall of the House of Usher（厄舍府的倒塌）",
+      "The Murders in the Rue Morgue（莫格街凶杀案）",
+      "The Purloined Letter（失窃的信）",
+      "The Masque of the Red Death（红死魔的面具）",
+      "The Cask of Amontillado（一桶阿蒙蒂亚多酒）"
+    ],
     "name": "Edgar Allan Poe",
+    "chineseName": "埃德加·爱伦·坡",
     "originalName": "Edgar Allan Poe",
     "country": "United States",
     "era": "19th century",
@@ -972,6 +1314,16 @@
   },
   {
     "id": "aesop",
+    "readingList": [
+      "城里老鼠和乡下老鼠",
+      "农夫和蛇",
+      "北风和太阳",
+      "蚂蚁和蚱蜢",
+      "放羊的孩子",
+      "狐狸和乌鸦",
+      "狐狸和鹳",
+      "生金蛋的鹅"
+    ],
     "name": "伊索",
     "originalName": "Aesop",
     "country": "古希腊",
@@ -1001,7 +1353,15 @@
   },
   {
     "id": "jane-austen",
+    "readingList": [
+      "Sense and Sensibility（理智与情感）",
+      "Mansfield Park（曼斯菲尔德庄园）",
+      "Persuasion（劝导）",
+      "Lady Susan（苏珊夫人）",
+      "Sanditon（桑迪顿，未完）"
+    ],
     "name": "Jane Austen",
+    "chineseName": "简·奥斯汀",
     "originalName": "Jane Austen",
     "country": "United Kingdom",
     "region": "England",
@@ -1035,6 +1395,16 @@
   },
   {
     "id": "cao-xue-qin",
+    "readingList": [
+      "红楼梦·好了歌",
+      "红楼梦·葬花吟",
+      "红楼梦·枉凝眉",
+      "红楼梦·终身误",
+      "红楼梦·秋窗风雨夕",
+      "红楼梦·芙蓉女儿诔",
+      "红楼梦·香菱学诗",
+      "红楼梦·刘姥姥进大观园"
+    ],
     "name": "曹雪芹",
     "originalName": "曹霑",
     "country": "中国",
@@ -1068,7 +1438,12 @@
   },
   {
     "id": "adam-smith",
+    "readingList": [
+      "The Theory of Moral Sentiments（道德情操论）",
+      "Essays on Philosophical Subjects（哲学论文集）"
+    ],
     "name": "Adam Smith",
+    "chineseName": "亚当·斯密",
     "originalName": "Adam Smith",
     "country": "United Kingdom",
     "region": "Scotland",
@@ -1101,6 +1476,4346 @@
       {
         "label": "Stanford Encyclopedia of Philosophy · Adam Smith's Moral and Political Philosophy",
         "url": "https://plato.stanford.edu/entries/smith-moral-political/"
+      }
+    ]
+  },
+  {
+    "id": "xin-qi-ji",
+    "readingList": [
+      "清平乐·独宿博山王氏庵",
+      "清平乐·检校山园书所见",
+      "鹧鸪天·有客慨然谈功名因追念少年时事戏作",
+      "鹧鸪天·送人",
+      "贺新郎·别茂嘉十二弟",
+      "贺新郎·甚矣吾衰矣",
+      "贺新郎·同父见和再用韵答之",
+      "水龙吟·过南剑双溪楼",
+      "木兰花慢·可怜今夕月",
+      "一剪梅·游蒋山呈叶丞相",
+      "西江月·遣兴",
+      "沁园春·带湖新居将成",
+      "美芹十论",
+      "九议"
+    ],
+    "name": "辛弃疾",
+    "originalName": "稼轩",
+    "country": "中国",
+    "era": "南宋",
+    "years": "1140–1207",
+    "summary": "字幼安，号稼轩，历城人。",
+    "bio": [
+      "字幼安，号稼轩，历城人。",
+      "他在北方参加抗金义军，南归后历任地方官，也曾长期闲居江西。稼轩词容得下沙场、史书，也容得下村童和满塘蛙声。"
+    ],
+    "timeline": [
+      {
+        "year": "1162",
+        "text": "率众南归，进入南宋任职。"
+      },
+      {
+        "year": "1181",
+        "text": "罢职后居上饶带湖。"
+      },
+      {
+        "year": "1207",
+        "text": "卒于铅山。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "辛弃疾 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E6%A3%84%E7%96%BE"
+      }
+    ]
+  },
+  {
+    "id": "shi-jing",
+    "readingList": [
+      "采薇",
+      "氓",
+      "静女",
+      "击鼓",
+      "无衣·秦风",
+      "柏舟·邶风",
+      "七月",
+      "野有蔓草",
+      "风雨",
+      "采葛",
+      "河广",
+      "伐檀",
+      "卷耳",
+      "淇奥",
+      "式微",
+      "凯风",
+      "硕人",
+      "兔罝",
+      "君子于役",
+      "汉广"
+    ],
+    "name": "诗经·佚名",
+    "originalName": "诗三百",
+    "country": "中国",
+    "era": "先秦",
+    "years": "约西周初年至春秋中叶",
+    "summary": "《诗经》的歌辞来自多个地区与世代，许多篇章已无法确知作者。",
+    "bio": [
+      "《诗经》的歌辞来自多个地区与世代，许多篇章已无法确知作者。",
+      "今本分风、雅、颂。这里以总集归拢无名歌辞，具体国风与篇名见各篇。"
+    ],
+    "timeline": [
+      {
+        "year": "西周至春秋",
+        "text": "歌诗在宴饮、祭祀与日常生活中流传。"
+      },
+      {
+        "year": "汉代",
+        "text": "毛诗一系逐渐传布，成为今本的重要来源。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "诗经·佚名 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%AF%97%E7%BB%8F"
+      }
+    ]
+  },
+  {
+    "id": "han-yuefu",
+    "readingList": [
+      "陌上桑",
+      "十五从军征",
+      "孔雀东南飞",
+      "饮马长城窟行",
+      "有所思",
+      "战城南",
+      "孤儿行",
+      "东门行",
+      "悲歌"
+    ],
+    "name": "汉乐府·佚名",
+    "originalName": "乐府民歌",
+    "country": "中国",
+    "era": "汉",
+    "years": "汉代，具体作者不详",
+    "summary": "乐府本是掌管音乐的机构名，也成为一类歌诗的称呼。",
+    "bio": [
+      "乐府本是掌管音乐的机构名，也成为一类歌诗的称呼。",
+      "这些歌辞有的写采莲和劳作，有的写恋人的誓言，未必出自同一时代。"
+    ],
+    "timeline": [
+      {
+        "year": "汉代",
+        "text": "民间歌辞与乐府音乐相互影响。"
+      },
+      {
+        "year": "北宋",
+        "text": "郭茂倩编《乐府诗集》，汇录历代歌辞。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "汉乐府·佚名 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%A8%82%E5%BA%9C"
+      }
+    ]
+  },
+  {
+    "id": "gu-shi",
+    "readingList": [
+      "青青河畔草",
+      "青青陵上柏",
+      "今日良宴会",
+      "西北有高楼",
+      "涉江采芙蓉",
+      "明月皎夜光",
+      "冉冉孤生竹",
+      "庭中有奇树",
+      "回车驾言迈",
+      "东城高且长",
+      "驱车上东门",
+      "去者日以疏",
+      "生年不满百",
+      "凛凛岁云暮",
+      "孟冬寒气至",
+      "客从远方来",
+      "明月何皎皎"
+    ],
+    "name": "古诗十九首·佚名",
+    "originalName": "古诗十九首",
+    "country": "中国",
+    "era": "东汉",
+    "years": "多系于东汉末，作者待考",
+    "summary": "《古诗十九首》是后人编定的一组五言诗。",
+    "bio": [
+      "《古诗十九首》是后人编定的一组五言诗。",
+      "行人和思妇隔着道路、河流与星空彼此怀想，具体作者有多种说法。"
+    ],
+    "timeline": [
+      {
+        "year": "东汉末",
+        "text": "多数篇章一般系于这一时期。"
+      },
+      {
+        "year": "南朝梁",
+        "text": "萧统编《文选》，将十九首合列。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "古诗十九首·佚名 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E8%AF%97%E5%8D%81%E4%B9%9D%E9%A6%96"
+      }
+    ]
+  },
+  {
+    "id": "bei-chao",
+    "readingList": [
+      "折杨柳歌辞",
+      "企喻歌辞",
+      "琅琊王歌辞",
+      "陇头歌辞"
+    ],
+    "name": "北朝民歌·佚名",
+    "originalName": "北朝乐府",
+    "country": "中国",
+    "era": "南北朝",
+    "years": "北朝，作者不详",
+    "summary": "北朝歌谣经口头传唱与文献记录留存。",
+    "bio": [
+      "北朝歌谣经口头传唱与文献记录留存。",
+      "《敕勒歌》与斛律金演唱的记载相关，传唱者和最初作者难以等同。《木兰诗》也历经传唱和改写，作者不详。"
+    ],
+    "timeline": [
+      {
+        "year": "北朝",
+        "text": "史籍记载玉壁之战后斛律金唱《敕勒歌》。"
+      },
+      {
+        "year": "北宋",
+        "text": "歌辞收入《乐府诗集》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "北朝民歌·佚名 · 资料与作品",
+        "url": "https://zh.wikisource.org/wiki/%E6%95%95%E5%8B%92%E6%AD%8C"
+      },
+      {
+        "label": "乐府诗集 · 木兰辞",
+        "url": "https://zh.wikisource.org/wiki/木蘭詩"
+      }
+    ]
+  },
+  {
+    "id": "cao-cao",
+    "readingList": [
+      "蒿里行",
+      "短歌行·其二",
+      "苦寒行",
+      "薤露行",
+      "度关山",
+      "让县自明本志令",
+      "求贤令"
+    ],
+    "name": "曹操",
+    "originalName": "孟德",
+    "country": "中国",
+    "era": "东汉",
+    "years": "155–220",
+    "summary": "字孟德，沛国谯人，建安文学的重要作者。",
+    "bio": [
+      "字孟德，沛国谯人，建安文学的重要作者。",
+      "他沿用乐府古题，把行军途中所见的山海与求贤、惜时的感慨写入歌辞。"
+    ],
+    "timeline": [
+      {
+        "year": "196",
+        "text": "迎汉献帝至许。"
+      },
+      {
+        "year": "207",
+        "text": "北征乌桓，留下《步出夏门行》等作品。"
+      },
+      {
+        "year": "220",
+        "text": "卒于洛阳。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "曹操 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9B%B9%E6%93%8D"
+      }
+    ]
+  },
+  {
+    "id": "tao-hong-jing",
+    "readingList": [
+      "诏问山中何所有赋诗以答",
+      "本草经集注",
+      "真诰（编）"
+    ],
+    "name": "陶弘景",
+    "originalName": "华阳隐居",
+    "country": "中国",
+    "era": "南朝梁",
+    "years": "456–536",
+    "summary": "字通明，号华阳隐居，南朝学者。",
+    "bio": [
+      "字通明，号华阳隐居，南朝学者。",
+      "在茅山从事医药、道教典籍整理，书信中也常有山居观察。"
+    ],
+    "timeline": [
+      {
+        "year": "492",
+        "text": "辞官隐居句曲山。"
+      },
+      {
+        "year": "南朝梁",
+        "text": "与梁武帝多有书信往还。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "陶弘景 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%99%B6%E5%BC%98%E6%99%AF"
+      }
+    ]
+  },
+  {
+    "id": "li-dao-yuan",
+    "readingList": [
+      "水经注·江水",
+      "水经注·河水",
+      "水经注·鲍丘水",
+      "水经注·沔水"
+    ],
+    "name": "郦道元",
+    "originalName": "郦善长",
+    "country": "中国",
+    "era": "北魏",
+    "years": "约470–527",
+    "summary": "字善长，范阳涿人，北魏地理学家。",
+    "bio": [
+      "字善长，范阳涿人，北魏地理学家。",
+      "《水经注》沿河道追溯地名沿革、历史传闻，也记录水势、山色与舟行见闻。"
+    ],
+    "timeline": [
+      {
+        "year": "北魏",
+        "text": "历任地方官，留心沿途水系。"
+      },
+      {
+        "year": "527",
+        "text": "赴关右途中遇害。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "郦道元 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%83%A6%E9%81%93%E5%85%83"
+      }
+    ]
+  },
+  {
+    "id": "wu-jun",
+    "readingList": [
+      "与顾章书",
+      "与施从事书",
+      "山中杂诗",
+      "赠王桂阳",
+      "续齐谐记"
+    ],
+    "name": "吴均",
+    "originalName": "吴叔庠",
+    "country": "中国",
+    "era": "南朝梁",
+    "years": "469–520",
+    "summary": "字叔庠，吴兴故鄣人，南朝史家、文学家。",
+    "bio": [
+      "字叔庠，吴兴故鄣人，南朝史家、文学家。",
+      "其山水书札常以骈句描摹幽深山谷与飞流水声，时人称其文为吴均体。"
+    ],
+    "timeline": [
+      {
+        "year": "南朝梁",
+        "text": "任奉朝请，曾编写《齐春秋》。"
+      },
+      {
+        "year": "晚年",
+        "text": "奉命修撰《通史》，未及完成。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "吴均 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%90%B4%E5%9D%87"
+      }
+    ]
+  },
+  {
+    "id": "wang-bo",
+    "readingList": [
+      "滕王阁序",
+      "滕王阁诗",
+      "山中·长江悲已滞",
+      "咏风",
+      "蜀中九日",
+      "别薛华",
+      "江亭夜月送别二首"
+    ],
+    "name": "王勃",
+    "originalName": "子安",
+    "country": "中国",
+    "era": "唐",
+    "years": "约650–676",
+    "summary": "字子安，绛州龙门人，初唐四杰之一。",
+    "bio": [
+      "字子安，绛州龙门人，初唐四杰之一。",
+      "少年以文章知名，诗与骈文都善于从眼前离合写到天地远近。"
+    ],
+    "timeline": [
+      {
+        "year": "初唐",
+        "text": "曾在沛王府任职，后游历蜀地。"
+      },
+      {
+        "year": "晚年",
+        "text": "南下探望父亲，途经洪州。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "王勃 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%8B%83"
+      }
+    ]
+  },
+  {
+    "id": "chen-zi-ang",
+    "readingList": [
+      "感遇诗三十八首",
+      "送魏大从军",
+      "春夜别友人二首",
+      "燕昭王"
+    ],
+    "name": "陈子昂",
+    "originalName": "伯玉",
+    "country": "中国",
+    "era": "唐",
+    "years": "约661–702",
+    "summary": "字伯玉，梓州射洪人。",
+    "bio": [
+      "字伯玉，梓州射洪人。",
+      "推崇汉魏风骨，曾到北方边地，写有《感遇》组诗。"
+    ],
+    "timeline": [
+      {
+        "year": "684",
+        "text": "进士及第。"
+      },
+      {
+        "year": "696",
+        "text": "随军北上，登临幽州。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "陈子昂 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E5%AD%90%E6%98%82"
+      }
+    ]
+  },
+  {
+    "id": "he-zhi-zhang",
+    "readingList": [
+      "回乡偶书二首·其二",
+      "采莲曲",
+      "题袁氏别业"
+    ],
+    "name": "贺知章",
+    "originalName": "四明狂客",
+    "country": "中国",
+    "era": "唐",
+    "years": "约659–744",
+    "summary": "字季真，自号四明狂客，越州永兴人。",
+    "bio": [
+      "字季真，自号四明狂客，越州永兴人。",
+      "长年在京任职，暮年归乡。诗中常从儿童眼光和新奇比喻生发情味。"
+    ],
+    "timeline": [
+      {
+        "year": "695",
+        "text": "进士及第。"
+      },
+      {
+        "year": "744",
+        "text": "辞官归越。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "贺知章 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B4%BA%E7%9F%A5%E7%AB%A0"
+      }
+    ]
+  },
+  {
+    "id": "luo-bin-wang",
+    "readingList": [
+      "于易水送人",
+      "在狱咏蝉",
+      "代李敬业传檄天下文",
+      "帝京篇",
+      "送郑少府入辽共赋侠客远从戎"
+    ],
+    "name": "骆宾王",
+    "originalName": "骆临海",
+    "country": "中国",
+    "era": "唐",
+    "years": "约619–约684",
+    "summary": "婺州义乌人，初唐四杰之一。",
+    "bio": [
+      "婺州义乌人，初唐四杰之一。",
+      "诗从短章到长篇歌行都有传诵，亦以骈文著称。"
+    ],
+    "timeline": [
+      {
+        "year": "唐高宗时",
+        "text": "曾任临海丞。"
+      },
+      {
+        "year": "684",
+        "text": "为徐敬业起草檄文，此后下落说法不一。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "骆宾王 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%AA%86%E5%AE%BE%E7%8E%8B"
+      }
+    ]
+  },
+  {
+    "id": "wang-chang-ling",
+    "readingList": [
+      "闺怨",
+      "采莲曲二首·其二",
+      "出塞二首·其二",
+      "芙蓉楼送辛渐二首·其二",
+      "从军行七首·其一",
+      "从军行七首·其二",
+      "从军行七首·其五",
+      "塞下曲四首",
+      "长信秋词五首"
+    ],
+    "name": "王昌龄",
+    "originalName": "王龙标",
+    "country": "中国",
+    "era": "唐",
+    "years": "约698–约756",
+    "summary": "字少伯，盛唐诗人，尤擅七绝。",
+    "bio": [
+      "字少伯，盛唐诗人，尤擅七绝。",
+      "边塞与送别诗常把漫长的时间收进一个场景，晚年贬龙标尉。"
+    ],
+    "timeline": [
+      {
+        "year": "727",
+        "text": "进士及第。"
+      },
+      {
+        "year": "天宝年间",
+        "text": "贬任龙标尉。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "王昌龄 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%98%8C%E9%BE%84"
+      }
+    ]
+  },
+  {
+    "id": "gao-shi",
+    "readingList": [
+      "燕歌行",
+      "别董大二首·其二",
+      "除夜作",
+      "塞上听吹笛",
+      "送李少府贬峡中王少府贬长沙",
+      "营州歌"
+    ],
+    "name": "高适",
+    "originalName": "达夫",
+    "country": "中国",
+    "era": "唐",
+    "years": "约704–765",
+    "summary": "字达夫，唐代边塞诗人。",
+    "bio": [
+      "字达夫，唐代边塞诗人。",
+      "早年漫游梁宋，也曾出塞，赠别诗多慷慨之音。"
+    ],
+    "timeline": [
+      {
+        "year": "天宝年间",
+        "text": "曾任封丘尉，后入河西幕府。"
+      },
+      {
+        "year": "晚年",
+        "text": "任剑南西川节度使。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "高适 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%81%A9"
+      }
+    ]
+  },
+  {
+    "id": "zhang-jiu-ling",
+    "readingList": [
+      "感遇十二首",
+      "赋得自君之出矣",
+      "湖口望庐山瀑布泉",
+      "咏燕"
+    ],
+    "name": "张九龄",
+    "originalName": "张曲江",
+    "country": "中国",
+    "era": "唐",
+    "years": "678–740",
+    "summary": "字子寿，韶州曲江人。",
+    "bio": [
+      "字子寿，韶州曲江人。",
+      "开元年间曾任宰相，诗作兼有远望的气象和细密的个人感受。"
+    ],
+    "timeline": [
+      {
+        "year": "开元年间",
+        "text": "入相，后罢知政事。"
+      },
+      {
+        "year": "晚年",
+        "text": "出任荆州长史。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "张九龄 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%B9%9D%E9%BE%84"
+      }
+    ]
+  },
+  {
+    "id": "cui-hao",
+    "readingList": [
+      "长干曲四首",
+      "行经华阴",
+      "雁门胡人歌",
+      "辽西作"
+    ],
+    "name": "崔颢",
+    "originalName": "崔颢",
+    "country": "中国",
+    "era": "唐",
+    "years": "生年不详–754",
+    "summary": "汴州人，盛唐诗人。",
+    "bio": [
+      "汴州人，盛唐诗人。",
+      "现存作品有边塞、闺情和登临之作，七律《黄鹤楼》尤负盛名。"
+    ],
+    "timeline": [
+      {
+        "year": "开元年间",
+        "text": "进士及第。"
+      },
+      {
+        "year": "天宝年间",
+        "text": "官至司勋员外郎。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "崔颢 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B4%94%E9%A2%A2"
+      }
+    ]
+  },
+  {
+    "id": "meng-jiao",
+    "readingList": [
+      "登科后",
+      "游终南山",
+      "秋怀十五首",
+      "古怨别",
+      "列女操",
+      "洛桥晚望"
+    ],
+    "name": "孟郊",
+    "originalName": "东野",
+    "country": "中国",
+    "era": "唐",
+    "years": "751–814",
+    "summary": "字东野，湖州武康人。",
+    "bio": [
+      "字东野，湖州武康人。",
+      "科举屡挫，中年登第，善用极为具体的日常动作写亲情与贫困。"
+    ],
+    "timeline": [
+      {
+        "year": "796",
+        "text": "进士及第。"
+      },
+      {
+        "year": "贞元年间",
+        "text": "任溧阳尉。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "孟郊 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E9%83%8A"
+      }
+    ]
+  },
+  {
+    "id": "jia-dao",
+    "readingList": [
+      "题李凝幽居",
+      "剑客",
+      "秋暮寄友人",
+      "题诗后"
+    ],
+    "name": "贾岛",
+    "originalName": "浪仙",
+    "country": "中国",
+    "era": "唐",
+    "years": "779–843",
+    "summary": "字浪仙，范阳人。",
+    "bio": [
+      "字浪仙，范阳人。",
+      "早年为僧，后来还俗应举，诗歌以反复推敲字句著称。"
+    ],
+    "timeline": [
+      {
+        "year": "早年",
+        "text": "出家，法名无本。"
+      },
+      {
+        "year": "晚年",
+        "text": "任长江主簿，后迁普州司仓参军。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "贾岛 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%B2%9B"
+      }
+    ]
+  },
+  {
+    "id": "cui-hu",
+    "readingList": [
+      "五月水边柳",
+      "郡斋三月下旬作"
+    ],
+    "name": "崔护",
+    "originalName": "殷功",
+    "country": "中国",
+    "era": "唐",
+    "years": "约八至九世纪",
+    "summary": "字殷功，博陵人。",
+    "bio": [
+      "字殷功，博陵人。",
+      "生平资料有限，后人常把《题都城南庄》与人面桃花的传说相连。"
+    ],
+    "timeline": [
+      {
+        "year": "贞元年间",
+        "text": "进士及第。"
+      },
+      {
+        "year": "唐文宗时",
+        "text": "曾任岭南节度使。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "崔护 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B4%94%E6%8A%A4"
+      }
+    ]
+  },
+  {
+    "id": "li-shen",
+    "readingList": [
+      "追昔游诗",
+      "杂诗（《全唐诗》所录一卷）"
+    ],
+    "name": "李绅",
+    "originalName": "公垂",
+    "country": "中国",
+    "era": "唐",
+    "years": "772–846",
+    "summary": "字公垂，唐代诗人。",
+    "bio": [
+      "字公垂，唐代诗人。",
+      "曾与元稹、白居易往来，咏农诗在劳作与收获的落差中寄寓不平。"
+    ],
+    "timeline": [
+      {
+        "year": "806",
+        "text": "进士及第。"
+      },
+      {
+        "year": "会昌年间",
+        "text": "入相。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "李绅 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%B4%B3"
+      }
+    ]
+  },
+  {
+    "id": "li-shang-yin",
+    "readingList": [
+      "贾生",
+      "嫦娥",
+      "无题·来是空言去绝踪",
+      "无题·飒飒东风细雨来",
+      "无题·重帏深下莫愁堂",
+      "马嵬二首·其二",
+      "隋宫",
+      "安定城楼",
+      "蝉",
+      "晚晴",
+      "霜月",
+      "端居",
+      "风雨",
+      "为有",
+      "春雨",
+      "北青萝"
+    ],
+    "name": "李商隐",
+    "originalName": "义山",
+    "country": "中国",
+    "era": "唐",
+    "years": "约813–约858",
+    "summary": "字义山，号玉谿生，晚唐诗人。",
+    "bio": [
+      "字义山，号玉谿生，晚唐诗人。",
+      "曾在多地幕府任职，擅用典故、梦境与回环的时间书写难言的情感。"
+    ],
+    "timeline": [
+      {
+        "year": "837",
+        "text": "进士及第。"
+      },
+      {
+        "year": "大中年间",
+        "text": "入东川节度使幕府。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "李商隐 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%95%86%E9%9A%90"
+      }
+    ]
+  },
+  {
+    "id": "cen-shen",
+    "readingList": [
+      "走马川行奉送封大夫出师西征",
+      "轮台歌奉送封大夫出师西征",
+      "碛中作",
+      "行军九日思长安故园",
+      "山房春事二首",
+      "凉州馆中与诸判官夜集"
+    ],
+    "name": "岑参",
+    "originalName": "岑嘉州",
+    "country": "中国",
+    "era": "唐",
+    "years": "约715–770",
+    "summary": "唐代诗人，曾两度出塞。",
+    "bio": [
+      "唐代诗人，曾两度出塞。",
+      "诗中既有荒漠和冰雪的奇景，也有旅人临时托一句口信的细节。"
+    ],
+    "timeline": [
+      {
+        "year": "744",
+        "text": "进士及第。"
+      },
+      {
+        "year": "天宝年间",
+        "text": "两赴西域幕府。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "岑参 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B2%91%E5%8F%82"
+      }
+    ]
+  },
+  {
+    "id": "liu-chang-qing",
+    "readingList": [
+      "送灵澈上人",
+      "长沙过贾谊宅",
+      "听弹琴",
+      "饯别王十一南游",
+      "秋日登吴公台上寺远眺"
+    ],
+    "name": "刘长卿",
+    "originalName": "刘随州",
+    "country": "中国",
+    "era": "唐",
+    "years": "约八世纪",
+    "summary": "字文房，唐代诗人。",
+    "bio": [
+      "字文房，唐代诗人。",
+      "任官间多次迁谪，擅长五言诗，常写行旅中的幽静景物。"
+    ],
+    "timeline": [
+      {
+        "year": "唐肃宗时",
+        "text": "曾任长洲尉。"
+      },
+      {
+        "year": "晚年",
+        "text": "任随州刺史。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "刘长卿 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%88%98%E9%95%BF%E5%8D%BF"
+      }
+    ]
+  },
+  {
+    "id": "wei-ying-wu",
+    "readingList": [
+      "秋夜寄邱员外",
+      "寄李儋元锡",
+      "淮上喜会梁川故人",
+      "观田家",
+      "赋得暮雨送李胄",
+      "东郊"
+    ],
+    "name": "韦应物",
+    "originalName": "韦苏州",
+    "country": "中国",
+    "era": "唐",
+    "years": "约737–约792",
+    "summary": "京兆长安人，唐代诗人。",
+    "bio": [
+      "京兆长安人，唐代诗人。",
+      "由宫廷侍卫走向地方官任，诗中常写山林的静意与郡斋生活。"
+    ],
+    "timeline": [
+      {
+        "year": "建中年间",
+        "text": "出任滁州刺史。"
+      },
+      {
+        "year": "贞元年间",
+        "text": "任苏州刺史。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "韦应物 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E5%BA%94%E7%89%A9"
+      }
+    ]
+  },
+  {
+    "id": "han-yu",
+    "readingList": [
+      "左迁至蓝关示侄孙湘",
+      "山石",
+      "晚春",
+      "春雪",
+      "调张籍",
+      "进学解",
+      "祭十二郎文",
+      "原道",
+      "送董邵南游河北序",
+      "张中丞传后叙",
+      "柳子厚墓志铭"
+    ],
+    "name": "韩愈",
+    "originalName": "韩昌黎",
+    "country": "中国",
+    "era": "唐",
+    "years": "768–824",
+    "summary": "字退之，河阳人。",
+    "bio": [
+      "字退之，河阳人。",
+      "提倡古文，善于在论辩与寓言中设问转折，诗歌也常从意想不到的角度落笔。"
+    ],
+    "timeline": [
+      {
+        "year": "792",
+        "text": "进士及第。"
+      },
+      {
+        "year": "819",
+        "text": "因谏迎佛骨贬潮州刺史。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "韩愈 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9F%A9%E6%84%88"
+      }
+    ]
+  },
+  {
+    "id": "li-yu",
+    "readingList": [
+      "浪淘沙令·帘外雨潺潺",
+      "相见欢·林花谢了春红",
+      "破阵子·四十年来家国",
+      "清平乐·别来春半",
+      "乌夜啼·昨夜风兼雨",
+      "望江南·多少恨",
+      "虞美人·风回小院庭芜绿",
+      "长相思·一重山",
+      "捣练子令·深院静"
+    ],
+    "name": "李煜",
+    "originalName": "李后主",
+    "country": "中国",
+    "era": "南唐",
+    "years": "937–978",
+    "summary": "字重光，世称李后主。",
+    "bio": [
+      "字重光，世称李后主。",
+      "亡国后由金陵入汴京，词作常借季节流转写今昔之隔。"
+    ],
+    "timeline": [
+      {
+        "year": "961",
+        "text": "继位为南唐国主。"
+      },
+      {
+        "year": "975",
+        "text": "南唐亡，入宋。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "李煜 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%85%9C"
+      }
+    ]
+  },
+  {
+    "id": "qin-guan",
+    "readingList": [
+      "满庭芳·山抹微云",
+      "踏莎行·郴州旅舍",
+      "浣溪沙·漠漠轻寒上小楼",
+      "江城子·西城杨柳弄春柔",
+      "如梦令·遥夜沉沉如水",
+      "画堂春·落红铺径水平池"
+    ],
+    "name": "秦观",
+    "originalName": "秦少游",
+    "country": "中国",
+    "era": "北宋",
+    "years": "1049–1100",
+    "summary": "字少游，号淮海居士，高邮人。",
+    "bio": [
+      "字少游，号淮海居士，高邮人。",
+      "与苏轼交往密切，词中善于在细雨、暮色间写别情。"
+    ],
+    "timeline": [
+      {
+        "year": "1085",
+        "text": "进士及第。"
+      },
+      {
+        "year": "绍圣年间",
+        "text": "屡遭贬谪，辗转南方。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "秦观 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%A7%A6%E8%A7%82"
+      }
+    ]
+  },
+  {
+    "id": "wang-an-shi",
+    "readingList": [
+      "桂枝香·金陵怀古",
+      "游褒禅山记",
+      "答司马谏议书",
+      "伤仲永",
+      "明妃曲二首",
+      "北陂杏花",
+      "钟山即事",
+      "叠题乌江亭",
+      "春夜",
+      "读孟尝君传",
+      "商鞅"
+    ],
+    "name": "王安石",
+    "originalName": "王介甫",
+    "country": "中国",
+    "era": "北宋",
+    "years": "1021–1086",
+    "summary": "字介甫，号半山，临川人。",
+    "bio": [
+      "字介甫，号半山，临川人。",
+      "主持熙宁变法，晚年居金陵，短诗常在一字间点活山水。"
+    ],
+    "timeline": [
+      {
+        "year": "1069",
+        "text": "任参知政事，推行新法。"
+      },
+      {
+        "year": "1076",
+        "text": "再次罢相，退居江宁。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "王安石 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%89%E7%9F%B3"
+      }
+    ]
+  },
+  {
+    "id": "lu-you",
+    "readingList": [
+      "钗头凤·红酥手",
+      "书愤五首·其一",
+      "诉衷情·当年万里觅封侯",
+      "临安春雨初霁",
+      "冬夜读书示子聿",
+      "病起书怀",
+      "关山月",
+      "剑门道中遇微雨",
+      "沈园二首",
+      "夜游宫·记梦寄师伯浑",
+      "鹊桥仙·夜闻杜鹃",
+      "金错刀行",
+      "入蜀记"
+    ],
+    "name": "陆游",
+    "originalName": "放翁",
+    "country": "中国",
+    "era": "南宋",
+    "years": "1125–1210",
+    "summary": "字务观，号放翁，越州山阴人。",
+    "bio": [
+      "字务观，号放翁，越州山阴人。",
+      "中年入蜀，曾在南郑军中任职。晚年归乡，诗里既有村庄日常，也有对北方山河的牵挂。"
+    ],
+    "timeline": [
+      {
+        "year": "1172",
+        "text": "入南郑王炎幕府。"
+      },
+      {
+        "year": "晚年",
+        "text": "居山阴，留下《示儿》等诗。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "陆游 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%99%B8%E6%B8%B8"
+      }
+    ]
+  },
+  {
+    "id": "yang-wan-li",
+    "readingList": [
+      "过松源晨炊漆公店六首·其五",
+      "舟过安仁",
+      "闲居初夏午睡起二绝句",
+      "初秋行圃",
+      "桑茶坑道中",
+      "宿新市徐公店二首·其二"
+    ],
+    "name": "杨万里",
+    "originalName": "诚斋",
+    "country": "中国",
+    "era": "南宋",
+    "years": "1127–1206",
+    "summary": "字廷秀，号诚斋，吉水人。",
+    "bio": [
+      "字廷秀，号诚斋，吉水人。",
+      "善于捉住荷尖、蜻蜓、孩童追蝶的刹那，诗风被称为诚斋体。"
+    ],
+    "timeline": [
+      {
+        "year": "1154",
+        "text": "进士及第。"
+      },
+      {
+        "year": "晚年",
+        "text": "归居吉水，整理诗文。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "杨万里 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E4%B8%87%E9%87%8C"
+      }
+    ]
+  },
+  {
+    "id": "zhu-xi",
+    "readingList": [
+      "观书有感二首·其二",
+      "九曲棹歌",
+      "四书章句集注",
+      "晦庵先生朱文公文集"
+    ],
+    "name": "朱熹",
+    "originalName": "朱熹",
+    "country": "中国",
+    "era": "南宋",
+    "years": "1130–1200",
+    "summary": "字元晦，号晦庵，南宋学者。",
+    "bio": [
+      "字元晦，号晦庵，南宋学者。",
+      "长期讲学、注书，诗歌也常借水光、天色说明读书求知的体会。"
+    ],
+    "timeline": [
+      {
+        "year": "1148",
+        "text": "进士及第。"
+      },
+      {
+        "year": "南宋",
+        "text": "重建白鹿洞书院，编订《四书章句集注》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "朱熹 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E7%86%B9"
+      }
+    ]
+  },
+  {
+    "id": "wen-tian-xiang",
+    "readingList": [
+      "正气歌",
+      "扬子江",
+      "南安军",
+      "指南录后序",
+      "酹江月·和友驿中言别",
+      "金陵驿二首"
+    ],
+    "name": "文天祥",
+    "originalName": "文山",
+    "country": "中国",
+    "era": "南宋",
+    "years": "1236–1283",
+    "summary": "字宋瑞，号文山，吉州庐陵人。",
+    "bio": [
+      "字宋瑞，号文山，吉州庐陵人。",
+      "宋末起兵抵抗元军，兵败后被押北上，诗文记录途中经历和抉择。"
+    ],
+    "timeline": [
+      {
+        "year": "1256",
+        "text": "进士第一。"
+      },
+      {
+        "year": "1279",
+        "text": "经过零丁洋，作诗明志。"
+      },
+      {
+        "year": "1283",
+        "text": "在大都遇害。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "文天祥 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%A4%A9%E7%A5%A5"
+      }
+    ]
+  },
+  {
+    "id": "ma-zhi-yuan",
+    "readingList": [
+      "汉宫秋",
+      "夜行船·秋思",
+      "寿阳曲·江天暮雪",
+      "寿阳曲·远浦帆归",
+      "青衫泪"
+    ],
+    "name": "马致远",
+    "originalName": "东篱",
+    "country": "中国",
+    "era": "元",
+    "years": "约十三至十四世纪",
+    "summary": "号东篱，元代戏曲家、散曲作家。",
+    "bio": [
+      "号东篱，元代戏曲家、散曲作家。",
+      "杂剧有《汉宫秋》，小令用极少的字词并置出广阔景物。"
+    ],
+    "timeline": [
+      {
+        "year": "元代",
+        "text": "参与杂剧和散曲创作，生平确切年代难考。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "马致远 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E8%87%B4%E8%BF%9C"
+      }
+    ]
+  },
+  {
+    "id": "zhang-yang-hao",
+    "readingList": [
+      "山坡羊·骊山怀古",
+      "山坡羊·未央怀古",
+      "水仙子·咏江南",
+      "沉醉东风·咏西湖"
+    ],
+    "name": "张养浩",
+    "originalName": "云庄",
+    "country": "中国",
+    "era": "元",
+    "years": "1270–1329",
+    "summary": "字希孟，号云庄，济南人。",
+    "bio": [
+      "字希孟，号云庄，济南人。",
+      "做过地方官，晚年往陕西赈灾，沿途怀古散曲多关心民生。"
+    ],
+    "timeline": [
+      {
+        "year": "元代中期",
+        "text": "辞官归居济南。"
+      },
+      {
+        "year": "1329",
+        "text": "赴陕西救灾，卒于任上。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "张养浩 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%85%BB%E6%B5%A9"
+      }
+    ]
+  },
+  {
+    "id": "wang-mian",
+    "readingList": [
+      "白梅",
+      "素梅",
+      "冀州道中",
+      "对雨"
+    ],
+    "name": "王冕",
+    "originalName": "元章",
+    "country": "中国",
+    "era": "元",
+    "years": "约1287–1359",
+    "summary": "字元章，号煮石山农，诸暨人。",
+    "bio": [
+      "字元章，号煮石山农，诸暨人。",
+      "以画梅著名，题画诗将水墨的深浅和人的品格相连。"
+    ],
+    "timeline": [
+      {
+        "year": "元末",
+        "text": "曾游历大都等地，后归隐九里山。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "王冕 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%86%95"
+      }
+    ]
+  },
+  {
+    "id": "yu-qian",
+    "readingList": [
+      "咏煤炭",
+      "入京",
+      "除夜太原寒甚",
+      "暮春遇雨"
+    ],
+    "name": "于谦",
+    "originalName": "于廷益",
+    "country": "中国",
+    "era": "明",
+    "years": "1398–1457",
+    "summary": "字廷益，号节庵，钱塘人。",
+    "bio": [
+      "字廷益，号节庵，钱塘人。",
+      "任职期间关心边防和民生，咏物诗常直抒心志。"
+    ],
+    "timeline": [
+      {
+        "year": "1421",
+        "text": "进士及第。"
+      },
+      {
+        "year": "1449",
+        "text": "主持北京保卫战。"
+      },
+      {
+        "year": "1457",
+        "text": "英宗复位后遇害。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "于谦 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BA%8E%E8%B0%A6"
+      }
+    ]
+  },
+  {
+    "id": "zheng-xie",
+    "readingList": [
+      "潍县署中画竹呈年伯包大中丞括",
+      "新竹",
+      "道情十首",
+      "潍县署中寄舍弟墨第一书"
+    ],
+    "name": "郑燮",
+    "originalName": "郑板桥",
+    "country": "中国",
+    "era": "清",
+    "years": "1693–1765",
+    "summary": "字克柔，号板桥，江苏兴化人。",
+    "bio": [
+      "字克柔，号板桥，江苏兴化人。",
+      "曾任山东地方官，擅画兰竹，题画诗和书法常成为构图的一部分。"
+    ],
+    "timeline": [
+      {
+        "year": "1736",
+        "text": "进士及第。"
+      },
+      {
+        "year": "晚年",
+        "text": "去官后在扬州卖画。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "郑燮 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%83%91%E6%9D%BF%E6%A1%A5"
+      }
+    ]
+  },
+  {
+    "id": "gao-ding",
+    "readingList": [
+      "拙吾诗稿"
+    ],
+    "name": "高鼎",
+    "originalName": "拙吾",
+    "country": "中国",
+    "era": "清",
+    "years": "十九世纪，生卒年说法不一",
+    "summary": "字象一，钱塘人。",
+    "bio": [
+      "字象一，钱塘人。",
+      "以《村居》传诵，短短四句把春水边的柳树与放学后奔跑的孩子写在一起。"
+    ],
+    "timeline": [
+      {
+        "year": "清后期",
+        "text": "活动于江南，留有《拙吾诗稿》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "高鼎 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%BC%8E"
+      }
+    ]
+  },
+  {
+    "id": "yuan-mei",
+    "readingList": [
+      "马嵬",
+      "苔",
+      "夜过借园见主人坐月下吹笛",
+      "祭妹文",
+      "黄生借书说",
+      "随园诗话",
+      "随园食单"
+    ],
+    "name": "袁枚",
+    "originalName": "随园老人",
+    "country": "中国",
+    "era": "清",
+    "years": "1716–1798",
+    "summary": "字子才，号简斋，钱塘人。",
+    "bio": [
+      "字子才，号简斋，钱塘人。",
+      "早年做过知县，后居南京随园，倡导诗歌表达个人性情。"
+    ],
+    "timeline": [
+      {
+        "year": "1739",
+        "text": "进士及第。"
+      },
+      {
+        "year": "中年",
+        "text": "辞官后经营随园，以诗文会友。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "袁枚 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%A2%81%E6%9E%9A"
+      }
+    ]
+  },
+  {
+    "id": "gong-zi-zhen",
+    "readingList": [
+      "己亥杂诗·其一百二十五",
+      "病梅馆记",
+      "漫感",
+      "西郊落花歌",
+      "咏史"
+    ],
+    "name": "龚自珍",
+    "originalName": "定庵",
+    "country": "中国",
+    "era": "清",
+    "years": "1792–1841",
+    "summary": "字璱人，号定庵，仁和人。",
+    "bio": [
+      "字璱人，号定庵，仁和人。",
+      "学问涉及经史、地理，诗里常把个人去留同世道变迁相连。"
+    ],
+    "timeline": [
+      {
+        "year": "1829",
+        "text": "进士及第。"
+      },
+      {
+        "year": "1839",
+        "text": "辞官南下，作《己亥杂诗》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "龚自珍 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%BE%9A%E8%87%AA%E7%8F%8D"
+      }
+    ]
+  },
+  {
+    "id": "na-lan",
+    "readingList": [
+      "木兰花·拟古决绝词柬友",
+      "蝶恋花·辛苦最怜天上月",
+      "采桑子·塞上咏雪花",
+      "山花子·风絮飘残已化萍",
+      "金缕曲·亡妇忌日有感",
+      "浣溪沙·残雪凝辉冷画屏",
+      "画堂春·一生一代一双人",
+      "虞美人·曲阑深处重相见"
+    ],
+    "name": "纳兰性德",
+    "originalName": "纳兰容若",
+    "country": "中国",
+    "era": "清",
+    "years": "1655–1685",
+    "summary": "字容若，号楞伽山人，满洲正黄旗人。",
+    "bio": [
+      "字容若，号楞伽山人，满洲正黄旗人。",
+      "曾任宫廷侍卫，随行出塞。词作常从寻常细节回望故园与往日生活。"
+    ],
+    "timeline": [
+      {
+        "year": "1676",
+        "text": "进士及第。"
+      },
+      {
+        "year": "康熙年间",
+        "text": "任侍卫，多次随驾出行。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "纳兰性德 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E5%85%B0%E6%80%A7%E5%BE%B7"
+      }
+    ]
+  },
+  {
+    "id": "zhang-dai",
+    "readingList": [
+      "陶庵梦忆",
+      "西湖梦寻",
+      "西湖七月半",
+      "柳敬亭说书",
+      "龙山雪",
+      "陶庵梦忆序"
+    ],
+    "name": "张岱",
+    "originalName": "陶庵",
+    "country": "中国",
+    "era": "明末清初",
+    "years": "1597–约1689",
+    "summary": "字宗子，号陶庵，山阴人。",
+    "bio": [
+      "字宗子，号陶庵，山阴人。",
+      "明亡后追记旧游，记忆里的繁华与写作时的寂寥彼此映照。"
+    ],
+    "timeline": [
+      {
+        "year": "明末",
+        "text": "游历江南，熟悉戏曲与园林。"
+      },
+      {
+        "year": "明清之际",
+        "text": "写作《陶庵梦忆》《西湖梦寻》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "张岱 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E5%B2%B1_(%E6%98%8E%E6%9C%9D)"
+      }
+    ]
+  },
+  {
+    "id": "ou-yang-xiu",
+    "readingList": [
+      "秋声赋",
+      "卖油翁",
+      "丰乐亭记",
+      "伶官传序",
+      "泷冈阡表",
+      "蝶恋花·庭院深深深几许",
+      "踏莎行·候馆梅残",
+      "采桑子·轻舟短棹西湖好",
+      "戏答元珍",
+      "朋党论",
+      "六一居士传"
+    ],
+    "name": "欧阳修",
+    "originalName": "欧阳永叔",
+    "country": "中国",
+    "era": "北宋",
+    "years": "1007–1072",
+    "summary": "欧阳修字永叔，号醉翁，晚号六一居士，庐陵人。",
+    "bio": [
+      "欧阳修曾在洛阳任职，后因参与庆历新政而卷入政争，贬知滁州。琅琊山一带的风物与日常游宴，由此进入他的诗文。",
+      "他提倡平易明畅的古文，也写词、编史、搜集金石拓本。晚年的《六一居士传》把藏书、金石遗文、琴、棋、酒和他自己一并数了进去。"
+    ],
+    "timeline": [
+      {
+        "year": "1030",
+        "text": "进士及第，任西京留守推官。"
+      },
+      {
+        "year": "1045",
+        "text": "贬知滁州，任内写下《醉翁亭记》等篇。"
+      },
+      {
+        "year": "1057",
+        "text": "主持贡举，苏轼、苏辙等登第。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "欧阳修 · 生平与著述",
+        "url": "https://zh.wikipedia.org/wiki/欧阳修"
+      }
+    ]
+  },
+  {
+    "id": "qu-yuan",
+    "readingList": [
+      "离骚",
+      "天问",
+      "九歌·湘夫人",
+      "九歌·湘君",
+      "九歌·山鬼",
+      "九歌·东皇太一",
+      "九歌·东君",
+      "九歌·云中君",
+      "九歌·少司命",
+      "九歌·大司命",
+      "九歌·河伯",
+      "九歌·礼魂",
+      "九章·涉江",
+      "九章·哀郢",
+      "九章·惜诵",
+      "九章·怀沙",
+      "九章·悲回风",
+      "卜居（传）",
+      "渔父（传）"
+    ],
+    "name": "屈原",
+    "originalName": "屈平",
+    "country": "中国",
+    "era": "战国",
+    "years": "约前340–前278，生卒年有异说",
+    "summary": "名平，字原，楚国诗人。",
+    "bio": [
+      "名平，字原，楚国诗人。",
+      "传世作品常以芳草、树木与远游写理想和身世，篇目归属以《楚辞》传统署名为据。"
+    ],
+    "timeline": [
+      {
+        "year": "战国后期",
+        "text": "据《史记》记载，曾参与楚国政事，后遭放逐。"
+      },
+      {
+        "year": "晚年",
+        "text": "相传投汨罗江而死。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "屈原 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B1%88%E5%8E%9F"
+      }
+    ]
+  },
+  {
+    "id": "lu-xun",
+    "readingList": [
+      "秋夜",
+      "好的故事",
+      "风筝",
+      "雪",
+      "明天",
+      "风波",
+      "鸭的喜剧",
+      "白光",
+      "兔和猫",
+      "在酒楼上",
+      "伤逝",
+      "孤独者",
+      "离婚",
+      "示众",
+      "长明灯",
+      "故事新编",
+      "铸剑",
+      "奔月",
+      "藤野先生",
+      "阿长与《山海经》",
+      "父亲的病",
+      "五猖会",
+      "范爱农",
+      "无常",
+      "狗·猫·鼠",
+      "记念刘和珍君",
+      "为了忘却的记念",
+      "拿来主义",
+      "中国人失掉自信力了吗",
+      "论雷峰塔的倒掉",
+      "答客诮",
+      "自嘲",
+      "无题·惯于长夜过春时",
+      "题三义塔",
+      "热风",
+      "华盖集",
+      "坟",
+      "而已集",
+      "且介亭杂文",
+      "中国小说史略"
+    ],
+    "name": "鲁迅",
+    "originalName": "周树人",
+    "country": "中国",
+    "era": "现代",
+    "years": "1881–1936",
+    "summary": "本名周树人，浙江绍兴人。",
+    "bio": [
+      "本名周树人，浙江绍兴人。",
+      "以小说、杂文、散文诗等多种形式写普通人的处境，也从事翻译和古籍整理。"
+    ],
+    "timeline": [
+      {
+        "year": "1918",
+        "text": "以鲁迅为笔名发表《狂人日记》。"
+      },
+      {
+        "year": "1923",
+        "text": "出版小说集《呐喊》。"
+      },
+      {
+        "year": "1927",
+        "text": "定居上海。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "鲁迅 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%B2%81%E8%BF%85"
+      }
+    ]
+  },
+  {
+    "id": "zhu-zi-qing",
+    "readingList": [
+      "绿",
+      "桨声灯影里的秦淮河",
+      "冬天",
+      "儿女",
+      "给亡妇",
+      "威尼斯",
+      "论雅俗共赏",
+      "经典常谈",
+      "踪迹",
+      "毁灭"
+    ],
+    "name": "朱自清",
+    "originalName": "佩弦",
+    "country": "中国",
+    "era": "现代",
+    "years": "1898–1948",
+    "summary": "字佩弦，现代散文家、学者。",
+    "bio": [
+      "字佩弦，现代散文家、学者。",
+      "曾在江浙多地任教，散文常从身体的动作、光影和声息写到内心。"
+    ],
+    "timeline": [
+      {
+        "year": "1920",
+        "text": "毕业于北京大学。"
+      },
+      {
+        "year": "1925",
+        "text": "到清华任教。"
+      },
+      {
+        "year": "1928",
+        "text": "出版散文集《背影》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "朱自清 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E8%87%AA%E6%B8%85"
+      }
+    ]
+  },
+  {
+    "id": "xu-zhi-mo",
+    "readingList": [
+      "雪花的快乐",
+      "我不知道风是在哪一个方向吹",
+      "翡冷翠的一夜",
+      "志摩的诗",
+      "云游",
+      "猛虎集",
+      "我所知道的康桥",
+      "翡冷翠山居闲话",
+      "半夜深巷琵琶",
+      "拜献"
+    ],
+    "name": "徐志摩",
+    "originalName": "徐章垿",
+    "country": "中国",
+    "era": "现代",
+    "years": "1897–1931",
+    "summary": "浙江海宁人，新月派诗人。",
+    "bio": [
+      "浙江海宁人，新月派诗人。",
+      "曾在英美求学，新诗讲究韵脚、节拍与口语的轻重变化。"
+    ],
+    "timeline": [
+      {
+        "year": "1925",
+        "text": "出版《志摩的诗》。"
+      },
+      {
+        "year": "1928",
+        "text": "发表《再别康桥》。"
+      },
+      {
+        "year": "1931",
+        "text": "因飞机失事去世。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "徐志摩 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BE%90%E5%BF%97%E6%91%A9"
+      }
+    ]
+  },
+  {
+    "id": "mao-ze-dong",
+    "readingList": [
+      "实践论",
+      "矛盾论",
+      "纪念白求恩",
+      "为人民服务",
+      "愚公移山",
+      "在延安文艺座谈会上的讲话",
+      "论持久战",
+      "中国社会各阶级的分析",
+      "湖南农民运动考察报告",
+      "星星之火，可以燎原",
+      "反对本本主义",
+      "改造我们的学习",
+      "人的正确思想是从哪里来的"
+    ],
+    "name": "毛泽东",
+    "pending": [
+      {
+        "title": "童谣·狮子眼鼓鼓",
+        "year": "1901",
+        "note": "口传童谣，需核对最早的记录及采录人。"
+      },
+      {
+        "title": "五言诗·赞井",
+        "year": "1906",
+        "note": "需核对早年回忆材料及题名。"
+      },
+      {
+        "title": "五言诗·咏指甲花",
+        "year": "1907",
+        "note": "需核对早期记录与传本用字。"
+      },
+      {
+        "title": "杂言诗·耕田乐",
+        "year": "1908",
+        "note": "需核对口述出处及成篇范围。"
+      },
+      {
+        "title": "七绝·呈父亲",
+        "year": "1910",
+        "note": "又题《赠父诗》，涉及日本僧人月性诗作的改写，需区分原作者和改写者。"
+      },
+      {
+        "title": "七绝·咏蛙",
+        "year": "1910",
+        "note": "入学应试作诗的说法缺少直接证据，署名有争议。"
+      },
+      {
+        "title": "五言诗·湘江漫游联句（残句）",
+        "year": "1914",
+        "note": "联句残篇，需分清各句作者。"
+      },
+      {
+        "title": "四言诗·明耻篇题志",
+        "year": "1915",
+        "note": "有《明耻篇》封面题字的记载，需据影印件核定题名与释文。"
+      },
+      {
+        "title": "杂言诗·游泳启事",
+        "year": "1915",
+        "note": "需核对启事原件或早期抄录，区分散文和韵文。"
+      },
+      {
+        "title": "五律·登云麓宫联句",
+        "year": "1916",
+        "note": "多人联句，需核对合作者及各句归属。"
+      },
+      {
+        "title": "四言诗·露宿",
+        "year": "1917",
+        "note": "需核对游学记录中的篇名、日期与文字。"
+      },
+      {
+        "title": "七律·游学即景（残句）",
+        "year": "1917",
+        "note": "仅有残句线索，未据残句补成全诗。"
+      },
+      {
+        "title": "五言诗·云封狮固楼（残句）",
+        "year": "1917",
+        "note": "残句，需核对地名与传本用字。"
+      },
+      {
+        "title": "七绝·赠刘翰林联句",
+        "year": "1917",
+        "note": "联句，需核对合作者和受赠人。"
+      },
+      {
+        "title": "四言诗·题北宝塔",
+        "year": "1917",
+        "note": "需核对题刻、题名和落款。"
+      },
+      {
+        "title": "七古·残句（自信人生二百年）",
+        "year": "1917",
+        "note": "仅有残句线索，写作年月及原篇待核。"
+      },
+      {
+        "title": "四言诗·奋斗",
+        "year": "1917–1918",
+        "note": "需核对题名、文体和流传版本。"
+      },
+      {
+        "title": "杂言诗·河出潼关",
+        "year": "1917–1918",
+        "note": "需核对原始出处、断句和作者署名。"
+      },
+      {
+        "title": "归自谣",
+        "year": "1918",
+        "note": "仅据词牌难以确认作品，需核对起句和底本。"
+      },
+      {
+        "title": "五言诗·大沽口观海（残句）",
+        "year": "1919",
+        "note": "残句，需核对记述来源与作年。"
+      },
+      {
+        "title": "四言诗·祭母文",
+        "year": "1919",
+        "note": "祭文另属韵文，需确认底本及诗文分段。"
+      }
+    ],
+    "originalName": "润之",
+    "country": "中国",
+    "era": "现当代",
+    "years": "1893–1976",
+    "summary": "字润之，湖南湘潭人。",
+    "bio": [
+      "字润之，湖南湘潭人。",
+      "旧体诗词常从行旅中所见的山水起笔，写个人经历与近现代历史。阅读时可以留意词牌、地名与上下片之间的时间转换。"
+    ],
+    "timeline": [
+      {
+        "year": "1925",
+        "text": "写《沁园春·长沙》。"
+      },
+      {
+        "year": "1936",
+        "text": "写《沁园春·雪》。"
+      },
+      {
+        "year": "1957",
+        "text": "《诗刊》创刊号刊出其诗词十八首。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "毛泽东 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C"
+      },
+      {
+        "label": "毛泽东诗词 · 篇目与发表时间",
+        "url": "https://zh.wikipedia.org/wiki/毛泽东诗词"
+      },
+      {
+        "label": "中央文献出版社 · 毛泽东诗词集",
+        "url": "https://www.zywxpress.com/yss/mzdscj/"
+      },
+      {
+        "label": "中共中央党史和文献研究院 · 诗词辨伪资料",
+        "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423964-30916614.html"
+      }
+    ]
+  },
+  {
+    "id": "lao-she",
+    "readingList": [
+      "赵子曰",
+      "离婚",
+      "牛天赐传",
+      "文博士",
+      "正红旗下（未完）",
+      "鼓书艺人",
+      "断魂枪",
+      "微神",
+      "柳家大院",
+      "济南的冬天",
+      "北京的春节",
+      "养花",
+      "猫",
+      "草原",
+      "想北平",
+      "我的母亲",
+      "小坡的生日",
+      "残雾",
+      "方珍珠",
+      "神拳",
+      "西望长安",
+      "宝船"
+    ],
+    "name": "老舍",
+    "originalName": "舒庆春",
+    "country": "中国",
+    "era": "现代",
+    "years": "1899–1966",
+    "summary": "原名舒庆春，字舍予，北京人，满族。",
+    "bio": [
+      "原名舒庆春，字舍予，北京人，满族。",
+      "他把街头口语带进小说和戏剧，让不同身份的人物各有自己的声调。车厂、胡同和茶馆都是他观察城市的地方。"
+    ],
+    "timeline": [
+      {
+        "year": "1924",
+        "text": "赴英国伦敦任教。"
+      },
+      {
+        "year": "1936",
+        "text": "《骆驼祥子》开始连载。"
+      },
+      {
+        "year": "1957",
+        "text": "发表话剧《茶馆》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "老舍 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%88%8D"
+      }
+    ]
+  },
+  {
+    "id": "yu-hua",
+    "readingList": [
+      "十八岁出门远行",
+      "河边的错误",
+      "古典爱情",
+      "世事如烟",
+      "一九八六年",
+      "鲜血梅花",
+      "西北风呼啸的中午",
+      "黄昏里的男孩",
+      "我胆小如鼠",
+      "没有一条道路是重复的",
+      "我们生活在巨大的差距里",
+      "十个词汇里的中国"
+    ],
+    "name": "余华",
+    "originalName": "余华",
+    "country": "中国",
+    "era": "当代",
+    "years": "1960–",
+    "summary": "浙江作家，曾在海盐做牙医。",
+    "bio": [
+      "浙江作家，曾在海盐做牙医。",
+      "早期小说常打乱叙事的次序，长篇则多让普通人自己说出苦难、亲情和求生的愿望。"
+    ],
+    "timeline": [
+      {
+        "year": "1980年代",
+        "text": "开始发表小说。"
+      },
+      {
+        "year": "1992",
+        "text": "在《收获》发表《活着》。"
+      },
+      {
+        "year": "2021",
+        "text": "出版《文城》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "余华 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BD%99%E8%8F%AF"
+      }
+    ]
+  },
+  {
+    "id": "shen-cong-wen",
+    "readingList": [
+      "长河",
+      "湘行散记",
+      "湘西",
+      "从文自传",
+      "萧萧",
+      "丈夫",
+      "柏子",
+      "三三",
+      "八骏图",
+      "贵生",
+      "龙朱",
+      "中国古代服饰研究"
+    ],
+    "name": "沈从文",
+    "originalName": "沈岳焕",
+    "country": "中国",
+    "era": "现代",
+    "years": "1902–1988",
+    "summary": "湖南凤凰人，小说家、文物研究者。",
+    "bio": [
+      "湖南凤凰人，小说家、文物研究者。",
+      "湘西的河流、渡船和集镇在他的笔下既有日常秩序，也有无法言明的悲欢。"
+    ],
+    "timeline": [
+      {
+        "year": "1934",
+        "text": "发表《边城》。"
+      },
+      {
+        "year": "晚年",
+        "text": "研究中国古代服饰与物质文化。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "沈从文 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E4%BB%8E%E6%96%87"
+      }
+    ]
+  },
+  {
+    "id": "ba-jin",
+    "readingList": [
+      "春",
+      "秋",
+      "寒夜",
+      "憩园",
+      "灭亡",
+      "雾",
+      "雨",
+      "电",
+      "随想录",
+      "小狗包弟",
+      "海上日出",
+      "鸟的天堂",
+      "繁星",
+      "灯",
+      "激流三部曲总序"
+    ],
+    "name": "巴金",
+    "originalName": "李尧棠",
+    "country": "中国",
+    "era": "现当代",
+    "years": "1904–2005",
+    "summary": "原名李尧棠，四川成都人。",
+    "bio": [
+      "原名李尧棠，四川成都人。",
+      "小说从大家庭内部看青年人的不同选择，晚年以《随想录》反思个人与时代。"
+    ],
+    "timeline": [
+      {
+        "year": "1929",
+        "text": "发表《灭亡》。"
+      },
+      {
+        "year": "1930年代",
+        "text": "创作《激流三部曲》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "巴金 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%87%91"
+      }
+    ]
+  },
+  {
+    "id": "mao-dun",
+    "readingList": [
+      "蚀",
+      "幻灭",
+      "动摇",
+      "追求",
+      "林家铺子",
+      "春蚕",
+      "秋收",
+      "残冬",
+      "腐蚀",
+      "霜叶红似二月花",
+      "白杨礼赞",
+      "风景谈"
+    ],
+    "name": "茅盾",
+    "originalName": "沈雁冰",
+    "country": "中国",
+    "era": "现代",
+    "years": "1896–1981",
+    "summary": "原名沈德鸿，字雁冰，浙江桐乡人。",
+    "bio": [
+      "原名沈德鸿，字雁冰，浙江桐乡人。",
+      "小说常把工厂、市场与家庭编织成一张社会关系网。"
+    ],
+    "timeline": [
+      {
+        "year": "1921",
+        "text": "参与发起文学研究会。"
+      },
+      {
+        "year": "1933",
+        "text": "出版《子夜》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "茅盾 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%8C%85%E7%9B%BE"
+      }
+    ]
+  },
+  {
+    "id": "cao-yu",
+    "readingList": [
+      "日出",
+      "原野",
+      "北京人",
+      "蜕变",
+      "家（改编剧本）",
+      "王昭君",
+      "明朗的天",
+      "胆剑篇（合著）"
+    ],
+    "name": "曹禺",
+    "originalName": "万家宝",
+    "country": "中国",
+    "era": "现当代",
+    "years": "1910–1996",
+    "summary": "本名万家宝，剧作家。",
+    "bio": [
+      "本名万家宝，剧作家。",
+      "他善于把漫长的家族旧事压进紧张的舞台时间，让对话层层揭开隐情。"
+    ],
+    "timeline": [
+      {
+        "year": "1934",
+        "text": "发表《雷雨》。"
+      },
+      {
+        "year": "1952",
+        "text": "出任北京人民艺术剧院院长。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "曹禺 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9B%B9%E7%A6%BA"
+      }
+    ]
+  },
+  {
+    "id": "xiao-hong",
+    "readingList": [
+      "生死场",
+      "小城三月",
+      "马伯乐",
+      "牛车上",
+      "手",
+      "后花园",
+      "回忆鲁迅先生",
+      "商市街",
+      "我和祖父的园子（《呼兰河传》选段）"
+    ],
+    "name": "萧红",
+    "originalName": "张迺莹",
+    "country": "中国",
+    "era": "现代",
+    "years": "1911–1942",
+    "summary": "原名张迺莹，黑龙江呼兰人。",
+    "bio": [
+      "原名张迺莹，黑龙江呼兰人。",
+      "笔下的北方小城既有孩童的好奇，也有成人世界的冷漠。"
+    ],
+    "timeline": [
+      {
+        "year": "1935",
+        "text": "出版《生死场》。"
+      },
+      {
+        "year": "1940",
+        "text": "在香港写作《呼兰河传》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "萧红 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%90%A7%E7%BA%A2"
+      }
+    ]
+  },
+  {
+    "id": "zhang-ai-ling",
+    "readingList": [
+      "红玫瑰与白玫瑰",
+      "半生缘",
+      "十八春",
+      "小团圆",
+      "第一炉香",
+      "第二炉香",
+      "封锁",
+      "茉莉香片",
+      "心经",
+      "花凋",
+      "色，戒",
+      "秧歌",
+      "赤地之恋",
+      "流言",
+      "天才梦",
+      "爱",
+      "更衣记",
+      "烬余录",
+      "对照记"
+    ],
+    "name": "张爱玲",
+    "originalName": "张煐",
+    "country": "中国",
+    "era": "现当代",
+    "years": "1920–1995",
+    "summary": "上海出生的小说家、散文家。",
+    "bio": [
+      "上海出生的小说家、散文家。",
+      "她常从服饰、室内陈设和一句闲谈写到婚姻的利益与情感。"
+    ],
+    "timeline": [
+      {
+        "year": "1943",
+        "text": "发表《倾城之恋》《金锁记》。"
+      },
+      {
+        "year": "1944",
+        "text": "出版小说集《传奇》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "张爱玲 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E6%84%9B%E7%8E%B2"
+      }
+    ]
+  },
+  {
+    "id": "qian-zhong-shu",
+    "readingList": [
+      "人·兽·鬼",
+      "写在人生边上",
+      "谈艺录",
+      "管锥编",
+      "宋诗选注",
+      "读《伊索寓言》",
+      "论快乐",
+      "吃饭",
+      "说笑"
+    ],
+    "name": "钱锺书",
+    "originalName": "钱钟书",
+    "country": "中国",
+    "era": "现当代",
+    "years": "1910–1998",
+    "summary": "江苏无锡人，作家、学者。",
+    "bio": [
+      "江苏无锡人，作家、学者。",
+      "在中外典籍之间广泛参照，小说和随笔以精细比喻与反讽见长。"
+    ],
+    "timeline": [
+      {
+        "year": "1947",
+        "text": "出版长篇小说《围城》。"
+      },
+      {
+        "year": "1979",
+        "text": "出版《管锥编》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "钱锺书 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%8C%A2%E9%8D%BE%E6%9B%B8"
+      }
+    ]
+  },
+  {
+    "id": "lu-yao",
+    "readingList": [
+      "人生",
+      "早晨从中午开始",
+      "惊心动魄的一幕",
+      "在困难的日子里",
+      "姐姐",
+      "黄叶在秋风中飘落",
+      "我和五叔的六次相遇"
+    ],
+    "name": "路遥",
+    "originalName": "王卫国",
+    "country": "中国",
+    "era": "当代",
+    "years": "1949–1992",
+    "summary": "原名王卫国，陕西作家。",
+    "bio": [
+      "原名王卫国，陕西作家。",
+      "以城乡之间的青年为主人公，写劳动、爱情和改变生活的愿望。"
+    ],
+    "timeline": [
+      {
+        "year": "1982",
+        "text": "发表《人生》。"
+      },
+      {
+        "year": "1991",
+        "text": "《平凡的世界》获茅盾文学奖。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "路遥 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E9%81%A5"
+      }
+    ]
+  },
+  {
+    "id": "chen-zhong-shi",
+    "readingList": [
+      "信任",
+      "蓝袍先生",
+      "四妹子",
+      "初夏",
+      "康家小院"
+    ],
+    "name": "陈忠实",
+    "originalName": "陈忠实",
+    "country": "中国",
+    "era": "当代",
+    "years": "1942–2016",
+    "summary": "陕西西安人，小说家。",
+    "bio": [
+      "陕西西安人，小说家。",
+      "长期观察关中乡村，以土地、宗族和地方文化的变迁组织长篇。"
+    ],
+    "timeline": [
+      {
+        "year": "1993",
+        "text": "《白鹿原》出版单行本。"
+      },
+      {
+        "year": "1997",
+        "text": "《白鹿原》获茅盾文学奖。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "陈忠实 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%99%88%E5%BF%A0%E5%AE%9E"
+      }
+    ]
+  },
+  {
+    "id": "mo-yan",
+    "readingList": [
+      "红高粱",
+      "透明的红萝卜",
+      "天堂蒜薹之歌",
+      "酒国",
+      "丰乳肥臀",
+      "檀香刑",
+      "生死疲劳",
+      "蛙",
+      "白狗秋千架",
+      "师傅越来越幽默",
+      "晚熟的人",
+      "欢乐",
+      "筑路",
+      "爆炸"
+    ],
+    "name": "莫言",
+    "originalName": "管谟业",
+    "country": "中国",
+    "era": "当代",
+    "years": "1955–",
+    "summary": "本名管谟业，山东高密人。",
+    "bio": [
+      "本名管谟业，山东高密人。",
+      "他在虚构的高密东北乡里并置家族传说、民间故事与近代历史。"
+    ],
+    "timeline": [
+      {
+        "year": "1980年代",
+        "text": "发表《红高粱》等小说。"
+      },
+      {
+        "year": "2012",
+        "text": "获诺贝尔文学奖。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "莫言 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E8%A8%80"
+      }
+    ]
+  },
+  {
+    "id": "jin-yong",
+    "readingList": [
+      "飞狐外传",
+      "雪山飞狐",
+      "连城诀",
+      "白马啸西风",
+      "书剑恩仇录",
+      "神雕侠侣",
+      "侠客行",
+      "倚天屠龙记",
+      "碧血剑",
+      "鸳鸯刀",
+      "越女剑"
+    ],
+    "name": "金庸",
+    "originalName": "查良镛",
+    "country": "中国",
+    "era": "当代",
+    "years": "1924–2018",
+    "summary": "本名查良镛，浙江海宁人，长期在香港从事报业与写作。",
+    "bio": [
+      "本名查良镛，浙江海宁人，长期在香港从事报业与写作。",
+      "他的武侠小说将历史、江湖秩序和个人抉择交织在一起。"
+    ],
+    "timeline": [
+      {
+        "year": "1955",
+        "text": "连载首部长篇武侠小说《书剑恩仇录》。"
+      },
+      {
+        "year": "1959",
+        "text": "参与创办香港《明报》。"
+      },
+      {
+        "year": "1972",
+        "text": "《鹿鼎记》连载结束。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "金庸 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%BA%B8"
+      }
+    ]
+  },
+  {
+    "id": "kong-zi",
+    "readingList": [
+      "论语·学而",
+      "论语·为政",
+      "论语·里仁",
+      "论语·雍也",
+      "论语·述而",
+      "论语·子罕",
+      "论语·颜渊",
+      "论语·先进·子路曾皙冉有公西华侍坐",
+      "论语·季氏·季氏将伐颛臾"
+    ],
+    "name": "孔子及弟子",
+    "originalName": "孔丘",
+    "country": "中国",
+    "era": "春秋战国",
+    "years": "孔子约前551–前479",
+    "summary": "孔子名丘，字仲尼，鲁国人。",
+    "bio": [
+      "孔子名丘，字仲尼，鲁国人。",
+      "《论语》汇集孔子与弟子的言行，经历多代传述和编订，此处合署。"
+    ],
+    "timeline": [
+      {
+        "year": "春秋末年",
+        "text": "孔子授徒并周游列国。"
+      },
+      {
+        "year": "战国时期",
+        "text": "师徒言论逐步编集流传。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "孔子及弟子 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%AD%94%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "lao-zi",
+    "readingList": [
+      "道德经·第一章（道可道）",
+      "道德经·第八章（上善若水）",
+      "道德经·第十一章（三十辐共一毂）",
+      "道德经·第三十三章（知人者智）",
+      "道德经·第六十四章（其安易持）",
+      "道德经·第八十章（小国寡民）"
+    ],
+    "name": "老子",
+    "originalName": "老聃",
+    "country": "中国",
+    "era": "先秦",
+    "years": "生卒年及身份有争议",
+    "summary": "道家著作《老子》的传统署名。",
+    "bio": [
+      "道家著作《老子》的传统署名。",
+      "关于老聃的传说和《老子》一书的形成时代，历来有不同意见。"
+    ],
+    "timeline": [
+      {
+        "year": "先秦",
+        "text": "有关老子的言说和文本文献逐渐流传。"
+      },
+      {
+        "year": "西汉",
+        "text": "司马迁在《史记》中记述多种说法。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "老子 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%80%81%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "zhuang-zi",
+    "readingList": [
+      "逍遥游",
+      "齐物论",
+      "养生主·庖丁解牛",
+      "人间世",
+      "德充符",
+      "大宗师",
+      "应帝王",
+      "秋水",
+      "至乐",
+      "马蹄",
+      "山木",
+      "外物·涸辙之鲋"
+    ],
+    "name": "庄子",
+    "originalName": "庄周",
+    "country": "中国",
+    "era": "战国",
+    "years": "约前四至前三世纪",
+    "summary": "名周，战国思想家。",
+    "bio": [
+      "名周，战国思想家。",
+      "《庄子》借寓言和对话探问万物与人的关系，传本中也有后学作品。"
+    ],
+    "timeline": [
+      {
+        "year": "战国",
+        "text": "据传曾任漆园吏。"
+      },
+      {
+        "year": "西晋",
+        "text": "郭象整理并注释《庄子》，今本分三十三篇。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "庄子 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BA%84%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "si-ma-qian",
+    "readingList": [
+      "报任安书",
+      "史记·项羽本纪",
+      "史记·高祖本纪",
+      "史记·陈涉世家",
+      "史记·李将军列传",
+      "史记·廉颇蔺相如列传",
+      "史记·屈原贾生列传",
+      "史记·刺客列传",
+      "史记·淮阴侯列传",
+      "史记·魏公子列传",
+      "史记·太史公自序",
+      "史记·货殖列传"
+    ],
+    "name": "司马迁",
+    "originalName": "子长",
+    "country": "中国",
+    "era": "西汉",
+    "years": "约前145 或前135–卒年未详",
+    "summary": "字子长，夏阳人，西汉史家。",
+    "bio": [
+      "字子长，夏阳人，西汉史家。",
+      "承继父亲司马谈修史的志向，以不同体例互相补足，记录人物命运和时代变迁。"
+    ],
+    "timeline": [
+      {
+        "year": "西汉",
+        "text": "继任太史令，参与修订历法。"
+      },
+      {
+        "year": "汉武帝时",
+        "text": "著述《太史公书》，后称《史记》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "司马迁 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8F%B8%E9%A6%AC%E9%81%B7"
+      }
+    ]
+  },
+  {
+    "id": "liu-yi-qing",
+    "readingList": [
+      "世说新语·咏雪",
+      "世说新语·陈太丘与友期行",
+      "世说新语·管宁割席",
+      "世说新语·王子猷雪夜访戴",
+      "世说新语·周处",
+      "世说新语·杨氏之子",
+      "世说新语·王戎不取道旁李"
+    ],
+    "name": "刘义庆",
+    "originalName": "临川王",
+    "country": "中国",
+    "era": "南朝宋",
+    "years": "403–444",
+    "summary": "南朝宋宗室，封临川王。",
+    "bio": [
+      "南朝宋宗室，封临川王。",
+      "《世说新语》一般题为他组织编撰，按品行与言谈分类记录人物逸事。"
+    ],
+    "timeline": [
+      {
+        "year": "南朝宋",
+        "text": "招聚文士，编撰《世说新语》。"
+      },
+      {
+        "year": "南朝梁",
+        "text": "刘孝标为该书作注。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "刘义庆 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8A%89%E7%BE%A9%E6%85%B6"
+      }
+    ]
+  },
+  {
+    "id": "wang-shi-fu",
+    "readingList": [
+      "西厢记·长亭送别",
+      "西厢记·拷红",
+      "西厢记·惊艳",
+      "破窑记",
+      "丽春堂"
+    ],
+    "name": "王实甫",
+    "originalName": "王实甫",
+    "country": "中国",
+    "era": "元",
+    "years": "约十三至十四世纪",
+    "summary": "元杂剧作家，生平多有未详。",
+    "bio": [
+      "元杂剧作家，生平多有未详。",
+      "《西厢记》以多本连演的结构展开故事，曲词在典雅和口语之间变换。"
+    ],
+    "timeline": [
+      {
+        "year": "元代",
+        "text": "据唐传奇和诸宫调等前作改写崔张故事。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "王实甫 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%9E%E7%94%AB"
+      }
+    ]
+  },
+  {
+    "id": "luo-guan-zhong",
+    "readingList": [
+      "三国演义·桃园三结义",
+      "三国演义·煮酒论英雄",
+      "三国演义·三顾茅庐",
+      "三国演义·草船借箭",
+      "三国演义·赤壁之战",
+      "三国演义·空城计",
+      "三国演义·失街亭",
+      "三国演义·单刀赴会"
+    ],
+    "name": "罗贯中",
+    "originalName": "罗本",
+    "country": "中国",
+    "era": "元末明初",
+    "years": "约十四世纪",
+    "summary": "《三国演义》的传统署名作者。",
+    "bio": [
+      "《三国演义》的传统署名作者。",
+      "史书、话本和民间传说在长篇章回体中汇流，今人所读版本又经过后世评改。"
+    ],
+    "timeline": [
+      {
+        "year": "元末明初",
+        "text": "一般认为在这一时期从事通俗小说创作。"
+      },
+      {
+        "year": "明代",
+        "text": "《三国志通俗演义》已有刊本传世。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "罗贯中 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E8%B4%AF%E4%B8%AD"
+      }
+    ]
+  },
+  {
+    "id": "shi-nai-an",
+    "readingList": [
+      "水浒传·鲁提辖拳打镇关西",
+      "水浒传·林教头风雪山神庙",
+      "水浒传·智取生辰纲",
+      "水浒传·景阳冈",
+      "水浒传·武松醉打蒋门神",
+      "水浒传·鲁智深倒拔垂杨柳"
+    ],
+    "name": "施耐庵",
+    "originalName": "施耐庵",
+    "country": "中国",
+    "era": "元末明初",
+    "years": "约十四世纪，生平未详",
+    "summary": "《水浒传》的传统署名作者。",
+    "bio": [
+      "《水浒传》的传统署名作者。",
+      "成书过程涉及长期流传的宋江故事，施耐庵、罗贯中等人的关系及分工尚无定论。"
+    ],
+    "timeline": [
+      {
+        "year": "元明之际",
+        "text": "梁山故事逐步汇成长篇。"
+      },
+      {
+        "year": "明代",
+        "text": "不同回数的刊本相继流传。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "施耐庵 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%96%BD%E8%80%90%E5%BA%B5"
+      }
+    ]
+  },
+  {
+    "id": "wu-cheng-en",
+    "readingList": [
+      "西游记·美猴王出世",
+      "西游记·大闹天宫",
+      "西游记·三打白骨精",
+      "西游记·三借芭蕉扇",
+      "西游记·真假美猴王",
+      "西游记·车迟国斗法",
+      "西游记·女儿国",
+      "西游记·大闹五庄观"
+    ],
+    "name": "吴承恩",
+    "originalName": "射阳山人",
+    "country": "中国",
+    "era": "明",
+    "years": "约1500–约1582",
+    "summary": "字汝忠，号射阳山人，山阳人。",
+    "bio": [
+      "字汝忠，号射阳山人，山阳人。",
+      "百回本《西游记》通常署名吴承恩，作者问题亦有不同意见。"
+    ],
+    "timeline": [
+      {
+        "year": "明嘉靖年间",
+        "text": "成为岁贡生。"
+      },
+      {
+        "year": "晚年",
+        "text": "曾任长兴县丞。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "吴承恩 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%90%B4%E6%89%BF%E6%81%A9"
+      }
+    ]
+  },
+  {
+    "id": "tang-xian-zu",
+    "readingList": [
+      "紫钗记",
+      "南柯记",
+      "邯郸记",
+      "牡丹亭·游园",
+      "牡丹亭·惊梦",
+      "牡丹亭·寻梦",
+      "牡丹亭·拾画"
+    ],
+    "name": "汤显祖",
+    "originalName": "汤义仍",
+    "country": "中国",
+    "era": "明",
+    "years": "1550–1616",
+    "summary": "字义仍，江西临川人，戏曲家。",
+    "bio": [
+      "字义仍，江西临川人，戏曲家。",
+      "《牡丹亭》等四部传奇合称临川四梦，梦境常是人物表达情感的空间。"
+    ],
+    "timeline": [
+      {
+        "year": "1583",
+        "text": "进士及第。"
+      },
+      {
+        "year": "1598",
+        "text": "辞官归里，完成《牡丹亭》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "汤显祖 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B1%A4%E6%98%BE%E7%A5%96"
+      }
+    ]
+  },
+  {
+    "id": "wu-jing-zi",
+    "readingList": [
+      "儒林外史·范进中举",
+      "儒林外史·王冕的故事",
+      "儒林外史·两茎灯草",
+      "儒林外史·周进哭号贡院",
+      "文木山房集"
+    ],
+    "name": "吴敬梓",
+    "originalName": "敏轩",
+    "country": "中国",
+    "era": "清",
+    "years": "1701–1754",
+    "summary": "字敏轩，安徽全椒人。",
+    "bio": [
+      "字敏轩，安徽全椒人。",
+      "由家道变化而深入体察士人处境，常用极日常的场面写出世态的荒诞。"
+    ],
+    "timeline": [
+      {
+        "year": "雍正年间",
+        "text": "迁居南京。"
+      },
+      {
+        "year": "乾隆年间",
+        "text": "创作《儒林外史》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "吴敬梓 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%90%B4%E6%95%AC%E6%A2%93"
+      }
+    ]
+  },
+  {
+    "id": "pu-song-ling",
+    "readingList": [
+      "聊斋志异·狼",
+      "聊斋志异·促织",
+      "聊斋志异·画皮",
+      "聊斋志异·聂小倩",
+      "聊斋志异·婴宁",
+      "聊斋志异·崂山道士",
+      "聊斋志异·山市",
+      "聊斋志异·罗刹海市",
+      "聊斋志异·席方平",
+      "聊斋志异·小翠",
+      "聊斋志异·香玉",
+      "聊斋志异·口技"
+    ],
+    "name": "蒲松龄",
+    "originalName": "柳泉居士",
+    "country": "中国",
+    "era": "清",
+    "years": "1640–1715",
+    "summary": "字留仙，号柳泉居士，淄川人。",
+    "bio": [
+      "字留仙，号柳泉居士，淄川人。",
+      "长期设馆授徒，搜集传闻，以文言书写狐鬼花妖与人世百态。"
+    ],
+    "timeline": [
+      {
+        "year": "1679",
+        "text": "为《聊斋志异》作自志。"
+      },
+      {
+        "year": "晚年",
+        "text": "继续增订小说，亦作俚曲。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "蒲松龄 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%92%B2%E6%9D%BE%E9%BE%84"
+      }
+    ]
+  },
+  {
+    "id": "shen-fu",
+    "readingList": [
+      "浮生六记·闺房记乐",
+      "浮生六记·闲情记趣",
+      "浮生六记·坎坷记愁",
+      "浮生六记·浪游记快"
+    ],
+    "name": "沈复",
+    "originalName": "沈三白",
+    "country": "中国",
+    "era": "清",
+    "years": "1763–卒年不详",
+    "summary": "字三白，长洲人。",
+    "bio": [
+      "字三白，长洲人。",
+      "曾游幕各地，以自叙散文追忆与妻子陈芸的生活，笔墨落在衣食、花木和小小的游兴上。"
+    ],
+    "timeline": [
+      {
+        "year": "乾隆年间",
+        "text": "与陈芸成婚。"
+      },
+      {
+        "year": "嘉庆年间",
+        "text": "撰写《浮生六记》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "沈复 · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E5%BE%A9"
+      }
+    ]
+  },
+  {
+    "id": "homer",
+    "readingList": [
+      "伊利亚特·赫克托耳与安德洛玛刻告别",
+      "伊利亚特·普里阿摩斯赎回赫克托耳的遗体",
+      "奥德赛·独眼巨人",
+      "奥德赛·塞壬的歌声",
+      "奥德赛·回到伊萨卡"
+    ],
+    "name": "Homer",
+    "chineseName": "荷马",
+    "country": "古希腊",
+    "era": "古希腊",
+    "years": "传统上约系于公元前八世纪，生平未详",
+    "summary": "荷马是《伊利亚特》和《奥德赛》传统上归属的古希腊诗人。",
+    "bio": [
+      "两部史诗都保存着口头吟唱的痕迹。相似的句式、反复出现的人物称号和长篇比喻，伴随故事在不同场景间转换。",
+      "关于荷马的故乡、生平以及两部史诗是否出自同一位诗人，学界一直有不同意见。这里沿用传统署名。"
+    ],
+    "timeline": [
+      {
+        "year": "约公元前八世纪",
+        "text": "传统上将荷马的活动年代系于这一时期，具体年代存疑。"
+      },
+      {
+        "year": "古希腊时期",
+        "text": "史诗由吟诵者传唱，逐步形成传世文本。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Homer · 史诗归属与年代",
+        "url": "https://en.wikipedia.org/wiki/Homer"
+      }
+    ]
+  },
+  {
+    "id": "murasaki-shikibu",
+    "readingList": [
+      "紫式部日记",
+      "紫式部集",
+      "源氏物语·桐壶",
+      "源氏物语·夕颜",
+      "源氏物语·若紫",
+      "源氏物语·须磨",
+      "源氏物语·明石",
+      "源氏物语·浮舟"
+    ],
+    "name": "紫式部",
+    "originalName": "Murasaki Shikibu",
+    "country": "日本",
+    "era": "平安时代",
+    "years": "约十世纪后期至十一世纪前期，生卒年有争议",
+    "summary": "紫式部是日本平安时代的物语作家、歌人，曾在中宫彰子身边任职。",
+    "bio": [
+      "紫式部出身藤原氏，留下《源氏物语》《紫式部日记》和和歌。她的本名与确切生卒年均难以确定。",
+      "她常借一封信的纸色、一首和歌的回音、帘内外的几句闲谈，写出宫廷中人的处境。"
+    ],
+    "timeline": [
+      {
+        "year": "约十一世纪初",
+        "text": "《源氏物语》陆续写成，确切起讫时间未详。"
+      },
+      {
+        "year": "约1005年",
+        "text": "进入宫廷，侍奉藤原彰子。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "紫式部 · 生平与著作",
+        "url": "https://zh.wikipedia.org/wiki/紫式部"
+      }
+    ]
+  },
+  {
+    "id": "virginia-woolf",
+    "readingList": [
+      "Mrs Dalloway（达洛维夫人）",
+      "To the Lighthouse（到灯塔去）",
+      "Orlando（奥兰多）",
+      "The Waves（海浪）",
+      "A Room of One’s Own（一间自己的房间）",
+      "Jacob’s Room（雅各的房间）",
+      "Three Guineas（三枚金币）",
+      "The Mark on the Wall（墙上的斑点）",
+      "The Common Reader（普通读者）"
+    ],
+    "name": "Virginia Woolf",
+    "chineseName": "弗吉尼亚·伍尔夫",
+    "country": "United Kingdom",
+    "region": "England",
+    "era": "二十世纪",
+    "years": "1882–1941",
+    "summary": "弗吉尼亚·伍尔夫生于伦敦，是英国小说家、随笔家和出版人。",
+    "bio": [
+      "伍尔夫的小说常让读者从一位人物的意识进入另一位人物的意识，日常的几小时可以容纳许多年的记忆。",
+      "她与丈夫伦纳德共同创办霍加斯出版社，也在随笔里探讨女性写作所需要的物质条件。"
+    ],
+    "timeline": [
+      {
+        "year": "1915",
+        "text": "第一部长篇小说《远航》出版。"
+      },
+      {
+        "year": "1927",
+        "text": "出版《到灯塔去》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "弗吉尼亚·伍尔夫 · 生平与著作",
+        "url": "https://zh.wikipedia.org/wiki/弗吉尼亚·伍尔夫"
+      }
+    ]
+  },
+  {
+    "id": "achebe",
+    "readingList": [
+      "No Longer at Ease（动荡）",
+      "Arrow of God（神箭）",
+      "A Man of the People（人民公仆）",
+      "Anthills of the Savannah（荒原蚁丘）",
+      "Civil Peace"
+    ],
+    "name": "Chinua Achebe",
+    "chineseName": "奇努阿·阿契贝",
+    "country": "尼日利亚",
+    "era": "二十至二十一世纪",
+    "years": "1930–2013",
+    "summary": "奇努阿·阿契贝生于尼日利亚东部的奥吉迪，写作小说、诗歌与评论。",
+    "bio": [
+      "阿契贝从伊博人的村社生活和口头叙事中汲取素材，在英语小说中保留谚语、寓言和谈话的节奏。",
+      "从《瓦解》到《神箭》，他写不同世代的个人与社群如何经历殖民统治带来的变化。"
+    ],
+    "timeline": [
+      {
+        "year": "1958",
+        "text": "发表首部长篇小说《瓦解》。"
+      },
+      {
+        "year": "1964",
+        "text": "出版《神箭》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chinua Achebe · 生平与著作",
+        "url": "https://en.wikipedia.org/wiki/Chinua_Achebe"
+      }
+    ]
+  },
+  {
+    "id": "garcia-marquez",
+    "readingList": [
+      "霍乱时期的爱情",
+      "一桩事先张扬的凶杀案",
+      "没有人给他写信的上校",
+      "枯枝败叶",
+      "族长的秋天",
+      "迷宫中的将军",
+      "恶时辰",
+      "活着为了讲述",
+      "巨翅老人",
+      "世界上最漂亮的溺水者",
+      "我只想打个电话"
+    ],
+    "name": "Gabriel García Márquez",
+    "chineseName": "加夫列尔·加西亚·马尔克斯",
+    "country": "哥伦比亚",
+    "era": "二十至二十一世纪",
+    "years": "1927–2014",
+    "summary": "加西亚·马尔克斯生于哥伦比亚阿拉卡塔卡，是西班牙语小说家和记者。",
+    "bio": [
+      "童年在外祖父母家的见闻进入了马尔克斯的小说。日常琐事、家族传说与加勒比沿岸的历史，在他笔下同样真切。",
+      "他从事过新闻工作，后来在墨西哥写成《百年孤独》。马孔多这个虚构小镇也见于他的其他作品。"
+    ],
+    "timeline": [
+      {
+        "year": "1967",
+        "text": "《百年孤独》西班牙文版在布宜诺斯艾利斯出版。"
+      },
+      {
+        "year": "1982",
+        "text": "获诺贝尔文学奖。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "加夫列尔·加西亚·马尔克斯 · 生平",
+        "url": "https://zh.wikipedia.org/wiki/加夫列尔·加西亚·马尔克斯"
+      },
+      {
+        "label": "One Hundred Years of Solitude · 出版沿革",
+        "url": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude"
+      }
+    ]
+  },
+  {
+    "id": "gibran",
+    "readingList": [
+      "先知·论爱",
+      "先知·论婚姻",
+      "先知·论给予",
+      "先知·论工作",
+      "先知·论欢乐与悲哀",
+      "先知·论友谊",
+      "先知·论自由",
+      "先知·论时间",
+      "先知·论死亡",
+      "沙与沫",
+      "折断的翅膀",
+      "疯人",
+      "泪与笑"
+    ],
+    "name": "Kahlil Gibran",
+    "chineseName": "纪伯伦",
+    "country": "黎巴嫩",
+    "era": "二十世纪初",
+    "years": "1883–1931",
+    "summary": "纪伯伦出生于今黎巴嫩北部的卜舍里，用阿拉伯语和英语写作，也从事绘画。",
+    "bio": [
+      "纪伯伦少年时随家人移居波士顿，此后曾回到贝鲁特读书，又到巴黎学习绘画，后来定居纽约。",
+      "在英文作品《先知》中，临行的旅人回答一城人关于爱、劳动、孩子和死亡的提问。短句与反复的呼告赋予这些回答朗诵的节奏。"
+    ],
+    "timeline": [
+      {
+        "year": "1883",
+        "text": "生于卜舍里。"
+      },
+      {
+        "year": "1923",
+        "text": "英文作品《先知》在纽约出版。"
+      },
+      {
+        "year": "1931",
+        "text": "在纽约逝世，后归葬故乡。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "纪伯伦 · 生平与著作",
+        "url": "https://zh.wikipedia.org/wiki/纪伯伦·哈利勒·纪伯伦"
+      },
+      {
+        "label": "Project Gutenberg · The Prophet",
+        "url": "https://www.gutenberg.org/ebooks/58585"
+      }
+    ]
+  },
+  {
+    "id": "shakespeare",
+    "readingList": [
+      "Othello（奥赛罗）",
+      "King Lear（李尔王）",
+      "The Merchant of Venice（威尼斯商人）",
+      "A Midsummer Night’s Dream（仲夏夜之梦）",
+      "As You Like It（皆大欢喜）",
+      "Much Ado About Nothing（无事生非）",
+      "The Taming of the Shrew（驯悍记）",
+      "Julius Caesar（裘力斯·凯撒）",
+      "Antony and Cleopatra（安东尼与克莉奥佩特拉）",
+      "Richard III（理查三世）",
+      "Henry IV（亨利四世）",
+      "Henry V（亨利五世）",
+      "The Winter’s Tale（冬天的故事）",
+      "Coriolanus（科利奥兰纳斯）",
+      "Measure for Measure（一报还一报）",
+      "Sonnet 1（十四行诗第1首）",
+      "Sonnet 20（十四行诗第20首）",
+      "Sonnet 66（十四行诗第66首）",
+      "Sonnet 94（十四行诗第94首）",
+      "Venus and Adonis（维纳斯与阿多尼斯）"
+    ],
+    "name": "William Shakespeare",
+    "originalName": "莎士比亚",
+    "country": "United Kingdom",
+    "era": "文艺复兴时期",
+    "years": "1564–1616",
+    "summary": "莎士比亚生于英格兰斯特拉特福，是剧作家、演员和诗人。",
+    "bio": [
+      "莎士比亚生于英格兰斯特拉特福，是剧作家、演员和诗人。",
+      "十四行诗常在末尾两行扭转前面的论证，剧作则让不同阶层的人物带着各自的语言登台。"
+    ],
+    "timeline": [
+      {
+        "year": "1590年代",
+        "text": "在伦敦从事戏剧创作和演出。"
+      },
+      {
+        "year": "1609",
+        "text": "十四行诗集出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "William Shakespeare · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E8%8E%8E%E5%A3%AB%E6%AF%94%E4%BA%9A"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "tagore",
+    "readingList": [
+      "飞鸟集",
+      "新月集",
+      "园丁集",
+      "采果集",
+      "流萤集",
+      "渡口",
+      "家庭与世界",
+      "戈拉",
+      "沉船",
+      "四个人",
+      "邮政局",
+      "红夹竹桃",
+      "喀布尔人",
+      "邮差",
+      "纸船",
+      "金色花",
+      "最后的诗篇",
+      "饥饿的石头"
+    ],
+    "name": "Rabindranath Tagore",
+    "originalName": "泰戈尔",
+    "country": "印度",
+    "era": "十九至二十世纪",
+    "years": "1861–1941",
+    "summary": "泰戈尔出生于加尔各答，以孟加拉语写诗、小说和歌曲，也从事教育。",
+    "bio": [
+      "泰戈尔出生于加尔各答，以孟加拉语写诗、小说和歌曲，也从事教育。",
+      "他把多部诗集中的作品自译为英文，编成英语版《吉檀迦利》，篇序与孟加拉语同名诗集不同。"
+    ],
+    "timeline": [
+      {
+        "year": "1901",
+        "text": "在圣蒂尼克坦创办学校。"
+      },
+      {
+        "year": "1912",
+        "text": "英文《吉檀迦利》问世。"
+      },
+      {
+        "year": "1913",
+        "text": "获诺贝尔文学奖。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rabindranath Tagore · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%AE%BE%E5%BE%B7%E6%8B%89%E7%BA%B3%E7%89%B9%C2%B7%E6%B3%B0%E6%88%88%E5%B0%94"
+      }
+    ]
+  },
+  {
+    "id": "robert-frost",
+    "readingList": [
+      "The Road Not Taken（未选择的路）",
+      "Stopping by Woods on a Snowy Evening（雪夜林边小驻）",
+      "Mending Wall（补墙）",
+      "Birches（白桦树）",
+      "Fire and Ice（火与冰）",
+      "Nothing Gold Can Stay（美景难留）",
+      "After Apple-Picking（摘苹果后）",
+      "The Death of the Hired Man（雇工之死）"
+    ],
+    "name": "Robert Frost",
+    "originalName": "弗罗斯特",
+    "country": "United States",
+    "era": "二十世纪",
+    "years": "1874–1963",
+    "summary": "罗伯特·弗罗斯特是美国诗人。",
+    "bio": [
+      "罗伯特·弗罗斯特是美国诗人。",
+      "农场、树篱和乡间小路屡次出现在他的诗里，日常说话的语气与格律紧紧相扣。"
+    ],
+    "timeline": [
+      {
+        "year": "1913",
+        "text": "在英国出版首部诗集《少年的心愿》。"
+      },
+      {
+        "year": "1915",
+        "text": "返回美国。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Robert Frost · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BE%85%E4%BC%AF%E7%89%B9%C2%B7%E4%BD%9B%E6%B4%9B%E6%96%AF%E7%89%B9"
+      }
+    ]
+  },
+  {
+    "id": "tolstoy",
+    "readingList": [
+      "复活",
+      "童年",
+      "少年",
+      "青年",
+      "哥萨克",
+      "伊凡·伊里奇之死",
+      "克莱采奏鸣曲",
+      "哈吉·穆拉特",
+      "人需要多少土地",
+      "穷人",
+      "舞会之后",
+      "忏悔录",
+      "艺术论"
+    ],
+    "name": "Leo Tolstoy",
+    "originalName": "列夫·托尔斯泰",
+    "country": "俄国",
+    "era": "十九世纪",
+    "years": "1828–1910",
+    "summary": "列夫·托尔斯泰出生于俄国的亚斯纳亚波利亚纳。",
+    "bio": [
+      "列夫·托尔斯泰出生于俄国的亚斯纳亚波利亚纳。",
+      "长篇小说将家庭生活的细微变化与历史进程相连，晚年深入思考信仰和伦理。"
+    ],
+    "timeline": [
+      {
+        "year": "1860年代",
+        "text": "写作《战争与和平》。"
+      },
+      {
+        "year": "1870年代",
+        "text": "写作《安娜·卡列尼娜》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Leo Tolstoy · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%88%97%E5%A4%AB%C2%B7%E6%89%98%E7%88%BE%E6%96%AF%E6%B3%B0"
+      }
+    ]
+  },
+  {
+    "id": "dostoevsky",
+    "readingList": [
+      "白痴",
+      "群魔",
+      "地下室手记",
+      "穷人",
+      "白夜",
+      "被侮辱与被损害的",
+      "死屋手记",
+      "赌徒",
+      "少年",
+      "双重人格",
+      "温顺的女性"
+    ],
+    "name": "Fyodor Dostoyevsky",
+    "originalName": "陀思妥耶夫斯基",
+    "country": "俄国",
+    "era": "十九世纪",
+    "years": "1821–1881",
+    "summary": "陀思妥耶夫斯基生于莫斯科。",
+    "bio": [
+      "陀思妥耶夫斯基生于莫斯科。",
+      "他的小说常让持不同信念的人正面相遇，从罪责、贫穷和亲情追问信仰。"
+    ],
+    "timeline": [
+      {
+        "year": "1866",
+        "text": "发表《罪与罚》。"
+      },
+      {
+        "year": "1880",
+        "text": "完成《卡拉马佐夫兄弟》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fyodor Dostoyevsky · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E5%A5%A5%E5%A4%9A%E5%B0%94%C2%B7%E9%99%80%E6%80%9D%E5%A6%A5%E8%80%B6%E5%A4%AB%E6%96%AF%E5%9F%BA"
+      }
+    ]
+  },
+  {
+    "id": "hugo",
+    "readingList": [
+      "巴黎圣母院",
+      "九三年",
+      "海上劳工",
+      "笑面人",
+      "一个死囚的末日",
+      "欧那尼",
+      "克伦威尔序言",
+      "沉思集",
+      "惩罚集",
+      "历代传说",
+      "炮兽（《九三年》选段）"
+    ],
+    "name": "Victor Hugo",
+    "originalName": "维克多·雨果",
+    "country": "法国",
+    "era": "十九世纪",
+    "years": "1802–1885",
+    "summary": "维克多·雨果是法国诗人、小说家和剧作家。",
+    "bio": [
+      "维克多·雨果是法国诗人、小说家和剧作家。",
+      "在长篇小说里，他时常离开主人公，转而讲述一座城、一次战争或一项制度的历史。"
+    ],
+    "timeline": [
+      {
+        "year": "1831",
+        "text": "出版《巴黎圣母院》。"
+      },
+      {
+        "year": "1862",
+        "text": "出版《悲惨世界》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Victor Hugo · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%85%8B%E5%A4%9A%C2%B7%E9%9B%A8%E6%9E%9C"
+      }
+    ]
+  },
+  {
+    "id": "flaubert",
+    "readingList": [
+      "情感教育",
+      "萨朗波",
+      "三故事",
+      "一颗简单的心",
+      "圣安东尼的诱惑",
+      "布瓦尔与佩库歇（未完）"
+    ],
+    "name": "Gustave Flaubert",
+    "originalName": "福楼拜",
+    "country": "法国",
+    "era": "十九世纪",
+    "years": "1821–1880",
+    "summary": "福楼拜生于法国鲁昂。",
+    "bio": [
+      "福楼拜生于法国鲁昂。",
+      "在精细的日常描写中，他让人物心里的声音混入叙述，带来不易察觉的反讽。"
+    ],
+    "timeline": [
+      {
+        "year": "1857",
+        "text": "《包法利夫人》出版单行本。"
+      },
+      {
+        "year": "1869",
+        "text": "出版《情感教育》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gustave Flaubert · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B1%85%E6%96%AF%E5%A1%94%E5%A4%AB%C2%B7%E7%A6%8F%E6%A5%BC%E6%8B%9C"
+      }
+    ]
+  },
+  {
+    "id": "verne",
+    "readingList": [
+      "海底两万里",
+      "格兰特船长的儿女",
+      "地心游记",
+      "从地球到月球",
+      "环绕月球",
+      "气球上的五星期",
+      "十五岁的小船长",
+      "机器岛"
+    ],
+    "name": "Jules Verne",
+    "originalName": "凡尔纳",
+    "country": "法国",
+    "era": "十九世纪",
+    "years": "1828–1905",
+    "summary": "儒勒·凡尔纳生于法国南特。",
+    "bio": [
+      "儒勒·凡尔纳生于法国南特。",
+      "他将地图、交通和技术知识融进行程紧凑的冒险故事。"
+    ],
+    "timeline": [
+      {
+        "year": "1863",
+        "text": "出版《气球上的五星期》。"
+      },
+      {
+        "year": "1870年代",
+        "text": "陆续出版多部奇异旅行系列小说。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jules Verne · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%84%92%E5%8B%92%C2%B7%E5%87%A1%E5%B0%94%E7%BA%B3"
+      }
+    ]
+  },
+  {
+    "id": "ibsen",
+    "readingList": [
+      "群鬼",
+      "人民公敌",
+      "野鸭",
+      "海达·高布乐",
+      "建筑师",
+      "培尔·金特",
+      "布朗德",
+      "社会支柱",
+      "海上夫人"
+    ],
+    "name": "Henrik Ibsen",
+    "originalName": "易卜生",
+    "country": "挪威",
+    "era": "十九世纪",
+    "years": "1828–1906",
+    "summary": "易卜生是挪威剧作家。",
+    "bio": [
+      "易卜生是挪威剧作家。",
+      "他让家庭客厅成为社会规则受到质疑的地方，过去的秘密常改变眼前每一句对话的含义。"
+    ],
+    "timeline": [
+      {
+        "year": "1879",
+        "text": "发表《玩偶之家》。"
+      },
+      {
+        "year": "1881",
+        "text": "发表《群鬼》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Henrik Ibsen · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E9%87%8C%E5%85%8B%C2%B7%E6%98%93%E5%8D%9C%E7%94%9F"
+      }
+    ]
+  },
+  {
+    "id": "kafka",
+    "readingList": [
+      "审判",
+      "城堡",
+      "失踪者（美国）",
+      "判决",
+      "在流放地",
+      "饥饿艺术家",
+      "地洞",
+      "乡村医生",
+      "致父亲的信",
+      "在法的门前",
+      "给科学院的报告"
+    ],
+    "name": "Franz Kafka",
+    "originalName": "卡夫卡",
+    "country": "奥匈帝国",
+    "era": "二十世纪初",
+    "years": "1883–1924",
+    "summary": "卡夫卡是生于布拉格的德语作家。",
+    "bio": [
+      "卡夫卡是生于布拉格的德语作家。",
+      "他曾任职于保险机构，小说里不寻常的事件往往用平静、精确的语气讲述。"
+    ],
+    "timeline": [
+      {
+        "year": "1915",
+        "text": "发表《变形记》。"
+      },
+      {
+        "year": "1924",
+        "text": "卒于维也纳附近，部分长篇于身后出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Franz Kafka · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%8C%A8%C2%B7%E5%8D%A1%E5%A4%AB%E5%8D%A1"
+      }
+    ],
+    "region": "布拉格"
+  },
+  {
+    "id": "cervantes",
+    "readingList": [
+      "惩恶扬善短篇小说集",
+      "吉卜赛姑娘",
+      "玻璃硕士",
+      "狗的对话",
+      "伽拉泰亚",
+      "努曼西亚",
+      "贝尔西莱斯和西希斯蒙达历险记"
+    ],
+    "name": "Miguel de Cervantes",
+    "originalName": "塞万提斯",
+    "country": "西班牙",
+    "era": "文艺复兴时期",
+    "years": "1547–1616",
+    "summary": "塞万提斯是西班牙小说家、剧作家。",
+    "bio": [
+      "塞万提斯是西班牙小说家、剧作家。",
+      "曾从军并被俘，《堂吉诃德》让骑士小说的想象与日常现实同行。"
+    ],
+    "timeline": [
+      {
+        "year": "1605",
+        "text": "出版《堂吉诃德》上部。"
+      },
+      {
+        "year": "1615",
+        "text": "出版下部。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Miguel de Cervantes · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E6%A0%BC%E5%B0%94%C2%B7%E5%BE%B7%C2%B7%E5%A1%9E%E4%B8%87%E6%8F%90%E6%96%AF"
+      }
+    ]
+  },
+  {
+    "id": "dante",
+    "readingList": [
+      "新生",
+      "飨宴",
+      "论俗语",
+      "论世界帝国",
+      "神曲·地狱篇",
+      "神曲·炼狱篇",
+      "神曲·天堂篇"
+    ],
+    "name": "Dante Alighieri",
+    "originalName": "但丁",
+    "country": "意大利",
+    "era": "中世纪",
+    "years": "1265–1321",
+    "summary": "但丁生于佛罗伦萨，以意大利俗语写成长诗《神曲》。",
+    "bio": [
+      "但丁生于佛罗伦萨，以意大利俗语写成长诗《神曲》。",
+      "他在放逐期间辗转各地，诗中的旅途也贯穿政治、伦理与个人记忆。"
+    ],
+    "timeline": [
+      {
+        "year": "1302",
+        "text": "被逐出佛罗伦萨。"
+      },
+      {
+        "year": "1321",
+        "text": "卒于拉文纳。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dante Alighieri · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BD%86%E4%B8%81%C2%B7%E9%98%BF%E5%88%A9%E5%90%89%E8%80%B6%E9%87%8C"
+      }
+    ]
+  },
+  {
+    "id": "dickens",
+    "readingList": [
+      "David Copperfield（大卫·科波菲尔）",
+      "Hard Times（艰难时世）",
+      "Bleak House（荒凉山庄）",
+      "Little Dorrit（小杜丽）",
+      "The Pickwick Papers（匹克威克外传）",
+      "Dombey and Son（董贝父子）",
+      "Our Mutual Friend（我们共同的朋友）",
+      "Nicholas Nickleby（尼古拉斯·尼克贝）"
+    ],
+    "name": "Charles Dickens",
+    "originalName": "狄更斯",
+    "country": "United Kingdom",
+    "era": "维多利亚时期",
+    "years": "1812–1870",
+    "summary": "查尔斯·狄更斯是英国小说家。",
+    "bio": [
+      "查尔斯·狄更斯是英国小说家。",
+      "曾做记者，擅长在连载小说中安排悬念，让城市里境遇各异的人物相互牵连。"
+    ],
+    "timeline": [
+      {
+        "year": "1836",
+        "text": "《匹克威克外传》开始连载。"
+      },
+      {
+        "year": "1859",
+        "text": "《双城记》问世。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Charles Dickens · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%B0%94%E6%96%AF%C2%B7%E7%8B%84%E6%9B%B4%E6%96%AF"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "charlotte-bronte",
+    "readingList": [
+      "Shirley（雪莉）",
+      "Villette（维莱特）",
+      "The Professor（教师）",
+      "Emma（未完）"
+    ],
+    "name": "Charlotte Brontë",
+    "originalName": "夏洛蒂·勃朗特",
+    "country": "United Kingdom",
+    "era": "维多利亚时期",
+    "years": "1816–1855",
+    "summary": "夏洛蒂·勃朗特在英格兰约克郡长大。",
+    "bio": [
+      "夏洛蒂·勃朗特在英格兰约克郡长大。",
+      "当过教师与家庭女教师，小说中常由女性自己讲述争取尊重与独立的经历。"
+    ],
+    "timeline": [
+      {
+        "year": "1847",
+        "text": "以笔名发表《简·爱》。"
+      },
+      {
+        "year": "1853",
+        "text": "出版《维莱特》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Charlotte Brontë · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A4%8F%E7%B6%A0%E8%92%82%C2%B7%E5%8B%83%E6%9C%97%E7%89%B9"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "emily-bronte",
+    "readingList": [
+      "No Coward Soul Is Mine（我没有怯懦的灵魂）",
+      "Remembrance（追忆）",
+      "Love and Friendship（爱与友谊）",
+      "The Prisoner（囚徒）",
+      "The Night-Wind（夜风）"
+    ],
+    "name": "Emily Brontë",
+    "originalName": "艾米莉·勃朗特",
+    "country": "United Kingdom",
+    "era": "维多利亚时期",
+    "years": "1818–1848",
+    "summary": "艾米莉·勃朗特是英国诗人和小说家。",
+    "bio": [
+      "艾米莉·勃朗特是英国诗人和小说家。",
+      "约克郡荒原的气候和地形深深影响了她唯一的长篇小说。"
+    ],
+    "timeline": [
+      {
+        "year": "1846",
+        "text": "与姐妹合出诗集。"
+      },
+      {
+        "year": "1847",
+        "text": "发表《呼啸山庄》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Emily Brontë · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%89%BE%E7%B1%B3%E8%8E%89%C2%B7%E5%8B%83%E6%9C%97%E7%89%B9"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "conan-doyle",
+    "readingList": [
+      "A Study in Scarlet（血字的研究）",
+      "The Valley of Fear（恐怖谷）",
+      "The Memoirs of Sherlock Holmes（福尔摩斯回忆录）",
+      "The Return of Sherlock Holmes（福尔摩斯归来记）",
+      "His Last Bow（最后致意）",
+      "The Case-Book of Sherlock Holmes（福尔摩斯新探案）",
+      "A Scandal in Bohemia（波希米亚丑闻）",
+      "The Red-Headed League（红发会）",
+      "The Final Problem（最后一案）",
+      "The Speckled Band（斑点带子案）"
+    ],
+    "name": "Arthur Conan Doyle",
+    "originalName": "柯南·道尔",
+    "country": "United Kingdom",
+    "era": "十九至二十世纪",
+    "years": "1859–1930",
+    "summary": "柯南·道尔生于爱丁堡，受过医学训练。",
+    "bio": [
+      "柯南·道尔生于爱丁堡，受过医学训练。",
+      "在福尔摩斯故事里，观察细节的侦探和负责讲述的华生形成一对互补的角色。"
+    ],
+    "timeline": [
+      {
+        "year": "1887",
+        "text": "发表《血字的研究》。"
+      },
+      {
+        "year": "1892",
+        "text": "短篇结集为《福尔摩斯探案集》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Arthur Conan Doyle · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%91%9F%C2%B7%E6%9F%AF%E5%8D%97%C2%B7%E9%81%93%E5%B0%94"
+      }
+    ],
+    "region": "Scotland"
+  },
+  {
+    "id": "carroll",
+    "readingList": [
+      "Through the Looking-Glass（爱丽丝镜中奇遇）",
+      "The Hunting of the Snark（猎取斯纳克）",
+      "Jabberwocky（炸脖龙）",
+      "The Walrus and the Carpenter（海象与木匠）",
+      "Sylvie and Bruno（西尔维与布鲁诺）"
+    ],
+    "name": "Lewis Carroll",
+    "originalName": "刘易斯·卡罗尔",
+    "country": "United Kingdom",
+    "era": "维多利亚时期",
+    "years": "1832–1898",
+    "summary": "刘易斯·卡罗尔是数学教师查尔斯·道奇森的笔名。",
+    "bio": [
+      "刘易斯·卡罗尔是数学教师查尔斯·道奇森的笔名。",
+      "他的童话常把词义、逻辑和常识翻转过来，交给孩子重新发问。"
+    ],
+    "timeline": [
+      {
+        "year": "1865",
+        "text": "出版《爱丽丝漫游奇境》。"
+      },
+      {
+        "year": "1871",
+        "text": "出版续作《镜中奇遇》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lewis Carroll · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93%E6%96%AF%C2%B7%E5%8D%A1%E7%BE%85"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "mary-shelley",
+    "readingList": [
+      "The Last Man（最后的人）",
+      "Valperga",
+      "Lodore",
+      "Mathilda",
+      "The Mortal Immortal"
+    ],
+    "name": "Mary Shelley",
+    "originalName": "玛丽·雪莱",
+    "country": "United Kingdom",
+    "era": "浪漫主义时期",
+    "years": "1797–1851",
+    "summary": "玛丽·雪莱是英国小说家。",
+    "bio": [
+      "玛丽·雪莱是英国小说家。",
+      "她借多层转述安排创造者与被创造者的陈词，把知识探索与责任放在一起。"
+    ],
+    "timeline": [
+      {
+        "year": "1816",
+        "text": "在日内瓦湖畔构思小说。"
+      },
+      {
+        "year": "1818",
+        "text": "匿名出版《弗兰肯斯坦》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mary Shelley · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%9B%E4%B8%BD%C2%B7%E9%9B%AA%E8%8E%B1"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "twain",
+    "readingList": [
+      "The Prince and the Pauper（王子与贫儿）",
+      "Life on the Mississippi（密西西比河上）",
+      "The Million Pound Bank Note（百万英镑）",
+      "The Man That Corrupted Hadleyburg（败坏了赫德莱堡的人）",
+      "The Innocents Abroad（傻子出国记）",
+      "A Connecticut Yankee in King Arthur’s Court（亚瑟王朝中的康涅狄格美国人）",
+      "The Celebrated Jumping Frog of Calaveras County（卡拉维拉斯县驰名的跳蛙）"
+    ],
+    "name": "Mark Twain",
+    "originalName": "马克·吐温",
+    "country": "United States",
+    "era": "十九世纪",
+    "years": "1835–1910",
+    "summary": "马克·吐温本名塞缪尔·克莱门斯，是美国作家。",
+    "bio": [
+      "马克·吐温本名塞缪尔·克莱门斯，是美国作家。",
+      "做过印刷工和领航员，将密西西比河边的方言与幽默带进小说。"
+    ],
+    "timeline": [
+      {
+        "year": "1876",
+        "text": "出版《汤姆·索亚历险记》。"
+      },
+      {
+        "year": "1884",
+        "text": "《哈克贝利·费恩历险记》在英国问世。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mark Twain · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%C2%B7%E5%90%90%E6%B8%A9"
+      }
+    ]
+  },
+  {
+    "id": "melville",
+    "readingList": [
+      "Bartleby, the Scrivener（抄写员巴特比）",
+      "Billy Budd, Sailor（水手比利·巴德）",
+      "Typee（泰比）",
+      "Omoo（奥穆）",
+      "Benito Cereno（贝尼托·塞雷诺）",
+      "White-Jacket（白外衣）"
+    ],
+    "name": "Herman Melville",
+    "originalName": "梅尔维尔",
+    "country": "United States",
+    "era": "十九世纪",
+    "years": "1819–1891",
+    "summary": "赫尔曼·梅尔维尔是美国作家。",
+    "bio": [
+      "赫尔曼·梅尔维尔是美国作家。",
+      "青年时代的航海经历成为小说素材，作品在海上传奇、博物知识和哲理思辨之间往返。"
+    ],
+    "timeline": [
+      {
+        "year": "1840年代",
+        "text": "参加远洋航行。"
+      },
+      {
+        "year": "1851",
+        "text": "出版《白鲸》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Herman Melville · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E5%B0%94%E6%9B%BC%C2%B7%E6%A2%85%E5%B0%94%E7%BB%B4%E5%B0%94"
+      }
+    ]
+  },
+  {
+    "id": "fitzgerald",
+    "readingList": [
+      "This Side of Paradise（人间天堂）",
+      "Tender Is the Night（夜色温柔）",
+      "The Beautiful and Damned（美丽与毁灭）",
+      "The Last Tycoon（最后的大亨，未完）",
+      "The Curious Case of Benjamin Button（本杰明·巴顿奇事）",
+      "Babylon Revisited（重访巴比伦）",
+      "Winter Dreams（冬天的梦）"
+    ],
+    "name": "F. Scott Fitzgerald",
+    "originalName": "菲茨杰拉德",
+    "country": "United States",
+    "era": "二十世纪",
+    "years": "1896–1940",
+    "summary": "菲茨杰拉德是美国小说家。",
+    "bio": [
+      "菲茨杰拉德是美国小说家。",
+      "他在爵士时代的舞会、豪宅和广告牌旁，观察财富与自我想象之间的距离。"
+    ],
+    "timeline": [
+      {
+        "year": "1920",
+        "text": "出版《人间天堂》。"
+      },
+      {
+        "year": "1925",
+        "text": "出版《了不起的盖茨比》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "F. Scott Fitzgerald · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%A5%BF%E6%96%AF%C2%B7%E6%96%AF%E7%A7%91%E7%89%B9%C2%B7%E8%8F%B2%E8%8C%A8%E6%9D%B0%E6%8B%89%E5%BE%B7"
+      }
+    ]
+  },
+  {
+    "id": "thoreau",
+    "readingList": [
+      "Civil Disobedience（论公民的不服从）",
+      "Walking（漫步）",
+      "A Week on the Concord and Merrimack Rivers",
+      "The Maine Woods（缅因森林）",
+      "Cape Cod（科德角）",
+      "Wild Apples（野苹果）"
+    ],
+    "name": "Henry David Thoreau",
+    "originalName": "梭罗",
+    "country": "United States",
+    "era": "十九世纪",
+    "years": "1817–1862",
+    "summary": "亨利·戴维·梭罗是美国散文家与自然观察者。",
+    "bio": [
+      "亨利·戴维·梭罗是美国散文家与自然观察者。",
+      "他把瓦尔登湖畔的生活实验写成有关劳动、独处和自由的思考。"
+    ],
+    "timeline": [
+      {
+        "year": "1845",
+        "text": "至瓦尔登湖畔居住。"
+      },
+      {
+        "year": "1854",
+        "text": "出版《瓦尔登湖》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Henry David Thoreau · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E6%88%B4%E7%BB%B4%C2%B7%E6%A2%AD%E7%BD%97"
+      }
+    ]
+  },
+  {
+    "id": "wilde",
+    "readingList": [
+      "The Happy Prince（快乐王子）",
+      "The Nightingale and the Rose（夜莺与玫瑰）",
+      "The Selfish Giant（自私的巨人）",
+      "The Fisherman and His Soul（渔夫和他的灵魂）",
+      "The Canterville Ghost（坎特维尔的幽灵）",
+      "Salome（莎乐美）",
+      "An Ideal Husband（理想丈夫）",
+      "Lady Windermere’s Fan（温德米尔夫人的扇子）",
+      "De Profundis（自深深处）",
+      "The Ballad of Reading Gaol（雷丁监狱之歌）"
+    ],
+    "name": "Oscar Wilde",
+    "originalName": "王尔德",
+    "country": "爱尔兰",
+    "era": "十九世纪",
+    "years": "1854–1900",
+    "summary": "奥斯卡·王尔德生于都柏林。",
+    "bio": [
+      "奥斯卡·王尔德生于都柏林。",
+      "他的喜剧让上流社会的礼仪在机锋中露出破绽，小说则探问美与责任。"
+    ],
+    "timeline": [
+      {
+        "year": "1890",
+        "text": "《道林·格雷的画像》初刊。"
+      },
+      {
+        "year": "1895",
+        "text": "《认真的重要性》上演。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oscar Wilde · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E5%8D%A1%C2%B7%E7%8E%8B%E5%B0%94%E5%BE%B7"
+      }
+    ]
+  },
+  {
+    "id": "joyce",
+    "readingList": [
+      "Dubliners（都柏林人）",
+      "Araby（阿拉比）",
+      "Eveline（伊芙琳）",
+      "The Dead（死者）",
+      "Finnegans Wake（芬尼根的守灵夜）",
+      "Chamber Music（室内乐）",
+      "Exiles（流亡者）"
+    ],
+    "name": "James Joyce",
+    "originalName": "乔伊斯",
+    "country": "爱尔兰",
+    "era": "二十世纪",
+    "years": "1882–1941",
+    "summary": "詹姆斯·乔伊斯是爱尔兰作家。",
+    "bio": [
+      "詹姆斯·乔伊斯是爱尔兰作家。",
+      "他长期居住在欧洲大陆，笔下的故事却不断返回都柏林的街道。"
+    ],
+    "timeline": [
+      {
+        "year": "1914",
+        "text": "出版《都柏林人》。"
+      },
+      {
+        "year": "1922",
+        "text": "在巴黎出版《尤利西斯》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "James Joyce · 资料与作品",
+        "url": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E4%B9%94%E4%BC%8A%E6%96%AF"
       }
     ]
   }

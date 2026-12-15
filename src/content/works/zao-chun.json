@@ -1,0 +1,58 @@
+{
+  "id": "zao-chun",
+  "title": "早春呈水部张十八员外二首·其一",
+  "authorId": "han-yu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "早春",
+    "细雨"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "远看有青意，走近却找不到颜色，正是草芽初萌的时刻。",
+  "reason": "",
+  "lines": [
+    "天街小雨润如酥，",
+    "草色遥看近却无。",
+    "最是一年春好处，",
+    "绝胜烟柳满皇都。"
+  ],
+  "translation": [
+    "长安街上小雨滋润如酥，",
+    "草色从远处看得到走近却看不清。",
+    "这才是一年春光最好的时候，",
+    "远胜过柳烟弥漫全城。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zao-chun-note-1",
+      "line": 0,
+      "quote": "天街",
+      "text": "京城的街道。"
+    },
+    {
+      "id": "zao-chun-note-2",
+      "line": 3,
+      "quote": "绝胜",
+      "text": "远远胜过。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 早春呈水部张十八员外二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E6%97%A9%E6%98%A5%E5%91%88%E6%B0%B4%E9%83%A8%E5%BC%B5%E5%8D%81%E5%85%AB%E5%93%A1%E5%A4%96%E4%BA%8C%E9%A6%96",
+      "detail": "《早春呈水部张十八员外二首·其一》全文，依通行本整理简体与标点，参见修订版 2288459。录“天街小雨润如酥”一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

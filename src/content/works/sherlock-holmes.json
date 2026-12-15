@@ -1,0 +1,67 @@
+{
+  "id": "sherlock-holmes",
+  "title": "The Adventures of Sherlock Holmes",
+  "authorId": "conan-doyle",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九至二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "十九至二十世纪",
+  "topics": [
+    "悬疑",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "华生记下十二次探案经历，常被忽略的物件和习惯成了理解谜题的线索。",
+  "idea": "日常生活里不起眼的痕迹能纠正先入之见。福尔摩斯有时还要在法律与人情之间权衡。",
+  "reason": "华生把线索摆在读者眼前，却往往给出另一种解释。可以在每篇揭晓前停下，自己重新排列证据。",
+  "lines": [],
+  "catalogReason": "collection",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Adventures of Sherlock Holmes",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #1661 · The Adventures of Sherlock Holmes",
+      "url": "https://www.gutenberg.org/ebooks/1661",
+      "detail": "《福尔摩斯探案集》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "arthur-conan-doyle_the-adventures-of-sherlock-holmes",
+    "chapters": [
+      "a-scandal-in-bohemia",
+      "the-redheaded-league",
+      "a-case-of-identity",
+      "the-boscombe-valley-mystery",
+      "the-five-orange-pips",
+      "the-man-with-the-twisted-lip",
+      "the-adventure-of-the-blue-carbuncle",
+      "the-adventure-of-the-speckled-band",
+      "the-adventure-of-the-engineers-thumb",
+      "the-adventure-of-the-noble-bachelor",
+      "the-adventure-of-the-beryl-coronet",
+      "the-adventure-of-the-copper-beeches"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "波希米亚丑闻",
+    "红发会",
+    "蓝宝石案",
+    "斑点带子案"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "福尔摩斯探案集"
+}

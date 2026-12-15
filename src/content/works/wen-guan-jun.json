@@ -1,0 +1,76 @@
+{
+  "id": "wen-guan-jun",
+  "title": "闻官军收河南河北",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "战乱",
+    "思乡",
+    "畅快"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "捷报忽至，归途已在心里走完。",
+  "reason": "四个地名被“即”“便”一气串起，欢喜有了速度。",
+  "lines": [
+    "剑外忽传收蓟北，",
+    "初闻涕泪满衣裳。",
+    "却看妻子愁何在，",
+    "漫卷诗书喜欲狂。",
+    "白日放歌须纵酒，",
+    "青春作伴好还乡。",
+    "即从巴峡穿巫峡，",
+    "便下襄阳向洛阳。"
+  ],
+  "translation": [
+    "剑门关外忽传收复蓟北的消息，",
+    "刚听见便泪水湿透衣裳。",
+    "回头看妻儿还有什么愁容，",
+    "胡乱卷起诗书高兴得几乎发狂。",
+    "大白天该放声歌唱尽情喝酒，",
+    "有春光相伴正好回乡。",
+    "这就从巴峡穿过巫峡，",
+    "随即顺流到襄阳再奔向洛阳。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    { "id": "wen-guan-jun-scrolls", "line": 3, "quote": "漫卷", "reading": "màn juǎn", "text": "随手把书卷起来，写兴奋得顾不上整理。" },
+    {
+      "id": "wen-guan-jun-note-1",
+      "line": 2,
+      "quote": "妻子",
+      "text": "妻子和孩子。",
+      "reading": "qī zǐ"
+    },
+    {
+      "id": "wen-guan-jun-note-2",
+      "line": 5,
+      "quote": "青春",
+      "text": "明丽的春光。"
+    },
+    {
+      "id": "wen-guan-jun-note-3",
+      "line": 5,
+      "quote": "还乡",
+      "text": "回家乡。",
+      "reading": "huán xiāng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 闻官军收河南河北",
+      "url": "https://zh.wikisource.org/wiki/%E8%81%9E%E5%AE%98%E8%BB%8D%E6%94%B6%E6%B2%B3%E5%8D%97%E6%B2%B3%E5%8C%97",
+      "detail": "《闻官军收河南河北》全文，依通行本整理简体与标点，参见修订版 2608799。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

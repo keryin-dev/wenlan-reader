@@ -1,0 +1,28 @@
+{
+  "id": "things-fall-apart",
+  "title": "Things Fall Apart",
+  "chineseTitle": "瓦解",
+  "authorId": "achebe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1958",
+  "topics": ["家庭", "社会", "历史"],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "奥孔克沃一心要摆脱父亲留给他的贫困与羞耻。多年流放后，他回到故乡，发现往日熟悉的村社秩序已经改变。",
+  "idea": "奥孔克沃对软弱的恐惧与殖民力量的进入交织在一起。共同体内部的分歧使变化更难挽回。",
+  "reason": "留意村中人怎样用谚语和故事解释生活，再读末尾外来者打算怎样记录这些人，两种叙述权形成强烈反差。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "三部阅读线索（本站编写）",
+  "contents": ["第一部 摔跤手的名声、山药与家业", "第二部 母族的庇护与传教士到来", "第三部 返乡之后的分歧"],
+  "sources": [
+    { "label": "Penguin Classics · Things Fall Apart", "url": "https://www.penguin.co.uk/books/55499/things-fall-apart-by-chinua-achebe-introduction-by-biyi-bandele/9780141186887", "detail": "英语原作初版于 1958 年。此处链接 Penguin Classics 书目，ISBN 9780141186887。", "type": "reference" }
+  ],
+  "rights": { "pending": "original", "text": "仅提供书目信息和文澜选读编写的导读，不收录原作或第三方译文。" }
+}

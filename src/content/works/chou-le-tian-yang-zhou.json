@@ -1,0 +1,74 @@
+{
+  "id": "chou-le-tian-yang-zhou",
+  "title": "酬乐天扬州初逢席上见赠",
+  "authorId": "liu-yu-xi",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "826",
+  "topics": [
+    "友情",
+    "逆境",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "席间答谢白居易的赠诗，先说别后的二十三年，再从沉舟、病树旁看见春天。",
+  "reason": "",
+  "lines": [
+    "巴山楚水凄凉地，",
+    "二十三年弃置身。",
+    "怀旧空吟闻笛赋，",
+    "到乡翻似烂柯人。",
+    "沉舟侧畔千帆过，",
+    "病树前头万木春。",
+    "今日听君歌一曲，",
+    "暂凭杯酒长精神。"
+  ],
+  "translation": [
+    "在巴山楚水这些凄凉地方，",
+    "我被弃置了整整二十三年。",
+    "怀念旧友只能空吟闻笛的诗赋，",
+    "回到故乡反像那斧柄朽烂的归人。",
+    "沉船旁边有千帆驶过，",
+    "病树前头万木已逢新春。",
+    "今天听你为我吟唱这一曲，",
+    "姑借杯中酒振作精神。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chou-le-tian-yang-zhou-note-1",
+      "line": 2,
+      "quote": "闻笛赋",
+      "text": "向秀闻笛思念故友而写的《思旧赋》。"
+    },
+    {
+      "id": "chou-le-tian-yang-zhou-note-2",
+      "line": 3,
+      "quote": "烂柯人",
+      "text": "传说王质看仙人下棋，斧柄已朽，回乡恍如隔世。"
+    },
+    {
+      "id": "chou-le-tian-yang-zhou-note-3",
+      "line": 7,
+      "quote": "长精神",
+      "text": "振作精神。",
+      "reading": "zhǎng jīng shén"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 酬乐天扬州初逢席上见赠",
+      "url": "https://zh.wikisource.org/wiki/%E9%85%AC%E6%A8%82%E5%A4%A9%E6%8F%9A%E5%B7%9E%E5%88%9D%E9%80%A2%E5%B8%AD%E4%B8%8A%E8%A6%8B%E8%B4%88",
+      "detail": "《酬乐天扬州初逢席上见赠》全文，依通行本整理简体与标点，参见修订版 1796694。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

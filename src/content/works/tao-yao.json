@@ -1,0 +1,75 @@
+{
+  "id": "tao-yao",
+  "title": "桃夭",
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "婚姻",
+    "家庭",
+    "春日"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "出嫁的祝歌以桃花起兴。",
+  "reason": "花、果、叶依次出现，祝福也从新房传到全家。",
+  "lines": [
+    "桃之夭夭，灼灼其华。",
+    "之子于归，宜其室家。",
+    "",
+    "桃之夭夭，有蕡其实。",
+    "之子于归，宜其家室。",
+    "",
+    "桃之夭夭，其叶蓁蓁。",
+    "之子于归，宜其家人。"
+  ],
+  "translation": [
+    "桃树多么蓬勃，花朵明艳如火。",
+    "这姑娘要出嫁了，愿她一家和美。",
+    "",
+    "桃树多么蓬勃，果子硕大饱满。",
+    "这姑娘要出嫁了，愿她满室和顺。",
+    "",
+    "桃树多么蓬勃，枝头绿叶繁密。",
+    "这姑娘要出嫁了，愿她与家人相亲。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "tao-yao-note-1",
+      "line": 1,
+      "quote": "于归",
+      "text": "女子出嫁。"
+    },
+    {
+      "id": "tao-yao-note-2",
+      "line": 3,
+      "quote": "蕡",
+      "text": "果实硕大的样子。",
+      "reading": "fén"
+    },
+    {
+      "id": "tao-yao-note-3",
+      "line": 6,
+      "quote": "蓁蓁",
+      "text": "草木茂盛。",
+      "reading": "zhēn zhēn"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 桃夭",
+      "url": "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E6%A1%83%E5%A4%AD",
+      "detail": "《桃夭》全文，依通行本整理简体与标点，参见修订版 11124851。《国风·周南》，三章。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

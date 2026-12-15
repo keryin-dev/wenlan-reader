@@ -1,0 +1,45 @@
+{
+  "id": "lei-yu",
+  "title": "雷雨",
+  "authorId": "cao-yu",
+  "form": "drama",
+  "subform": "话剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1934",
+  "topics": [
+    "家族",
+    "伦理",
+    "阶层"
+  ],
+  "mood": "thunder",
+  "mode": "catalog",
+  "summary": "周家旧事随着鲁侍萍的到来逐步重现，两个家庭在一个雷雨天里走向悲剧。",
+  "idea": "被压下的家族往事继续支配后来的人，身份与权力让彼此相爱的人也难以坦白。",
+  "reason": "剧中人不断认出眼前人的另一重身份。记下每场结束时谁知道了什么，便能看清悲剧怎样逐步逼近。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 雷雨",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E9%9B%A8_(%E8%A9%B1%E5%8A%87)",
+      "detail": "《雷雨》书目与背景资料，参见修订版 94646971。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "客厅里的秩序",
+    "三十年前的往事",
+    "周鲁两家的关系",
+    "雷雨夜的揭示"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

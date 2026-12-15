@@ -1,0 +1,36 @@
+{
+  "id": "xi-jiang-yue-qiu-shou",
+  "title": "西江月·秋收起义",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·西江月",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1927",
+  "topics": [
+    "历史",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "从湘赣边界的地名和秋收时节的乡村景象，写到队伍的来历。",
+  "idea": "秋收时节的乡村与参与起义的普通人紧密相连，词人借日常劳动的变化说明行动的缘起。",
+  "reason": "地名、旗号和秋收时令相继出现，尤其可以留意结尾如何重新解释题目里的“秋收”。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

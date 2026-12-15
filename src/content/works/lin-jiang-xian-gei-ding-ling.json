@@ -1,0 +1,39 @@
+{
+  "id": "lin-jiang-xian-gei-ding-ling",
+  "title": "临江仙·给丁玲同志",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·临江仙",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "创作",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "赠给来到陕北的作家丁玲，词中写到她的牢狱经历和新的生活。",
+  "idea": "丁玲身份的变化寄托着词人对写作和亲身参与社会生活的理解。",
+  "reason": "上片把几年的遭际压缩成几处场景，下片忽然换成对受赠者说话的口吻，读来像一封短笺。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  },
+  "aliases": [
+    "临江仙·赠丁玲同志"
+  ]
+}

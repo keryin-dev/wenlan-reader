@@ -1,0 +1,58 @@
+{
+  "id": "cop-and-anthem",
+  "title": "The Cop and the Anthem",
+  "authorId": "o-henry",
+  "form": "story",
+  "subform": "story",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "Early 20th century",
+  "country": "United States",
+  "yearLabel": "1904",
+  "topics": [
+    "讽刺",
+    "社会",
+    "逆境"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "寒冬将至，流浪汉苏比盘算着到监狱过冬。他在街头几次设法引起警察注意，走到一座教堂前时，却被一段乐声留住了脚步。",
+  "idea": "苏比想选择自己过冬的方式，城市却只肯按照衣着和处境给他定性。",
+  "reason": "接连落空的小计谋使读者熟悉了故事的节拍，听到教堂音乐时，下一拍便尤其出人意料。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Cop and the Anthem",
+      "url": "https://standardebooks.org/ebooks/o-henry/short-fiction",
+      "detail": "在线阅读版，依电子书书脊顺序分章。取合集中对应单篇。"
+    },
+    {
+      "label": "Project Gutenberg #2776 · The Four Million",
+      "url": "https://www.gutenberg.org/ebooks/2776",
+      "detail": "从 THE COP AND THE ANTHEM 标题后计至 AN ADJUSTMENT OF NATURE 标题前，共 2273 词。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "o-henry_short-fiction",
+    "chapters": [
+      "the-cop-and-the-anthem"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "麦迪逊广场上的寒意",
+    "几次落空的计划",
+    "教堂传出的赞美诗",
+    "次日法庭上的裁决"
+  ],
+  "tocLabel": "阅读线索（文澜选读编写）",
+  "chineseTitle": "警察与赞美诗",
+  "catalogReason": "length",
+  "sourceCount": 2273
+}

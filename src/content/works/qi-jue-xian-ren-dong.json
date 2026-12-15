@@ -1,0 +1,41 @@
+{
+  "id": "qi-jue-xian-ren-dong",
+  "title": "七绝·为李进同志题所摄庐山仙人洞照",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1961",
+  "topics": [
+    "山河",
+    "夕照"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "从暮色里的一株松树看向云层，最后才写出拍摄者所在的险峰。",
+  "idea": "人在险峻处看到平地难见的风光，诗人由此写出立足之处与眼界的关系。",
+  "reason": "先从近处的松枝看到远处的云，再问摄影者站在哪里。最后一句会让人重新打量整幅画面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 七绝·为李进同志题所摄庐山仙人洞照",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#30",
+      "detail": "《毛泽东诗词选》第 30 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

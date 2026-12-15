@@ -1,0 +1,28 @@
+{
+  "id": "qing-ping-le-liu-pan-shan",
+  "title": "清平乐·六盘山",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·清平乐",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": ["登高", "远行", "秋日"],
+  "mood": "wind",
+  "mode": "online",
+  "summary": "南去的雁和北上的行人走向相反的方向。登临六盘山，词人回算脚下的路程，也遥想尚未走完的路。",
+  "idea": "越过一道高山以后，赶路的人仍把目光投向未竟的路程。登临的喜悦中带有继续前行的决心。",
+  "reason": "先从天边的雁群看向脚下的山峰，再想想远行者怎样计算已经走过的路。上下片各有一种尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["上片的天色、云影与雁行", "从远望转入回想，路程如何被数出", "下片风中旗色与结尾的发问"],
+  "sources": [
+    { "label": "中华诗库 · 清平乐·六盘山", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#17", "detail": "《毛泽东诗词选》第 17 篇。写作时间为 1935 年 10 月，参见《毛泽东诗词》篇目表修订版 94054398。" },
+    { "label": "维基百科 · 毛泽东诗词", "url": "https://zh.wikipedia.org/wiki/毛泽东诗词", "detail": "篇目、写作与发表时间。", "type": "reference" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

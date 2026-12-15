@@ -1,0 +1,65 @@
+{
+  "id": "ti-wu-jiang-ting",
+  "title": "题乌江亭",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "怀古",
+    "逆境"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诗人站在项羽兵败的旧地，给历史想象出一种尚未发生的可能。",
+  "reason": "",
+  "lines": [
+    "胜败兵家事不期，",
+    "包羞忍耻是男儿。",
+    "江东子弟多才俊，",
+    "卷土重来未可知。"
+  ],
+  "translation": [
+    "用兵时的胜负难以预料，",
+    "能忍住屈辱才是男儿。",
+    "江东青年中多有才俊，",
+    "重整旗鼓再来也未可知。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ti-wu-jiang-ting-note-1",
+      "line": 0,
+      "quote": "不期",
+      "text": "难以预料。"
+    },
+    {
+      "id": "ti-wu-jiang-ting-note-2",
+      "line": 2,
+      "quote": "江东",
+      "text": "长江下游以南一带，为项羽起兵之地。"
+    },
+    {
+      "id": "ti-wu-jiang-ting-note-3",
+      "line": 3,
+      "quote": "重来",
+      "text": "再来。",
+      "reading": "chóng lái"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 题乌江亭",
+      "url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E7%83%8F%E6%B1%9F%E4%BA%AD",
+      "detail": "《题乌江亭》全文，依通行本整理简体与标点，参见修订版 2328851。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

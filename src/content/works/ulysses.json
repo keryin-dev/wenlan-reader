@@ -1,0 +1,76 @@
+{
+  "id": "ulysses",
+  "title": "Ulysses",
+  "authorId": "joyce",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "二十世纪",
+  "topics": [
+    "行旅",
+    "心理",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "都柏林的一天里，斯蒂芬与布卢姆各自穿过街道、报馆和酒馆，内心的时间不断伸展。",
+  "idea": "史诗般的漫游可以发生在普通人的一天里。欲望、记忆和琐事共同构成一座城市的生活。",
+  "reason": "先跟着布卢姆买菜、做饭、走街，再留意各章怎样换一种说话方式，语言本身也在都柏林漫游。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Ulysses",
+      "url": "https://standardebooks.org/ebooks/james-joyce/ulysses",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #4300 · Ulysses",
+      "url": "https://www.gutenberg.org/ebooks/4300",
+      "detail": "《尤利西斯》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "james-joyce_ulysses",
+    "chapters": [
+      "part-1",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "part-2",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15",
+      "part-3",
+      "chapter-16",
+      "chapter-17",
+      "chapter-18"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "海边的早晨",
+    "布卢姆的城市行走",
+    "夜间相遇",
+    "莫莉的独白"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "尤利西斯"
+}

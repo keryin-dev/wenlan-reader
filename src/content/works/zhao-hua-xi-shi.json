@@ -1,0 +1,62 @@
+{
+  "id": "zhao-hua-xi-shi",
+  "title": "朝花夕拾",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1928",
+  "topics": [
+    "回忆",
+    "童真",
+    "学习"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从童年游戏和家中长辈，写到异乡求学时难忘的老师与朋友。",
+  "idea": "成年后的鲁迅重新端详童年与求学岁月，既看见养育他的温情，也看见习俗与教育中的压抑。",
+  "reason": "把《阿长与〈山海经〉》和《藤野先生》并读，两位身份迥异的人都曾郑重对待过一个年轻人的愿望。",
+  "lines": [],
+  "catalogReason": "collection",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 朝花夕拾",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%9D%E8%8A%B1%E5%A4%95%E6%8B%BE",
+      "detail": "目录据修订版 2599922，正文按所选篇章从维基文库载入。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "朝花夕拾/小引",
+      "狗·貓·鼠",
+      "阿長與《山海經》",
+      "二十四孝圖",
+      "五猖會",
+      "無常",
+      "從百草園到三味書屋",
+      "父親的病",
+      "瑣記",
+      "藤野先生",
+      "范愛農",
+      "朝花夕拾/後記"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "阿长与山海经",
+    "五猖会",
+    "从百草园到三味书屋",
+    "藤野先生",
+    "范爱农"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "yi-qin-e-lou-shan-guan",
+  "title": "忆秦娥·娄山关",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·忆秦娥",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": [
+    "山河",
+    "夕照",
+    "行旅"
+  ],
+  "mood": "wind",
+  "mode": "online",
+  "summary": "从黎明的声音写到山头的暮色，词牌中的叠句留下行路的节奏。",
+  "idea": "艰难的山路刚刚走过，行人又面对新的起点。词中沉重与昂扬的心情同时存在。",
+  "reason": "上片多用声音写清晨，下片以颜色写黄昏。两处反复的短句像两次停步，把一天的行程接到一起。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 忆秦娥·娄山关",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#13",
+      "detail": "《毛泽东诗词选》第 13 篇，写于 1935 年 2 月。"
+    },
+    {
+      "label": "维基百科 · 忆秦娥·娄山关",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BF%86%E7%A7%A6%E5%A8%A5%C2%B7%E5%A8%84%E5%B1%B1%E5%85%B3",
+      "detail": "《忆秦娥·娄山关》书目与背景资料，参见修订版 95546347。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "上片的风声与雁声",
+    "换片处的关隘",
+    "结尾的远山与夕阳"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

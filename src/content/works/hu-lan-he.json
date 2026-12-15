@@ -1,0 +1,62 @@
+{
+  "id": "hu-lan-he",
+  "title": "呼兰河传",
+  "authorId": "xiao-hong",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1940 年起连载",
+  "topics": [
+    "童真",
+    "回忆",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北方小城的街景、节俗与院落在孩童眼里展开，热闹和孤独始终相随。",
+  "idea": "故乡既有童年的自由，也有习以为常的冷漠。孩子眼中的热闹常常掩着成年人的悲哀。",
+  "reason": "把祖父的后花园与团圆媳妇的遭遇放在一起看，同样平静的口吻会带来全然不同的感受。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 呼兰河传",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%BC%E8%98%AD%E6%B2%B3%E5%82%B3",
+      "detail": "目录据修订版 2605381，正文按所选篇章从维基文库载入。"
+    },
+    {
+      "label": "维基百科 · 呼兰河传",
+      "url": "https://zh.wikipedia.org/wiki/%E5%91%BC%E5%85%B0%E6%B2%B3%E4%BC%A0",
+      "detail": "《呼兰河传》书目与背景资料，参见修订版 92655278。",
+      "type": "reference"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "呼蘭河傳/第一章",
+      "呼蘭河傳/第二章",
+      "呼蘭河傳/第三章",
+      "呼蘭河傳/第四章",
+      "呼蘭河傳/第五章",
+      "呼蘭河傳/第六章",
+      "呼蘭河傳/第七章",
+      "呼蘭河傳/尾聲"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "小城街道与泥坑",
+    "节令和仪式",
+    "祖父的后花园",
+    "团圆媳妇与冯歪嘴子"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gui-sui-shou",
+  "title": "龟虽寿",
+  "authorId": "cao-cao",
+  "form": "poetry",
+  "subform": "乐府",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东汉",
+  "country": "中国",
+  "yearLabel": "东汉",
+  "topics": [
+    "时间",
+    "坚持",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "由神龟和腾蛇的寿命说到暮年的壮心。",
+  "reason": "老马虽伏在槽边，心还在千里外。",
+  "lines": [
+    "神龟虽寿，犹有竟时。",
+    "腾蛇乘雾，终为土灰。",
+    "老骥伏枥，志在千里。",
+    "烈士暮年，壮心不已。",
+    "盈缩之期，不但在天；",
+    "养怡之福，可得永年。",
+    "幸甚至哉，歌以咏志。"
+  ],
+  "translation": [
+    "神龟虽然长寿，也有生命终了的时候。",
+    "腾蛇能乘雾飞行，终究要化成尘土。",
+    "老骏马伏在槽边，志向还在千里之外。",
+    "有壮志的人到了晚年，雄心仍不止息。",
+    "寿命的长短，不只取决于天意，",
+    "涵养身心带来的福分，也能使人长寿。",
+    "真是幸运极了，就用歌声抒写心志。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "gui-sui-shou-note-1",
+      "line": 2,
+      "quote": "枥",
+      "text": "马槽。",
+      "reading": "lì"
+    },
+    {
+      "id": "gui-sui-shou-note-2",
+      "line": 3,
+      "quote": "烈士",
+      "text": "胸怀远大志向的人。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 龟虽寿",
+      "url": "https://zh.wikisource.org/wiki/%E9%BE%9C%E9%9B%96%E5%A3%BD",
+      "detail": "《龟虽寿》全文，依通行本整理简体与标点，参见修订版 9685947。《步出夏门行》组诗末篇。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

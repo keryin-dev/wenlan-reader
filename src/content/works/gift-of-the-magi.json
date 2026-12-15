@@ -1,0 +1,59 @@
+{
+  "id": "gift-of-the-magi",
+  "title": "The Gift of the Magi",
+  "authorId": "o-henry",
+  "form": "story",
+  "subform": "story",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "Early 20th century",
+  "country": "United States",
+  "yearLabel": "1905",
+  "topics": [
+    "爱情",
+    "选择",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "圣诞前夕，德拉手中只有一元八角七分。为了给吉姆挑一件配得上他的礼物，她望向镜子，作出了一个决定。吉姆也为她备下了惊喜。",
+  "idea": "一件礼物的价值也藏在送礼的人愿意为对方舍弃什么。",
+  "reason": "开头那笔精确到美分的小账，与结尾叙述者对智慧的评说遥相照应，适合读完再看一次题名。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Gift of the Magi",
+      "url": "https://standardebooks.org/ebooks/o-henry/short-fiction",
+      "detail": "在线阅读版，依电子书书脊顺序分章。取合集中对应单篇。"
+    },
+    {
+      "label": "Project Gutenberg #2776 · The Four Million",
+      "url": "https://www.gutenberg.org/ebooks/2776",
+      "detail": "从 THE GIFT OF THE MAGI 标题后计至 A COSMOPOLITE IN A CAFÉ 标题前，共 2077 词。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "o-henry_short-fiction",
+    "chapters": [
+      "the-gift-of-the-magi"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "数零钱的圣诞前夕",
+    "家中的两件珍宝",
+    "德拉出门买礼物",
+    "吉姆回家",
+    "两份礼物与篇末的贤人"
+  ],
+  "tocLabel": "阅读线索（文澜选读编写）",
+  "chineseTitle": "麦琪的礼物",
+  "catalogReason": "length",
+  "sourceCount": 2077
+}

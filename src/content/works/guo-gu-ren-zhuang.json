@@ -1,0 +1,68 @@
+{
+  "id": "guo-gu-ren-zhuang",
+  "title": "过故人庄",
+  "authorId": "meng-hao-ran",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "友情",
+    "田园",
+    "饮酒"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "朋友家的一顿饭吃到兴起，便约定重阳再来。",
+  "reason": "",
+  "lines": [
+    "故人具鸡黍，",
+    "邀我至田家。",
+    "绿树村边合，",
+    "青山郭外斜。",
+    "开轩面场圃，",
+    "把酒话桑麻。",
+    "待到重阳日，",
+    "还来就菊花。"
+  ],
+  "translation": [
+    "老朋友备好鸡肉和黍饭，",
+    "请我到他的农家去。",
+    "绿树在村子周围合拢，",
+    "青山在村外斜斜伸展。",
+    "开窗对着打谷场和菜园，",
+    "端着酒聊庄稼。",
+    "等到重阳佳节，",
+    "我还要来这里赏菊。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "guo-gu-ren-zhuang-note-1",
+      "line": 0,
+      "quote": "具",
+      "text": "准备。"
+    },
+    {
+      "id": "guo-gu-ren-zhuang-note-2",
+      "line": 4,
+      "quote": "场圃",
+      "text": "打谷场和园圃。",
+      "reading": "cháng pǔ"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 过故人庄",
+      "url": "https://zh.wikisource.org/wiki/%E9%81%8E%E6%95%85%E4%BA%BA%E8%8E%8A",
+      "detail": "《过故人庄》全文，依通行本整理简体与标点，参见修订版 2691920。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

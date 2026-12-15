@@ -1,0 +1,58 @@
+{
+  "id": "fu-rong-lou",
+  "title": "芙蓉楼送辛渐二首·其一",
+  "authorId": "wang-chang-ling",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "送别",
+    "品格"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "寒雨过后送别友人，托他把自己的心迹带到洛阳。",
+  "reason": "",
+  "lines": [
+    "寒雨连江夜入吴，",
+    "平明送客楚山孤。",
+    "洛阳亲友如相问，",
+    "一片冰心在玉壶。"
+  ],
+  "translation": [
+    "一夜冷雨连着江水漫入吴地，",
+    "清早送你离开只见楚山孤立。",
+    "洛阳的亲友倘若问起我，",
+    "就说我心如玉壶里的一片清冰。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "fu-rong-lou-note-1",
+      "line": 1,
+      "quote": "平明",
+      "text": "天刚亮的时候。"
+    },
+    {
+      "id": "fu-rong-lou-note-2",
+      "line": 3,
+      "quote": "冰心",
+      "text": "以冰比喻心地清白。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 芙蓉楼送辛渐二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E8%8A%99%E8%93%89%E6%A8%93%E9%80%81%E8%BE%9B%E6%BC%B8_(%E5%AF%92%E9%9B%A8%E9%80%A3%E6%B1%9F%E5%A4%9C%E5%85%A5%E5%90%B3)",
+      "detail": "《芙蓉楼送辛渐二首·其一》全文，依通行本整理简体与标点，参见修订版 12232776。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "she-diao",
+  "title": "射雕英雄传",
+  "authorId": "jin-yong",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1957 年起连载",
+  "topics": [
+    "家国",
+    "友情",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "郭靖从草原进入中原，在师友、故国与江湖的多重要求间学会判断。",
+  "idea": "郭靖在几位师长和两种故乡之间成长，渐渐懂得本领应当用来守护谁。",
+  "reason": "把郭靖和杨康面对身世时的选择放在一起看，能读出成长环境、承诺和个人意愿怎样彼此拉扯。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 射雕英雄传",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%84%E9%9B%95%E8%8B%B1%E9%9B%84%E4%BC%A0",
+      "detail": "《射雕英雄传》书目与背景资料，参见修订版 95317680。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "牛家村的约定",
+    "草原与江南七怪",
+    "结识黄蓉",
+    "华山论剑"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

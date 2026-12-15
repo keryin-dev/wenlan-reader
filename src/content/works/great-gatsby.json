@@ -1,0 +1,66 @@
+{
+  "id": "great-gatsby",
+  "title": "The Great Gatsby",
+  "authorId": "fitzgerald",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "二十世纪",
+  "topics": [
+    "财富",
+    "爱情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "尼克回忆长岛的一个夏天，隔湾的绿灯照着盖茨比试图追回的过去。",
+  "idea": "盖茨比想凭财富重建一段旧情，始终跨不过时间与阶层留下的距离。",
+  "reason": "隔湾的绿灯、宴会散后的空屋和尼克的回忆，让读者从三个距离看同一个梦想。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Great Gatsby",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #64317 · The Great Gatsby",
+      "url": "https://www.gutenberg.org/ebooks/64317",
+      "detail": "《了不起的盖茨比》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "f-scott-fitzgerald_the-great-gatsby",
+    "chapters": [
+      "dedication",
+      "epigraph",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "东西卵与绿灯",
+    "豪宅里的聚会",
+    "雨中重逢",
+    "驶回旧梦的代价"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "了不起的盖茨比"
+}

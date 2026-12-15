@@ -1,0 +1,62 @@
+{
+  "id": "romeo-and-juliet",
+  "title": "Romeo and Juliet",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "文艺复兴时期",
+  "topics": [
+    "爱情",
+    "家族",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "维罗纳两家世仇之中，一对恋人试图用秘密婚约改变未来。",
+  "idea": "家族宿怨侵入私人生活，让本可以从容作出的选择都变成了紧迫的决定。",
+  "reason": "把舞会上的十四行诗式对白和阳台下的问答连起来看，两个人在说话时一点点创造自己的相处方式。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Romeo and Juliet",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/romeo-and-juliet",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #1112 · Romeo and Juliet",
+      "url": "https://www.gutenberg.org/ebooks/1112",
+      "detail": "《罗密欧与朱丽叶》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "william-shakespeare_romeo-and-juliet",
+    "chapters": [
+      "dramatis-personae",
+      "prologue",
+      "act-1",
+      "act-2",
+      "act-3",
+      "act-4",
+      "act-5"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "舞会相逢",
+    "夜间誓言",
+    "放逐与送信",
+    "墓室里的误会"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "罗密欧与朱丽叶"
+}

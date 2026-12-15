@@ -1,0 +1,80 @@
+{
+  "id": "mowing-frost",
+  "title": "Mowing",
+  "authorId": "robert-frost",
+  "form": "poetry",
+  "subform": "英语诗",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1913",
+  "topics": [
+    "劳动",
+    "自然",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "林边听得见长镰贴着地面低语，割草人猜想这唯一的声音说了些什么。",
+  "reason": "",
+  "lines": [
+    "THERE was never a sound beside the wood but one,",
+    "And that was my long scythe whispering to the ground.",
+    "What was it it whispered? I knew not well myself;",
+    "Perhaps it was something about the heat of the sun,",
+    "Something, perhaps, about the lack of sound--",
+    "And that was why it whispered and did not speak.",
+    "It was no dream of the gift of idle hours,",
+    "Or easy gold at the hand of fay or elf:",
+    "Anything more than the truth would have seemed too weak",
+    "To the earnest love that laid the swale in rows,",
+    "Not without feeble-pointed spikes of flowers",
+    "(Pale orchises), and scared a bright green snake.",
+    "The fact is the sweetest dream that labor knows.",
+    "My long scythe whispered and left the hay to make."
+  ],
+  "translation": [
+    "林边从来只有一个声音，",
+    "是我长长的镰刀在向大地低语。",
+    "它低声说的是什么？我自己也不甚明白。",
+    "或许说的是日头的灼热，",
+    "或许说的是四周没有别的声音——",
+    "所以它只低语，没有放声说话。",
+    "它没梦见闲暇时光白送的礼物，",
+    "也没梦见仙女或精灵随手给的金子。",
+    "比事实多添一点，都显得太轻，",
+    "配不上这份把洼地的草割成行的真挚爱意，",
+    "草里还夹着几穗尖头柔弱的花朵，",
+    "是淡色的兰花，还惊走了一条碧绿的蛇。",
+    "事实是劳动所知道的最甜的梦。",
+    "我的长镰低语着，留下青草等着晒干。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "mowing-frost-note-1",
+      "line": 9,
+      "quote": "swale",
+      "text": "低洼的草地。"
+    },
+    {
+      "id": "mowing-frost-note-2",
+      "line": 11,
+      "quote": "orchises",
+      "text": "兰科植物。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #3021 · A Boy’s Will",
+      "url": "https://www.gutenberg.org/ebooks/3021",
+      "detail": "收录 Mowing 全篇，依英文版诗行排列，去掉排版缩进。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "割草"
+}

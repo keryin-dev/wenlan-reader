@@ -1,0 +1,80 @@
+{
+  "id": "sonnet-60",
+  "title": "Sonnet 60",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": [
+    "时间",
+    "创作",
+    "自然"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "海浪彼此追逐，钟表上的每一分钟也在争先赶往终点。",
+  "reason": "",
+  "lines": [
+    "Like as the waves make towards the pebbled shore,",
+    "So do our minutes hasten to their end;",
+    "Each changing place with that which goes before,",
+    "In sequent toil all forwards do contend.",
+    "Nativity, once in the main of light,",
+    "Crawls to maturity, wherewith being crown’d,",
+    "Crooked eclipses ’gainst his glory fight,",
+    "And Time that gave doth now his gift confound.",
+    "Time doth transfix the flourish set on youth",
+    "And delves the parallels in beauty’s brow,",
+    "Feeds on the rarities of nature’s truth,",
+    "And nothing stands but for his scythe to mow:",
+    "And yet to times in hope, my verse shall stand.",
+    "Praising thy worth, despite his cruel hand."
+  ],
+  "translation": [
+    "正如浪花奔向铺满卵石的海岸，",
+    "我们的分分秒秒也赶向自己的尽头。",
+    "每一刻都顶替着前一刻的位置，",
+    "接连不断地使劲，争着向前。",
+    "生命一旦来到这光明的大海，",
+    "就慢慢爬向成熟，才戴上盛年的冠冕，",
+    "险恶的日蚀便来侵损它的光辉，",
+    "时光也摧毁了自己从前的恩赐。",
+    "时光刺穿青春脸上盛放的光彩，",
+    "在美人的额头刻下一道道平行的沟，",
+    "吞吃造化最珍贵的天成之美，",
+    "一切站立着的都等着它挥镰割倒。",
+    "可我盼望我的诗仍能在未来屹立，",
+    "任凭它的手怎样残酷，仍把你的美德歌唱。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "sonnet-60-note-1",
+      "line": 4,
+      "quote": "main",
+      "text": "大海。"
+    },
+    {
+      "id": "sonnet-60-note-2",
+      "line": 9,
+      "quote": "parallels",
+      "text": "平行线，写额上刻出的皱纹。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets",
+      "url": "https://www.gutenberg.org/ebooks/1041",
+      "detail": "第 LX 首全篇，末联左对齐。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十四行诗第60首"
+}

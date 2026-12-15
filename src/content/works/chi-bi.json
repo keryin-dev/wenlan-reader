@@ -1,0 +1,58 @@
+{
+  "id": "chi-bi",
+  "title": "赤壁",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "赤壁",
+    "怀古"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一截沉沙中的断戟，引出一场有关东风的历史假想。",
+  "reason": "",
+  "lines": [
+    "折戟沉沙铁未销，",
+    "自将磨洗认前朝。",
+    "东风不与周郎便，",
+    "铜雀春深锁二乔。"
+  ],
+  "translation": [
+    "断戟埋在沙里铁还没锈尽，",
+    "拿来磨洗认出是前朝的遗物。",
+    "假如东风没给周瑜方便，",
+    "暮春的铜雀台就该深锁着大乔小乔了。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chi-bi-note-1",
+      "line": 2,
+      "quote": "周郎",
+      "text": "周瑜。"
+    },
+    {
+      "id": "chi-bi-note-2",
+      "line": 3,
+      "quote": "二乔",
+      "text": "江东乔氏姐妹，分别嫁给孙策、周瑜。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 赤壁",
+      "url": "https://zh.wikisource.org/wiki/%E8%B5%A4%E5%A3%81",
+      "detail": "《赤壁》全文，依通行本整理简体与标点，参见修订版 12880549。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

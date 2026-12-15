@@ -1,0 +1,58 @@
+{
+  "id": "yu-jie-yuan",
+  "title": "玉阶怨",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "乐府",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "夜",
+    "相思"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "夜露浸湿了罗袜，回到帘内的人仍在望月。",
+  "reason": "诗里没有一处直说等待。",
+  "lines": [
+    "玉阶生白露，",
+    "夜久侵罗袜。",
+    "却下水晶帘，",
+    "玲珑望秋月。"
+  ],
+  "translation": [
+    "玉石阶上凝起白露，",
+    "夜深露水浸透薄罗袜。",
+    "退回屋里放下水晶帘，",
+    "仍隔着明透的帘子望秋月。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "yu-jie-yuan-note-1",
+      "line": 2,
+      "quote": "却下",
+      "text": "退回去放下。"
+    },
+    {
+      "id": "yu-jie-yuan-note-2",
+      "line": 3,
+      "quote": "玲珑",
+      "text": "明亮通透的样子。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 玉阶怨",
+      "url": "https://zh.wikisource.org/wiki/%E7%8E%89%E9%9A%8E%E6%80%A8_(%E6%9D%8E%E7%99%BD)",
+      "detail": "《玉阶怨》全文，依通行本整理简体与标点，参见修订版 482847。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

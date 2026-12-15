@@ -1,0 +1,53 @@
+{
+  "id": "ye-su-shan-si",
+  "title": "夜宿山寺",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山居",
+    "夜",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "站在高楼上，连说话都要放轻。",
+  "reason": "此诗沿用通行的李白署名，作者归属有异说。",
+  "lines": [
+    "危楼高百尺，",
+    "手可摘星辰。",
+    "不敢高声语，",
+    "恐惊天上人。"
+  ],
+  "translation": [
+    "高高的楼阁足有百尺，",
+    "伸手便能够到星星。",
+    "不敢在这里大声说话，",
+    "怕惊动了天上的人。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ye-su-shan-si-note-1",
+      "line": 0,
+      "quote": "危楼",
+      "text": "高楼，此处的“危”是高的意思。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 夜宿山寺",
+      "url": "https://zh.wikisource.org/wiki/%E5%A4%9C%E5%AE%BF%E5%B1%B1%E5%AF%BA",
+      "detail": "《夜宿山寺》全文，依通行本整理简体与标点，参见修订版 1511163。依底本沿用李白署名，题名、文字和归属另有异说。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

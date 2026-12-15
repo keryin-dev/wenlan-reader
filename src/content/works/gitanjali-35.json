@@ -1,0 +1,64 @@
+{
+  "id": "gitanjali-35",
+  "title": "Gitanjali · 35",
+  "authorId": "tagore",
+  "form": "poetry",
+  "subform": "散文诗",
+  "language": "en",
+  "originalLanguage": "bn",
+  "era": "十九至二十世纪",
+  "country": "印度",
+  "yearLabel": "1912 年英译本",
+  "topics": [
+    "家国",
+    "真理",
+    "希望"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一声又一声的期望，汇成让祖国醒来的祈祷。",
+  "reason": "",
+  "lines": [
+    "Where the mind is without fear and the head is held high;",
+    "Where knowledge is free;",
+    "Where the world has not been broken up into fragments by narrow domestic walls;",
+    "Where words come out from the depth of truth;",
+    "Where tireless striving stretches its arms towards perfection;",
+    "Where the clear stream of reason has not lost its way into the dreary desert sand of dead habit;",
+    "Where the mind is led forward by thee into ever-widening thought and action—",
+    "Into that heaven of freedom, my Father, let my country awake."
+  ],
+  "translation": [
+    "在那里，心无所畏惧，头颅高高昂起，",
+    "在那里，知识人人可以自由获得，",
+    "在那里，世界不曾被狭隘的家墙割得支离破碎，",
+    "在那里，言语从真实的深处涌出，",
+    "在那里，不倦的追求向完美伸出双臂，",
+    "在那里，理性的清流没有在僵死习俗那荒凉的沙漠里迷失方向，",
+    "在那里，你引着心灵向前，走进愈来愈开阔的思想与行动——",
+    "父亲啊，让我的祖国在那自由的天国里醒来。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "gitanjali-35-note-1",
+      "line": 5,
+      "quote": "dead habit",
+      "text": "僵化、失去生命力的习俗。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #7164 · Gitanjali",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "detail": "按作者英文自译本第 35 篇完整分段，合并纯文本硬换行。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "Rabindranath Tagore",
+  "englishEdition": "Gitanjali (Song Offerings) · Project Gutenberg #7164",
+  "chineseTitle": "吉檀迦利 · 35"
+}

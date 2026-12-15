@@ -1,0 +1,67 @@
+{
+  "id": "shu-hu-yin-xian-sheng-bi",
+  "title": "书湖阴先生壁二首·其一",
+  "authorId": "wang-an-shi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "田园",
+    "山河"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "庭院由主人亲手打理，院外的水与山仿佛也主动来帮忙。",
+  "reason": "",
+  "lines": [
+    "茅檐长扫净无苔，",
+    "花木成畦手自栽。",
+    "一水护田将绿绕，",
+    "两山排闼送青来。"
+  ],
+  "translation": [
+    "茅屋檐下常常打扫干净得不生青苔，",
+    "一畦畦花木全是亲手栽培。",
+    "一道溪水守护着田地绕过片片绿意，",
+    "两座山推门而入送来满眼青翠。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shu-hu-yin-xian-sheng-bi-note-1",
+      "line": 0,
+      "quote": "长扫",
+      "text": "经常打扫。",
+      "reading": "cháng sǎo"
+    },
+    {
+      "id": "shu-hu-yin-xian-sheng-bi-note-2",
+      "line": 1,
+      "quote": "畦",
+      "text": "园田里分隔开的小块土地。",
+      "reading": "qí"
+    },
+    {
+      "id": "shu-hu-yin-xian-sheng-bi-note-3",
+      "line": 3,
+      "quote": "排闼",
+      "text": "推开门。",
+      "reading": "pái tà"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 书湖阴先生壁二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E6%9B%B8%E6%B9%96%E9%99%B0%E5%85%88%E7%94%9F%E5%A3%81",
+      "detail": "《书湖阴先生壁二首·其一》全文，依通行本整理简体与标点，参见修订版 2709760。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

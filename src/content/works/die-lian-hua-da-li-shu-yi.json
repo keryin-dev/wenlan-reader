@@ -1,0 +1,27 @@
+{
+  "id": "die-lian-hua-da-li-shu-yi",
+  "title": "蝶恋花·答李淑一",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·蝶恋花",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1957",
+  "topics": ["哀悼", "友情", "想象"],
+  "mood": "moon",
+  "mode": "online",
+  "summary": "写给李淑一的答词，借杨、柳两个姓氏联想到飘飞的柳絮。两位故人在想象中同游月宫，听到人间的消息。",
+  "idea": "两家人对逝者的怀念寄托在一场天上的重逢里，思念中也有告慰。",
+  "reason": "开篇把杨开慧和柳直荀的姓氏化为能随风远行的意象。沿着它们升到月宫，再看视线怎样落回人间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["开篇两位写信人与两位故人", "由姓氏双关进入月宫神话", "吴刚、嫦娥的款待与结尾的泪雨"],
+  "sources": [
+    { "label": "中华诗库 · 蝶恋花·答李淑一", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#24", "detail": "《毛泽东诗词选》第 24 篇，署 1957 年 5 月 11 日。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

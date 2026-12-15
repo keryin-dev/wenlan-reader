@@ -1,0 +1,45 @@
+{
+  "id": "qing-cheng-zhi-lian",
+  "title": "倾城之恋",
+  "authorId": "zhang-ai-ling",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1943",
+  "topics": [
+    "爱情",
+    "婚姻",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "白流苏与范柳原从上海到香港反复试探，战事骤然改变了这场婚姻谈判。",
+  "idea": "白流苏与范柳原在婚恋中各有顾虑，战争突然改变了他们衡量安全和真心的方式。",
+  "reason": "从两人隔墙谈话读到香港陷落后相处的日常，同一句承诺在不同处境里会有不同的分量。",
+  "lines": [],
+  "catalogReason": "novella",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 倾城之恋",
+      "url": "https://zh.wikipedia.org/wiki/%E5%80%BE%E5%9F%8E%E4%B9%8B%E6%81%8B",
+      "detail": "《倾城之恋》书目与背景资料，参见修订版 91509636。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "白公馆的日常",
+    "香港的对白与试探",
+    "战事中的相依"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

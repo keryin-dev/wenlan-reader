@@ -1,0 +1,59 @@
+{
+  "id": "zhu-shi",
+  "title": "竹石",
+  "authorId": "zheng-xie",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "咏物",
+    "坚韧"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "扎根岩缝的竹子，任四面风来都站得住。",
+  "reason": "",
+  "lines": [
+    "咬定青山不放松，",
+    "立根原在破岩中。",
+    "千磨万击还坚劲，",
+    "任尔东西南北风。"
+  ],
+  "translation": [
+    "紧咬着青山一点也不放松，",
+    "根本就扎在岩石的裂缝里。",
+    "千百次磨折打击依旧坚韧，",
+    "任你从四面八方吹来狂风。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zhu-shi-note-1",
+      "line": 2,
+      "quote": "坚劲",
+      "text": "坚韧有力。",
+      "reading": "jiān jìng"
+    },
+    {
+      "id": "zhu-shi-note-2",
+      "line": 3,
+      "quote": "尔",
+      "text": "你。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 竹石",
+      "url": "https://zh.wikisource.org/wiki/%E7%AB%B9%E7%9F%B3",
+      "detail": "《竹石》全文，依通行本整理简体与标点，参见修订版 374465。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

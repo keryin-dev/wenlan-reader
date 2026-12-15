@@ -1,0 +1,41 @@
+{
+  "id": "qi-lv-he-guo-mo-ruo",
+  "title": "七律·和郭沫若同志",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1961",
+  "topics": [
+    "想象",
+    "寓言"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "围绕戏曲中的孙悟空和白骨精，与郭沫若的原诗展开对话。",
+  "idea": "诗人借戏曲人物的遭遇评说识别真伪的困难，也思考善意何以可能招来误判。",
+  "reason": "把这首和诗与《西游记》三打白骨精一回并读，看看诗人挑了哪些人物，又怎样改变评说的重心。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 七律·和郭沫若同志",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#31",
+      "detail": "《毛泽东诗词选》第 31 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

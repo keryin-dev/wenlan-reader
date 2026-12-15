@@ -1,0 +1,67 @@
+{
+  "id": "huang-he-lou",
+  "title": "黄鹤楼",
+  "authorId": "cui-hao",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "思乡",
+    "长江",
+    "夕照"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "从仙人远去的传说，写到黄昏江上望不见的故乡。",
+  "reason": "",
+  "lines": [
+    "昔人已乘黄鹤去，",
+    "此地空余黄鹤楼。",
+    "黄鹤一去不复返，",
+    "白云千载空悠悠。",
+    "晴川历历汉阳树，",
+    "芳草萋萋鹦鹉洲。",
+    "日暮乡关何处是？",
+    "烟波江上使人愁。"
+  ],
+  "translation": [
+    "从前的人已经乘黄鹤远去，",
+    "这里只剩下一座黄鹤楼。",
+    "黄鹤一去再没回来，",
+    "千年间只有白云悠悠飘荡。",
+    "晴日江边汉阳的树清晰可数，",
+    "鹦鹉洲上芳草茂盛。",
+    "天晚了故乡在哪一方？",
+    "江上的烟波惹人发愁。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "huang-he-lou-note-1",
+      "line": 4,
+      "quote": "历历",
+      "text": "清晰可数的样子。"
+    },
+    {
+      "id": "huang-he-lou-note-2",
+      "line": 6,
+      "quote": "乡关",
+      "text": "家乡。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 黄鹤楼",
+      "url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93_(%E5%B4%94%E9%A1%A5)",
+      "detail": "《黄鹤楼》全文，依通行本整理简体与标点，参见修订版 2492584。首句取“黄鹤”，一作“白云”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "qi-jue-qu-yuan",
+  "title": "七绝·屈原",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1961",
+  "topics": [
+    "历史",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "诗从屈原创作《离骚》写起，借不同草木的盛衰写他身处的环境，最后落到投江的选择。",
+  "idea": "诗人把屈原的写作与人生抉择联系起来，赞叹他在困境中仍坚持自己的判断。",
+  "reason": "读过《离骚》再看这里的椒兰和艾萧，会发现一整套用草木寄托品格的写法被收进了短短一句。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

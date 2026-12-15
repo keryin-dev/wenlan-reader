@@ -1,0 +1,94 @@
+{
+  "id": "october-frost",
+  "title": "October",
+  "authorId": "robert-frost",
+  "form": "poetry",
+  "subform": "英语诗",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1913",
+  "topics": [
+    "秋日",
+    "时间",
+    "自然"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诗人央求十月的清晨慢一点，让树叶一片一片地落下。",
+  "reason": "",
+  "lines": [
+    "O HUSHED October morning mild,",
+    "Thy leaves have ripened to the fall;",
+    "To-morrow's wind, if it be wild,",
+    "Should waste them all.",
+    "The crows above the forest call;",
+    "To-morrow they may form and go.",
+    "O hushed October morning mild,",
+    "Begin the hours of this day slow,",
+    "Make the day seem to us less brief.",
+    "Hearts not averse to being beguiled,",
+    "Beguile us in the way you know;",
+    "Release one leaf at break of day;",
+    "At noon release another leaf;",
+    "One from our trees, one far away;",
+    "Retard the sun with gentle mist;",
+    "Enchant the land with amethyst.",
+    "Slow, slow!",
+    "For the grapes' sake, if they were all,",
+    "Whose leaves already are burnt with frost,",
+    "Whose clustered fruit must else be lost--",
+    "For the grapes' sake along the wall."
+  ],
+  "translation": [
+    "啊，十月的清晨，寂静温和，",
+    "你的叶子已经熟到该落的时候，",
+    "明天的风，倘若刮得猛烈，",
+    "就会把它们全都吹走。",
+    "乌鸦在树林上空呼唤，",
+    "明天也许就要成群飞去。",
+    "啊，十月的清晨，寂静温和，",
+    "请慢慢地开动今天的时辰，",
+    "让这一天在我们看来不那么短暂。",
+    "人心并不厌恶被哄骗，",
+    "就用你熟知的办法哄一哄我们吧。",
+    "破晓时放下一片叶子，",
+    "正午才放下另一片，",
+    "一片从我们的树上，一片从遥远的地方。",
+    "让薄雾绊住太阳的脚步，",
+    "用紫水晶的光给大地施上魔法。",
+    "慢些，慢些！",
+    "哪怕只为了那些葡萄，",
+    "它们的叶子早已叫霜灼伤，",
+    "一串串果实再不然就会尽失——",
+    "就为了墙边的那些葡萄。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "october-frost-note-1",
+      "line": 9,
+      "quote": "beguiled",
+      "text": "被哄骗，也有被迷住的意思。"
+    },
+    {
+      "id": "october-frost-note-2",
+      "line": 15,
+      "quote": "amethyst",
+      "text": "紫水晶。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #3021 · A Boy’s Will",
+      "url": "https://www.gutenberg.org/ebooks/3021",
+      "detail": "收录 October 全篇，依英文版诗行排列，去掉排版缩进。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十月"
+}

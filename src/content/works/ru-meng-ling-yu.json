@@ -1,0 +1,57 @@
+{
+  "id": "ru-meng-ling-yu",
+  "title": "如梦令·昨夜雨疏风骤",
+  "authorId": "li-qing-zhao",
+  "form": "poetry",
+  "subform": "词·如梦令",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "惜春",
+    "春雨"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "清早的一问一答，藏着对窗外海棠的挂念。",
+  "reason": "",
+  "lines": [
+    "昨夜雨疏风骤，",
+    "浓睡不消残酒。",
+    "试问卷帘人，",
+    "却道海棠依旧。",
+    "知否，知否？",
+    "应是绿肥红瘦。"
+  ],
+  "translation": [
+    "昨夜雨点稀疏，风却急，",
+    "一觉沉睡还没消尽酒意。",
+    "试着问起卷帘的人，",
+    "她却说海棠还是老样子。",
+    "你知道吗，知道吗？",
+    "该是绿叶更密，红花更少了。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    { "id": "ru-meng-ling-curtain", "line": 2, "quote": "卷帘人", "reading": "juǎn lián rén", "text": "清早卷起帘子的人。" },
+    {
+      "id": "ru-meng-ling-yu-note-1",
+      "line": 5,
+      "quote": "绿肥红瘦",
+      "text": "以绿和红分别代指叶与花。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 如梦令·昨夜雨疏风骤",
+      "url": "https://zh.wikisource.org/wiki/%E5%A6%82%E5%A4%A2%E4%BB%A4_(%E6%9D%8E%E6%B8%85%E7%85%A7)/%E5%A6%82%E5%A4%A2%E4%BB%A4_(%E6%98%A8%E5%A4%9C%E9%9B%A8%E7%96%8F%E9%A2%A8%E9%A9%9F)",
+      "detail": "《如梦令·昨夜雨疏风骤》全文，依通行本整理简体与标点，参见修订版 2288411。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

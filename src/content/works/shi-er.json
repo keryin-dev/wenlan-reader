@@ -1,0 +1,59 @@
+{
+  "id": "shi-er",
+  "title": "示儿",
+  "authorId": "lu-you",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "家国",
+    "亲情",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "临终嘱咐儿子，盼有一日能在家祭时听到失地收复的消息。",
+  "reason": "",
+  "lines": [
+    "死去元知万事空，",
+    "但悲不见九州同。",
+    "王师北定中原日，",
+    "家祭无忘告乃翁。"
+  ],
+  "translation": [
+    "原本就知道死后一切都归于空寂，",
+    "只悲伤没能亲见天下统一。",
+    "等到朝廷的军队北上收复中原，",
+    "家祭时别忘了告诉你们的父亲。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shi-er-note-1",
+      "line": 0,
+      "quote": "元",
+      "text": "同原，本来。"
+    },
+    {
+      "id": "shi-er-note-2",
+      "line": 3,
+      "quote": "乃翁",
+      "text": "你们的父亲。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 示儿",
+      "url": "https://zh.wikisource.org/wiki/%E7%A4%BA%E5%85%92_(%E9%99%B8%E6%B8%B8)",
+      "detail": "《示儿》全文，依通行本整理简体与标点，参见修订版 7522578。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ti-du-cheng",
+  "title": "题都城南庄",
+  "authorId": "cui-hu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春日",
+    "回忆",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "同一扇门前，相隔一年的两度春风。",
+  "reason": "",
+  "lines": [
+    "去年今日此门中，",
+    "人面桃花相映红。",
+    "人面不知何处去，",
+    "桃花依旧笑春风。"
+  ],
+  "translation": [
+    "去年的今天就在这扇门里，",
+    "人脸和桃花相互映照着红。",
+    "如今那张脸不知哪里去了，",
+    "桃花还像从前那样迎着春风笑。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "ti-du-cheng-note-1",
+      "line": 1,
+      "quote": "相映",
+      "text": "相互映衬。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 题都城南庄",
+      "url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E9%83%BD%E5%9F%8E%E5%8D%97%E8%8E%8A",
+      "detail": "《题都城南庄》全文，依通行本整理简体与标点，参见修订版 1106779。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

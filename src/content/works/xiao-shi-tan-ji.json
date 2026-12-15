@@ -1,0 +1,129 @@
+{
+  "id": "xiao-shi-tan-ji",
+  "title": "小石潭记",
+  "authorId": "liu-zong-yuan",
+  "form": "essay",
+  "subform": "山水游记",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山水",
+    "潭水",
+    "幽静"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "循水声寻到幽潭，游鱼一度使人忘忧，久坐却感到寒意逼人。",
+  "reason": "",
+  "lines": [
+    "从小丘西行百二十步，隔篁竹，闻水声，如鸣珮环，心乐之。伐竹取道，下见小潭，水尤清冽。全石以为底，近岸，卷石底以出，为坻，为屿，为嵁，为岩。青树翠蔓，蒙络摇缀，参差披拂。",
+    "潭中鱼可百许头，皆若空游无所依。日光下澈，影布石上。佁然不动，俶尔远逝，往来翕忽，似与游者相乐。",
+    "潭西南而望，斗折蛇行，明灭可见。其岸势犬牙差互，不可知其源。",
+    "坐潭上，四面竹树环合，寂寥无人，凄神寒骨，悄怆幽邃。以其境过清，不可久居，乃记之而去。",
+    "同游者：吴武陵，龚古，余弟宗玄。隶而从者，崔氏二小生：曰恕己，曰奉壹。"
+  ],
+  "translation": [
+    "从小丘往西走一百二十步，隔着一片竹林，听见流水声，像身上玉佩相碰，心里十分欢喜。砍开竹子辟出路来，往下走就见到一方小潭，水格外清凉。潭底是一整块石头，靠岸的地方，石底翻卷着露出水面，形成水中高地、小岛、凹凸的石块和岩壁。青树和翠藤彼此遮盖缠绕，摇曳低垂，长短不齐地随风飘拂。",
+    "潭里的鱼大约有一百来条，都像在空中游着，无所依凭。阳光一直照到水底，鱼影铺在石面上。鱼儿呆呆地一动不动，忽然又游远了，来来往往轻快极了，仿佛在同游人逗乐。",
+    "向潭的西南方望去，溪流像北斗星那样曲折，又像蛇那样蜿蜒，时隐时现。两岸像犬牙一样参差交错，看不出源头在哪里。",
+    "坐在潭边，四周竹树围合，寂静得不见人影，叫人心神凄凉，寒意彻骨。这里幽深静寂，令人忧伤。因为环境过于清冷，不能久留，我就记下这番景象离开了。",
+    "一同出游的有吴武陵、龚古和我的弟弟宗玄。随行的是崔家的两个年轻人，一个叫恕己，一个叫奉壹。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "xiao-shi-tan-ji-note-1",
+      "line": 0,
+      "quote": "篁竹",
+      "text": "竹林。",
+      "reading": "huáng zhú"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-2",
+      "line": 0,
+      "quote": "心乐之",
+      "text": "心里为此感到高兴。",
+      "reading": "xīn lè zhī"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-3",
+      "line": 0,
+      "quote": "卷石底",
+      "text": "石底弯曲翻卷。",
+      "reading": "quán shí dǐ"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-4",
+      "line": 0,
+      "quote": "坻",
+      "text": "水中高地。",
+      "reading": "chí"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-5",
+      "line": 0,
+      "quote": "嵁",
+      "text": "高低不平的岩石。",
+      "reading": "kān"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-6",
+      "line": 0,
+      "quote": "参差",
+      "text": "长短高低不齐。",
+      "reading": "cēn cī"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-7",
+      "line": 1,
+      "quote": "佁然",
+      "text": "静止的样子。",
+      "reading": "yǐ rán"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-8",
+      "line": 1,
+      "quote": "俶尔",
+      "text": "忽然。",
+      "reading": "chù ěr"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-9",
+      "line": 2,
+      "quote": "斗折",
+      "text": "像北斗星一样曲折。",
+      "reading": "dǒu zhé"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-10",
+      "line": 2,
+      "quote": "差互",
+      "text": "交错。",
+      "reading": "cī hù"
+    },
+    {
+      "id": "xiao-shi-tan-ji-note-11",
+      "line": 3,
+      "quote": "悄怆",
+      "text": "忧伤的样子。",
+      "reading": "qiǎo chuàng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 小石潭记",
+      "url": "https://zh.wikisource.org/wiki/%E8%87%B3%E5%B0%8F%E4%B8%98%E8%A5%BF%E5%B0%8F%E7%9F%B3%E6%BD%AD%E8%A8%98",
+      "detail": "《小石潭记》全文，依通行本整理简体与标点，参见修订版 2510274。全题《至小丘西小石潭记》，《永州八记》之一。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "aliases": [
+    "至小丘西小石潭记"
+  ]
+}

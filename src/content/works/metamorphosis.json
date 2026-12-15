@@ -1,0 +1,47 @@
+{
+  "id": "metamorphosis",
+  "title": "Metamorphosis",
+  "authorId": "kafka",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "de",
+  "era": "二十世纪初",
+  "country": "奥匈帝国",
+  "yearLabel": "二十世纪初",
+  "topics": [
+    "家庭",
+    "身份",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "格里高尔醒来发现身体突变，他首先担忧的却是上班迟到。",
+  "idea": "当格里高尔失去挣钱和说话的能力，家庭中原本被视为理所当然的爱与责任受到考验。",
+  "reason": "开篇最荒诞的变化发生后，主人公先想到的竟是赶火车。这种轻重倒置贯穿了整个故事。",
+  "lines": [],
+  "catalogReason": "novella",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #5200 · Metamorphosis",
+      "url": "https://www.gutenberg.org/ebooks/5200",
+      "detail": "《变形记》对应英文版本。英译者 David Wyllie。下列导读由本站编写。"
+    }
+  ],
+  "rights": {
+    "pending": "translation",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "englishTranslator": "David Wyllie",
+  "englishEdition": "Project Gutenberg #5200 · Metamorphosis",
+  "contents": [
+    "紧闭的房门",
+    "妹妹送来的食物",
+    "房客与小提琴"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "变形记"
+}

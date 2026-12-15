@@ -1,0 +1,62 @@
+{
+  "id": "sonnet-130",
+  "title": "Sonnet 130",
+  "chineseTitle": "十四行诗第130首",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": ["爱情", "修辞", "幽默"],
+  "mood": "still",
+  "mode": "full",
+  "summary": "写爱人的眼睛、嘴唇和声音，诗人偏把情诗里常见的比喻一一推翻。",
+  "reason": "读到末联才知道，前十二行的刻薄全冲着那些夸大其词的赞美。",
+  "lines": [
+    "My mistress’ eyes are nothing like the sun;",
+    "Coral is far more red, than her lips red:",
+    "If snow be white, why then her breasts are dun;",
+    "If hairs be wires, black wires grow on her head.",
+    "I have seen roses damask’d, red and white,",
+    "But no such roses see I in her cheeks;",
+    "And in some perfumes is there more delight",
+    "Than in the breath that from my mistress reeks.",
+    "I love to hear her speak, yet well I know",
+    "That music hath a far more pleasing sound:",
+    "I grant I never saw a goddess go;",
+    "My mistress, when she walks, treads on the ground:",
+    "And yet by heaven, I think my love as rare,",
+    "As any she belied with false compare."
+  ],
+  "translation": [
+    "我爱人的眼睛一点也不像太阳，",
+    "要说红，珊瑚远比她的双唇红。",
+    "倘若雪才叫白，她的胸脯便是暗褐色，",
+    "倘若头发是金属丝，她头上长的便是黑丝。",
+    "我见过红白相间的玫瑰，",
+    "可没在她两颊上见过这样的花，",
+    "有几种香水闻着也确实更叫人欢喜，",
+    "比起我爱人口中呼出的气息。",
+    "我爱听她说话，可我心里明白，",
+    "音乐的声音悦耳得多。",
+    "我承认，从没见过女神怎样走路，",
+    "我的爱人走起路来，脚就踏在地上。",
+    "可我对天起誓，我的爱人一样珍贵，",
+    "不输给任何被虚妄比喻夸得失了真的女子。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    { "id": "sonnet-130-1", "line": 3, "quote": "wires", "text": "当时的情诗常把金发比作细金丝，诗人在这里特意点明黑色。" },
+    { "id": "sonnet-130-2", "line": 13, "quote": "belied", "text": "被描述得失了真。这里指赞美过度，反倒掩盖了真实的面貌。" }
+  ],
+  "sources": [
+    { "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets", "url": "https://www.gutenberg.org/ebooks/1041", "detail": "第 CXXX 首全文，保留原版拼写与标点，末联左对齐。" }
+  ],
+  "rights": {
+    "text": "莎士比亚原作属公版，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据英文原文独立译写。"
+  }
+}

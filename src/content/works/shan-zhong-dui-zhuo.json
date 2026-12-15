@@ -1,0 +1,60 @@
+{
+  "id": "shan-zhong-dui-zhuo",
+  "title": "山中与幽人对酌",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "饮酒",
+    "友情",
+    "山林"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "对着山花喝到醉，约好友明天抱琴再来。",
+  "reason": "连用三个“一杯”，把饮酒的节奏写进诗里。",
+  "lines": [
+    "两人对酌山花开，",
+    "一杯一杯复一杯。",
+    "我醉欲眠卿且去，",
+    "明朝有意抱琴来。"
+  ],
+  "translation": [
+    "山花正开你我相对而饮，",
+    "一杯接一杯又是一杯。",
+    "我醉了想睡你先回吧，",
+    "明天若有兴致就带琴来。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shan-zhong-dui-zhuo-note-1",
+      "line": 2,
+      "quote": "卿",
+      "text": "朋友间亲近的称呼。"
+    },
+    {
+      "id": "shan-zhong-dui-zhuo-note-2",
+      "line": 3,
+      "quote": "明朝",
+      "text": "明天早晨。",
+      "reading": "míng zhāo"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 山中与幽人对酌",
+      "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E4%B8%AD%E8%88%87%E5%B9%BD%E4%BA%BA%E5%B0%8D%E9%85%8C",
+      "detail": "《山中与幽人对酌》全文，依通行本整理简体与标点，参见修订版 482566。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

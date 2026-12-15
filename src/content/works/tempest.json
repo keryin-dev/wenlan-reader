@@ -1,0 +1,61 @@
+{
+  "id": "tempest",
+  "title": "The Tempest",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "文艺复兴时期",
+  "topics": [
+    "风暴",
+    "选择",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一场由魔法引起的风暴，把昔日的仇人带到被放逐的公爵面前。",
+  "idea": "普洛斯彼罗有能力安排别人的命运，却也必须决定何时放弃控制，怎样面对旧日的伤害。",
+  "reason": "留意岛上谁在制造声音、谁只能听命行事。到了尾声，施法者又转而向观众请求自由。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Tempest",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/the-tempest",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #23042 · The Tempest",
+      "url": "https://www.gutenberg.org/ebooks/23042",
+      "detail": "《暴风雨》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "william-shakespeare_the-tempest",
+    "chapters": [
+      "dramatis-personae",
+      "act-1",
+      "act-2",
+      "act-3",
+      "act-4",
+      "act-5",
+      "epilogue"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "海上风暴",
+    "荒岛上的回忆",
+    "重逢与宽恕"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "暴风雨"
+}

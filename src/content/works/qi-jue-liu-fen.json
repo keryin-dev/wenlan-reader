@@ -1,0 +1,36 @@
+{
+  "id": "qi-jue-liu-fen",
+  "title": "七绝·刘蕡",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1958",
+  "topics": [
+    "历史",
+    "怀古"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "咏唐代直言时事的刘蕡，着眼于他应试对策的遭遇。",
+  "idea": "刘蕡直言却落第的遭际，显出选拔人才的制度与真正容纳直言之间的距离。",
+  "reason": "把孤鸿与万马的形象放在一起，留意诗中谁受到挫折、谁仍然发声，就能读出诗人对刘蕡的推重。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

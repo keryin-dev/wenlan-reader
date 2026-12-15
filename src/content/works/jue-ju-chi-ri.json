@@ -1,0 +1,52 @@
+{
+  "id": "jue-ju-chi-ri",
+  "title": "绝句二首·其一",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春日",
+    "鸟鸣"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一对燕子忙衔泥，一双鸳鸯睡暖沙。",
+  "reason": "动静相间的画面有阳光的温度。",
+  "lines": [
+    "迟日江山丽，",
+    "春风花草香。",
+    "泥融飞燕子，",
+    "沙暖睡鸳鸯。"
+  ],
+  "translation": [
+    "春日渐长江山明丽，",
+    "春风送来花草的香气。",
+    "泥土湿软燕子飞来飞去，",
+    "沙滩晒暖鸳鸯相依而睡。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jue-ju-chi-ri-note-1",
+      "line": 0,
+      "quote": "迟日",
+      "text": "春天白昼渐长，故称迟日。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 绝句二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E7%B5%95%E5%8F%A5%EF%BC%88%E9%81%B2%E6%97%A5%E6%B1%9F%E5%B1%B1%E9%BA%97%EF%BC%89",
+      "detail": "《绝句二首·其一》全文，依通行本整理简体与标点，参见修订版 2643188。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

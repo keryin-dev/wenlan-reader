@@ -1,0 +1,58 @@
+{
+  "id": "jiang-nan",
+  "title": "江南",
+  "authorId": "han-yuefu",
+  "form": "poetry",
+  "subform": "乐府",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "汉",
+  "country": "中国",
+  "yearLabel": "汉",
+  "topics": [
+    "荷花",
+    "江南"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "采莲人的目光跟着游鱼，在莲叶之间绕了一圈。",
+  "reason": "四个方向的复唱让小鱼游出了节拍。",
+  "lines": [
+    "江南可采莲，",
+    "莲叶何田田。",
+    "鱼戏莲叶间。",
+    "鱼戏莲叶东，",
+    "鱼戏莲叶西，",
+    "鱼戏莲叶南，",
+    "鱼戏莲叶北。"
+  ],
+  "translation": [
+    "江南正好采莲，",
+    "莲叶多么茂密。",
+    "鱼儿在莲叶间嬉戏。",
+    "游到莲叶东，",
+    "游到莲叶西，",
+    "游到莲叶南，",
+    "游到莲叶北。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jiang-nan-note-1",
+      "line": 1,
+      "quote": "田田",
+      "text": "莲叶相接的样子。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 江南",
+      "url": "https://zh.wikisource.org/wiki/%E6%B1%9F%E5%8D%97_(%E6%BC%A2%E6%A8%82%E5%BA%9C)",
+      "detail": "《江南》全文，依通行本整理简体与标点，参见修订版 12232734。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

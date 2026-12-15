@@ -1,0 +1,76 @@
+{
+  "id": "dorian-gray",
+  "title": "The Picture of Dorian Gray",
+  "authorId": "wilde",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "爱尔兰",
+  "yearLabel": "十九世纪",
+  "topics": [
+    "欲望",
+    "罪疚",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一张画像似乎替主人承担了年华和行为的后果，青春因而有了隐秘的代价。",
+  "idea": "道林把选择的代价交给画像承担，容貌与良知的分离也使他愈发孤立。",
+  "reason": "将亨利勋爵的漂亮话与画像的细微变化对照着读，可以看出小说怎样让一句格言接受现实检验。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Picture of Dorian Gray",
+      "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #174 · The Picture of Dorian Gray",
+      "url": "https://www.gutenberg.org/ebooks/174",
+      "detail": "《道林·格雷的画像》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "oscar-wilde_the-picture-of-dorian-gray",
+    "chapters": [
+      "preface",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15",
+      "chapter-16",
+      "chapter-17",
+      "chapter-18",
+      "chapter-19",
+      "chapter-20"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "画室初见",
+    "舞台与失望",
+    "上锁的房间",
+    "面对画像"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "道林·格雷的画像"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "zi-ti-xiao-xiang",
+  "title": "自题小像",
+  "authorId": "lu-xun",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1903",
+  "topics": [
+    "家国",
+    "品格"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "题在照片上的四句诗，把难以传达的心意化作个人的誓愿。",
+  "reason": "",
+  "lines": [
+    "灵台无计逃神矢，",
+    "风雨如磐暗故园。",
+    "寄意寒星荃不察，",
+    "我以我血荐轩辕。"
+  ],
+  "translation": [
+    "我的心无法躲过那支神箭，",
+    "故国在磐石般沉重的风雨中暗了下来。",
+    "把心意托给寒星却无人领会，",
+    "我愿用自己的热血献给祖国。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zi-ti-xiao-xiang-note-1",
+      "line": 0,
+      "quote": "灵台",
+      "text": "指心。"
+    },
+    {
+      "id": "zi-ti-xiao-xiang-note-2",
+      "line": 2,
+      "quote": "荃不察",
+      "text": "化用屈原《离骚》中的话，指心意未被理解。",
+      "reading": "quán bù chá"
+    },
+    {
+      "id": "zi-ti-xiao-xiang-note-3",
+      "line": 3,
+      "quote": "轩辕",
+      "text": "黄帝的名号，这里借指祖国。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 自题小像",
+      "url": "https://zh.wikisource.org/wiki/%E8%87%AA%E9%A1%8C%E5%B0%8F%E5%83%8F_(%E9%AD%AF%E8%BF%85)",
+      "detail": "《自题小像》全文，依通行本整理简体与标点，参见修订版 1739969。据《集外集拾遗》所收题照诗。"
+    }
+  ],
+  "rights": {
+    "text": "据鲁迅早年诗作整理，保留原作字句，注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

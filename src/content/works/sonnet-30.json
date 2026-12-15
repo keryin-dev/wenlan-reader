@@ -1,0 +1,80 @@
+{
+  "id": "sonnet-30",
+  "title": "Sonnet 30",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": [
+    "友情",
+    "回忆",
+    "哀悼"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诗人给往昔开了一次庭，又把旧日的忧伤当作一笔付了又付的账。",
+  "reason": "",
+  "lines": [
+    "When to the sessions of sweet silent thought",
+    "I summon up remembrance of things past,",
+    "I sigh the lack of many a thing I sought,",
+    "And with old woes new wail my dear time’s waste:",
+    "Then can I drown an eye, unused to flow,",
+    "For precious friends hid in death’s dateless night,",
+    "And weep afresh love’s long since cancell’d woe,",
+    "And moan the expense of many a vanish’d sight:",
+    "Then can I grieve at grievances foregone,",
+    "And heavily from woe to woe tell o’er",
+    "The sad account of fore-bemoaned moan,",
+    "Which I new pay as if not paid before.",
+    "But if the while I think on thee, dear friend,",
+    "All losses are restor’d and sorrows end."
+  ],
+  "translation": [
+    "当我在甜美而沉静的思绪中开庭，",
+    "传来往事的记忆一一作证，",
+    "我为许多求而未得的事叹息，",
+    "带着旧的伤痛，重哭虚掷的好时光。",
+    "这时我那不惯流泪的眼睛也会泪流如注，",
+    "为珍爱的朋友隐入死亡无尽的黑夜，",
+    "为早已勾销的情伤重新落泪，",
+    "为多少消逝的景象哀叹代价之重。",
+    "这时我又能为过去的委屈悲伤，",
+    "从一桩伤心事数到下一桩，沉沉地清点",
+    "这本早已哭过的悲苦旧账，",
+    "仿佛从没付过，如今又付一遍。",
+    "可就在这时，只要想起你，亲爱的朋友，",
+    "我失去的一切都回来了，忧伤也有了尽头。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "sonnet-30-note-1",
+      "line": 0,
+      "quote": "sessions",
+      "text": "法庭开庭的会期，与下一行的传唤相照应。"
+    },
+    {
+      "id": "sonnet-30-note-2",
+      "line": 10,
+      "quote": "account",
+      "text": "账目，承接前面勾销和支出的比喻。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets",
+      "url": "https://www.gutenberg.org/ebooks/1041",
+      "detail": "第 XXX 首全篇，末联左对齐。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十四行诗第30首"
+}

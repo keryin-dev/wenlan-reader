@@ -1,0 +1,36 @@
+{
+  "id": "nian-nu-jiao-niao-er",
+  "title": "念奴娇·鸟儿问答",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·念奴娇",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1965",
+  "topics": [
+    "寓言",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "大鹏与蓬间雀在高空和地面之间问答，两个视角带出不同的世界。",
+  "idea": "大鹏与蓬间雀各自相信眼前所见，飞得多高、看向何处，决定了它们对世事的不同判断。",
+  "reason": "从《庄子·逍遥游》里找来大小两种鸟，再看词人怎样让它们彼此插话，能读到寓言变成对话的趣味。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "shui-diao-ge-tou-you-yong",
+  "title": "水调歌头·游泳",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·水调歌头",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1956",
+  "topics": ["长江", "行旅", "想象"],
+  "mood": "still",
+  "mode": "online",
+  "summary": "从长沙到武昌，从江中游水到遥想峡江的将来。水面上流动的景物串起古人的感叹与现代的桥梁。",
+  "idea": "亲身横渡江水的自在，与想象两岸未来面貌的兴奋相互激发。",
+  "reason": "同一条长江先是身体感到的水流，随后成为桥梁和湖泊所在的空间。古代神话在收尾处又带来新的视点。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["两地风物如何交代行程", "上片以《论语》中的临川之叹作结", "从武汉的桥梁写到巫山神女的想象"],
+  "sources": [
+    { "label": "中华诗库 · 水调歌头·游泳", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#23", "detail": "《毛泽东诗词选》第 23 篇，署 1956 年 6 月。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

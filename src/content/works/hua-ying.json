@@ -1,0 +1,60 @@
+{
+  "id": "hua-ying",
+  "title": "花影",
+  "authorId": "su-shi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "月色",
+    "幽默",
+    "想象"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "想扫去花影，太阳和月亮却轮流把它收走又送回。",
+  "reason": "此篇另有谢枋得作的说法。",
+  "lines": [
+    "重重叠叠上瑶台，",
+    "几度呼童扫不开。",
+    "刚被太阳收拾去，",
+    "却教明月送将来。"
+  ],
+  "translation": [
+    "层层叠叠的花影爬上华美的楼台，",
+    "几番唤来小童也扫不开。",
+    "太阳才把它们收了去，",
+    "明月又将它们送了来。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "hua-ying-note-1",
+      "line": 0,
+      "quote": "重重",
+      "text": "一层又一层。",
+      "reading": "chóng chóng"
+    },
+    {
+      "id": "hua-ying-note-2",
+      "line": 0,
+      "quote": "瑶台",
+      "text": "原指美玉砌成的台，这里指精美的楼台。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 花影",
+      "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E5%BD%B1_(%E8%98%87%E8%BB%BE)",
+      "detail": "《花影》全文，依通行本整理简体与标点，参见修订版 1748092。底本署苏轼，亦有归于谢枋得的说法。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

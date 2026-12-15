@@ -1,0 +1,60 @@
+{
+  "id": "cun-ju",
+  "title": "村居",
+  "authorId": "gao-ding",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "童真",
+    "春日"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "二月春风里，放学的孩子们赶着去放风筝。",
+  "reason": "",
+  "lines": [
+    "草长莺飞二月天，",
+    "拂堤杨柳醉春烟。",
+    "儿童散学归来早，",
+    "忙趁东风放纸鸢。"
+  ],
+  "translation": [
+    "二月天青草生长黄莺飞舞，",
+    "轻拂堤岸的杨柳陶醉在春雾里。",
+    "孩子们放学回来还早，",
+    "忙趁东风放起风筝。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "cun-ju-note-1",
+      "line": 3,
+      "quote": "纸鸢",
+      "text": "风筝。",
+      "reading": "zhǐ yuān"
+    },
+    {
+      "id": "cun-ju-note-2",
+      "line": 0,
+      "quote": "草长",
+      "text": "青草生长。",
+      "reading": "cǎo zhǎng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 村居",
+      "url": "https://zh.wikisource.org/wiki/%E6%9D%91%E5%B1%85_(%E9%AB%98%E9%BC%8E)",
+      "detail": "《村居》全文，依通行本整理简体与标点，参见修订版 1614196。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

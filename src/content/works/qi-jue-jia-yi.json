@@ -1,0 +1,36 @@
+{
+  "id": "qi-jue-jia-yi",
+  "title": "七绝·贾谊",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "年代未详",
+  "topics": [
+    "历史",
+    "怀古"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "借汉代贾谊的才华与遭际，发问后人该怎样看待他的失意。",
+  "idea": "诗人惋惜才华不得施展，也对贾谊如何面对挫折提出自己的看法。",
+  "reason": "与七律《咏贾谊》相比，绝句省去了许多生平细节，让末尾的判断显得格外直接。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

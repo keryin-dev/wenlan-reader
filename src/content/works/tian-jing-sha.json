@@ -1,0 +1,55 @@
+{
+  "id": "tian-jing-sha",
+  "title": "天净沙·秋思",
+  "authorId": "ma-zhi-yuan",
+  "form": "poetry",
+  "subform": "散曲",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "羁旅",
+    "秋日",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "短短几组景物，在夕阳下拼出一位远行人。",
+  "reason": "",
+  "lines": [
+    "枯藤老树昏鸦，",
+    "小桥流水人家，",
+    "古道西风瘦马。",
+    "夕阳西下，",
+    "断肠人在天涯。"
+  ],
+  "translation": [
+    "枯藤绕着老树，暮鸦归栖，",
+    "小桥下水流过，岸上有人家，",
+    "古道上西风吹着一匹瘦马。",
+    "夕阳往西沉落，",
+    "伤透心的旅人远在天涯。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "tian-jing-sha-note-1",
+      "line": 0,
+      "quote": "昏鸦",
+      "text": "黄昏时分的乌鸦。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 天净沙·秋思",
+      "url": "https://zh.wikisource.org/wiki/%E5%A4%A9%E6%B7%A8%E6%B2%99%C2%B7%E7%A7%8B%E6%80%9D",
+      "detail": "《天净沙·秋思》全文，依通行本整理简体与标点，参见修订版 1491130。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

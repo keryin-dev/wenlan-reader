@@ -1,0 +1,59 @@
+{
+  "id": "yin-hu-shang",
+  "title": "饮湖上初晴后雨二首·其二",
+  "authorId": "su-shi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "西湖",
+    "细雨"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "西湖晴雨各有风姿，恰如西施淡妆浓抹都相宜。",
+  "reason": "",
+  "lines": [
+    "水光潋滟晴方好，",
+    "山色空蒙雨亦奇。",
+    "欲把西湖比西子，",
+    "淡妆浓抹总相宜。"
+  ],
+  "translation": [
+    "晴天波光闪动正是美景，",
+    "雨中山色迷蒙也别有奇趣。",
+    "若把西湖比作西施，",
+    "无论淡妆浓抹都好看。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "yin-hu-shang-note-1",
+      "line": 0,
+      "quote": "潋滟",
+      "text": "水波闪光的样子。",
+      "reading": "liàn yàn"
+    },
+    {
+      "id": "yin-hu-shang-note-2",
+      "line": 2,
+      "quote": "西子",
+      "text": "春秋时越国的西施。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 饮湖上初晴后雨二首·其二",
+      "url": "https://zh.wikisource.org/wiki/%E9%A3%B2%E6%B9%96%E4%B8%8A%E5%88%9D%E6%99%B4%E5%BE%8C%E9%9B%A8",
+      "detail": "《饮湖上初晴后雨二首·其二》全文，依通行本整理简体与标点，参见修订版 1748111。录“水光潋滟晴方好”一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

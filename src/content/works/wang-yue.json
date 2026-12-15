@@ -1,0 +1,74 @@
+{
+  "id": "wang-yue",
+  "title": "望岳",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山水",
+    "登高"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "从齐鲁苍青的天际望向泰山，心已先登绝顶。",
+  "reason": "视线由远及近，最后越过群山。",
+  "lines": [
+    "岱宗夫如何？",
+    "齐鲁青未了。",
+    "造化钟神秀，",
+    "阴阳割昏晓。",
+    "荡胸生曾云，",
+    "决眦入归鸟。",
+    "会当凌绝顶，",
+    "一览众山小。"
+  ],
+  "translation": [
+    "泰山究竟是怎样的气象？",
+    "横跨齐鲁的苍青望不到头。",
+    "天地将神奇秀美汇聚在这里，",
+    "山北山南像把黄昏与清晨截开。",
+    "层云升起使我心胸激荡，",
+    "睁大眼睛一直望着归鸟飞入山中。",
+    "我定要登上最高的峰顶，",
+    "一眼看去群山都变得渺小。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "wang-yue-note-1",
+      "line": 0,
+      "quote": "岱宗",
+      "text": "泰山，五岳之首。"
+    },
+    {
+      "id": "wang-yue-note-2",
+      "line": 4,
+      "quote": "曾云",
+      "text": "重叠的云，曾同层。",
+      "reading": "céng yún"
+    },
+    {
+      "id": "wang-yue-note-3",
+      "line": 5,
+      "quote": "决眦",
+      "text": "极力睁大眼睛。",
+      "reading": "jué zì"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 望岳",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%B6%BD_(%E5%B2%B1%E5%AE%97%E5%A4%AB%E5%A6%82%E4%BD%95)",
+      "detail": "《望岳》全文，依通行本整理简体与标点，参见修订版 2369154。选咏东岳泰山一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

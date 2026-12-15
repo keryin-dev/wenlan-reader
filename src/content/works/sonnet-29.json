@@ -1,0 +1,80 @@
+{
+  "id": "sonnet-29",
+  "title": "Sonnet 29",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": [
+    "爱情",
+    "逆境",
+    "希望"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "从独自诅咒命运到不肯与国王交换位置，转折只在偶然想起一个人。",
+  "reason": "",
+  "lines": [
+    "When in disgrace with fortune and men’s eyes",
+    "I all alone beweep my outcast state,",
+    "And trouble deaf heaven with my bootless cries,",
+    "And look upon myself, and curse my fate,",
+    "Wishing me like to one more rich in hope,",
+    "Featur’d like him, like him with friends possess’d,",
+    "Desiring this man’s art, and that man’s scope,",
+    "With what I most enjoy contented least;",
+    "Yet in these thoughts my self almost despising,",
+    "Haply I think on thee, and then my state,",
+    "Like to the lark at break of day arising",
+    "From sullen earth, sings hymns at heaven’s gate;",
+    "For thy sweet love remember’d such wealth brings",
+    "That then I scorn to change my state with kings."
+  ],
+  "translation": [
+    "当命运和世人的眼光一同冷落我，",
+    "我独自为遭人遗弃的境地哭泣，",
+    "用徒劳的呼喊打扰耳聋的天，",
+    "打量自己，诅咒我的命运。",
+    "但愿我像某个人那样富有希望，",
+    "有他的相貌，也有他那样多的朋友，",
+    "羡慕这个人的才艺，那个人的天地，",
+    "连最钟爱的事也最不能使我满意。",
+    "可就在这样的念头里，我几乎鄙弃自己时，",
+    "忽然想起你，我的心境便",
+    "像破晓时分的云雀，从阴沉的",
+    "大地上飞起，在天门前唱出颂歌。",
+    "因为想起你甜美的爱，带来如此丰盈的财富，",
+    "我便不屑拿自己的处境与国王交换。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "sonnet-29-note-1",
+      "line": 2,
+      "quote": "bootless",
+      "text": "无益的、徒劳的。"
+    },
+    {
+      "id": "sonnet-29-note-2",
+      "line": 10,
+      "quote": "lark",
+      "text": "云雀。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets",
+      "url": "https://www.gutenberg.org/ebooks/1041",
+      "detail": "第 XXIX 首，完整十四行，末联左对齐。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十四行诗第29首"
+}

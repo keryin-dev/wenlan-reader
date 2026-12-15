@@ -1,0 +1,69 @@
+{
+  "id": "gui-yuan-tian-ju",
+  "title": "归园田居·其三",
+  "authorId": "tao-yuan-ming",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东晋",
+  "country": "中国",
+  "yearLabel": "东晋",
+  "topics": [
+    "田园",
+    "劳动",
+    "月色"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "南山的豆苗稀疏，诗人却愿意带月荷锄而归。",
+  "reason": "衣湿与心愿孰轻孰重，末联自有回答。",
+  "lines": [
+    "种豆南山下，",
+    "草盛豆苗稀。",
+    "晨兴理荒秽，",
+    "带月荷锄归。",
+    "道狭草木长，",
+    "夕露沾我衣。",
+    "衣沾不足惜，",
+    "但使愿无违。"
+  ],
+  "translation": [
+    "我在南山脚下种豆，",
+    "野草旺盛豆苗稀疏。",
+    "早早起来清理杂草，",
+    "披着月光扛锄回家。",
+    "小路狭窄草木高长，",
+    "晚露打湿了衣裳。",
+    "衣裳湿了不值得惋惜，",
+    "只求不违背自己的心愿。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "gui-yuan-tian-ju-note-1",
+      "line": 2,
+      "quote": "晨兴",
+      "text": "清早起身。",
+      "reading": "chén xīng"
+    },
+    {
+      "id": "gui-yuan-tian-ju-note-2",
+      "line": 3,
+      "quote": "荷锄",
+      "text": "肩扛锄头。",
+      "reading": "hè chú"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 归园田居·其三",
+      "url": "https://zh.wikisource.org/wiki/%E6%AD%B8%E5%9C%92%E7%94%B0%E5%B1%85",
+      "detail": "《归园田居·其三》全文，依通行本整理简体与标点，参见修订版 14123366。取“种豆南山下”一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "zhe-gu-tian-dai-ren-fu",
+  "title": "鹧鸪天·代人赋",
+  "authorId": "xin-qi-ji",
+  "form": "poetry",
+  "subform": "词·鹧鸪天",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "田园",
+    "早春",
+    "夕照"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "城里的桃李正怕风雨，乡下的春天却在溪边小小的荠菜花上。",
+  "reason": "",
+  "lines": [
+    "陌上柔桑破嫩芽，",
+    "东邻蚕种已生些。",
+    "平冈细草鸣黄犊，",
+    "斜日寒林点暮鸦。",
+    "",
+    "山远近，",
+    "路横斜，",
+    "青旗沽酒有人家。",
+    "城中桃李愁风雨，",
+    "春在溪头荠菜花。"
+  ],
+  "translation": [
+    "田埂上的柔桑刚冒出嫩芽，",
+    "东邻家的蚕卵已有些孵化。",
+    "小牛在平缓山坡的细草间叫，",
+    "夕阳下清寒的林子点着几只归鸦。",
+    "",
+    "山有远有近，",
+    "小路纵横斜伸，",
+    "挂着青旗的那户人家卖酒。",
+    "城里的桃李还在担忧风雨，",
+    "春天已开在溪边的荠菜花里。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zhe-gu-tian-dai-ren-fu-note-1",
+      "line": 0,
+      "quote": "陌",
+      "text": "田间小路。"
+    },
+    {
+      "id": "zhe-gu-tian-dai-ren-fu-note-2",
+      "line": 1,
+      "quote": "蚕种",
+      "text": "蚕卵。",
+      "reading": "cán zhǒng"
+    },
+    {
+      "id": "zhe-gu-tian-dai-ren-fu-note-3",
+      "line": 7,
+      "quote": "青旗",
+      "text": "酒家用作招牌的青色旗子。"
+    },
+    {
+      "id": "zhe-gu-tian-dai-ren-fu-note-4",
+      "line": 9,
+      "quote": "荠菜",
+      "text": "一种早春开白花的野菜。",
+      "reading": "jì cài"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 鹧鸪天·代人赋",
+      "url": "https://zh.wikisource.org/wiki/%E9%B7%93%E9%B4%A3%E5%A4%A9_(%E8%BE%9B%E6%A3%84%E7%96%BE)",
+      "detail": "《鹧鸪天·代人赋》全文，依通行本整理简体与标点，参见修订版 2510882。以“陌上柔桑破嫩芽”起句，与同调各篇区分。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

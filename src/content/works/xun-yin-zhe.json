@@ -1,0 +1,52 @@
+{
+  "id": "xun-yin-zhe",
+  "title": "寻隐者不遇",
+  "authorId": "jia-dao",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山林",
+    "幽静"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "问话只写一次，答话却曲折地把人引向云深处。",
+  "reason": "",
+  "lines": [
+    "松下问童子，",
+    "言师采药去。",
+    "只在此山中，",
+    "云深不知处。"
+  ],
+  "translation": [
+    "我在松下询问小童，",
+    "他说师父采药去了。",
+    "就在这座山里，",
+    "云雾太深不知在何处。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "xun-yin-zhe-note-1",
+      "line": 0,
+      "quote": "童子",
+      "text": "这里指隐者的年幼弟子。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 寻隐者不遇",
+      "url": "https://zh.wikisource.org/wiki/%E5%B0%8B%E9%9A%B1%E8%80%85%E4%B8%8D%E9%81%87",
+      "detail": "《寻隐者不遇》全文，依通行本整理简体与标点，参见修订版 1310721。旧题贾岛，亦有孙革作之说。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "iliad",
+  "title": "The Iliad",
+  "chineseTitle": "伊利亚特",
+  "authorId": "homer",
+  "form": "poetry",
+  "subform": "史诗",
+  "language": "en",
+  "originalLanguage": "grc",
+  "englishTranslator": "William Cullen Bryant",
+  "englishEdition": "Standard Ebooks · The Iliad",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "古希腊",
+  "topics": [
+    "战乱",
+    "哀悼",
+    "家国"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "特洛伊围城已久，阿喀琉斯却在此时退出战斗。一场愤怒牵动两支军队，最终把两位失去至亲的人带到一起。",
+  "idea": "阿喀琉斯对荣誉的追求与失去挚友的悲痛交织，敌人的哀恸也能唤起同情。",
+  "reason": "从开篇的争执读到普里阿摩斯夜访，观察阿喀琉斯如何先后面对两位前来请求的老人。",
+  "lines": [],
+  "catalogReason": "epic",
+  "translation": [],
+  "notes": [],
+  "tocLabel": "二十四卷选读",
+  "contents": [
+    "第一卷 阿喀琉斯的愤怒",
+    "第六卷 赫克托耳与安德洛玛刻告别",
+    "第十六卷 帕特罗克洛斯之死",
+    "第二十二卷 特洛伊城外的决斗",
+    "第二十四卷 普里阿摩斯赎回儿子的遗体"
+  ],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Iliad",
+      "url": "https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant",
+      "detail": "在线阅读版，依电子书书脊顺序分章。英译者 William Cullen Bryant。"
+    },
+    {
+      "label": "Project Gutenberg #6130 · The Iliad（Alexander Pope 译）",
+      "url": "https://www.gutenberg.org/ebooks/6130",
+      "detail": "荷马史诗的 Alexander Pope 英诗译本，按卷次列出五处阅读入口。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "homer_the-iliad_william-cullen-bryant",
+    "chapters": [
+      "preface",
+      "book-1",
+      "book-2",
+      "book-3",
+      "book-4",
+      "book-5",
+      "book-6",
+      "book-7",
+      "book-8",
+      "book-9",
+      "book-10",
+      "book-11",
+      "book-12",
+      "book-13",
+      "book-14",
+      "book-15",
+      "book-16",
+      "book-17",
+      "book-18",
+      "book-19",
+      "book-20",
+      "book-21",
+      "book-22",
+      "book-23",
+      "book-24"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  }
+}

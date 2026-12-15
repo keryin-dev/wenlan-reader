@@ -1,0 +1,59 @@
+{
+  "id": "mei-hua",
+  "title": "梅花",
+  "authorId": "wang-an-shi",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "咏物",
+    "雪"
+  ],
+  "mood": "snow",
+  "mode": "full",
+  "summary": "远看像雪，一缕幽香却告诉人那是梅花。",
+  "reason": "",
+  "lines": [
+    "墙角数枝梅，",
+    "凌寒独自开。",
+    "遥知不是雪，",
+    "为有暗香来。"
+  ],
+  "translation": [
+    "墙角那几枝梅花，",
+    "冒着严寒独自开放。",
+    "远远就知道并非白雪，",
+    "因为有清淡的香气飘来。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "mei-hua-note-1",
+      "line": 1,
+      "quote": "凌寒",
+      "text": "冒着严寒。"
+    },
+    {
+      "id": "mei-hua-note-2",
+      "line": 3,
+      "quote": "为有",
+      "text": "因为有。",
+      "reading": "wèi yǒu"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 梅花",
+      "url": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1_(%E7%8E%8B%E5%AE%89%E7%9F%B3)",
+      "detail": "《梅花》全文，依通行本整理简体与标点，参见修订版 1744202。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

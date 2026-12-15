@@ -1,0 +1,82 @@
+{
+  "id": "qiu-ye-jiang-xiao",
+  "title": "秋夜将晓出篱门迎凉有感二首",
+  "authorId": "lu-you",
+  "form": "poetry",
+  "subform": "七言绝句（组诗）",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "1192",
+  "topics": [
+    "秋日",
+    "家国",
+    "忧乐"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "银河西落、邻鸡报晓，诗人走到篱门外，念头却越过黄河与华山。",
+  "reason": "",
+  "lines": [
+    "迢迢天汉西南落，",
+    "喔喔邻鸡一再鸣。",
+    "壮志病来消欲尽，",
+    "出门搔首怆平生。",
+    "",
+    "三万里河东入海，",
+    "五千仞岳上摩天。",
+    "遗民泪尽胡尘里，",
+    "南望王师又一年。"
+  ],
+  "translation": [
+    "遥远的银河向西南沉落，",
+    "邻家的鸡一声又一声啼叫。",
+    "病来壮志几乎消磨殆尽，",
+    "出门搔首，回想一生不觉悲凉。",
+    "",
+    "漫长的黄河向东奔入大海，",
+    "高耸的华山直擦云天。",
+    "沦陷区的百姓在尘土里流尽眼泪，",
+    "望向南方等着朝廷的军队，又过了一年。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "qiu-ye-jiang-xiao-note-1",
+      "line": 0,
+      "quote": "天汉",
+      "text": "银河。"
+    },
+    {
+      "id": "qiu-ye-jiang-xiao-note-2",
+      "line": 6,
+      "quote": "仞",
+      "text": "古代长度单位。",
+      "reading": "rèn"
+    },
+    {
+      "id": "qiu-ye-jiang-xiao-note-3",
+      "line": 6,
+      "quote": "岳",
+      "text": "这里指西岳华山。"
+    },
+    {
+      "id": "qiu-ye-jiang-xiao-note-4",
+      "line": 8,
+      "quote": "王师",
+      "text": "这里指南宋朝廷的军队。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 秋夜将晓出篱门迎凉有感二首",
+      "url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E5%A4%9C%E5%B0%87%E6%9B%89%E5%87%BA%E7%B1%AC%E9%96%80%E8%BF%8E%E6%B6%BC%E6%9C%89%E6%84%9F",
+      "detail": "《秋夜将晓出篱门迎凉有感二首》全文，依通行本整理简体与标点，参见修订版 2060843。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "su-jian-de-jiang",
+  "title": "宿建德江",
+  "authorId": "meng-hao-ran",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "旅夜",
+    "月色"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "日暮泊舟，天地空阔，唯有江中的月影离人很近。",
+  "reason": "",
+  "lines": [
+    "移舟泊烟渚，",
+    "日暮客愁新。",
+    "野旷天低树，",
+    "江清月近人。"
+  ],
+  "translation": [
+    "移船停在雾中的小洲旁，",
+    "天色渐晚又添客愁。",
+    "旷野上远天低过树梢，",
+    "清江里月影挨近了人。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "su-jian-de-jiang-note-1",
+      "line": 0,
+      "quote": "泊",
+      "text": "停船。",
+      "reading": "bó"
+    },
+    {
+      "id": "su-jian-de-jiang-note-2",
+      "line": 0,
+      "quote": "渚",
+      "text": "水中的小块陆地。",
+      "reading": "zhǔ"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 宿建德江",
+      "url": "https://zh.wikisource.org/wiki/%E5%AE%BF%E5%BB%BA%E5%BE%B7%E6%B1%9F",
+      "detail": "《宿建德江》全文，依通行本整理简体与标点，参见修订版 1981947。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

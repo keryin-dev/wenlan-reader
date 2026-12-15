@@ -1,0 +1,63 @@
+{
+  "id": "zi-ye-wu-ge",
+  "title": "子夜吴歌·秋歌",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "乐府",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "秋日",
+    "思乡",
+    "相思"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "长安城里千家万户捣制寒衣，思念都朝向西北。",
+  "reason": "月光、声响和秋风一层层铺开，末句才听见女子的心愿。",
+  "lines": [
+    "长安一片月，",
+    "万户捣衣声。",
+    "秋风吹不尽，",
+    "总是玉关情。",
+    "何日平胡虏，",
+    "良人罢远征？"
+  ],
+  "translation": [
+    "月光一片照长安，",
+    "千家万户响起捣衣声。",
+    "秋风吹也吹不尽，",
+    "处处是对玉门关外的牵挂。",
+    "哪一天边境才能安定，",
+    "让丈夫结束远征回家来？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zi-ye-wu-ge-note-1",
+      "line": 1,
+      "quote": "捣衣",
+      "text": "将衣料放在石上捶软。"
+    },
+    {
+      "id": "zi-ye-wu-ge-note-2",
+      "line": 5,
+      "quote": "良人",
+      "text": "古时妻子称丈夫。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 子夜吴歌·秋歌",
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%90%E5%A4%9C%E5%90%B3%E6%AD%8C/%E7%A7%8B%E6%AD%8C",
+      "detail": "《子夜吴歌·秋歌》全文，依通行本整理简体与标点，参见修订版 482530。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

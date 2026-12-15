@@ -1,0 +1,44 @@
+{
+  "id": "huo-zhe",
+  "title": "活着",
+  "authorId": "yu-hua",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1992",
+  "topics": [
+    "家庭",
+    "人生",
+    "坚韧"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一位采集民歌的年轻人在田边遇见福贵。老人从年轻时输掉家产讲起，讲家珍和孩子们，也讲一家人如何在几十年的变故中相聚又离散。",
+  "idea": "福贵一次次失去亲人，仍在劳作和讲述中维系着与家人的联系。活下去本身渐渐成了他的选择。",
+  "reason": "留意开头和结尾田里的那头牛。等福贵讲完一家人的故事，再听他喊出的名字，会明白他怎样让亲人留在身边。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 活着",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%BB%E7%9D%80",
+      "detail": "《活着》书目与背景资料，参见修订版 93512287。1992 年发表于《收获》，1993 年出版单行本。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "田间相遇与讲述者的转换",
+    "败家之后的劳作与团聚",
+    "亲人的离去与老牛的名字"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

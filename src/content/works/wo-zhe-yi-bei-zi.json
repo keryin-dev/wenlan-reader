@@ -1,0 +1,70 @@
+{
+  "id": "wo-zhe-yi-bei-zi",
+  "title": "我这一辈子",
+  "authorId": "lao-she",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1930年代",
+  "topics": [
+    "人生",
+    "阶层",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个老巡警回头清点自己一辈子的手艺、差事和委屈。",
+  "idea": "一个勤恳的小人物屡次适应生计与制度的变动，却越来越难保住做人的体面。",
+  "reason": "听老巡警怎样先夸自己的手艺，再讲那些无可奈何的小事，轻松的口语里有越来越深的苦味。",
+  "lines": [],
+  "catalogReason": "novella",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 我这一辈子",
+      "url": "https://zh.wikisource.org/wiki/%E6%88%91%E8%BF%99%E4%B8%80%E8%BE%88%E5%AD%90",
+      "detail": "目录据修订版 11131892，正文按所选篇章从维基文库载入。"
+    },
+    {
+      "label": "维基百科 · 我这一辈子",
+      "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E8%BF%99%E4%B8%80%E8%BE%88%E5%AD%90",
+      "detail": "《我这一辈子》书目与背景资料，参见修订版 95616440。",
+      "type": "reference"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "我这一辈子/1",
+      "我这一辈子/2",
+      "我这一辈子/3",
+      "我这一辈子/4",
+      "我这一辈子/5",
+      "我这一辈子/6",
+      "我这一辈子/7",
+      "我这一辈子/8",
+      "我这一辈子/9",
+      "我这一辈子/10",
+      "我这一辈子/11",
+      "我这一辈子/12",
+      "我这一辈子/13",
+      "我这一辈子/14",
+      "我这一辈子/15",
+      "我这一辈子/16"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "学徒日子与家庭变故",
+    "巡街所见与时代更替",
+    "晚年的自述"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

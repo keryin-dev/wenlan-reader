@@ -1,0 +1,83 @@
+{
+  "id": "late-walk",
+  "title": "A Late Walk",
+  "authorId": "robert-frost",
+  "form": "poetry",
+  "subform": "lyric poem",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1913",
+  "topics": [
+    "秋日",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一次深秋的短途散步，走到最后，才知道那朵花要带给谁。",
+  "reason": "",
+  "lines": [
+    "WHEN I go up through the mowing field,",
+    "The headless aftermath,",
+    "Smooth-laid like thatch with the heavy dew,",
+    "Half closes the garden path.",
+    "And when I come to the garden ground,",
+    "The whir of sober birds",
+    "Up from the tangle of withered weeds",
+    "Is sadder than any words.",
+    "A tree beside the wall stands bare,",
+    "But a leaf that lingered brown,",
+    "Disturbed, I doubt not, by my thought,",
+    "Comes softly rattling down.",
+    "I end not far from my going forth",
+    "By picking the faded blue",
+    "Of the last remaining aster flower",
+    "To carry again to you."
+  ],
+  "translation": [
+    "我穿过割过草的田向上走，",
+    "没了穗头的再生草，",
+    "被重露压得像屋顶的茅草般平顺，",
+    "遮去了半条花园小路。",
+    "等我走到园子里，",
+    "那些素色的鸟儿扑棱棱",
+    "从纠结的枯草间飞起，",
+    "声音比一切言辞都悲凉。",
+    "墙边一棵树光秃秃站着，",
+    "却有一片迟迟不落的褐叶，",
+    "我敢说，是被我的念头惊动，",
+    "轻轻地响着落了下来。",
+    "离出发处不远，我停下脚步，",
+    "摘下那一抹褪色的蓝，",
+    "这最后仅存的一朵紫菀，",
+    "好再一次带回给你。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "late-walk-note-1",
+      "line": 1,
+      "quote": "aftermath",
+      "text": "割草以后重新长出的草。"
+    },
+    {
+      "id": "late-walk-note-2",
+      "line": 14,
+      "quote": "aster",
+      "text": "紫菀一类秋花。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #3021 · A Boy’s Will",
+      "url": "https://www.gutenberg.org/ebooks/3021",
+      "detail": "取同名诗全文，去行首缩进，保留首词大写。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "晚步"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "wen-wang-chang-ling",
+  "title": "闻王昌龄左迁龙标遥有此寄",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "友情",
+    "月色",
+    "远行"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "听闻好友远谪，诗人托明月送去一颗愁心。",
+  "reason": "两地都能望见的月亮也就有了同行的本领。",
+  "lines": [
+    "杨花落尽子规啼，",
+    "闻道龙标过五溪。",
+    "我寄愁心与明月，",
+    "随君直到夜郎西。"
+  ],
+  "translation": [
+    "柳絮落尽时杜鹃声声啼叫，",
+    "听说你赴任龙标已过五溪。",
+    "我把牵挂你的心托付给明月，",
+    "请它一路陪你到夜郎以西。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "wen-wang-chang-ling-note-1",
+      "line": 0,
+      "quote": "子规",
+      "text": "杜鹃鸟。"
+    },
+    {
+      "id": "wen-wang-chang-ling-note-2",
+      "line": 1,
+      "quote": "龙标",
+      "text": "王昌龄贬任龙标尉，这里以地名指人。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 闻王昌龄左迁龙标遥有此寄",
+      "url": "https://zh.wikisource.org/wiki/%E8%81%9E%E7%8E%8B%E6%98%8C%E9%BD%A1%E5%B7%A6%E9%81%B7%E9%BE%8D%E6%A8%99%E9%81%99%E6%9C%89%E6%AD%A4%E5%AF%84",
+      "detail": "《闻王昌龄左迁龙标遥有此寄》全文，依通行本整理简体与标点，参见修订版 1511520。末句取“随君”，一作“随风”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

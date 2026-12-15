@@ -1,35 +1,77 @@
 <script setup>
-import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, shallowRef, useTemplateRef, watch } from 'vue'
+import { useCatalog } from '../composables/useCatalog.js'
 import { useReadingPreferences } from '../composables/useReadingPreferences.js'
-import { loadAuthor, loadWork, works } from '../content/works.js'
-import { countryLabels, defaultCatalogFilters, filterWorks, regionLabels, topicGroupFor } from '../lib/reading.js'
+import { daily, home } from '../content/featured.json'
+import { loadAuthor, loadWork } from '../content/works.js'
+import { countryLabels, defaultCatalogFilters, formLabels, regionLabels, topicGroupFor } from '../lib/reading.js'
 import CatalogSidebar from './catalog/CatalogSidebar.vue'
 import InkScenery from './InkScenery.vue'
+import CopyrightDialog from './reader/CopyrightDialog.vue'
 import ReaderView from './reader/ReaderView.vue'
 import AppIcon from './ui/AppIcon.vue'
 import WenlanSeal from './ui/WenlanSeal.vue'
 
-const pathWorkId = location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1]
-const preferredId = new URLSearchParams(location.search).get('work') || pathWorkId
-const defaultWork = works.find(work => work.language === 'zh' && work.form === 'poetry') || works[0]
-const selectedId = ref(works.some(work => work.id === preferredId) ? preferredId : defaultWork?.id || '')
-const recommendationIds = ['jing-ye-si', 'the-tyger', 'tao-hua-yuan-ji', 'after-twenty-years', 'yue-yang-lou-ji']
+const initialWork = JSON.parse(document.getElementById('initial-work')?.textContent || 'null')
+const selectedId = shallowRef(initialWork?.id || home)
+const selectedWork = shallowRef(initialWork)
+const filters = ref({ ...defaultCatalogFilters, language: initialWork?.language || defaultCatalogFilters.language })
+const { showPinyin, theme, fontSize, lineHeight, moodChoice, scenery, verticalText, bookmarks } = useReadingPreferences()
+const { works, byId, catalogError, refreshCatalog, search, searchLoading, searchError, filteredWorks, references, expandedMatches, expandWithinLanguage, expandSearch } = useCatalog(filters, bookmarks)
 const now = new Date()
 const localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000)
-const recommendation = computed(() => works.find(work => work.id === recommendationIds[localDay % recommendationIds.length]) || works[0])
-const selectedWork = ref(null)
-const initialWork = works.find(work => work.id === selectedId.value)
-const filters = ref({ ...defaultCatalogFilters, language: initialWork?.language || defaultCatalogFilters.language })
-const searchDocuments = ref([])
+const recommendation = computed(() => byId.value.get(daily[localDay % daily.length]))
+const mobile = window.matchMedia('(max-width: 760px)')
+const isMobile = shallowRef(mobile.matches)
 const catalog = ref(null)
 const mobileCatalog = ref(null)
+const authorDrawer = useTemplateRef('authorDrawer')
+const copyrightDialog = useTemplateRef('copyrightDialog')
+const reference = shallowRef(null)
+const authorLoadError = shallowRef(false)
 const showTranslation = ref(false)
-const { showPinyin, theme, fontSize, lineHeight, moodChoice, scenery, verticalText, bookmarks } = useReadingPreferences()
 const shortcutLabel = /Mac|iPhone|iPad/i.test(navigator.userAgentData?.platform || navigator.platform || navigator.userAgent) ? '⌘K' : 'Ctrl K'
+const catalogProps = computed(() => ({
+  ...filters.value,
+  allWorks: works.value,
+  works: filteredWorks.value,
+  recommendation: recommendation.value,
+  selectedId: selectedId.value,
+  bookmarks: bookmarks.value,
+  searchLoading: searchLoading.value,
+  searchError: searchError.value,
+  catalogError: catalogError.value,
+  expandedMatches: expandedMatches.value,
+  expandWithinLanguage: expandWithinLanguage.value,
+  references: references.value,
+  shortcutLabel,
+}))
+const catalogEvents = {
+  'select': selectWork,
+  'openReference': item => openAuthor(item, item),
+  'recommend': selectRecommendation,
+  'expandSearch': expandSearch,
+  'retrySearch': search,
+  'retryCatalog': refreshCatalog,
+  'reset': resetFilters,
+  'update:query': value => updateFilter('query', value),
+  'updateForm': value => updateFilter('form', value),
+  'updateSubform': value => updateFilter('subform', value),
+  'updateLanguage': value => updateFilter('language', value),
+  'updateOriginalLanguage': value => updateFilter('originalLanguage', value),
+  'updateTopic': value => updateFilter('topic', value),
+  'updateTopicGroup': value => updateFilter('topicGroup', value),
+  'updateCountry': value => updateFilter('country', value),
+  'updateRegion': value => updateFilter('region', value),
+  'updateEra': value => updateFilter('era', value),
+  'updateAuthor': value => updateFilter('author', value),
+  'updateAuthorEra': value => updateFilter('authorEra', value),
+  'updateMode': value => updateFilter('mode', value),
+  'updateCollection': value => updateFilter('collection', value),
+}
 const selectedNote = ref(null)
 const authorPanel = ref(null)
 const mobileCatalogOpen = ref(false)
-const searchLoading = ref(false)
 const workLoading = ref(false)
 const loadError = ref('')
 const shareNotice = ref('')
@@ -45,11 +87,10 @@ function setBackgroundInert(value) {
   }
 }
 
-const filteredWorks = computed(() => filterWorks(works, { ...filters.value, bookmarks: bookmarks.value }, searchDocuments.value))
-const authorPanelWorks = computed(() => authorPanel.value?.id ? works.filter(work => work.authorId === authorPanel.value.id) : [])
-const sceneMood = computed(() => moodChoice.value === 'auto' ? works.find(work => work.id === selectedId.value)?.mood || 'still' : moodChoice.value)
+const authorPanelWorks = computed(() => authorPanel.value?.id ? works.value.filter(work => work.authorId === authorPanel.value.id) : [])
+const sceneMood = computed(() => moodChoice.value === 'auto' ? byId.value.get(selectedId.value)?.mood || selectedWork.value?.mood || 'still' : moodChoice.value)
 const neighbours = computed(() => {
-  const list = filteredWorks.value.some(work => work.id === selectedId.value) ? filteredWorks.value : works
+  const list = filteredWorks.value.some(work => work.id === selectedId.value) ? filteredWorks.value : works.value
   const index = list.findIndex(work => work.id === selectedId.value)
   return { previous: index > 0 ? list[index - 1] : null, next: index >= 0 ? list[index + 1] || null : null }
 })
@@ -64,7 +105,7 @@ async function fetchWork(id) {
   loadError.value = ''
   workLoading.value = true
   try {
-    const nextWork = await loadWork(id)
+    const nextWork = id === initialWork?.id ? initialWork : await loadWork(id)
     if (requestId === workLoadRequest) {
       showTranslation.value = false
       selectedWork.value = nextWork
@@ -81,18 +122,7 @@ async function fetchWork(id) {
   }
 }
 watch(selectedId, fetchWork, { immediate: true })
-watch(() => filters.value.query, async (value) => {
-  if (!value.trim() || searchDocuments.value.length)
-    return
-  searchLoading.value = true
-  try {
-    const response = await fetch('/data/search.json')
-    if (response.ok)
-      searchDocuments.value = await response.json()
-  }
-  catch { /* Keep metadata search available offline. */ }
-  finally { searchLoading.value = false }
-})
+watch(works, handlePopstate)
 
 function updateFilter(key, value) {
   filters.value[key] = value
@@ -107,7 +137,7 @@ function resetFilters() {
   filters.value = { ...defaultCatalogFilters }
 }
 function revealInCatalog(id) {
-  const language = works.find(work => work.id === id)?.language
+  const language = byId.value.get(id)?.language
   if (language && filters.value.language !== 'all' && filters.value.language !== language)
     filters.value.language = language
 }
@@ -121,14 +151,10 @@ function selectWork(id) {
   authorPanel.value = null
 }
 function goHome() {
-  const homeWorkId = defaultWork?.id
-  if (!homeWorkId)
-    return
   window.history.pushState({}, '', '/')
   resetFilters()
-  selectedId.value = homeWorkId
-  mobileCatalogOpen.value = false
-  authorPanel.value = null
+  selectedId.value = home
+  closeOverlays()
 }
 function openNote(note) {
   focusReturnTarget = document.activeElement
@@ -137,16 +163,43 @@ function openNote(note) {
 function toggleBookmark(id) {
   bookmarks.value = bookmarks.value.includes(id) ? bookmarks.value.filter(item => item !== id) : [...bookmarks.value, id]
 }
-async function openAuthor(author) {
-  focusReturnTarget = document.activeElement
+async function openAuthor(author, match = null) {
+  if (!mobileCatalogOpen.value && !authorPanel.value)
+    focusReturnTarget = document.activeElement
+  mobileCatalogOpen.value = false
+  reference.value = match
+  authorLoadError.value = false
   authorPanel.value = author
   const requestId = ++authorLoadRequest
+  await nextTick()
+  if (match)
+    authorDrawer.value?.querySelector('.drawer-close')?.focus()
   try {
     const profile = await loadAuthor(author.id)
-    if (requestId === authorLoadRequest)
-      authorPanel.value = profile
+    if (requestId !== authorLoadRequest)
+      return
+    authorPanel.value = profile
+    if (match) {
+      await nextTick()
+      const target = authorDrawer.value?.querySelector('.reference-match') || authorDrawer.value?.querySelector(`[data-section="${match.section}"]`)
+      target?.scrollIntoView({ block: 'center' })
+    }
   }
-  catch { /* Keep the indexed author summary visible. */ }
+  catch {
+    if (requestId === authorLoadRequest)
+      authorLoadError.value = true
+  }
+}
+async function closeAuthor() {
+  if (!reference.value || !isMobile.value) {
+    closeOverlays()
+    return
+  }
+  authorLoadRequest++
+  authorPanel.value = null
+  mobileCatalogOpen.value = true
+  await nextTick()
+  mobileCatalog.value?.focusSearch()
 }
 function openMobileCatalog() {
   focusReturnTarget = document.activeElement
@@ -181,7 +234,7 @@ function focusSearch() {
   catalog.value?.focusSearch()
 }
 async function focusVisibleSearch() {
-  if (window.matchMedia('(max-width: 760px)').matches) {
+  if (isMobile.value) {
     mobileCatalogOpen.value = true
     await nextTick()
     mobileCatalog.value?.focusSearch()
@@ -220,11 +273,15 @@ function toggleBookmarkWithNotice() {
   notify(adding ? '已收入书签' : '已移出书签')
 }
 function handlePopstate() {
-  const id = new URLSearchParams(location.search).get('work') || location.pathname.match(/^\/works\/([^/]+)\/?$/)?.[1] || defaultWork?.id
-  if (works.some(work => work.id === id)) {
-    revealInCatalog(id)
-    selectedId.value = id
-  }
+  const preferred = new URLSearchParams(location.search).get('work') || location.pathname.match(/^\/works\/([^/]+)(?:\/index\.html|\/)?$/)?.[1]
+  const id = byId.value.has(preferred) || preferred === initialWork?.id ? preferred : home
+  revealInCatalog(id)
+  selectedId.value = id
+}
+function handleViewport() {
+  isMobile.value = mobile.matches
+  if (!isMobile.value)
+    mobileCatalogOpen.value = false
 }
 function handleKeydown(event) {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
@@ -274,10 +331,12 @@ watch(() => Boolean(selectedNote.value || authorPanel.value || mobileCatalogOpen
   }
 })
 onMounted(() => {
+  mobile.addEventListener('change', handleViewport)
   window.addEventListener('keydown', handleKeydown)
   window.addEventListener('popstate', handlePopstate)
 })
 onUnmounted(() => {
+  mobile.removeEventListener('change', handleViewport)
   window.removeEventListener('keydown', handleKeydown)
   window.removeEventListener('popstate', handlePopstate)
   window.clearTimeout(shareNoticeTimer)
@@ -296,6 +355,9 @@ onUnmounted(() => {
         <span class="brand-wordmark"><strong>文澜选读</strong><small>中外诗文 · 慢读</small></span>
       </a>
       <div class="header-actions">
+        <button class="copyright-trigger" aria-label="版权说明" aria-haspopup="dialog" @click="copyrightDialog.open()">
+          版权<span>说明</span>
+        </button>
         <button class="mobile-catalog-open" aria-label="打开作品目录" @click="openMobileCatalog">
           <AppIcon name="list" /><span>目录</span>
         </button>
@@ -309,47 +371,8 @@ onUnmounted(() => {
     </header>
 
     <main id="top" class="reading-layout">
-      <div class="desktop-catalog">
-        <CatalogSidebar
-          ref="catalog"
-          v-model:query="filters.query"
-          :all-works="works"
-          :works="filteredWorks"
-          :recommendation="recommendation"
-          :selected-id="selectedId"
-          :form="filters.form"
-          :subform="filters.subform"
-          :language="filters.language"
-          :original-language="filters.originalLanguage"
-          :topic="filters.topic"
-          :topic-group="filters.topicGroup"
-          :country="filters.country"
-          :region="filters.region"
-          :era="filters.era"
-          :author="filters.author"
-          :author-era="filters.authorEra"
-          :mode="filters.mode"
-          :collection="filters.collection"
-          :search-loading="searchLoading"
-          :bookmarks="bookmarks"
-          :shortcut-label="shortcutLabel"
-          @select="selectWork"
-          @recommend="selectRecommendation"
-          @update-form="updateFilter('form', $event)"
-          @update-subform="updateFilter('subform', $event)"
-          @update-language="updateFilter('language', $event)"
-          @update-original-language="updateFilter('originalLanguage', $event)"
-          @update-topic="updateFilter('topic', $event)"
-          @update-topic-group="updateFilter('topicGroup', $event)"
-          @update-country="updateFilter('country', $event)"
-          @update-region="updateFilter('region', $event)"
-          @update-era="updateFilter('era', $event)"
-          @update-author="updateFilter('author', $event)"
-          @update-author-era="updateFilter('authorEra', $event)"
-          @update-mode="updateFilter('mode', $event)"
-          @update-collection="updateFilter('collection', $event)"
-          @reset="resetFilters"
-        />
+      <div v-if="!isMobile" class="desktop-catalog">
+        <CatalogSidebar ref="catalog" v-bind="catalogProps" v-on="catalogEvents" />
       </div>
       <section v-if="loadError" class="reader-frame reader-error">
         <h2>无法打开作品</h2><p>{{ loadError }}</p><button class="outline-button" @click="fetchWork(selectedId)">
@@ -374,6 +397,7 @@ onUnmounted(() => {
           @toggle-translation="showTranslation = !showTranslation"
           @toggle-vertical="verticalText = !verticalText"
           @open-author="openAuthor"
+          @open-copyright="copyrightDialog.open()"
           @open-note="openNote"
           @set-mood="moodChoice = $event"
           @set-scenery="scenery = $event"
@@ -388,6 +412,7 @@ onUnmounted(() => {
         <WenlanSeal class="loading-seal" />正在打开作品…
       </section>
     </main>
+    <CopyrightDialog ref="copyrightDialog" :work="selectedWork" />
     <Transition name="toast">
       <p v-if="shareNotice" class="share-toast" role="status">
         {{ shareNotice }}
@@ -415,8 +440,8 @@ onUnmounted(() => {
     </Transition>
     <Transition name="drawer">
       <div v-if="authorPanel" class="detail-backdrop" @click.self="closeOverlays">
-        <aside class="detail-drawer author-drawer" role="dialog" aria-modal="true" aria-label="作者生平">
-          <button class="drawer-close" aria-label="关闭" @click="closeOverlays">
+        <aside ref="authorDrawer" class="detail-drawer author-drawer" role="dialog" aria-modal="true" aria-label="作者生平">
+          <button class="drawer-close" aria-label="关闭" @click="closeAuthor">
             <AppIcon name="close" />
           </button><div class="drawer-author-mark" aria-hidden="true">
             {{ authorPanel.name?.slice(0, 1) }}
@@ -424,18 +449,39 @@ onUnmounted(() => {
             生平与作品 · LIFE & WORK
           </p><h2>{{ authorPanel.name }}</h2><p class="author-meta">
             {{ countryLabel(authorPanel.country) }}<span v-if="authorPanel.region"> · {{ regionLabel(authorPanel.region) }}</span> · {{ authorPanel.era }} · {{ authorPanel.years }}
-          </p><p v-for="(paragraph, index) in authorPanel.bio || []" :key="index" class="drawer-body author-biography">
+          </p><button v-if="authorLoadError" class="outline-button" @click="openAuthor(authorPanel, reference)">
+            作者资料加载失败，点击重试
+          </button><p v-for="(paragraph, index) in authorPanel.bio || [authorPanel.summary]" :key="index" class="drawer-body author-biography">
             {{ paragraph }}
           </p><div v-if="authorPanel.timeline?.length" class="author-timeline">
             <h3>生平小记</h3><div v-for="(item, index) in authorPanel.timeline" :key="index" class="timeline-item">
               <span>{{ item.year }}</span><p>{{ item.text }}</p>
             </div>
           </div><div v-if="authorPanelWorks.length" class="author-works">
-            <h3>文澜收录</h3>
+            <h3>文澜收录 · {{ authorPanelWorks.length }}</h3>
             <button v-for="work in authorPanelWorks" :key="work.id" class="author-work-link" @click="selectWork(work.id)">
-              <span>{{ work.title }}</span><small>{{ work.yearLabel || work.era }} · {{ work.form === 'poetry' ? '诗歌' : work.form === 'essay' ? '散文' : work.form === 'story' ? '短篇' : '目录' }}</small>
+              <span :title="work.title">{{ work.chineseTitle || work.title }}</span>
+              <small>
+                {{ work.yearLabel || work.era }} · {{ formLabels[work.form] }}<template v-if="work.mode === 'catalog'"> · 荐</template><template v-if="work.edition?.type === 'local'"> · 全文</template><template v-else-if="work.mode === 'online'"> · {{ work.audioOnly ? '朗读' : '原文 ↗' }}</template>
+              </small>
             </button>
-          </div><div class="drawer-source-list">
+          </div><div v-if="authorPanel.readingList?.length" class="author-works" data-section="readingList">
+            <h3>延伸书目 · {{ authorPanel.readingList.length }}</h3>
+            <p class="catalog-scope">
+              以下作品或篇章可延伸阅读，本站尚未单独收录。
+            </p>
+            <p v-for="title in authorPanel.readingList" :key="title" class="reference-title" :class="{ 'reference-match': reference?.title === title }">
+              {{ title }}
+            </p>
+          </div><div v-if="authorPanel.pending?.length" class="author-works" data-section="pending">
+            <h3>待考篇目 · {{ authorPanel.pending.length }}</h3>
+            <p class="catalog-scope">
+              题名与年代来自征集清单，归属和版本请参看各条说明。
+            </p>
+            <p v-for="entry in authorPanel.pending" :key="entry.title" class="reference-title" :class="{ 'reference-match': reference?.title === entry.title }">
+              {{ entry.title }}<small>{{ entry.year }} · {{ entry.note }}</small>
+            </p>
+          </div><div v-if="authorPanel.sources?.length" class="drawer-source-list">
             <span class="footer-label">参考资料</span><a v-for="source in authorPanel.sources || []" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">{{ source.label }} ↗</a>
           </div><div class="drawer-work-ref">
             <WenlanSeal class="tiny-seal" /><span>文澜选读 · 作者小传</span>
@@ -445,7 +491,7 @@ onUnmounted(() => {
     </Transition>
     <Transition name="drawer">
       <div v-if="mobileCatalogOpen" class="mobile-catalog-overlay" @click.self="closeOverlays">
-        <CatalogSidebar ref="mobileCatalog" v-model:query="filters.query" :all-works="works" :works="filteredWorks" :recommendation="recommendation" :selected-id="selectedId" :form="filters.form" :subform="filters.subform" :language="filters.language" :original-language="filters.originalLanguage" :topic="filters.topic" :topic-group="filters.topicGroup" :country="filters.country" :region="filters.region" :era="filters.era" :author="filters.author" :author-era="filters.authorEra" :mode="filters.mode" :collection="filters.collection" :bookmarks="bookmarks" :search-loading="searchLoading" :shortcut-label="shortcutLabel" :drawer="true" @close="closeOverlays" @select="selectWork" @recommend="selectRecommendation" @update-form="updateFilter('form', $event)" @update-subform="updateFilter('subform', $event)" @update-language="updateFilter('language', $event)" @update-original-language="updateFilter('originalLanguage', $event)" @update-topic="updateFilter('topic', $event)" @update-topic-group="updateFilter('topicGroup', $event)" @update-country="updateFilter('country', $event)" @update-region="updateFilter('region', $event)" @update-era="updateFilter('era', $event)" @update-author="updateFilter('author', $event)" @update-author-era="updateFilter('authorEra', $event)" @update-mode="updateFilter('mode', $event)" @update-collection="updateFilter('collection', $event)" @reset="resetFilters" />
+        <CatalogSidebar ref="mobileCatalog" v-bind="catalogProps" drawer v-on="catalogEvents" @close="closeOverlays" />
       </div>
     </Transition>
   </div>

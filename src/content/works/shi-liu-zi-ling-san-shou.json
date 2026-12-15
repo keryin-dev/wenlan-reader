@@ -1,0 +1,41 @@
+{
+  "id": "shi-liu-zi-ling-san-shou",
+  "title": "十六字令三首",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·十六字令",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1934–1935",
+  "topics": [
+    "山河",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "三首小令各从一个“山”字起笔，依次写马背上所见的高度、奔涌的山势和山的支撑力。",
+  "idea": "三次写山，山从旅人眼前的奇景逐渐变成承载力量与意志的形象。",
+  "reason": "三首都用同一个字开头。分别找出马、浪和天在画面中的位置，就能看出极短的词牌怎样容纳三种构图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 十六字令三首",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#14",
+      "detail": "《毛泽东诗词选》第 14 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

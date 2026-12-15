@@ -1,0 +1,55 @@
+{
+  "id": "aesop-wolf-lamb",
+  "title": "The Wolf And The Lamb",
+  "authorId": "aesop",
+  "form": "story",
+  "subform": "fable",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊传统",
+  "country": "古希腊",
+  "yearLabel": "古希腊传统寓言",
+  "topics": [
+    "寓言",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "小羊逐一回答指控，狼却早已打定了主意。",
+  "reason": "",
+  "lines": [
+    "WOLF, meeting with a Lamb astray from the fold, resolved not to lay violent hands on him, but to find some plea to justify to the Lamb the Wolf’s right to eat him. He thus addressed him: “Sirrah, last year you grossly insulted me.” “Indeed,” bleated the Lamb in a mournful tone of voice, “I was not then born.” Then said the Wolf, “You feed in my pasture.” “No, good sir,” replied the Lamb, “I have not yet tasted grass.” Again said the Wolf, “You drink of my well.” “No,” exclaimed the Lamb, “I never yet drank water, for as yet my mother’s milk is both food and drink to me.” Upon which the Wolf seized him and ate him up, saying, “Well! I won’t remain supperless, even though you refute every one of my imputations.” The tyrant will always find a pretext for his tyranny."
+  ],
+  "translation": [
+    "狼遇上一只离群的小羊，打定主意先不动手，要找个借口让小羊相信，自己有权吃掉它。于是狼开口道：“小子，去年你狠狠地侮辱了我。”小羊悲声咩咩地说：“真的，那时我还没出生呢。”狼又说：“你在我的牧场上吃草。”“没有啊，好先生，”小羊答道，“我还没尝过草呢。”狼又说：“你喝我井里的水。”“没有！”小羊叫道，“我从没喝过水，到现在我吃的喝的都还是妈妈的奶。”狼一把抓住小羊吞了下去，说道：“就算你把我每一条指控都驳倒了，我也不能没晚饭吃！”暴君总能给自己的暴行找个借口。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "aesop-wolf-lamb-note-1",
+      "line": 0,
+      "quote": "fold",
+      "text": "羊圈。"
+    },
+    {
+      "id": "aesop-wolf-lamb-note-2",
+      "line": 0,
+      "quote": "pretext",
+      "text": "表面上的理由或借口。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #21 · Three Hundred Aesop’s Fables",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "detail": "按 Townsend 英译本 The Wolf And The Lamb 单篇的段落录入，含篇末寓意。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "George Fyler Townsend",
+  "englishEdition": "Three Hundred Aesop’s Fables · Project Gutenberg #21",
+  "chineseTitle": "狼和小羊"
+}

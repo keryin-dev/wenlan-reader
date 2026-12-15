@@ -1,13 +1,17 @@
-import { authors, works } from 'virtual:wenlan-index'
+import { expandCatalog } from '../lib/catalog.js'
 
-export { authors, works }
-export { formLabels, moodLabels } from '../lib/reading.js'
-export const languageLabels = { zh: '中文', en: 'English' }
+export async function loadCatalog() {
+  const response = await fetch('/data/catalog.json')
+  if (!response.ok)
+    throw new Error('目录加载失败')
+  return expandCatalog(await response.json())
+}
 
-export const stats = {
-  total: works.length,
-  full: works.filter(work => work.mode === 'full').length,
-  authors: authors.length,
+export async function loadSearchIndex() {
+  const response = await fetch('/data/search.json')
+  if (!response.ok)
+    throw new Error('正文索引加载失败')
+  return response.json()
 }
 
 export async function loadWork(id) {

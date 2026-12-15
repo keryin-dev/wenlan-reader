@@ -1,0 +1,52 @@
+{
+  "id": "wang-dong-ting",
+  "title": "望洞庭",
+  "authorId": "liu-yu-xi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "洞庭湖",
+    "月色"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "远望洞庭，整座君山成了白盘里的一枚青螺。",
+  "reason": "",
+  "lines": [
+    "湖光秋月两相和，",
+    "潭面无风镜未磨。",
+    "遥望洞庭山水翠，",
+    "白银盘里一青螺。"
+  ],
+  "translation": [
+    "湖光与秋月交融相映，",
+    "水面无风像未经磨亮的铜镜。",
+    "远看洞庭青翠的山水，",
+    "像白银盘里盛着一枚青螺。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "wang-dong-ting-note-1",
+      "line": 3,
+      "quote": "青螺",
+      "text": "用来比喻湖中君山。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 望洞庭",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD",
+      "detail": "《望洞庭》全文，依通行本整理简体与标点，参见修订版 825927。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

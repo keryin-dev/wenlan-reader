@@ -1,0 +1,73 @@
+{
+  "id": "chang-ge-xing",
+  "title": "长歌行",
+  "authorId": "han-yuefu",
+  "form": "poetry",
+  "subform": "乐府",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "汉",
+  "country": "中国",
+  "yearLabel": "汉",
+  "topics": [
+    "时间",
+    "勤勉"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "从清晨菜园的一滴露水，想到江河与年华的一去不返。",
+  "reason": "劝人惜时的话直到最后才明说。",
+  "lines": [
+    "青青园中葵，",
+    "朝露待日晞。",
+    "阳春布德泽，",
+    "万物生光辉。",
+    "常恐秋节至，",
+    "焜黄华叶衰。",
+    "百川东到海，",
+    "何时复西归？",
+    "少壮不努力，",
+    "老大徒伤悲。"
+  ],
+  "translation": [
+    "园中的葵菜青青，",
+    "晨露将被阳光晒干。",
+    "和暖的春天遍施恩泽，",
+    "万物都焕发光彩。",
+    "常怕秋天一到，",
+    "花叶枯黄凋落。",
+    "百川向东流进大海，",
+    "什么时候能再向西流回？",
+    "年轻力壮时不努力，",
+    "到老只能白白悲伤。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    { "id": "chang-ge-xing-dew", "line": 1, "quote": "朝露", "reading": "zhāo lù", "text": "早晨的露水。" },
+    {
+      "id": "chang-ge-xing-note-1",
+      "line": 1,
+      "quote": "晞",
+      "text": "晒干。",
+      "reading": "xī"
+    },
+    {
+      "id": "chang-ge-xing-note-2",
+      "line": 5,
+      "quote": "焜黄",
+      "text": "色泽衰败枯黄。",
+      "reading": "kūn huáng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 长歌行",
+      "url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%AD%8C%E8%A1%8C_(%E6%BC%A2%E6%A8%82%E5%BA%9C)",
+      "detail": "《长歌行》全文，依通行本整理简体与标点，参见修订版 12232846。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

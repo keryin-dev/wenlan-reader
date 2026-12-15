@@ -1,0 +1,80 @@
+{
+  "id": "deng-lou-du-fu",
+  "title": "登楼",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "764",
+  "topics": [
+    "登高",
+    "战乱",
+    "怀古"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "楼旁春花反而令人伤心，诗人登临所见处处牵动着对时局的忧虑。",
+  "reason": "",
+  "lines": [
+    "花近高楼伤客心，",
+    "万方多难此登临。",
+    "锦江春色来天地，",
+    "玉垒浮云变古今。",
+    "北极朝廷终不改，",
+    "西山寇盗莫相侵。",
+    "可怜后主还祠庙，",
+    "日暮聊为梁甫吟。"
+  ],
+  "translation": [
+    "鲜花挨着高楼惹得游子心伤，",
+    "天下多难之际我来这里登临。",
+    "锦江春色从天地尽头涌来，",
+    "玉垒山的浮云见尽古今变迁。",
+    "朝廷如北极星终究不会移位，",
+    "西山的入侵者休再前来。",
+    "可叹蜀汉后主还享着祠庙的祭祀，",
+    "日暮时姑且吟一曲《梁甫吟》。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "deng-lou-du-fu-note-1",
+      "line": 1,
+      "quote": "多难",
+      "text": "灾难频仍。",
+      "reading": "duō nàn"
+    },
+    {
+      "id": "deng-lou-du-fu-note-2",
+      "line": 3,
+      "quote": "玉垒",
+      "text": "山名，在成都西北。"
+    },
+    {
+      "id": "deng-lou-du-fu-note-3",
+      "line": 6,
+      "quote": "后主",
+      "text": "指蜀汉末代君主刘禅。"
+    },
+    {
+      "id": "deng-lou-du-fu-note-4",
+      "line": 7,
+      "quote": "梁甫吟",
+      "text": "古乐府曲名，相传诸葛亮常吟唱。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 登楼",
+      "url": "https://zh.wikisource.org/wiki/%E7%99%BB%E6%A8%93_(%E6%9D%9C%E7%94%AB)",
+      "detail": "《登楼》全文，依通行本整理简体与标点，参见修订版 12969974。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

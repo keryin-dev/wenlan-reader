@@ -1,0 +1,44 @@
+{
+  "id": "di-qi-tian",
+  "title": "第七天",
+  "authorId": "yu-hua",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2013",
+  "topics": [
+    "死亡",
+    "亲情",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "杨飞死后走过七天，在途中重新遇见养父、旧爱和一群还没有安身之地的人。",
+  "idea": "失去了生前身份的人重新相遇，显出尊严、安葬和被记住的机会如何受贫富影响。",
+  "reason": "七天的行走把分散的人生接在一起。等杨飞遇到故人，先前像新闻一样简短的事件会显出另一面。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 第七天",
+      "url": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%83%E5%A4%A9_(%E5%B0%8F%E8%AF%B4)",
+      "detail": "《第七天》书目与背景资料，参见修订版 93675020。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "迟到的葬礼",
+    "身世与父子的寻找",
+    "死后世界里的重逢"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

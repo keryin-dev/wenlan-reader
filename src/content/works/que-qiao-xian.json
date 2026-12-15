@@ -1,0 +1,69 @@
+{
+  "id": "que-qiao-xian",
+  "title": "鹊桥仙·纤云弄巧",
+  "authorId": "qin-guan",
+  "form": "poetry",
+  "subform": "词·鹊桥仙",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "爱情",
+    "离别",
+    "秋日"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "七夕的一次相会，换来词人对相守长短的追问。",
+  "reason": "",
+  "lines": [
+    "纤云弄巧，飞星传恨，",
+    "银汉迢迢暗度。",
+    "金风玉露一相逢，",
+    "便胜却、人间无数。",
+    "",
+    "柔情似水，佳期如梦，",
+    "忍顾鹊桥归路。",
+    "两情若是久长时，",
+    "又岂在、朝朝暮暮。"
+  ],
+  "translation": [
+    "纤云变幻巧样，流星传递离恨，",
+    "两人悄悄渡过遥远的银河。",
+    "在秋风白露中这一回相逢，",
+    "便胜过人间无数次相见。",
+    "",
+    "柔情像流水，相聚的好时光像梦，",
+    "怎忍回头看鹊桥上的归路。",
+    "两个人的情意若能长久，",
+    "又何必一定朝夕相伴。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "que-qiao-xian-note-1",
+      "line": 1,
+      "quote": "银汉",
+      "text": "银河。"
+    },
+    {
+      "id": "que-qiao-xian-note-2",
+      "line": 2,
+      "quote": "金风",
+      "text": "秋风。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 鹊桥仙·纤云弄巧",
+      "url": "https://zh.wikisource.org/wiki/%E9%B5%B2%E6%A9%8B%E4%BB%99_(%E7%A7%A6%E8%A7%80)",
+      "detail": "《鹊桥仙·纤云弄巧》全文，依通行本整理简体与标点，参见修订版 1491911。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

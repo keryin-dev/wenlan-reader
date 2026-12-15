@@ -1,0 +1,68 @@
+{
+  "id": "deng-yue-yang-lou",
+  "title": "登岳阳楼",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "洞庭湖",
+    "家国",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一面是浮动天地的湖水，一面是年老多病的孤舟。",
+  "reason": "湖面愈开阔，孤舟显得愈小。",
+  "lines": [
+    "昔闻洞庭水，",
+    "今上岳阳楼。",
+    "吴楚东南坼，",
+    "乾坤日夜浮。",
+    "亲朋无一字，",
+    "老病有孤舟。",
+    "戎马关山北，",
+    "凭轩涕泗流。"
+  ],
+  "translation": [
+    "从前就听说洞庭湖的浩渺，",
+    "今日终于登上岳阳楼。",
+    "大湖把吴楚两地分向东南，",
+    "天地日夜仿佛漂浮在水上。",
+    "亲友连一个字的音信也没有，",
+    "老病之身只有一条孤船可依。",
+    "关山以北还在打仗，",
+    "我倚着窗栏涕泪直流。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "deng-yue-yang-lou-note-1",
+      "line": 2,
+      "quote": "坼",
+      "text": "分开、裂开。",
+      "reading": "chè"
+    },
+    {
+      "id": "deng-yue-yang-lou-note-2",
+      "line": 7,
+      "quote": "凭轩",
+      "text": "倚着楼窗。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 登岳阳楼",
+      "url": "https://zh.wikisource.org/wiki/%E7%99%BB%E5%B2%B3%E9%99%BD%E6%A8%93_(%E6%9D%9C%E7%94%AB)",
+      "detail": "《登岳阳楼》全文，依通行本整理简体与标点，参见修订版 1556376。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

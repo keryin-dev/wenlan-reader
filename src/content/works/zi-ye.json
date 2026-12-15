@@ -1,0 +1,44 @@
+{
+  "id": "zi-ye",
+  "title": "子夜",
+  "authorId": "mao-dun",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1933",
+  "topics": [
+    "资本",
+    "市场",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "上海实业家吴荪甫同时卷入工厂危机和金融角力，城市的多条暗流汇在一起。",
+  "idea": "吴荪甫想靠实业扩张掌握自己的命运，却同时受到金融投机、市场压力与劳资矛盾的牵制。",
+  "reason": "把工厂、交易所和客厅里的几场谈判串起来，就能看清一次行情变动怎样传到不同阶层的生活里。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 子夜",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AD%90%E5%A4%9C_(%E5%B0%8F%E8%AA%AA)",
+      "detail": "《子夜》书目与背景资料，参见修订版 91983074。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "吴老太爷进城",
+    "工厂与劳资冲突",
+    "公债市场上的较量"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

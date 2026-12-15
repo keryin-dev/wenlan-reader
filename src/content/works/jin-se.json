@@ -1,0 +1,72 @@
+{
+  "id": "jin-se",
+  "title": "锦瑟",
+  "authorId": "li-shang-yin",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "回忆",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "琴弦引出蝴蝶、杜鹃、珠泪和玉烟，往事在追忆之前已经惘然。",
+  "reason": "",
+  "lines": [
+    "锦瑟无端五十弦，",
+    "一弦一柱思华年。",
+    "庄生晓梦迷蝴蝶，",
+    "望帝春心托杜鹃。",
+    "沧海月明珠有泪，",
+    "蓝田日暖玉生烟。",
+    "此情可待成追忆？",
+    "只是当时已惘然。"
+  ],
+  "translation": [
+    "锦瑟为何偏有五十根弦，",
+    "每根弦每个弦柱都叫我怀想年华。",
+    "庄周在晓梦里迷失于蝴蝶，",
+    "望帝把春心寄给杜鹃。",
+    "大海月明时珍珠含泪，",
+    "蓝田日暖时美玉生烟。",
+    "这份情意何须等到今天追忆？",
+    "只在当时就已经一片茫然。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jin-se-note-1",
+      "line": 2,
+      "quote": "庄生",
+      "text": "庄周，曾梦见自己变成蝴蝶。"
+    },
+    {
+      "id": "jin-se-note-2",
+      "line": 3,
+      "quote": "望帝",
+      "text": "古蜀君主，传说死后化为杜鹃。"
+    },
+    {
+      "id": "jin-se-note-3",
+      "line": 5,
+      "quote": "蓝田",
+      "text": "今陕西地名，古以产玉闻名。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 锦瑟",
+      "url": "https://zh.wikisource.org/wiki/%E9%8C%A6%E7%91%9F",
+      "detail": "《锦瑟》全文，依通行本整理简体与标点，参见修订版 7910045。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

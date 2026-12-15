@@ -1,0 +1,45 @@
+{
+  "id": "bai-lu-yuan",
+  "title": "白鹿原",
+  "authorId": "chen-zhong-shi",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1993",
+  "topics": [
+    "家族",
+    "历史",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "关中原上白、鹿两家几代人的来往纠葛，折射乡约与时代变动的碰撞。",
+  "idea": "宗族维系了原上的生活秩序，也让不少人在家法、欲望与政治变局中付出代价。",
+  "reason": "祠堂、学堂和窑洞里各有一套衡量人的尺度，沿着白、鹿两家的往来读，人物的选择会更清楚。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 白鹿原",
+      "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%B9%BF%E5%8E%9F_(%E5%B0%8F%E8%AF%B4)",
+      "detail": "《白鹿原》书目与背景资料，参见修订版 87665872。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "宗祠与乡约",
+    "两家子弟的分途",
+    "田小娥的处境",
+    "原上的历史变局"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

@@ -1,8 +1,9 @@
-export const formLabels = { poetry: '诗词', essay: '散文', story: '短篇', novel: '长篇目录', literature: '文学作品' }
+export const formLabels = { poetry: '诗词', essay: '散文', story: '短篇', novel: '长篇目录', drama: '戏剧', literature: '文学作品' }
+export const literaryForms = ['story', 'novel', 'drama']
 export const moodLabels = { auto: '随作品', still: '静景', moon: '月色', wind: '清风', rain: '疏雨', snow: '落雪', thunder: '远雷', off: '关闭' }
 export const fullTextLimit = 2000
 export const countryLabels = { '中国': '中国', 'United States': '美国', 'United Kingdom': '英国', '古希腊': '古希腊' }
-export const languageLabels = { zh: '中文', en: 'English', grc: '古希腊语' }
+export const languageLabels = { zh: '中文', en: 'English', grc: '古希腊语', bn: '孟加拉语', ru: '俄语', fr: '法语', es: '西班牙语', it: '意大利语', no: '挪威语', de: '德语', ja: '日语' }
 export const subformLabels = { 'didactic poem': '哲理诗', 'song': '抒情歌谣', 'fable': '寓言', 'story': '短篇小说', 'narrative poem': '叙事诗', 'lyric poem': '抒情诗', 'elegy': '挽歌', 'essay': '随笔', 'sonnet': '十四行诗', 'novel of manners': '风俗小说', 'political economy treatise': '政治经济论著' }
 
 export const topicGroupLabels = {
@@ -64,7 +65,7 @@ export function topicGroupsForWork(work) {
 
 export const regionLabels = { England: '英格兰', Scotland: '苏格兰' }
 
-export const defaultCatalogFilters = Object.freeze({ query: '', form: 'all', subform: 'all', language: 'zh', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'full', collection: 'all' })
+export const defaultCatalogFilters = Object.freeze({ query: '', form: 'all', subform: 'all', language: 'zh', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'reading', collection: 'all' })
 
 export function readingLineText(line) {
   return typeof line === 'string' ? line : line.text || ''
@@ -88,13 +89,107 @@ export function groupReadingLines(work, { pairPoetry = true } = {}) {
   return groups
 }
 
+export function hasLocalText(work) {
+  return work.mode === 'full' || (work.mode === 'catalog' && work.edition?.type === 'local')
+}
+
+export function hasChapterEdition(work) {
+  return work.mode === 'catalog' && !work.rights?.pending && ['standard', 'wikisource'].includes(work.edition?.type)
+}
+
+export function guideSections(work) {
+  const category = literaryForms.includes(work.form) ? formLabels.literature : formLabels[work.form]
+  const genre = subformLabels[work.subform] || work.subform
+  return [
+    { title: '作品分类', text: [category, genre, ...work.topics].filter(Boolean).join(' · ') },
+    { title: '内容梗概', text: work.summary },
+    { title: '作品主旨', text: work.idea },
+    { title: '推荐理由', text: work.reason },
+  ]
+}
+
+export function sourceHeading(work) {
+  if (work.sources.every(source => source.type === 'reference'))
+    return '书目资料'
+  if (work.sources[0].type === 'audio')
+    return '朗读链接'
+  return '阅读链接'
+}
+
 export function countText(work) {
+  if (work.mode && !hasLocalText(work))
+    return 0
   const text = (work.lines || []).join(' ')
   return work.language === 'zh' ? (text.match(/\p{Script=Han}/gu) || []).length : (text.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu) || []).length
 }
 
 export function readingMinutes(work) {
+  if (work.mode && !hasLocalText(work))
+    return 0
   return Math.max(1, Math.ceil(countText(work) / (work.language === 'zh' ? 350 : 180)))
+}
+
+export function sourceLabel(source, work) {
+  if (source.type === 'audio')
+    return '朗读目录'
+  if (source.type === 'reference')
+    return '书目资料'
+  if (work && hasChapterEdition(work))
+    return source.url === work.sources[0].url ? '阅读底本' : '对照版本'
+  return '在线版本'
+}
+
+export const copyrightNotices = {
+  original: '本站尚未确认原作的全文转载授权，暂不刊载正文。',
+  translation: '本站尚未确认此译本的全文转载授权，暂不刊载译文。',
+  both: '本站尚未确认原作和译本的全文转载授权，暂不刊载正文。',
+}
+
+export function copyrightNotice(work) {
+  const status = work.rights?.pending
+  if (!Object.hasOwn(copyrightNotices, status))
+    return ''
+  return copyrightNotices[status]
+}
+
+export function catalogReason(work) {
+  if (work.form === 'novel')
+    return '长篇作品'
+  if (work.form === 'drama')
+    return '剧本'
+  if (work.catalogReason === 'collection' && ['文言小说集', '短篇小说集', '笔记小说', '散文集', '散文诗集', '诗集'].includes(work.subform))
+    return '作品集'
+  if (work.form === 'poetry')
+    return work.catalogReason === 'epic' && ['史诗', '叙事长诗'].includes(work.subform) ? '长篇诗作' : ''
+  if (work.catalogReason === 'book' && work.form === 'essay')
+    return '整部著作'
+  if (work.catalogReason === 'novella' && work.form === 'story' && work.subform === '中篇小说')
+    return '中篇小说'
+  if (work.catalogReason !== 'length')
+    return ''
+  const unit = work.language === 'zh' ? '汉字' : '词'
+  if (work.sourceCount === undefined && work.extentSource?.trim())
+    return `原作超过 ${fullTextLimit} ${unit}`
+  return Number.isInteger(work.sourceCount) && work.sourceCount > fullTextLimit ? `原作 ${work.sourceCount} ${unit}` : ''
+}
+
+export function readingNotice(work) {
+  if (work.mode === 'online') {
+    return work.sources[0].type === 'audio' ? '请在出版社朗读目录中按题名查找。' : '原文由外部站点提供。'
+  }
+  if (work.mode !== 'catalog')
+    return ''
+  const reason = catalogReason(work)
+  if (hasLocalText(work))
+    return `目录推荐 · ${reason}，可在本站阅读全文。`
+  if (work.edition?.type === 'unavailable')
+    return `目录推荐 · ${reason}。尚未核实完整底本，暂提供简介和书目。`
+  if (work.edition?.type === 'partial')
+    return `目录推荐 · ${reason}。${work.edition.scope}`
+  if (hasChapterEdition(work))
+    return `目录推荐 · ${reason}。在线版本由${work.edition.type === 'wikisource' ? '维基文库' : 'Standard Ebooks'}提供。`
+  const scope = work.sources.every(source => source.type === 'reference') ? '书目资料' : '在线版本'
+  return `目录推荐（${reason}）· 本站仅提供简介、导读和${scope}。`
 }
 
 export function normaliseSearch(text) {
@@ -109,12 +204,43 @@ export function normaliseCountry(country) {
   return country || ''
 }
 
-export function filterWorks(works, selectedFilters = {}, searchDocuments = []) {
+const metadata = new WeakMap()
+
+function searchMetadata(work) {
+  if (!metadata.has(work)) {
+    const groups = work.topicGroups || topicGroupsForWork(work)
+    metadata.set(work, normaliseSearch([
+      work.title,
+      ...(work.aliases || []),
+      work.originalTitle,
+      work.chineseTitle,
+      work.authorName,
+      work.authorOriginalName,
+      work.authorChineseName,
+      work.authorCountry,
+      work.authorEra,
+      work.country,
+      countryLabels[normaliseCountry(work.country)],
+      regionLabels[work.authorRegion] || work.authorRegion,
+      work.era,
+      work.yearLabel,
+      work.subform,
+      subformLabels[work.subform],
+      languageLabels[work.originalLanguage],
+      formLabels[work.form],
+      ...groups.map(group => topicGroupLabels[group]),
+      work.summary,
+      ...work.topics,
+    ].join(' ')))
+  }
+  return metadata.get(work)
+}
+
+export function filterWorks(works, selectedFilters = {}, searchIndex = {}) {
   const filters = { ...defaultCatalogFilters, ...selectedFilters }
   const query = normaliseSearch(filters.query)
-  const documents = new Map(searchDocuments.map(doc => [doc.id, doc.text]))
   return works.filter((work) => {
-    if (filters.form === 'literature' && !['story', 'novel'].includes(work.form))
+    if (filters.form === 'literature' && !literaryForms.includes(work.form))
       return false
     if (filters.form !== 'all' && filters.form !== 'literature' && work.form !== filters.form)
       return false
@@ -134,19 +260,21 @@ export function filterWorks(works, selectedFilters = {}, searchDocuments = []) {
       return false
     if (filters.authorEra && filters.authorEra !== 'all' && work.authorEra !== filters.authorEra)
       return false
-    if (filters.topicGroup && filters.topicGroup !== 'all' && !topicGroupsForWork(work).includes(filters.topicGroup))
+    if (filters.topicGroup && filters.topicGroup !== 'all' && !(work.topicGroups || topicGroupsForWork(work)).includes(filters.topicGroup))
       return false
     if (filters.topic !== 'all' && !work.topics.includes(filters.topic))
       return false
-    if (filters.mode === 'full' && work.mode !== 'full')
+    if (filters.mode === 'reading' && work.mode === 'catalog')
       return false
-    if (filters.mode === 'catalog' && work.mode !== 'catalog')
+    if (filters.mode === 'full' && !hasLocalText(work))
+      return false
+    if (['catalog', 'online'].includes(filters.mode) && filters.mode !== work.mode)
       return false
     if (filters.collection === 'bookmark' && !(filters.bookmarks || []).includes(work.id))
       return false
     if (!query)
       return true
-    return normaliseSearch([work.title, work.originalTitle, work.authorName, work.authorOriginalName, work.authorCountry, work.authorEra, work.country, countryLabels[normaliseCountry(work.country)], regionLabels[work.authorRegion], work.era, work.subform, subformLabels[work.subform], languageLabels[work.originalLanguage], formLabels[work.form], ...topicGroupsForWork(work).map(group => topicGroupLabels[group]), work.summary, ...work.topics, documents.get(work.id)].join(' ')).includes(query)
+    return searchMetadata(work).includes(query) || searchIndex[work.id]?.includes(query)
   })
 }
 
@@ -154,11 +282,32 @@ export function noteRanges(text, notes, lineIndex) {
   const ranges = []
   for (const note of notes.filter(note => note.line === lineIndex)) {
     let start = -1
-    for (let n = 0; n <= (note.occurrence || 0); n++) start = text.indexOf(note.quote, start + 1)
+    for (let position = 0; position <= (note.occurrence || 0); position++) {
+      start = text.indexOf(note.quote, start + 1)
+      if (start < 0)
+        break
+    }
     if (start >= 0)
       ranges.push({ start, end: start + note.quote.length, note })
   }
   return ranges.sort((a, b) => a.start - b.start)
+}
+
+export function applyNoteReadings(text, notes, lineIndex, syllables) {
+  const result = [...syllables]
+  for (const { start, note } of noteRanges(text, notes, lineIndex)) {
+    if (!note.reading)
+      continue
+    const reading = note.reading.trim().split(/\s+/)
+    let offset = Array.from(text.slice(0, start)).length
+    let index = 0
+    for (const char of note.quote) {
+      if (/\p{Script=Han}/u.test(char))
+        result[offset] = reading[index++]
+      offset++
+    }
+  }
+  return result
 }
 
 export function splitLine(text, notes, lineIndex, syllables = []) {
@@ -169,7 +318,7 @@ export function splitLine(text, notes, lineIndex, syllables = []) {
   const append = (part, note = null) => {
     if (!part)
       return
-    const chars = Array.from(part).map(char => ({ char, pinyin: syllables[codepointOffset++] || '' }))
+    const chars = syllables && Array.from(part, char => ({ char, pinyin: syllables[codepointOffset++] || '' }))
     chunks.push({ text: part, note, chars })
   }
   for (const range of ranges) {

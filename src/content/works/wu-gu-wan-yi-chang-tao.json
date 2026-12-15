@@ -1,0 +1,39 @@
+{
+  "id": "wu-gu-wan-yi-chang-tao",
+  "title": "五古·挽易昌陶",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1915",
+  "topics": [
+    "哀悼",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "在长沙求学时所作的挽诗，春城水色与失去同窗的悲痛交织。",
+  "idea": "春日的生机越是鲜明，友人早逝带来的失落越是深切。诗人也在悼念中重新体会同窗之谊。",
+  "reason": "这首早期长诗给哀思留出了回旋的篇幅。留意景物描写何时转向直接呼告，悲痛由此有了声音。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  },
+  "aliases": [
+    "五言诗·挽易昌陶"
+  ]
+}

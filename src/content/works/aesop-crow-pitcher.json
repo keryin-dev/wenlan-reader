@@ -1,0 +1,52 @@
+{
+  "id": "aesop-crow-pitcher",
+  "title": "The Crow and the Pitcher",
+  "authorId": "aesop",
+  "form": "story",
+  "subform": "fable",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊传统",
+  "country": "古希腊",
+  "yearLabel": "古希腊传统寓言",
+  "topics": [
+    "寓言",
+    "逆境",
+    "创造"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "壶底的一点水原本够不着，一颗颗石子改变了局面。",
+  "reason": "",
+  "lines": [
+    "A CROW perishing with thirst saw a pitcher, and hoping to find water, flew to it with delight. When he reached it, he discovered to his grief that it contained so little water that he could not possibly get at it. He tried everything he could think of to reach the water, but all his efforts were in vain. At last he collected as many stones as he could carry and dropped them one by one with his beak into the pitcher, until he brought the water within his reach and thus saved his life.",
+    "Necessity is the mother of invention."
+  ],
+  "translation": [
+    "一只快渴死的乌鸦看见一把水壶，满心盼着有水喝，便高兴地飞过去。到了近前却沮丧地发现，壶里的水太少，根本够不着。它想尽办法去够水，全都白费了力气。最后，它尽力衔来许多石子，用嘴一颗一颗投进壶里，直到水升到它够得着的地方，这才救了自己一命。",
+    "需要是发明之母。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "aesop-crow-pitcher-note-1",
+      "line": 0,
+      "quote": "pitcher",
+      "text": "有柄有嘴的水罐。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #21 · Three Hundred Aesop’s Fables",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "detail": "按 Townsend 英译本 The Crow and the Pitcher 单篇的段落录入，含篇末寓意。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "George Fyler Townsend",
+  "englishEdition": "Three Hundred Aesop’s Fables · Project Gutenberg #21",
+  "chineseTitle": "乌鸦喝水"
+}

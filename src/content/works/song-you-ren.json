@@ -1,0 +1,67 @@
+{
+  "id": "song-you-ren",
+  "title": "送友人",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "友情",
+    "送别",
+    "远行"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "城外一挥手，临别的话都落在了马鸣声里。",
+  "reason": "浮云与落日各自领起远行人和送行人的心事。",
+  "lines": [
+    "青山横北郭，",
+    "白水绕东城。",
+    "此地一为别，",
+    "孤蓬万里征。",
+    "浮云游子意，",
+    "落日故人情。",
+    "挥手自兹去，",
+    "萧萧班马鸣。"
+  ],
+  "translation": [
+    "青山横在外城北面，",
+    "清水绕过东城。",
+    "今天在此一别，",
+    "你就像孤蓬飘向万里之外。",
+    "浮云像游子漂泊的心，",
+    "落日如故人依恋的情。",
+    "挥挥手就此远去，",
+    "离群的马还在萧萧长鸣。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "song-you-ren-note-1",
+      "line": 0,
+      "quote": "郭",
+      "text": "外城。"
+    },
+    {
+      "id": "song-you-ren-note-2",
+      "line": 7,
+      "quote": "班马",
+      "text": "离群的马。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 送友人",
+      "url": "https://zh.wikisource.org/wiki/%E9%80%81%E5%8F%8B%E4%BA%BA_(%E6%9D%8E%E7%99%BD)",
+      "detail": "《送友人》全文，依通行本整理简体与标点，参见修订版 2266670。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "sheng-cha-zi-yuan-xi",
+  "title": "生查子·元夕",
+  "authorId": "ou-yang-xiu",
+  "form": "poetry",
+  "subform": "词·生查子",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "月夜",
+    "爱情",
+    "回忆"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "两次元宵的花灯与月光相似，相约的人却已不在。",
+  "reason": "此词另有朱淑真作的说法。",
+  "lines": [
+    "去年元夜时，",
+    "花市灯如昼。",
+    "月上柳梢头，",
+    "人约黄昏后。",
+    "",
+    "今年元夜时，",
+    "月与灯依旧。",
+    "不见去年人，",
+    "泪湿春衫袖。"
+  ],
+  "translation": [
+    "去年元宵夜，",
+    "花市的灯火亮如白昼。",
+    "月亮升到柳梢上，",
+    "我和那人相约在黄昏后。",
+    "",
+    "今年又到元宵夜，",
+    "月光和灯火一如往年。",
+    "却见不到去年那人，",
+    "泪水浸湿了春衫的衣袖。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "sheng-cha-zi-yuan-xi-note-1",
+      "line": 0,
+      "quote": "元夜",
+      "text": "农历正月十五元宵节的夜晚。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 生查子·元夕",
+      "url": "https://zh.wikisource.org/wiki/%E7%94%9F%E6%9F%A5%E5%AD%90_(%E6%AD%90%E9%99%BD%E4%BF%AE)",
+      "detail": "《生查子·元夕》全文，依通行本整理简体与标点，参见修订版 6005814。底本列欧阳修、朱淑真两种署名，本站沿用常见的欧阳修署名。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

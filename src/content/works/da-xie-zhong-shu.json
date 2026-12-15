@@ -1,0 +1,59 @@
+{
+  "id": "da-xie-zhong-shu",
+  "title": "答谢中书书",
+  "authorId": "tao-hong-jing",
+  "form": "essay",
+  "subform": "书信",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南朝梁",
+  "country": "中国",
+  "yearLabel": "南朝梁",
+  "topics": [
+    "山水",
+    "鸟鸣"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一封短笺从早雾写到夕阳，末了向远方的知音发问。",
+  "reason": "",
+  "lines": [
+    "山川之美，古来共谈。高峰入云，清流见底。两岸石壁，五色交辉。青林翠竹，四时俱备。晓雾将歇，猿鸟乱鸣；夕日欲颓，沉鳞竞跃。实是欲界之仙都。自康乐以来，未复有能与其奇者。"
+  ],
+  "translation": [
+    "山河之美，自古就是人们共谈的话题。高峰伸入云中，清流一眼见底。两岸石壁上，缤纷色彩交相辉映。青林翠竹，四季常在。清晨雾气将散，猿鸟纷纷鸣叫。夕阳快要落山，水下的鱼儿争相跃起。这真是人间的仙境。自从谢灵运以后，再没有能欣赏这奇景的人了。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "da-xie-zhong-shu-note-1",
+      "line": 0,
+      "quote": "沉鳞",
+      "text": "潜游水底的鱼。"
+    },
+    {
+      "id": "da-xie-zhong-shu-note-2",
+      "line": 0,
+      "quote": "康乐",
+      "text": "指曾袭封康乐公的谢灵运。"
+    },
+    {
+      "id": "da-xie-zhong-shu-note-3",
+      "line": 0,
+      "quote": "与",
+      "text": "参与，这里指欣赏、领略。",
+      "reading": "yù"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 答谢中书书",
+      "url": "https://zh.wikisource.org/wiki/%E7%AD%94%E8%AC%9D%E4%B8%AD%E6%9B%B8%E6%9B%B8",
+      "detail": "《答谢中书书》全文，依通行本整理简体与标点，参见修订版 2577516。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

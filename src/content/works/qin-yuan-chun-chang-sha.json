@@ -1,0 +1,49 @@
+{
+  "id": "qin-yuan-chun-chang-sha",
+  "title": "沁园春·长沙",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·沁园春",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1925",
+  "topics": [
+    "秋日",
+    "回忆",
+    "家国"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "深秋，词人站在橘子洲望向层林、江水和天空。眼前的湘江引出往昔与同学游历、议论时事和中流击水的记忆。",
+  "idea": "面对湘江万物的生机，词人追问青年人能怎样参与时代的变化，又从同伴的往事中寻找回答。",
+  "reason": "上片先写一个人独立江边，下片渐渐出现一群同学。对照开头的静立和结尾的游泳，能看出问句怎样得到回应。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 沁园春·长沙",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#1",
+      "detail": "《毛泽东诗词选》第 1 篇，题作沁园春《长沙》。"
+    },
+    {
+      "label": "维基百科 · 沁园春·长沙",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%81%E5%9B%AD%E6%98%A5%C2%B7%E9%95%BF%E6%B2%99",
+      "detail": "《沁园春·长沙》书目与背景资料，参见修订版 95233659。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "湘江两岸的色彩与动势",
+    "从仰望、俯看来读设问",
+    "下片的同窗记忆与中流意象"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

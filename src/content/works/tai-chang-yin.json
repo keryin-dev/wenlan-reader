@@ -1,0 +1,78 @@
+{
+  "id": "tai-chang-yin",
+  "title": "太常引·建康中秋夜为吕叔潜赋",
+  "authorId": "xin-qi-ji",
+  "form": "poetry",
+  "subform": "词·太常引",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "中秋",
+    "月色",
+    "时间"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "中秋举杯问月，从一头白发想到人间清光。",
+  "reason": "词人登上想象中的月宫，要替人间扫去遮蔽。",
+  "lines": [
+    "一轮秋影转金波，",
+    "飞镜又重磨。",
+    "把酒问姮娥，",
+    "被白发、欺人奈何？",
+    "",
+    "乘风好去，长空万里，",
+    "直下看山河。",
+    "斫去桂婆娑，",
+    "人道是、清光更多。"
+  ],
+  "translation": [
+    "一轮秋月流转着金光，",
+    "仿佛飞镜又磨亮了。",
+    "举杯问月中嫦娥，",
+    "白发这样欺负人，可怎么办？",
+    "",
+    "真想乘风飞去，穿过万里长空，",
+    "从高处俯看人间山河。",
+    "砍去月里枝叶繁密的桂树，",
+    "人们说，那样清光会更多。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "tai-chang-yin-note-1",
+      "line": 1,
+      "quote": "重磨",
+      "text": "重新磨亮。",
+      "reading": "chóng mó"
+    },
+    {
+      "id": "tai-chang-yin-note-2",
+      "line": 2,
+      "quote": "姮娥",
+      "text": "即嫦娥。",
+      "reading": "héng é"
+    },
+    {
+      "id": "tai-chang-yin-note-3",
+      "line": 7,
+      "quote": "斫",
+      "text": "砍削。",
+      "reading": "zhuó"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 太常引·建康中秋夜为吕叔潜赋",
+      "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E5%B8%B8%E5%BC%95_(%E8%BE%9B%E6%A3%84%E7%96%BE)",
+      "detail": "《太常引·建康中秋夜为吕叔潜赋》全文，依通行本整理简体与标点，参见修订版 2554889。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

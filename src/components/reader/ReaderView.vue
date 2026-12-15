@@ -1,9 +1,10 @@
 <script setup>
-import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { computed, defineAsyncComponent, onMounted, onUnmounted, ref } from 'vue'
 import { fontSizes, lineHeights, sceneryModes } from '../../lib/preferences.js'
-import { countryLabels, formLabels, groupReadingLines, moodLabels, readingLineText, splitLine } from '../../lib/reading.js'
+import { countryLabels, formLabels, groupReadingLines, hasChapterEdition, hasLocalText, moodLabels, readingLineText, sourceLabel, splitLine } from '../../lib/reading.js'
 import AppIcon from '../ui/AppIcon.vue'
 import WenlanSeal from '../ui/WenlanSeal.vue'
+import WorkGuide from './WorkGuide.vue'
 
 const props = defineProps({
   work: { type: Object, required: true },
@@ -18,8 +19,9 @@ const props = defineProps({
   previousWork: { type: Object, default: null },
   nextWork: { type: Object, default: null },
 })
-const emit = defineEmits(['togglePinyin', 'toggleTranslation', 'toggleVertical', 'openAuthor', 'openNote', 'setMood', 'setScenery', 'toggleBookmark', 'setFontSize', 'setLineHeight', 'share', 'select'])
+const emit = defineEmits(['togglePinyin', 'toggleTranslation', 'toggleVertical', 'openAuthor', 'openCopyright', 'openNote', 'setMood', 'setScenery', 'toggleBookmark', 'setFontSize', 'setLineHeight', 'share', 'select'])
 
+const ChapterReader = defineAsyncComponent(() => import('./ChapterReader.vue'))
 const fontSizeLabels = { 20: '小', 24: '中', 28: '大', 32: '特大' }
 const lineHeightLabels = { 1.7: '紧', 2.05: '适中', 2.4: '宽' }
 const sceneryLabels = { flow: '流动', still: '静止', off: '关闭' }
@@ -36,16 +38,15 @@ const notes = computed(() => props.work.notes || [])
 const proseFontSize = computed(() => Math.max(props.fontSize - 3, 17))
 const minutes = computed(() => props.work.minutes || (isChinese.value ? 1 : 2))
 const englishVersion = computed(() => props.work.originalLanguage !== 'en' && props.work.language === 'en')
+const showGuide = ref(props.work.mode !== 'full')
+const chapterIndex = ref(0)
+const localText = computed(() => hasLocalText(props.work))
 const linesAlign = computed(() => props.work.translation?.length === props.work.lines?.length)
 const lineGroups = computed(() => groupReadingLines(props.work, { pairPoetry: !verticalMode.value }))
-
-function chunks(line, index) {
+const chunks = computed(() => props.work.lines.map((line, index) => {
   const pinyin = typeof line === 'string' ? props.work.pinyin?.[index] : line.pinyin
-  return splitLine(readingLineText(line), notes.value, index, Array.isArray(pinyin) ? pinyin : [])
-}
-function contentLabel(entry) {
-  return typeof entry === 'string' ? entry : entry.label || entry.title || ''
-}
+  return splitLine(readingLineText(line), notes.value, index, rubyMode.value ? pinyin : null)
+}))
 function openSegmentNote(segment) {
   if (segment.note)
     emit('openNote', segment.note)
@@ -102,7 +103,7 @@ onUnmounted(() => {
           <button class="author-link" :title="`${author.name} · 作者生平`" @click="emit('openAuthor', author)">
             {{ author.name }}
           </button>
-          <span v-if="work.mode !== 'catalog'" class="reading-time">{{ isChinese ? '约 ' : '' }}{{ minutes }}{{ isChinese ? ' 分钟' : ' min' }}</span>
+          <span v-if="localText" class="reading-time">{{ isChinese ? '约 ' : '' }}{{ minutes }}{{ isChinese ? ' 分钟' : ' min' }}</span>
         </div>
       </div>
       <div class="reader-header-actions">
@@ -115,37 +116,20 @@ onUnmounted(() => {
       </div>
     </header>
 
-    <details v-if="work.mode !== 'catalog' && work.summary" class="reader-intro">
+    <button v-if="work.mode === 'catalog' && !showGuide" class="guide-return" @click="showGuide = true">
+      <AppIcon name="chevron-left" />返回作品导读
+    </button>
+    <details v-if="work.mode === 'full' && work.summary" class="reader-intro">
       <summary><AppIcon name="chevron-down" />简介</summary>
-      <p>{{ work.summary }}</p>
+      <p><span v-if="work.chineseTitle">《{{ work.chineseTitle }}》</span>{{ work.summary }}</p>
       <p v-if="work.reason">
         {{ work.reason }}
       </p>
     </details>
 
-    <div v-if="work.mode === 'catalog'" class="catalog-reading-card">
-      <p class="catalog-recommendation-notice">
-        <span class="work-recommendation-badge">荐</span>目录推荐 · 本站提供简介与目录，全文请见在线版本。
-      </p>
-      <p class="catalog-summary">
-        {{ work.summary }}
-      </p>
-      <p class="catalog-scope">
-        {{ work.tocLabel || '精选目录' }}
-      </p>
-      <div class="catalog-source-links">
-        <a v-for="source in work.sources || []" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">在线版本：{{ source.label }} ↗</a>
-      </div>
-      <ol v-if="work.contents?.length" class="contents-list">
-        <li v-for="(entry, index) in work.contents" :key="entry.id || index">
-          <span>{{ String(index + 1).padStart(2, '0') }}</span>
-          <a v-if="entry.href?.startsWith('https://')" :href="entry.href" target="_blank" rel="noreferrer">{{ contentLabel(entry) }}</a>
-          <span v-else>{{ contentLabel(entry) }}</span>
-        </li>
-      </ol>
-    </div>
-
-    <template v-else>
+    <WorkGuide v-if="showGuide" :work="work" @read="showGuide = false" @open-copyright="emit('openCopyright')" />
+    <ChapterReader v-else-if="hasChapterEdition(work)" v-model:index="chapterIndex" :work="work" />
+    <template v-else-if="localText">
       <div class="reader-toolbar">
         <div class="toolbar-actions" role="group" aria-label="阅读选项">
           <button v-if="isChinese" class="toolbar-toggle" :aria-pressed="showPinyin" @click="emit('togglePinyin')">
@@ -219,7 +203,7 @@ onUnmounted(() => {
                 <div v-if="!readingLineText(group[0].line).trim()" class="stanza-break" aria-hidden="true" />
                 <div v-else class="text-line-group" :class="{ 'poem-couplet': group.length === 2 }">
                   <div
-                    v-for="{ line, index } in group"
+                    v-for="{ index } in group"
                     :key="index"
                     class="text-line-wrap"
                     :class="{ 'is-linked': showTranslation && linkedLine === index }"
@@ -229,7 +213,7 @@ onUnmounted(() => {
                   >
                     <p class="text-line">
                       <span
-                        v-for="(segment, segmentIndex) in chunks(line, index)"
+                        v-for="(segment, segmentIndex) in chunks[index]"
                         :key="`${index}-${segmentIndex}`"
                         :class="{ 'note-word': segment.note }"
                         :role="segment.note ? 'button' : undefined"
@@ -273,7 +257,7 @@ onUnmounted(() => {
       <details class="source-details popover-menu">
         <summary>来源与版本</summary>
         <div class="source-popover">
-          <a v-for="source in work.sources || []" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">{{ source.label }} ↗</a>
+          <a v-for="source in work.sources || []" :key="source.url" :href="source.url" target="_blank" rel="noreferrer"><template v-if="work.mode !== 'full'">{{ sourceLabel(source, work) }} · </template>{{ source.label }} ↗</a>
           <p v-if="englishVersion">
             英译：{{ work.englishTranslator }} · {{ work.englishEdition }}
           </p>

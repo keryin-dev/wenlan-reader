@@ -1,0 +1,56 @@
+{
+  "id": "dao-de-jing",
+  "title": "道德经",
+  "authorId": "lao-zi",
+  "form": "essay",
+  "subform": "哲理散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "哲思",
+    "自然",
+    "修身"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "用水、谷、车轮与空室等日常意象，思索有无、强弱和治理的关系。",
+  "idea": "书中借水、谷与空器思考柔弱的力量，也追问治理者在何处应该有所节制。",
+  "reason": "可以从车轮、器皿和门窗那一章读起，先看空处有什么用，再看这个想法如何推到处世和治国。",
+  "lines": [],
+  "catalogReason": "book",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 道德经",
+      "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_(%E5%8C%AF%E6%A0%A1%E7%89%88)",
+      "detail": "目录据修订版 14166305，正文按所选篇章从维基文库载入。据《老子》汇校版，含道经、德经。"
+    },
+    {
+      "label": "维基文库 · 道德经",
+      "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93",
+      "detail": "《道德经》外部版本，参见修订版 12315599。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "老子 (匯校版)"
+    ],
+    "scope": "据《老子》汇校版，含道经、德经。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "道与名的界限",
+    "水和柔弱的力量",
+    "有无之间的用处",
+    "不同传本的篇章次序"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

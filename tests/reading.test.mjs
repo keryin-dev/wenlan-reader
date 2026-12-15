@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { defaultCatalogFilters, filterWorks, groupReadingLines, normaliseCountry, normaliseSearch, readingLineText, splitLine, topicGroupsForWork } from '../src/lib/reading.js'
+import { applyNoteReadings, catalogReason, countText, defaultCatalogFilters, filterWorks, groupReadingLines, normaliseCountry, normaliseSearch, readingLineText, splitLine, topicGroupsForWork } from '../src/lib/reading.js'
 
 const works = [
   { id: 'moon', title: '静夜思', authorName: '李白', form: 'poetry', language: 'zh', country: '中国', era: '唐', topics: ['思乡'], mode: 'full' },
@@ -12,6 +12,19 @@ const works = [
 test('normaliseSearch ignores spaces and punctuation across languages', () => {
   assert.equal(normaliseSearch('静夜 思！'), '静夜思')
   assert.equal(normaliseSearch('Pride and Prejudice.'), 'prideandprejudice')
+})
+
+test('short works and summaries cannot qualify as long texts just by switching mode', () => {
+  const story = { mode: 'catalog', language: 'en', form: 'story', catalogReason: 'length', lines: ['A short introduction.'] }
+  assert.equal(countText(story), 0)
+  assert.equal(countText({ ...story, mode: 'full' }), 3)
+  assert.equal(catalogReason(story), '')
+  assert.equal(catalogReason({ ...story, sourceCount: 2000 }), '')
+  assert.match(catalogReason({ ...story, sourceCount: 2001 }), /2001/)
+  assert.equal(catalogReason({ ...story, form: 'poetry', subform: '七言律诗', catalogReason: 'epic' }), '')
+  assert.equal(catalogReason({ ...story, form: 'poetry', subform: 'sonnet' }), '')
+  assert.equal(catalogReason({ ...story, form: 'poetry', subform: '七言绝句', catalogReason: 'collection' }), '')
+  assert.equal(catalogReason({ ...story, form: 'poetry', subform: '诗集', catalogReason: 'collection' }), '作品集')
 })
 
 test('filters works by dynasty, type, topic, region, reading mode, and title', () => {
@@ -107,4 +120,18 @@ test('locates a specified occurrence of a repeated note word', () => {
   assert.deepEqual(chunks.map(chunk => chunk.text), ['月照', '月'])
   assert.equal(chunks.at(-1).note.id, 'second-moon')
   assert.equal(chunks.at(-1).chars[0].pinyin, 'yuè')
+})
+
+test('reading overrides count only Han characters, preserving punctuation and code point positions', () => {
+  const text = '𠮷，藻、荇。'
+  const initial = ['jí', '，', 'zao', '、', 'xing', '。']
+  const notes = [{ line: 3, quote: '藻、荇', reading: 'zǎo xìng' }]
+  assert.deepEqual(applyNoteReadings(text, notes, 3, initial), ['jí', '，', 'zǎo', '、', 'xìng', '。'])
+  assert.deepEqual(applyNoteReadings(text, notes, 1, initial), initial)
+})
+
+test('missing occurrences never wrap back to the first match', () => {
+  const notes = [{ line: 0, quote: '还', occurrence: 2, reading: 'huán' }]
+  assert.deepEqual(applyNoteReadings('还在', notes, 0, ['hái', 'zài']), ['hái', 'zài'])
+  assert.equal(splitLine('还在', notes, 0, null)[0].note, null)
 })

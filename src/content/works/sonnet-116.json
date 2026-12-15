@@ -1,0 +1,80 @@
+{
+  "id": "sonnet-116",
+  "title": "Sonnet 116",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": [
+    "爱情",
+    "誓言",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "以风暴中的航标与星辰比喻爱情，看它能否经得起时间。",
+  "reason": "",
+  "lines": [
+    "Let me not to the marriage of true minds",
+    "Admit impediments. Love is not love",
+    "Which alters when it alteration finds,",
+    "Or bends with the remover to remove:",
+    "O, no! it is an ever-fixed mark,",
+    "That looks on tempests and is never shaken;",
+    "It is the star to every wandering bark,",
+    "Whose worth’s unknown, although his height be taken.",
+    "Love’s not Time’s fool, though rosy lips and cheeks",
+    "Within his bending sickle’s compass come;",
+    "Love alters not with his brief hours and weeks,",
+    "But bears it out even to the edge of doom.",
+    "If this be error and upon me prov’d,",
+    "I never writ, nor no man ever lov’d."
+  ],
+  "translation": [
+    "请别让我给两颗真心的结合",
+    "承认什么阻碍。倘若遇见改变",
+    "便跟着改变，或是随着离去的人",
+    "转身离去，爱就称不上爱。",
+    "哦，不！爱是永远固定的航标，",
+    "望着风暴来临也不曾动摇。",
+    "它是每条漂泊的小船仰望的星，",
+    "虽能测出它的高度，却无法衡量它的价值。",
+    "爱并非时间的弄臣，纵然红唇与脸颊",
+    "都落在他弯镰挥过的范围里。",
+    "爱不随他短促的时辰与星期而变，",
+    "它一直坚持到末日的边缘。",
+    "若有人能证明我这话错了，",
+    "我就从未写过诗，也从未有人爱过。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "sonnet-116-note-1",
+      "line": 6,
+      "quote": "bark",
+      "text": "这里指船。"
+    },
+    {
+      "id": "sonnet-116-note-2",
+      "line": 8,
+      "quote": "fool",
+      "text": "在宫廷中以诙谐娱人的弄臣。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets",
+      "url": "https://www.gutenberg.org/ebooks/1041",
+      "detail": "第 CXVI 首，完整十四行，末联左对齐。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十四行诗第116首"
+}

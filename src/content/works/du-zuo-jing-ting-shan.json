@@ -1,0 +1,58 @@
+{
+  "id": "du-zuo-jing-ting-shan",
+  "title": "独坐敬亭山",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山林",
+    "独处"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "鸟和云相继离去，山与人还在相看。",
+  "reason": "一个“相”字让山也有了目光。",
+  "lines": [
+    "众鸟高飞尽，",
+    "孤云独去闲。",
+    "相看两不厌，",
+    "只有敬亭山。"
+  ],
+  "translation": [
+    "群鸟高飞得无影无踪，",
+    "孤云也悠悠独自飘远。",
+    "与我相望而彼此看不厌的，",
+    "只有眼前的敬亭山。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "du-zuo-jing-ting-shan-note-1",
+      "line": 1,
+      "quote": "闲",
+      "text": "悠然自得的样子。"
+    },
+    {
+      "id": "du-zuo-jing-ting-shan-note-2",
+      "line": 3,
+      "quote": "敬亭山",
+      "text": "在今安徽宣城。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 独坐敬亭山",
+      "url": "https://zh.wikisource.org/wiki/%E7%8D%A8%E5%9D%90%E6%95%AC%E4%BA%AD%E5%B1%B1",
+      "detail": "《独坐敬亭山》全文，依通行本整理简体与标点，参见修订版 482794。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

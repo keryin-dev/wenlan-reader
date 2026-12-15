@@ -1,0 +1,75 @@
+{
+  "id": "pu-sa-man",
+  "title": "菩萨蛮·书江西造口壁",
+  "authorId": "xin-qi-ji",
+  "form": "poetry",
+  "subform": "词·菩萨蛮",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "山河",
+    "家国",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "江水载着行人的泪，穿过层层青山。",
+  "reason": "望不穿的山与阻不断的水交替出现。",
+  "lines": [
+    "郁孤台下清江水，",
+    "中间多少行人泪？",
+    "西北望长安，",
+    "可怜无数山。",
+    "",
+    "青山遮不住，",
+    "毕竟东流去。",
+    "江晚正愁余，",
+    "山深闻鹧鸪。"
+  ],
+  "translation": [
+    "郁孤台下清清的江水里，",
+    "流着多少逃难人的眼泪？",
+    "朝西北遥望故都，",
+    "可惜只望见无数重山。",
+    "",
+    "青山终究拦不住江水，",
+    "它到底向东流去。",
+    "江边日暮，正教我发愁，",
+    "深山里又传来鹧鸪的啼声。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "pu-sa-man-note-1",
+      "line": 0,
+      "quote": "郁孤台",
+      "text": "在今江西赣州。"
+    },
+    {
+      "id": "pu-sa-man-note-2",
+      "line": 2,
+      "quote": "长安",
+      "text": "借指中原故都。"
+    },
+    {
+      "id": "pu-sa-man-note-3",
+      "line": 7,
+      "quote": "愁余",
+      "text": "使我忧愁。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 菩萨蛮·书江西造口壁",
+      "url": "https://zh.wikisource.org/wiki/%E8%8F%A9%E8%96%A9%E8%A0%BB_(%E8%BE%9B%E6%A3%84%E7%96%BE)",
+      "detail": "《菩萨蛮·书江西造口壁》全文，依通行本整理简体与标点，参见修订版 2591646。选“郁孤台下清江水”一首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

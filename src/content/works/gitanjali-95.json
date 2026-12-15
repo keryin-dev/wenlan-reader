@@ -1,0 +1,64 @@
+{
+  "id": "gitanjali-95",
+  "title": "Gitanjali · 95",
+  "authorId": "tagore",
+  "form": "poetry",
+  "subform": "散文诗",
+  "language": "en",
+  "originalLanguage": "bn",
+  "era": "十九至二十世纪",
+  "country": "印度",
+  "yearLabel": "1912 年英译本",
+  "topics": [
+    "人生",
+    "死亡",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诗人借新生儿的经验，想象人走出生命时的感受。",
+  "reason": "",
+  "lines": [
+    "I was not aware of the moment when I first crossed the threshold of this life.",
+    "What was the power that made me open out into this vast mystery like a bud in the forest at midnight!",
+    "When in the morning I looked upon the light I felt in a moment that I was no stranger in this world, that the inscrutable without name and form had taken me in its arms in the form of my own mother.",
+    "Even so, in death the same unknown will appear as ever known to me. And because I love this life, I know I shall love death as well.",
+    "The child cries out when from the right breast the mother takes it away, in the very next moment to find in the left one its consolation."
+  ],
+  "translation": [
+    "我第一次跨进生命门槛的那一刻，自己并不知晓。",
+    "是什么力量使我向这浩瀚的奥秘绽开，像午夜林中的一颗花蕾！",
+    "清晨我望见光明，立刻感到自己在这世上并非异乡人。那不可测度、无名无形的存在，已用我母亲的模样把我抱进怀里。",
+    "到死的时候，这同一个未知也将像老相识一样出现在我面前。因为我爱此生，我知道我也会爱死亡。",
+    "母亲把孩子从右边乳房移开，孩子哭出声来，转眼就在左边得到了安慰。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "gitanjali-95-note-1",
+      "line": 0,
+      "quote": "threshold",
+      "text": "门槛，引申为开端。"
+    },
+    {
+      "id": "gitanjali-95-note-2",
+      "line": 2,
+      "quote": "inscrutable",
+      "text": "难以看透的。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #7164 · Gitanjali",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "detail": "第 95 篇，按作者英文自译本分段，合并排版换行。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "Rabindranath Tagore",
+  "englishEdition": "Gitanjali (Song Offerings) · Project Gutenberg #7164",
+  "chineseTitle": "吉檀迦利 · 95"
+}

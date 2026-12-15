@@ -1,0 +1,90 @@
+{
+  "id": "nan-ling-bie-er-tong",
+  "title": "南陵别儿童入京",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "七言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "亲情",
+    "远行",
+    "畅快"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "将要动身入京，先回到家中酒熟鸡肥的秋日。",
+  "reason": "一场家宴唱到日落，笑声随人走出门去。",
+  "lines": [
+    "白酒新熟山中归，",
+    "黄鸡啄黍秋正肥。",
+    "呼童烹鸡酌白酒，",
+    "儿女嬉笑牵人衣。",
+    "高歌取醉欲自慰，",
+    "起舞落日争光辉。",
+    "游说万乘苦不早，",
+    "著鞭跨马涉远道。",
+    "会稽愚妇轻买臣，",
+    "余亦辞家西入秦。",
+    "仰天大笑出门去，",
+    "我辈岂是蓬蒿人！"
+  ],
+  "translation": [
+    "新酿的酒熟了我从山里回来，",
+    "啄食黍米的黄鸡正逢秋肥。",
+    "叫童仆烹鸡斟上白酒，",
+    "儿女们笑闹着扯住我的衣裳。",
+    "放声高歌一醉聊以畅怀，",
+    "起舞的光彩要同落日争辉。",
+    "只恨没能早些向天子进言，",
+    "赶紧扬鞭跨马奔赴远方。",
+    "会稽那位妇人曾小看朱买臣，",
+    "我如今也要辞家西去长安。",
+    "仰起头大笑着走出门去，",
+    "我们岂是长埋草野的人！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "nan-ling-bie-er-tong-note-1",
+      "line": 6,
+      "quote": "游说",
+      "text": "向人陈说主张以求采纳。",
+      "reading": "yóu shuì"
+    },
+    {
+      "id": "nan-ling-bie-er-tong-note-2",
+      "line": 6,
+      "quote": "万乘",
+      "text": "指天子。",
+      "reading": "wàn shèng"
+    },
+    {
+      "id": "nan-ling-bie-er-tong-note-3",
+      "line": 8,
+      "quote": "会稽",
+      "text": "古郡名，朱买臣的故乡。",
+      "reading": "kuài jī"
+    },
+    {
+      "id": "nan-ling-bie-er-tong-note-4",
+      "line": 11,
+      "quote": "蓬蒿人",
+      "text": "指居处草野的平常人。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 南陵别儿童入京",
+      "url": "https://zh.wikisource.org/wiki/%E5%8D%97%E9%99%B5%E5%88%A5%E5%85%92%E7%AB%A5%E5%85%A5%E4%BA%AC",
+      "detail": "《南陵别儿童入京》全文，依通行本整理简体与标点，参见修订版 482385。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sha-yang-na-la",
+  "title": "沙扬娜拉·其十八",
+  "authorId": "xu-zhi-mo",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1925",
+  "topics": [
+    "离别",
+    "爱情"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "低头道别的一瞬，在重叠的叮咛里停留。",
+  "reason": "",
+  "lines": [
+    "最是那一低头的温柔，",
+    "像一朵水莲花不胜凉风的娇羞，",
+    "道一声珍重，道一声珍重，",
+    "那一声珍重里有蜜甜的忧愁——",
+    "沙扬娜拉！"
+  ],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [
+    {
+      "id": "sha-yang-na-la-note-1",
+      "line": 4,
+      "quote": "沙扬娜拉",
+      "text": "日语道别语的音译。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 沙扬娜拉·其十八",
+      "url": "https://zh.wikisource.org/wiki/%E6%B2%99%E6%8F%9A%E5%A8%9C%E6%8B%89",
+      "detail": "《沙扬娜拉·其十八》全文，依通行本整理简体与标点，参见修订版 824501。录组诗第十八首，保留“蜜甜”原序。"
+    }
+  ],
+  "rights": {
+    "text": "收录早期发表的白话原作，简体字及标点按阅读需要整理。注释由文澜选读编写。"
+  },
+  "vernacular": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "macbeth",
+  "title": "Macbeth",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "文艺复兴时期",
+  "topics": [
+    "欲望",
+    "罪疚",
+    "王权"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一次预言改变了麦克白夫妇看待王位的方式，恐惧从此伴着权力滋长。",
+  "idea": "麦克白把关于未来的预言当作行动的理由。越想保住所获，他越难摆脱疑惧。",
+  "reason": "从夫妇二人最初谈论勇气读到后来各自失眠，血迹和睡眠这两组意象一直在替他们说话。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Macbeth",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/macbeth",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #1533 · Macbeth",
+      "url": "https://www.gutenberg.org/ebooks/1533",
+      "detail": "《麦克白》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "william-shakespeare_macbeth",
+    "chapters": [
+      "dramatis-personae",
+      "act-1",
+      "act-2",
+      "act-3",
+      "act-4",
+      "act-5"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "荒野的预言",
+    "夜中的王宫",
+    "宴席上的幻影",
+    "森林向城堡移动"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "麦克白"
+}

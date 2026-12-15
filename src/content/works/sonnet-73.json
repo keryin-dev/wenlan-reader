@@ -1,0 +1,62 @@
+{
+  "id": "sonnet-73",
+  "title": "Sonnet 73",
+  "chineseTitle": "十四行诗第73首",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": ["深秋", "时间", "爱情"],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诗人请爱人从自己身上看见深秋、黄昏和一炉将熄的火。",
+  "reason": "从一年的末尾，到一日的末尾，再到火光熄灭前的片刻，三个比喻给相爱的人留下越来越少的时间。",
+  "lines": [
+    "That time of year thou mayst in me behold",
+    "When yellow leaves, or none, or few, do hang",
+    "Upon those boughs which shake against the cold,",
+    "Bare ruin’d choirs, where late the sweet birds sang.",
+    "In me thou see’st the twilight of such day",
+    "As after sunset fadeth in the west;",
+    "Which by and by black night doth take away,",
+    "Death’s second self, that seals up all in rest.",
+    "In me thou see’st the glowing of such fire,",
+    "That on the ashes of his youth doth lie,",
+    "As the death-bed, whereon it must expire,",
+    "Consum’d with that which it was nourish’d by.",
+    "This thou perceiv’st, which makes thy love more strong,",
+    "To love that well, which thou must leave ere long."
+  ],
+  "translation": [
+    "你在我身上会看见这样的时节，",
+    "黄叶落尽，或只稀稀挂着几片，",
+    "在迎着寒气颤抖的枝头，",
+    "像残破空荡的歌席，鸟儿不久前还在那里婉转。",
+    "你在我身上看见一日的暮光，",
+    "日落以后，一点点淡出西天，",
+    "转瞬便被黑夜收去，",
+    "那死亡的化身，把万物封入安眠。",
+    "你在我身上看见一炉火的余光，",
+    "卧在它青春烧成的灰烬上，",
+    "那是它断气前最后的卧榻，",
+    "曾经养育它的，如今将它耗光。",
+    "你看清这一切，爱便愈加深切，",
+    "愈发珍爱那不久就得告别的人。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    { "id": "sonnet-73-1", "line": 3, "quote": "choirs", "text": "也指教堂中唱诗班所在的席位。空旷的枝桠让人想起歌声散尽的教堂。" },
+    { "id": "sonnet-73-2", "line": 13, "quote": "ere long", "text": "不久以后。ere 是表示“在……之前”的旧式用词。" }
+  ],
+  "sources": [
+    { "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets", "url": "https://www.gutenberg.org/ebooks/1041", "detail": "第 LXXIII 首全文，保留原版拼写与标点，末联左对齐。" }
+  ],
+  "rights": {
+    "text": "莎士比亚原作属公版，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据英文原文独立译写。"
+  }
+}

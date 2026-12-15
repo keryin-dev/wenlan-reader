@@ -1,0 +1,46 @@
+{
+  "id": "hong-gao-liang",
+  "title": "红高粱家族",
+  "authorId": "mo-yan",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1987",
+  "topics": [
+    "家族",
+    "战乱",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "后辈重新讲述高密东北乡的家族故事，民间传闻与个人记忆在高粱地交织。",
+  "idea": "后代从传说里追索先人的生命力，同时面对家族荣耀背后的残酷和矛盾。",
+  "reason": "同一片高粱地在几代人的讲述里反复变色，追踪叙述时间的跳跃，很能体会这部小说独特的气息。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 红高粱家族",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E9%AB%98%E7%B2%B1%E5%AE%B6%E6%97%8F",
+      "detail": "《红高粱家族》书目与背景资料，参见修订版 94352854。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "红高粱",
+    "高粱酒",
+    "狗道",
+    "高粱殡",
+    "奇死"
+  ],
+  "tocLabel": "全书五部"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lu-ding-ji",
+  "title": "鹿鼎记",
+  "authorId": "jin-yong",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1969 年起连载",
+  "topics": [
+    "幽默",
+    "历史",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "扬州少年韦小宝误入宫廷，在皇帝与天地会之间周旋，侠义故事由此换了一种口吻。",
+  "idea": "韦小宝在朋友情义与不同阵营的要求之间周旋，江湖英雄的标准一次次受到戏弄。",
+  "reason": "看他怎样向不同的人复述同一段经历，夸张和省略之处常常比正面交代更能说明他的处境。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 鹿鼎记",
+      "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E9%BC%8E%E8%AE%B0",
+      "detail": "《鹿鼎记》书目与背景资料，参见修订版 91810346。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "扬州到京城",
+    "小玄子与小桂子",
+    "天地会的身份",
+    "去留之间"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

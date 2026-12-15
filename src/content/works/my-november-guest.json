@@ -1,0 +1,85 @@
+{
+  "id": "my-november-guest",
+  "title": "My November Guest",
+  "authorId": "robert-frost",
+  "form": "poetry",
+  "subform": "lyric poem",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1913",
+  "topics": [
+    "深秋",
+    "细雨"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "名叫忧伤的客人来访，邀主人去看雨雾中光秃秃的树。",
+  "reason": "",
+  "lines": [
+    "MY Sorrow, when she's here with me,",
+    "Thinks these dark days of autumn rain",
+    "Are beautiful as days can be;",
+    "She loves the bare, the withered tree;",
+    "She walks the sodden pasture lane.",
+    "Her pleasure will not let me stay.",
+    "She talks and I am fain to list:",
+    "She's glad the birds are gone away,",
+    "She's glad her simple worsted gray",
+    "Is silver now with clinging mist.",
+    "The desolate, deserted trees,",
+    "The faded earth, the heavy sky,",
+    "The beauties she so truly sees,",
+    "She thinks I have no eye for these,",
+    "And vexes me for reason why.",
+    "Not yesterday I learned to know",
+    "The love of bare November days",
+    "Before the coming of the snow,",
+    "But it were vain to tell her so,",
+    "And they are better for her praise."
+  ],
+  "translation": [
+    "我的忧伤，她来与我作伴时，",
+    "觉得秋雨里这些暗淡的日子",
+    "已经美到极处。",
+    "她爱那光秃秃的枯树，",
+    "她走在湿透的牧场小径上。",
+    "她的欢喜不许我留在屋里。",
+    "她说个不停，我也乐意听。",
+    "她高兴鸟儿已经飞走，",
+    "她高兴朴素的灰呢衣衫",
+    "如今沾满雾气，闪着银光。",
+    "那些荒凉、被遗弃的树，",
+    "褪色的大地，沉重的天，",
+    "她看得如此真切的美，",
+    "她以为我全都视而不见，",
+    "缠着我非要问个缘故。",
+    "我可不是昨天才学会",
+    "爱这光秃秃的十一月时光，",
+    "爱这降雪以前的日子。",
+    "可对她说这些也没用，",
+    "何况有她赞美，日子更好了。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "my-november-guest-note-1",
+      "line": 8,
+      "quote": "worsted",
+      "text": "精纺毛料。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #3021 · A Boy’s Will",
+      "url": "https://www.gutenberg.org/ebooks/3021",
+      "detail": "取同名诗全文，去行首缩进，保留首词大写。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十一月的客人"
+}

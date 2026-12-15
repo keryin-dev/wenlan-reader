@@ -1,0 +1,44 @@
+{
+  "id": "wen-cheng",
+  "title": "文城",
+  "authorId": "yu-hua",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2021",
+  "topics": [
+    "家庭",
+    "远行",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "林祥福带着幼女南下寻找小美，地图上找不到的文城牵引着两段互相补足的叙事。",
+  "idea": "林祥福寻找一个未必能抵达的地方，沿途与陌生人建立的关系却逐渐有了故乡的分量。",
+  "reason": "正文和补篇从不同人物出发，第二次读到相遇和离别时，先前的空白会得到另一种解释。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 文城",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%9F%8E_(%E5%B0%8F%E8%AF%B4)",
+      "detail": "《文城》书目与背景资料，参见修订版 69177077。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "离开北方与落脚溪镇",
+    "父女的生活与乱世",
+    "补篇转换视角重看离别"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "christmas-carol",
+  "title": "A Christmas Carol",
+  "chineseTitle": "圣诞颂歌",
+  "authorId": "dickens",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "维多利亚时期",
+  "country": "United Kingdom",
+  "yearLabel": "1843",
+  "topics": [
+    "财富",
+    "家庭",
+    "选择"
+  ],
+  "mood": "snow",
+  "mode": "catalog",
+  "summary": "圣诞前夜，吝啬的斯克鲁奇遇见已故的合伙人，随后在三个精灵的陪伴下重新看见自己的过去、眼前和将来。",
+  "idea": "斯克鲁奇重新看见自己与他人的联系，才懂得悔意需要落实到每天如何待人。",
+  "reason": "三位圣诞精灵依次把过去、现在和可能的未来带到眼前，同一顿饭在不同人眼中有多宽裕，格外动人。",
+  "lines": [],
+  "catalogReason": "novella",
+  "translation": [],
+  "notes": [],
+  "tocLabel": "五节目录（据英文目录译写）",
+  "contents": [
+    "第一节 马利的幽灵",
+    "第二节 三位精灵中的第一位",
+    "第三节 三位精灵中的第二位",
+    "第四节 最后一位精灵",
+    "第五节 故事的结局"
+  ],
+  "sources": [
+    {
+      "label": "Standard Ebooks · A Christmas Carol",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #24022 · A Christmas Carol",
+      "url": "https://www.gutenberg.org/ebooks/24022",
+      "detail": "依该英文电子版目录所列 Stave One 至 Stave Five 编排，初版年指原作。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "charles-dickens_a-christmas-carol",
+    "chapters": [
+      "preface",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "le-you-yuan",
+  "title": "乐游原",
+  "authorId": "li-shang-yin",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "夕照",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一次傍晚驱车登高，看见夕阳最美也最短暂的时刻。",
+  "reason": "",
+  "lines": [
+    "向晚意不适，",
+    "驱车登古原。",
+    "夕阳无限好，",
+    "只是近黄昏。"
+  ],
+  "translation": [
+    "傍晚时心里不畅快，",
+    "便驾车登上古老的乐游原。",
+    "夕阳真是美得无边，",
+    "只是已快到黄昏。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "le-you-yuan-note-1",
+      "line": 0,
+      "quote": "向晚",
+      "text": "临近傍晚。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 乐游原",
+      "url": "https://zh.wikisource.org/wiki/%E6%A8%82%E9%81%8A%E5%8E%9F_(%E5%90%91%E6%99%9A%E6%84%8F%E4%B8%8D%E9%81%A9)",
+      "detail": "《乐游原》全文，依通行本整理简体与标点，参见修订版 1982222。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

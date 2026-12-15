@@ -1,0 +1,71 @@
+{
+  "id": "yu-jia-ao",
+  "title": "渔家傲·秋思",
+  "authorId": "fan-zhong-yan",
+  "form": "poetry",
+  "subform": "词·渔家傲",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "家国",
+    "思乡",
+    "秋日"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "落日里孤城紧闭，一杯浊酒牵动万里乡愁。",
+  "reason": "",
+  "lines": [
+    "塞下秋来风景异，",
+    "衡阳雁去无留意。",
+    "四面边声连角起，",
+    "千嶂里，长烟落日孤城闭。",
+    "",
+    "浊酒一杯家万里，",
+    "燕然未勒归无计。",
+    "羌管悠悠霜满地，",
+    "人不寐，将军白发征夫泪。"
+  ],
+  "translation": [
+    "边塞入秋，景象格外不同，",
+    "大雁直向衡阳飞去，毫无留恋。",
+    "四下边地的声响和着号角升起，",
+    "层山之中，长烟落日下孤城紧闭。",
+    "",
+    "一杯浊酒，家在万里之外，",
+    "还没有立功刻石，归乡无望。",
+    "羌笛悠悠，寒霜铺满地面，",
+    "人们难眠，将军白了头，征人流下泪。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    { "id": "yu-jia-ao-frontier", "line": 0, "quote": "塞下", "reading": "sài xià", "text": "边境一带。" },
+    {
+      "id": "yu-jia-ao-note-1",
+      "line": 6,
+      "quote": "燕然",
+      "text": "山名，汉将窦宪北征后曾在此刻石记功。",
+      "reading": "yān rán"
+    },
+    {
+      "id": "yu-jia-ao-note-2",
+      "line": 8,
+      "quote": "寐",
+      "text": "入睡。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 渔家傲·秋思",
+      "url": "https://zh.wikisource.org/wiki/%E6%BC%81%E5%AE%B6%E5%82%B2_(%E8%8C%83%E4%BB%B2%E6%B7%B9)",
+      "detail": "《渔家傲·秋思》全文，依通行本整理简体与标点，参见修订版 1748562。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

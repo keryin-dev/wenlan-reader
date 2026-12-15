@@ -1,0 +1,66 @@
+{
+  "id": "the-sign-of-the-four",
+  "title": "The Sign of the Four",
+  "authorId": "conan-doyle",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九至二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1890",
+  "topics": [
+    "悬疑",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "父亲失踪后，玛丽每年都会收到一颗来历不明的珍珠。又一封匿名信约她见面，她带着信和一张奇怪的图纸找到了福尔摩斯与华生。",
+  "idea": "宝物的归属牵出长期积累的失信与贪欲，伦敦眼前的案件背后还有一段殖民历史。",
+  "reason": "从一串珍珠跟到泰晤士河，再听当事人回述往事，两个相隔遥远的时间和地点由同一件物品连了起来。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Sign of the Four",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-sign-of-the-four",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #2097 · The Sign of the Four",
+      "url": "https://www.gutenberg.org/ebooks/2097",
+      "detail": "据英文版编写故事线索。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "arthur-conan-doyle_the-sign-of-the-four",
+    "chapters": [
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "莫斯坦小姐的来信",
+    "肖尔托家的秘密",
+    "泰晤士河上的追踪",
+    "斯莫尔讲述往事"
+  ],
+  "tocLabel": "阅读线索（文澜选读编写）",
+  "chineseTitle": "四签名"
+}

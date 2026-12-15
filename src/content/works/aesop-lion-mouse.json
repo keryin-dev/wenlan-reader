@@ -1,0 +1,51 @@
+{
+  "id": "aesop-lion-mouse",
+  "title": "The Lion And The Mouse",
+  "authorId": "aesop",
+  "form": "story",
+  "subform": "fable",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊传统",
+  "country": "古希腊",
+  "yearLabel": "古希腊传统寓言",
+  "topics": [
+    "寓言",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "狮子笑过老鼠的许诺，绳索却让双方换了位置。",
+  "reason": "",
+  "lines": [
+    "A LION was awakened from sleep by a Mouse running over his face. Rising up angrily, he caught him and was about to kill him, when the Mouse piteously entreated, saying: “If you would only spare my life, I would be sure to repay your kindness.” The Lion laughed and let him go. It happened shortly after this that the Lion was caught by some hunters, who bound him by strong ropes to the ground. The Mouse, recognizing his roar, came and gnawed the rope with his teeth, and set him free, exclaiming:",
+    "“You ridiculed the idea of my ever being able to help you, not expecting to receive from me any repayment of your favour; now you know that it is possible for even a Mouse to confer benefits on a Lion.”"
+  ],
+  "translation": [
+    "一只老鼠跑过狮子的脸，把睡梦中的狮子吵醒了。狮子气冲冲地站起来，一把抓住它，正要把它杀死，老鼠可怜巴巴地恳求道：“只要您饶我一命，我一定报答您的恩情。”狮子笑了，便放它走了。不久，几个猎人捉住狮子，用结实的绳索把它捆在地上。老鼠认出了它的吼声，赶来用牙齿咬断绳子，把狮子放了出来，大声说道：",
+    "“我说我能帮得上您，您当初还笑话我，压根没指望我能报答您的好意。如今您知道了吧，就是一只老鼠，也能帮上狮子的忙。”"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "aesop-lion-mouse-note-1",
+      "line": 0,
+      "quote": "gnawed",
+      "text": "用牙齿一点点咬。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #21 · Three Hundred Aesop’s Fables",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "detail": "按 Townsend 英译本 The Lion And The Mouse 单篇的段落录入，含篇末寓意。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "George Fyler Townsend",
+  "englishEdition": "Three Hundred Aesop’s Fables · Project Gutenberg #21",
+  "chineseTitle": "狮子和老鼠"
+}

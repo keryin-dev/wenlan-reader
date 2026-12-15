@@ -1,0 +1,66 @@
+{
+  "id": "meng-zi",
+  "title": "孟子",
+  "authorId": "mengzi",
+  "form": "essay",
+  "subform": "论辩散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "伦理",
+    "修身",
+    "国家"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "孟子向君主陈说政治理想，也与弟子和论敌辩论何为仁义。",
+  "idea": "孟子从人们对眼前苦难的反应推论仁政，把个人的恻隐之心与百姓的生计连在一起。",
+  "reason": "读齐宣王舍牛一段，留意孟子怎样接住对方的辩解，再把问题一步步引到治理国家。",
+  "lines": [],
+  "catalogReason": "book",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 孟子",
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90",
+      "detail": "目录据修订版 2636962，正文按所选篇章从维基文库载入。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "孟子/梁惠王上",
+      "孟子/梁惠王下",
+      "孟子/公孫丑上",
+      "孟子/公孫丑下",
+      "孟子/滕文公上",
+      "孟子/滕文公下",
+      "孟子/離婁上",
+      "孟子/離婁下",
+      "孟子/萬章上",
+      "孟子/萬章下",
+      "孟子/告子上",
+      "孟子/告子下",
+      "孟子/盡心上",
+      "孟子/盡心下"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "梁惠王",
+    "公孙丑",
+    "滕文公",
+    "离娄",
+    "万章",
+    "告子",
+    "尽心"
+  ],
+  "tocLabel": "七篇篇名（各分上、下）"
+}

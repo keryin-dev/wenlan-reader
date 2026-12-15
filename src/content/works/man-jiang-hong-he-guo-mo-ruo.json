@@ -1,0 +1,41 @@
+{
+  "id": "man-jiang-hong-he-guo-mo-ruo",
+  "title": "满江红·和郭沫若同志",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·满江红",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1963",
+  "topics": [
+    "时间",
+    "行动"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "从极小的昆虫写到四海的风云，换片后用长短悬殊的时间催人行动。",
+  "idea": "词人把对局势的紧迫感写成时间与空间的强烈对照，表达立即行动的愿望。",
+  "reason": "从微小的虫声到四海的风云，尺度不断放大。换片后再听长句怎样骤然收短，催促感便有了节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 满江红·和郭沫若同志",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#34",
+      "detail": "《毛泽东诗词选》第 34 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

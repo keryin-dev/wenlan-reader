@@ -1,0 +1,36 @@
+{
+  "id": "he-xin-lang-du-shi",
+  "title": "贺新郎·读史",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·贺新郎",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1964",
+  "topics": [
+    "历史",
+    "兴亡"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "词人从书页上的年代追到人类早期，把漫长的历史压进两片词里。",
+  "idea": "词人从史书中追问普通人怎样改变历史，也质疑历代史家评判人物的标准。",
+  "reason": "从人类早期的生活一下跳到熟悉的古代人物，几次时间跨度极大的转折，适合对照史书的叙述顺序来读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

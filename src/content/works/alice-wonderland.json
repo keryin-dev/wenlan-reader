@@ -1,0 +1,68 @@
+{
+  "id": "alice-wonderland",
+  "title": "Alice’s Adventures in Wonderland",
+  "authorId": "carroll",
+  "form": "novel",
+  "subform": "童话",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "维多利亚时期",
+  "country": "United Kingdom",
+  "yearLabel": "维多利亚时期",
+  "topics": [
+    "童真",
+    "想象",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "爱丽丝跟着白兔跌进洞里，发现身体大小、词义和规矩都变得不可靠。",
+  "idea": "爱丽丝不断改变身量，也在试探大人规定的秩序能否经得起追问。",
+  "reason": "柴郡猫指路、帽匠摆茶和王后审案，各有一套荒唐却自洽的说法，适合细品英语双关。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Alice’s Adventures in Wonderland",
+      "url": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #11 · Alice’s Adventures in Wonderland",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "detail": "《爱丽丝漫游奇境》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "lewis-carroll_alices-adventures-in-wonderland_john-tenniel",
+    "chapters": [
+      "epigraph",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "兔子洞",
+    "眼泪池",
+    "疯狂茶会",
+    "纸牌法庭"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "爱丽丝漫游奇境"
+}

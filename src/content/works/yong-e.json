@@ -1,0 +1,53 @@
+{
+  "id": "yong-e",
+  "title": "咏鹅",
+  "authorId": "luo-bin-wang",
+  "form": "poetry",
+  "subform": "咏物诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "咏物",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "水上一只白鹅，先听见歌声，再看见红掌划出的水纹。",
+  "reason": "",
+  "lines": [
+    "鹅，鹅，鹅，",
+    "曲项向天歌。",
+    "白毛浮绿水，",
+    "红掌拨清波。"
+  ],
+  "translation": [
+    "鹅呀，鹅呀，大白鹅，",
+    "弯着脖子朝天唱歌。",
+    "雪白的羽毛浮在绿水上，",
+    "红脚掌拨开清亮的波纹。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "yong-e-note-1",
+      "line": 1,
+      "quote": "曲项",
+      "text": "弯曲颈项。",
+      "reading": "qū xiàng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 咏鹅",
+      "url": "https://zh.wikisource.org/wiki/%E8%A9%A0%E9%B5%9D",
+      "detail": "《咏鹅》全文，依通行本整理简体与标点，参见修订版 12232803。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

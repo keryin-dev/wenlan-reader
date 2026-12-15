@@ -1,0 +1,67 @@
+{
+  "id": "wang-yue-huai-yuan",
+  "title": "望月怀远",
+  "authorId": "zhang-jiu-ling",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "相思",
+    "月夜"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "想把月光捧给远人，最后只得回到梦里相会。",
+  "reason": "",
+  "lines": [
+    "海上生明月，",
+    "天涯共此时。",
+    "情人怨遥夜，",
+    "竟夕起相思。",
+    "灭烛怜光满，",
+    "披衣觉露滋。",
+    "不堪盈手赠，",
+    "还寝梦佳期。"
+  ],
+  "translation": [
+    "一轮明月从海上升起，",
+    "远隔天涯的人共享此刻。",
+    "有情人怨长夜漫漫，",
+    "整晚都在思念。",
+    "熄烛爱这满屋月光，",
+    "披衣出门才感觉露水沾身。",
+    "无法捧一把月光赠给你，",
+    "还是回去睡下在梦中相会吧。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    { "id": "wang-yue-huai-yuan-return", "line": 7, "quote": "还寝", "reading": "huán qǐn", "text": "回到寝室就寝，盼能在梦里相见。" },
+    {
+      "id": "wang-yue-huai-yuan-note-1",
+      "line": 3,
+      "quote": "竟夕",
+      "text": "整夜。"
+    },
+    {
+      "id": "wang-yue-huai-yuan-note-2",
+      "line": 5,
+      "quote": "滋",
+      "text": "沾湿。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 望月怀远",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%9C%88%E6%87%B7%E9%81%A0",
+      "detail": "《望月怀远》全文，依通行本整理简体与标点，参见修订版 2273256。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

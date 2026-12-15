@@ -1,0 +1,60 @@
+{
+  "id": "wen-liu",
+  "title": "问刘十九",
+  "authorId": "bai-ju-yi",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "饮酒",
+    "友情",
+    "雪"
+  ],
+  "mood": "snow",
+  "mode": "full",
+  "summary": "酒新炉暖，一场将落未落的雪催人邀友共饮。",
+  "reason": "",
+  "lines": [
+    "绿蚁新醅酒，",
+    "红泥小火炉。",
+    "晚来天欲雪，",
+    "能饮一杯无？"
+  ],
+  "translation": [
+    "新酿的酒浮着绿色细沫，",
+    "红泥砌成的小炉生了火。",
+    "天晚了眼看要下雪，",
+    "能来喝一杯吗？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "wen-liu-note-1",
+      "line": 0,
+      "quote": "绿蚁",
+      "text": "新酒表面细小的浮沫。"
+    },
+    {
+      "id": "wen-liu-note-2",
+      "line": 0,
+      "quote": "醅",
+      "text": "酿成而未滤的酒。",
+      "reading": "pēi"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 问刘十九",
+      "url": "https://zh.wikisource.org/wiki/%E5%95%8F%E5%8A%89%E5%8D%81%E4%B9%9D",
+      "detail": "《问刘十九》全文，依通行本整理简体与标点，参见修订版 1982858。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gitanjali-50",
+  "title": "Gitanjali · 50",
+  "authorId": "tagore",
+  "form": "poetry",
+  "subform": "散文诗",
+  "language": "en",
+  "originalLanguage": "bn",
+  "era": "十九至二十世纪",
+  "country": "印度",
+  "yearLabel": "1912 年英译本",
+  "topics": [
+    "寓言",
+    "选择",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "乞者等来一辆金车，车上的王却向他伸出了索求的手。",
+  "reason": "",
+  "lines": [
+    "I had gone a-begging from door to door in the village path, when thy golden chariot appeared in the distance like a gorgeous dream and I wondered who was this King of all kings!",
+    "My hopes rose high and methought my evil days were at an end, and I stood waiting for alms to be given unasked and for wealth scattered on all sides in the dust.",
+    "The chariot stopped where I stood. Thy glance fell on me and thou camest down with a smile. I felt that the luck of my life had come at last. Then of a sudden thou didst hold out thy right hand and say “What hast thou to give to me?”",
+    "Ah, what a kingly jest was it to open thy palm to a beggar to beg! I was confused and stood undecided, and then from my wallet I slowly took out the least little grain of corn and gave it to thee.",
+    "But how great my surprise when at the day’s end I emptied my bag on the floor to find a least little gram of gold among the poor heap. I bitterly wept and wished that I had had the heart to give thee my all."
+  ],
+  "translation": [
+    "我沿着村路挨家挨户乞讨，你的金车出现在远处，像一场华丽的梦。我心里猜想，这位万王之王是谁呢！",
+    "我满怀希望，以为我的苦日子到头了。我站着等候，等着无需开口便有的施舍，等着财富撒进四周的尘土。",
+    "车在我站立的地方停下。你的目光落在我身上，你微笑着走下车来。我觉得一生的好运终于到了。忽然，你伸出右手对我说：“你有什么可以给我？”",
+    "啊，向一个乞丐摊开手来乞讨，多么气派的玩笑！我慌了神，犹豫地站在那里，慢慢从袋子里取出最小的一粒谷子给你。",
+    "可是到了黄昏，我把袋子倒在地上，竟在可怜的一小堆东西中发现极小的一点黄金，叫我多么惊讶。我痛哭起来，但愿当时我舍得把我的一切都给你。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "gitanjali-50-note-1",
+      "line": 1,
+      "quote": "alms",
+      "text": "施舍给穷人的钱物。"
+    },
+    {
+      "id": "gitanjali-50-note-2",
+      "line": 3,
+      "quote": "wallet",
+      "text": "这里指随身携带的袋子。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #7164 · Gitanjali",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "detail": "第 50 篇，按作者英文自译本分段，合并排版换行。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "englishTranslator": "Rabindranath Tagore",
+  "englishEdition": "Gitanjali (Song Offerings) · Project Gutenberg #7164",
+  "chineseTitle": "吉檀迦利 · 50"
+}

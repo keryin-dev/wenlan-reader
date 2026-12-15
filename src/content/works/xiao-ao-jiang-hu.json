@@ -1,0 +1,45 @@
+{
+  "id": "xiao-ao-jiang-hu",
+  "title": "笑傲江湖",
+  "authorId": "jin-yong",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1967 年起连载",
+  "topics": [
+    "友情",
+    "选择",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "令狐冲在门派之争中听见一曲合奏，开始重新看待正邪与自由。",
+  "idea": "各派借正邪之名争夺权力，令狐冲却想保住选择朋友和生活方式的自由。",
+  "reason": "从刘正风与曲洋的合奏读起，一支曲子如何越过门派边界，恰好照见后来种种结盟的讽刺意味。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 笑傲江湖",
+      "url": "https://zh.wikipedia.org/wiki/%E7%AC%91%E5%82%B2%E6%B1%9F%E6%B9%96",
+      "detail": "《笑傲江湖》书目与背景资料，参见修订版 94240186。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "衡阳城的琴箫",
+    "思过崖上",
+    "五岳并派",
+    "曲谱与知音"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "yong-liu",
+  "title": "咏柳",
+  "authorId": "he-zhi-zhang",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春日",
+    "咏物"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "由一树绿丝想到裁叶的巧手，春风有了形状。",
+  "reason": "",
+  "lines": [
+    "碧玉妆成一树高，",
+    "万条垂下绿丝绦。",
+    "不知细叶谁裁出，",
+    "二月春风似剪刀。"
+  ],
+  "translation": [
+    "整树高柳像碧玉妆成，",
+    "垂下千万条绿色丝带。",
+    "不知细细的叶子是谁裁剪的，",
+    "原来二月春风就像剪刀。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "yong-liu-note-1",
+      "line": 1,
+      "quote": "丝绦",
+      "text": "丝织的带子。",
+      "reading": "sī tāo"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 咏柳",
+      "url": "https://zh.wikisource.org/wiki/%E8%A9%A0%E6%9F%B3_(%E8%B3%80%E7%9F%A5%E7%AB%A0)",
+      "detail": "《咏柳》全文，依通行本整理简体与标点，参见修订版 12232790。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

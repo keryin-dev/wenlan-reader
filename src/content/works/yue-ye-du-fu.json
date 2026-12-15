@@ -1,0 +1,69 @@
+{
+  "id": "yue-ye-du-fu",
+  "title": "月夜",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "亲情",
+    "月夜",
+    "战乱"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "困在长安的人，先想象妻子在鄜州独自望月。",
+  "reason": "以对方的目光写自己的思念，最后才让两道身影相依。",
+  "lines": [
+    "今夜鄜州月，",
+    "闺中只独看。",
+    "遥怜小儿女，",
+    "未解忆长安。",
+    "香雾云鬟湿，",
+    "清辉玉臂寒。",
+    "何时倚虚幌，",
+    "双照泪痕干？"
+  ],
+  "translation": [
+    "今夜鄜州的月亮，",
+    "只有你在闺中独自看着。",
+    "远远想起可怜的小儿女，",
+    "还不懂你为何思念长安。",
+    "带着清香的雾打湿你的发髻，",
+    "月光清冷照得你双臂生寒。",
+    "何时我们能同倚薄帘，",
+    "让月光照着两人脸上泪痕干去？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "yue-ye-du-fu-note-1",
+      "line": 0,
+      "quote": "鄜州",
+      "text": "今陕西富县一带。",
+      "reading": "fū zhōu"
+    },
+    {
+      "id": "yue-ye-du-fu-note-2",
+      "line": 6,
+      "quote": "虚幌",
+      "text": "轻薄的帷幔。",
+      "reading": "xū huǎng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 月夜",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%88%E5%A4%9C_(%E6%9D%9C%E7%94%AB)",
+      "detail": "《月夜》全文，依通行本整理简体与标点，参见修订版 1549908。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

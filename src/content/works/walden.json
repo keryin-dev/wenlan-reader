@@ -1,0 +1,74 @@
+{
+  "id": "walden",
+  "title": "Walden",
+  "authorId": "thoreau",
+  "form": "essay",
+  "subform": "自然随笔",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "十九世纪",
+  "topics": [
+    "独处",
+    "自然",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "梭罗记下湖边自建小屋的生活，从一笔开支、一块豆田写到人的自由。",
+  "idea": "梭罗借独居试验追问生活究竟需要多少物质，又有哪些时间值得留给观察与思考。",
+  "reason": "开篇的建屋账单和后来对湖冰、豆田的细致观察同样重要，账目使简朴生活的主张有了可衡量的代价。",
+  "lines": [],
+  "catalogReason": "book",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Walden",
+      "url": "https://standardebooks.org/ebooks/henry-david-thoreau/walden",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #205 · Walden",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "detail": "《瓦尔登湖》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "henry-david-thoreau_walden",
+    "chapters": [
+      "economy",
+      "where-i-lived-and-what-i-lived-for",
+      "reading",
+      "sounds",
+      "solitude",
+      "visitors",
+      "the-bean-field",
+      "the-village",
+      "the-ponds",
+      "baker-farm",
+      "higher-laws",
+      "brute-neighbors",
+      "house-warming",
+      "former-inhabitants-and-winter-visitors",
+      "winter-animals",
+      "the-pond-in-winter",
+      "spring",
+      "conclusion"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "生活的成本",
+    "独处与来客",
+    "豆田与湖水",
+    "冬去春来"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "瓦尔登湖"
+}

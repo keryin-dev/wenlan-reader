@@ -1,0 +1,49 @@
+{
+  "id": "qin-yuan-chun-xue",
+  "title": "沁园春·雪",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·沁园春",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "雪",
+    "山河",
+    "历史"
+  ],
+  "mood": "snow",
+  "mode": "online",
+  "summary": "词人从北方雪景写到长城内外、黄河上下，又想象雪后晴日的颜色。下片由江山联想到秦皇汉武、唐宗宋祖等历史人物，最后回望当下。",
+  "idea": "山河的壮丽引出对历代人物的评说。词人把目光从帝王的功业移向当代，提出谁能代表这个时代的问题。",
+  "reason": "留意上片中静止的雪山如何被写得奔腾起来，再看换片处怎样从眼前江山转入千年历史。结尾把时间一下拉回读者面前。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 沁园春·雪",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#18",
+      "detail": "《毛泽东诗词选》第 18 篇，题作沁园春《雪》。"
+    },
+    {
+      "label": "维基百科 · 沁园春·雪",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%81%E5%9B%AD%E6%98%A5%C2%B7%E9%9B%AA",
+      "detail": "《沁园春·雪》书目与背景资料，参见修订版 94203749。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "上片远望与雪后想象",
+    "山河与历史之间的过渡",
+    "下片评说古人与收束全词"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

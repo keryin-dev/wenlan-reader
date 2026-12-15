@@ -1,0 +1,42 @@
+{
+  "id": "wu-lv-xi-wen-jie-bao",
+  "title": "五律·喜闻捷报",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1947",
+  "topics": [
+    "秋日",
+    "胜利"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "秋风吹过原野，月亮从云旁升起。诗人在节日里想起久无音讯的家人，随后写到边城传来的捷报。",
+  "idea": "家书未到的牵挂与听到捷报的喜悦落在同一夜里，使题中的“喜”有了更复杂的底色。",
+  "reason": "留意诗人等待的两种消息。颈联的音讯断绝与尾联传来的歌声相互映衬，读来格外真切。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    },
+    {
+      "label": "中共中央党史和文献研究院 · 版本研究",
+      "type": "reference",
+      "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423964-30916615.html",
+      "detail": "关于《张冠道中》《喜闻捷报》两首五律的传抄、用韵与写作背景，参见文中关于秋夜望月怀远与期盼捷报的分析。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

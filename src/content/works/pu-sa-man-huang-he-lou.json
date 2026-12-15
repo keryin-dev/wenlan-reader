@@ -1,0 +1,27 @@
+{
+  "id": "pu-sa-man-huang-he-lou",
+  "title": "菩萨蛮·黄鹤楼",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·菩萨蛮",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1927",
+  "topics": ["长江", "怀古", "忧乐"],
+  "mood": "rain",
+  "mode": "online",
+  "summary": "从江上烟雨望到龟蛇两山，再回到楼前的一杯酒。黄鹤的旧传说牵出登临者眼前的心事。",
+  "idea": "登临者面对长江的辽阔与风云的晦暗，写出身处变局时难以排遣的心事。",
+  "reason": "和崔颢《黄鹤楼》并读，就能听出同一个黄鹤远去的典故，怎样从乡愁转入了对时局的感慨。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["上片从南北与东西两个方向展开江城", "下片借黄鹤的去处发问", "与崔颢《黄鹤楼》对读，比较两首诗词的收束"],
+  "sources": [
+    { "label": "中华诗库 · 菩萨蛮·黄鹤楼", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#2", "detail": "《毛泽东诗词选》第 2 篇，署 1927 年春。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

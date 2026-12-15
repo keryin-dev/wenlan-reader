@@ -1,0 +1,36 @@
+{
+  "id": "he-xin-lang-bie-you",
+  "title": "贺新郎·别友",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·贺新郎",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "约1923",
+  "topics": [
+    "离别",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "临别时的眼神、忽然响起的汽笛和远行人的牵挂贯穿两片。写作时间与赠答对象有不同说法。",
+  "idea": "远行的决心与分别时的难舍并存。越想劝慰对方，越难把话说完。",
+  "reason": "留意目光、泪水和汽笛三处细节。词先写两个人之间的静默，忽然用声音把他们分开。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

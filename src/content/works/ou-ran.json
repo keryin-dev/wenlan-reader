@@ -1,0 +1,54 @@
+{
+  "id": "ou-ran",
+  "title": "偶然",
+  "authorId": "xu-zhi-mo",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "离别",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "云影掠过水面，两条航线在黑夜的海上短暂交会。",
+  "reason": "",
+  "lines": [
+    "我是天空里的一片云，",
+    "偶尔投影在你的波心——",
+    "你不必讶异，",
+    "更无须欢喜——",
+    "在转瞬间消灭了踪影。",
+    "",
+    "你我相逢在黑夜的海上，",
+    "你有你的，我有我的，方向；",
+    "你记得也好，",
+    "最好你忘掉，",
+    "在这交会时互放的光亮！"
+  ],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [
+    {
+      "id": "ou-ran-note-1",
+      "line": 1,
+      "quote": "波心",
+      "text": "水面中央，也暗指人的内心。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 偶然",
+      "url": "https://zh.wikisource.org/wiki/%E5%81%B6%E7%84%B6",
+      "detail": "《偶然》全文，依通行本整理简体与标点，参见修订版 1500600。据《晨报副刊·诗镌》所载诗作，破折号依今式。"
+    }
+  ],
+  "rights": {
+    "text": "收录早期发表的白话原作，简体字及标点按阅读需要整理。注释由文澜选读编写。"
+  },
+  "vernacular": true
+}

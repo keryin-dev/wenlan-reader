@@ -1,0 +1,80 @@
+{
+  "id": "sonnet-18",
+  "title": "Sonnet 18",
+  "authorId": "shakespeare",
+  "form": "poetry",
+  "subform": "sonnet",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "1609",
+  "topics": [
+    "爱情",
+    "夏日",
+    "永恒"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诗人从夏日的短暂说到诗行能为所爱之人留住的长夏。",
+  "reason": "",
+  "lines": [
+    "Shall I compare thee to a summer’s day?",
+    "Thou art more lovely and more temperate:",
+    "Rough winds do shake the darling buds of May,",
+    "And summer’s lease hath all too short a date:",
+    "Sometime too hot the eye of heaven shines,",
+    "And often is his gold complexion dimm’d,",
+    "And every fair from fair sometime declines,",
+    "By chance, or nature’s changing course untrimm’d:",
+    "But thy eternal summer shall not fade,",
+    "Nor lose possession of that fair thou ow’st,",
+    "Nor shall death brag thou wander’st in his shade,",
+    "When in eternal lines to time thou grow’st,",
+    "So long as men can breathe, or eyes can see,",
+    "So long lives this, and this gives life to thee."
+  ],
+  "translation": [
+    "我能把你比作一个夏日吗？",
+    "你更可爱，性情也更温和。",
+    "狂风摇撼五月惹人怜惜的花蕾，",
+    "而夏天租来的日子，期限实在太短。",
+    "有时，天上的眼睛照得过于灼热，",
+    "它金色的面容又常常暗淡，",
+    "凡美的事物总有离开美的一天，",
+    "或因意外，或被自然的流转剥去装饰。",
+    "可是你永恒的夏季不会褪色，",
+    "你拥有的美也不会离你而去，",
+    "死亡不能夸口说你游荡在他的阴影里，",
+    "因为在不朽的诗行中，你与时间一同生长。",
+    "只要人还在呼吸，眼睛还能看见，",
+    "这首诗就活着，它也给你生命。"
+  ],
+  "translationCredit": "文澜选读编译",
+  "notes": [
+    {
+      "id": "sonnet-18-note-1",
+      "line": 3,
+      "quote": "lease",
+      "text": "租约，暗示季节有期。"
+    },
+    {
+      "id": "sonnet-18-note-2",
+      "line": 4,
+      "quote": "eye of heaven",
+      "text": "天上的眼睛，指太阳。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1041 · Shakespeare’s Sonnets",
+      "url": "https://www.gutenberg.org/ebooks/1041",
+      "detail": "第 XVIII 首，完整十四行，末联左对齐。"
+    }
+  ],
+  "rights": {
+    "text": "依据所列早期英文版本录入，数字底本的使用条件见来源页。",
+    "translation": "文澜选读据原文独立译写。"
+  },
+  "chineseTitle": "十四行诗第18首"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "su-xin-shi-xu-gong-dian",
+  "title": "宿新市徐公店二首·其一",
+  "authorId": "yang-wan-li",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "宋",
+  "country": "中国",
+  "yearLabel": "宋",
+  "topics": [
+    "春日",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "黄蝶飞进一片黄色的菜花，孩子的脚步和读者的目光一起停了下来。",
+  "reason": "",
+  "lines": [
+    "篱落疏疏一径深，",
+    "树头新绿未成阴。",
+    "儿童急走追黄蝶，",
+    "飞入菜花无处寻。"
+  ],
+  "translation": [
+    "稀稀的篱笆旁一条小路伸向远方，",
+    "枝头的新叶还没有长成浓阴。",
+    "小孩子急忙奔去追逐黄蝴蝶，",
+    "蝴蝶钻进菜花便再也找不见。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "su-xin-shi-xu-gong-dian-note-1",
+      "line": 0,
+      "quote": "篱落",
+      "text": "篱笆。"
+    },
+    {
+      "id": "su-xin-shi-xu-gong-dian-note-2",
+      "line": 2,
+      "quote": "走",
+      "text": "这里指奔跑。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 宿新市徐公店二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E5%AE%BF%E6%96%B0%E5%B8%82%E5%BE%90%E5%85%AC%E5%BA%97%E4%BA%8C%E9%A6%96",
+      "detail": "《宿新市徐公店二首·其一》全文，依通行本整理简体与标点，参见修订版 2391440。篇次据所列底本，“新绿”另作“花落”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

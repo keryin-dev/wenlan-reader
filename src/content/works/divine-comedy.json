@@ -1,0 +1,61 @@
+{
+  "id": "divine-comedy",
+  "title": "The Divine Comedy",
+  "authorId": "dante",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "en",
+  "originalLanguage": "it",
+  "era": "中世纪",
+  "country": "意大利",
+  "yearLabel": "中世纪",
+  "topics": [
+    "信仰",
+    "旅程",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "迷失林中的旅人经由地狱、炼狱走向天堂，在途中与历史人物和故人交谈。",
+  "idea": "旅人不断修正对罪、自由意志和爱的认识，最终学会承担自己选择的后果。",
+  "reason": "维吉尔与贝雅特丽齐先后引路，向导的交替恰好标出了旅人理解世界的几次关键变化。",
+  "lines": [],
+  "catalogReason": "epic",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Divine Comedy",
+      "url": "https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow",
+      "detail": "在线阅读版，依电子书书脊顺序分章。英译者 Henry Wadsworth Longfellow。"
+    },
+    {
+      "label": "Project Gutenberg #8800 · The Divine Comedy（Henry Francis Cary 译）",
+      "url": "https://www.gutenberg.org/ebooks/8800",
+      "detail": "《神曲》对应英文版本。英译者 Henry Francis Cary。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "dante-alighieri_the-divine-comedy_henry-wadsworth-longfellow",
+    "chapters": [
+      "epigraph",
+      "inferno",
+      "purgatorio",
+      "paradiso"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "englishTranslator": "Henry Wadsworth Longfellow",
+  "englishEdition": "Standard Ebooks · The Divine Comedy",
+  "contents": [
+    "地狱篇",
+    "炼狱篇",
+    "天堂篇"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "神曲"
+}

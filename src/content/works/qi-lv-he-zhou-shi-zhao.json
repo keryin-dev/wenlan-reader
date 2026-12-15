@@ -1,0 +1,36 @@
+{
+  "id": "qi-lv-he-zhou-shi-zhao",
+  "title": "七律·和周世钊同志",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1955",
+  "topics": [
+    "友情",
+    "行舟"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "与昔日同窗唱和，湘江水面、岳麓山路和橘子洲的往事次第浮现。",
+  "idea": "重游旧地和老同学唱和，让青年时代的志趣同中年以后的处境交织起来。",
+  "reason": "湘江、岳麓山、橘子洲也出现在诗人的其他作品里。对照《沁园春·长沙》，看这些地名怎样唤起不同的年龄。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

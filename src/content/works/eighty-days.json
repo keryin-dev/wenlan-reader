@@ -1,0 +1,94 @@
+{
+  "id": "eighty-days",
+  "title": "Around the World in Eighty Days",
+  "authorId": "verne",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "十九世纪",
+  "topics": [
+    "旅程",
+    "时间",
+    "航海"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "福格先生打赌八十天能环游地球，时刻表、意外和一次救人不断改写行程。",
+  "idea": "精密的计划会被偶然打断，福克愿意为他人耽搁多久，才显出这次旅行的分量。",
+  "reason": "沿着日期和经度做一份小小的行程表，小说在最后关头藏下的时间差便有迹可循。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Around the World in Eighty Days",
+      "url": "https://standardebooks.org/ebooks/jules-verne/around-the-world-in-eighty-days/george-makepeace-towle",
+      "detail": "在线阅读版，依电子书书脊顺序分章。英译者 George M. Towle。"
+    },
+    {
+      "label": "Project Gutenberg #103 · Around the World in Eighty Days",
+      "url": "https://www.gutenberg.org/ebooks/103",
+      "detail": "《八十天环游地球》对应英文版本。英译者 George M. Towle。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "jules-verne_around-the-world-in-eighty-days_george-makepeace-towle",
+    "chapters": [
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15",
+      "chapter-16",
+      "chapter-17",
+      "chapter-18",
+      "chapter-19",
+      "chapter-20",
+      "chapter-21",
+      "chapter-22",
+      "chapter-23",
+      "chapter-24",
+      "chapter-25",
+      "chapter-26",
+      "chapter-27",
+      "chapter-28",
+      "chapter-29",
+      "chapter-30",
+      "chapter-31",
+      "chapter-32",
+      "chapter-33",
+      "chapter-34",
+      "chapter-35",
+      "chapter-36",
+      "chapter-37"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "englishTranslator": "George M. Towle",
+  "englishEdition": "Standard Ebooks · Around the World in Eighty Days",
+  "contents": [
+    "俱乐部的赌约",
+    "穿越印度",
+    "太平洋与美洲",
+    "日历里的秘密"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "八十天环游地球"
+}

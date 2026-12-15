@@ -1,0 +1,67 @@
+{
+  "id": "du-jing-men",
+  "title": "渡荆门送别",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山水",
+    "行舟",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "船出荆门，群山渐尽，江水仿佛还在送客。",
+  "reason": "把送别的情意交给故乡的水来写。",
+  "lines": [
+    "渡远荆门外，",
+    "来从楚国游。",
+    "山随平野尽，",
+    "江入大荒流。",
+    "月下飞天镜，",
+    "云生结海楼。",
+    "仍怜故乡水，",
+    "万里送行舟。"
+  ],
+  "translation": [
+    "乘船远渡到荆门山外，",
+    "来到古楚地漫游。",
+    "群山随着平原展开而隐去，",
+    "长江流入无边的旷野。",
+    "月影落水如明镜飞自天上，",
+    "云霞升起结成海市蜃楼。",
+    "我依然爱这故乡的水，",
+    "它送着我的船走过万里。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "du-jing-men-note-1",
+      "line": 3,
+      "quote": "大荒",
+      "text": "广阔无边的原野。"
+    },
+    {
+      "id": "du-jing-men-note-2",
+      "line": 5,
+      "quote": "海楼",
+      "text": "海市蜃楼。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 渡荆门送别",
+      "url": "https://zh.wikisource.org/wiki/%E6%B8%A1%E8%8D%8A%E9%96%80%E9%80%81%E5%88%A5",
+      "detail": "《渡荆门送别》全文，依通行本整理简体与标点，参见修订版 1407789。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

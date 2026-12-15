@@ -1,0 +1,59 @@
+{
+  "id": "qiu-xi",
+  "title": "秋夕",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "秋日",
+    "夜",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "微凉秋夜里，有人放下扑萤的小扇，望向牵牛织女。",
+  "reason": "",
+  "lines": [
+    "银烛秋光冷画屏，",
+    "轻罗小扇扑流萤。",
+    "天阶夜色凉如水，",
+    "卧看牵牛织女星。"
+  ],
+  "translation": [
+    "银烛映照着秋夜清冷的画屏，",
+    "手中轻绢小扇扑着飞萤。",
+    "宫中石阶夜凉如水，",
+    "躺着仰望牵牛星和织女星。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "qiu-xi-note-1",
+      "line": 1,
+      "quote": "流萤",
+      "text": "飞动的萤火虫。"
+    },
+    {
+      "id": "qiu-xi-note-2",
+      "line": 2,
+      "quote": "天阶",
+      "text": "宫殿前的石阶。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 秋夕",
+      "url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E5%A4%95_(%E6%9D%9C%E7%89%A7)",
+      "detail": "《秋夕》全文，依通行本整理简体与标点，参见修订版 2629627。取“银烛”“天阶”“卧看”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

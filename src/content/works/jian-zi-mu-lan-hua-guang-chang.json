@@ -1,0 +1,41 @@
+{
+  "id": "jian-zi-mu-lan-hua-guang-chang",
+  "title": "减字木兰花·广昌路上",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·减字木兰花",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1930",
+  "topics": [
+    "雪",
+    "行旅"
+  ],
+  "mood": "snow",
+  "mode": "online",
+  "summary": "雪中的行军队伍越过山口，问答之间点明此行的去处。",
+  "idea": "大雪改变了道路的面貌，路上的人仍清楚自己的去向。",
+  "reason": "远看是一片白，走近才看清行列和旗帜。末尾一问一答，恰好把一幅雪景变成行路人的亲历。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 减字木兰花·广昌路上",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#7",
+      "detail": "《毛泽东诗词选》第 7 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

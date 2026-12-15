@@ -1,0 +1,44 @@
+{
+  "id": "xiong-di",
+  "title": "兄弟",
+  "authorId": "yu-hua",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2005–2006",
+  "topics": [
+    "亲情",
+    "社会",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "李光头和宋钢成为没有血缘的兄弟，他们的少年经历与成年后的道路横跨两个时代。",
+  "idea": "两兄弟的感情承受了社会价值急剧转变的压力，人们衡量体面和成功的方式也随之变形。",
+  "reason": "前后两部分都写小镇居民聚集围观。比较他们各自在看什么、笑什么，能感到小说荒诞笔法里的悲意。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 兄弟",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%84%E5%BC%9F_(%E5%B0%8F%E8%AA%AA)",
+      "detail": "《兄弟》书目与背景资料，参见修订版 88937342。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "重组家庭与少年相依",
+    "小镇经济的变化",
+    "财富、亲情与分歧"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "za-yan-ba-lian-song",
+  "title": "杂言诗·八连颂",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "杂言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1963",
+  "topics": [
+    "品格",
+    "坚守"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "为南京路上好八连而作，短促的句子反复叮嘱人在城市生活中如何自持。",
+  "idea": "诗人把节俭、自律和守信放在城市日常生活中考量，关心人的习惯怎样经受环境变化。",
+  "reason": "句子多用短促的口语，像面对面交谈。试着朗读其中接连出现的问答，可以感到杂言体特别鲜明的节拍。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

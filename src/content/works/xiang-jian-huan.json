@@ -1,0 +1,54 @@
+{
+  "id": "xiang-jian-huan",
+  "title": "相见欢·无言独上西楼",
+  "authorId": "li-yu",
+  "form": "poetry",
+  "subform": "词·相见欢",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南唐",
+  "country": "中国",
+  "yearLabel": "南唐",
+  "topics": [
+    "离愁",
+    "月色"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "月如弯钩，梧桐深院，离愁成了理不清的丝线。",
+  "reason": "",
+  "lines": [
+    "无言独上西楼，月如钩。",
+    "寂寞梧桐深院锁清秋。",
+    "",
+    "剪不断，理还乱，是离愁。",
+    "别是一般滋味在心头。"
+  ],
+  "translation": [
+    "一言不发独自登上西楼，新月如钩。",
+    "深院锁住一片清秋，梧桐寂寞。",
+    "",
+    "剪也剪不断，越理越乱，这就是离愁。",
+    "另有一番难说的滋味，压在心头。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "xiang-jian-huan-note-1",
+      "line": 4,
+      "quote": "别是",
+      "text": "另有、另是一种。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 相见欢·无言独上西楼",
+      "url": "https://zh.wikisource.org/wiki/%E7%9B%B8%E8%A6%8B%E6%AD%A1_(%E7%84%A1%E8%A8%80%E7%8D%A8%E4%B8%8A%E8%A5%BF%E6%A8%93%2C_%E6%9D%8E%E7%85%9C)",
+      "detail": "《相见欢·无言独上西楼》全文，依通行本整理简体与标点，参见修订版 11133491。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

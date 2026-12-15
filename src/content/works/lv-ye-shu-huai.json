@@ -1,0 +1,69 @@
+{
+  "id": "lv-ye-shu-huai",
+  "title": "旅夜书怀",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "旅夜",
+    "孤独",
+    "长江"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "夜泊江岸，诗人在星月下把自己比作沙鸥。",
+  "reason": "由草岸写到天地，末尾又收回到一只鸟。",
+  "lines": [
+    "细草微风岸，",
+    "危樯独夜舟。",
+    "星垂平野阔，",
+    "月涌大江流。",
+    "名岂文章著，",
+    "官应老病休。",
+    "飘飘何所似，",
+    "天地一沙鸥。"
+  ],
+  "translation": [
+    "微风吹过岸边的细草，",
+    "夜里一叶孤舟高竖着桅杆。",
+    "星辰低垂更显平野辽阔，",
+    "月影翻涌大江奔流。",
+    "我的名声难道靠文章得来？",
+    "去官想必是因为年老多病吧。",
+    "这样漂泊无依像什么呢？",
+    "像天地之间一只沙鸥。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "lv-ye-shu-huai-note-1",
+      "line": 1,
+      "quote": "危樯",
+      "text": "高高的桅杆。",
+      "reading": "wēi qiáng"
+    },
+    {
+      "id": "lv-ye-shu-huai-note-2",
+      "line": 4,
+      "quote": "著",
+      "text": "显扬。",
+      "reading": "zhù"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 旅夜书怀",
+      "url": "https://zh.wikisource.org/wiki/%E6%97%85%E5%A4%9C%E6%9B%B8%E6%87%B7",
+      "detail": "《旅夜书怀》全文，依通行本整理简体与标点，参见修订版 12921543。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

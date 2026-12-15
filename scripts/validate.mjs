@@ -1,14 +1,16 @@
+import { readFileSync } from 'node:fs'
 import process from 'node:process'
-import { countText, fullTextLimit, normaliseCountry, noteRanges, topicGroupFor } from '../src/lib/reading.js'
+import { catalogReason, copyrightNotices, countText, fullTextLimit, hasChapterEdition, hasLocalText, normaliseCountry, normaliseSearch, noteRanges, topicGroupFor } from '../src/lib/reading.js'
 import { readContent } from './content.mjs'
 
 const { works, authors } = readContent()
+const { home, daily } = JSON.parse(readFileSync('src/content/featured.json', 'utf8'))
 const errors = []
 const ids = new Set()
 const authorIds = new Set(authors.map(author => author.id))
-const allowedForms = new Set(['poetry', 'essay', 'story', 'novel'])
+const allowedForms = new Set(['poetry', 'essay', 'story', 'novel', 'drama'])
 const allowedMoods = new Set(['still', 'wind', 'rain', 'snow', 'thunder', 'moon', 'off'])
-const allowedLanguages = new Set(['zh', 'en'])
+const allowedLanguages = new Set(['zh', 'en', 'ja'])
 
 function validSource(source) {
   try {
@@ -22,14 +24,15 @@ function validSource(source) {
 
 if (!works.length)
   errors.push('作品库为空。')
-if (works.length < 60)
-  errors.push(`作品数量为 ${works.length}，目标至少 60 篇。`)
 if (!authors.length)
   errors.push('作者资料为空。')
+if (!daily.length || ![home, ...daily].every(id => works.some(work => work.id === id && work.mode === 'full')))
+  errors.push('首页与今日荐读需要指向有效的全文作品。')
 
 for (const work of works) {
   const label = `${work.id || 'unknown'} (${work.title || 'untitled'})`
-  if (!work.id || ids.has(work.id))
+  const local = hasLocalText(work)
+  if (!work.id || !/^[a-z0-9-]+$/.test(work.id) || ids.has(work.id))
     errors.push(`${label}: 缺少稳定 ID 或 ID 重复。`)
   ids.add(work.id)
   if (!work.title || !work.authorId || !authorIds.has(work.authorId))
@@ -37,15 +40,43 @@ for (const work of works) {
   if (!allowedForms.has(work.form))
     errors.push(`${label}: 体裁值无效。`)
   if (!allowedLanguages.has(work.language) || !work.originalLanguage)
-    errors.push(`${label}: 展示语言必须为 zh 或 en，且需记录原作语言。`)
+    errors.push(`${label}: 展示语言必须为 zh、en 或 ja，且需记录原作语言。`)
   if (!work.country || !work.era || !Array.isArray(work.topics) || !work.topics.length)
     errors.push(`${label}: 国家/地区、时期和主题标签不能为空。`)
   if (!allowedMoods.has(work.mood))
     errors.push(`${label}: 氛围值无效。`)
-  if (!['full', 'catalog'].includes(work.mode))
-    errors.push(`${label}: 阅读模式必须为 full 或 catalog。`)
-  if (!Array.isArray(work.lines) || !work.lines.length)
-    errors.push(`${label}: 缺少原文正文或目录简介。`)
+  if (!['full', 'catalog', 'online'].includes(work.mode))
+    errors.push(`${label}: 阅读模式值无效。`)
+  if (!Array.isArray(work.lines) || (local && (!countText(work) || work.lines.join('') === work.summary)))
+    errors.push(`${label}: 全文需要独立正文。`)
+  if (!local && (!work.summary?.trim() || work.lines?.length || work.notes?.length || work.translation?.length))
+    errors.push(`${label}: 仅列外部版本和书目时需要简介，正文、注释与译文应留空。`)
+  if (work.rights?.pending && (!Object.hasOwn(copyrightNotices, work.rights.pending) || local || work.edition))
+    errors.push(`${label}: 授权待核时须声明所涉版本，不能发布正文或加载外部全文。`)
+  if (work.mode !== 'full' && !work.rights?.pending && !work.edition)
+    errors.push(`${label}: 需要说明版权状态或可读版本。`)
+  if (work.mode !== 'full') {
+    const guide = [work.summary, work.idea, work.reason]
+    if (!work.subform || guide.some(text => typeof text !== 'string' || !text.trim()) || new Set(guide).size !== guide.length)
+      errors.push(`${label}: 推荐及外部版本需要分类、内容梗概、作品主旨和独立的推荐理由。`)
+  }
+  if (work.edition && (work.mode !== 'catalog' || !['local', 'partial', 'unavailable', 'standard', 'wikisource'].includes(work.edition.type)))
+    errors.push(`${label}: 目录的版本类型无效。`)
+  if (hasChapterEdition(work)) {
+    const { chapters, type, repo } = work.edition
+    if (!Array.isArray(chapters) || !chapters.length || chapters.some(chapter => typeof chapter !== 'string' || !chapter.trim()) || new Set(chapters).size !== chapters.length)
+      errors.push(`${label}: 在线版本需要完整且不重复的章节清单。`)
+    if (type === 'standard' && (work.language !== 'en' || !/^[\w-]+$/.test(repo || '') || !Array.isArray(chapters) || chapters.some(chapter => !/^[\w-]+$/.test(chapter))))
+      errors.push(`${label}: 英文阅读版的书目或章节标识无效。`)
+    if (type === 'wikisource' && !['zh', 'ja'].includes(work.language))
+      errors.push(`${label}: 维基文库版本需明确中文或日文语种。`)
+  }
+  if (work.edition?.type === 'local' && work.sourceCount && work.sourceCount !== countText(work))
+    errors.push(`${label}: 全文字数与底本不一致。`)
+  if (work.edition?.type === 'partial' && !work.edition.scope?.trim())
+    errors.push(`${label}: 选本须说明收录范围。`)
+  if (work.aliases && (!Array.isArray(work.aliases) || work.aliases.some(alias => typeof alias !== 'string' || !alias.trim())))
+    errors.push(`${label}: 异名须为有效题名。`)
   if (!Array.isArray(work.sources) || !work.sources.length || work.sources.some(source => !validSource(source)))
     errors.push(`${label}: 来源需要有名称和可访问 URL。`)
   if (!work.rights?.text)
@@ -59,11 +90,14 @@ for (const work of works) {
     errors.push(`${label}: 有译文但没有译者/译写署名。`)
   if (work.translation?.length && !work.rights?.translation)
     errors.push(`${label}: 有译文但没有译文权利说明。`)
-  if (work.mode === 'full' && work.translation?.length !== work.lines?.length)
+  const vernacular = work.vernacular === true && work.language === 'zh' && work.originalLanguage === 'zh' && local
+  if (work.vernacular && (!vernacular || work.translation?.length))
+    errors.push(`${label}: 白话原作仅适用于无需译解的中文全文。`)
+  if (local && !vernacular && work.translation?.length !== work.lines?.length)
     errors.push(`${label}: 原文和译文段落数量必须对应。`)
-  if (work.mode === 'full' && work.language === 'en' && !work.translation?.length)
+  if (local && work.language === 'en' && !work.translation?.length)
     errors.push(`${label}: 英文全文条目需要中文译文。`)
-  if (work.mode === 'full' && work.language === 'en' && !work.translationCredit)
+  if (local && work.language === 'en' && !work.translationCredit)
     errors.push(`${label}: 英文全文条目需要译文署名。`)
   if (work.language === 'en' && work.originalLanguage !== 'en' && (!work.englishTranslator || !work.englishEdition))
     errors.push(`${label}: 非英语原作英译须标明英译者与具体英文版本。`)
@@ -71,10 +105,12 @@ for (const work of works) {
     errors.push(`${label}: 长篇目录必须明确提供目录数组。`)
   if (work.mode === 'catalog' && !work.tocLabel)
     errors.push(`${label}: 目录条目须说明目录、选章或场景导览的范围。`)
-  if (work.mode === 'catalog' && work.translation?.length)
-    errors.push(`${label}: 目录条目不应作为完整译文展示。`)
-  if (work.mode === 'full' && work.form === 'novel')
-    errors.push(`${label}: 长篇小说应采用目录模式。`)
+  if (work.mode === 'catalog' && !catalogReason(work))
+    errors.push(`${label}: 请核对推荐理由。独立短诗不能按长篇处理。`)
+  if (work.mode === 'online' && (!work.sources?.[0] || work.sources[0].type === 'reference' || ['novel', 'drama'].includes(work.form)))
+    errors.push(`${label}: 外部版本须以可阅读或可收听的来源为首项，长篇、剧本使用目录。`)
+  if (work.mode === 'full' && ['novel', 'drama'].includes(work.form))
+    errors.push(`${label}: 长篇小说与戏剧应采用目录模式。`)
   if (work.mode === 'full' && work.form !== 'poetry' && countText(work) > fullTextLimit)
     errors.push(`${label}: 散文或短篇超过约 ${fullTextLimit.toLocaleString()} 个${work.language === 'zh' ? '汉字' : '词'}，应改为目录模式。`)
   const lines = work.lines || []
@@ -83,6 +119,8 @@ for (const work of works) {
     const text = typeof lines[note.line] === 'string' ? lines[note.line] : lines[note.line]?.text
     if (!note.id || noteIds.has(note.id))
       errors.push(`${label}: 注释需要独立且不重复的 ID。`)
+    if (note.reading && (!/^[\p{Script=Latin}\p{M} ]+$/u.test(note.reading) || note.reading.trim().split(/\s+/).length !== countText({ language: 'zh', lines: [note.quote] })))
+      errors.push(`${label}: 注释 ${note.id} 的拼音格式无效。`)
     noteIds.add(note.id)
     const validPosition = Number.isInteger(note.line) && note.line >= 0 && (note.occurrence === undefined || (Number.isInteger(note.occurrence) && note.occurrence >= 0))
     if (!validPosition || !text || !note.quote || !note.text || !noteRanges(text, [note], note.line).length)
@@ -91,7 +129,7 @@ for (const work of works) {
   for (let index = 0; index < lines.length; index++) {
     if (typeof lines[index] !== 'string')
       errors.push(`${label}: 原文段落必须是文本。`)
-    if (work.mode === 'full' && typeof lines[index] === 'string' && typeof work.translation?.[index] === 'string' && Boolean(lines[index].trim()) !== Boolean(work.translation[index].trim()))
+    if (local && typeof lines[index] === 'string' && typeof work.translation?.[index] === 'string' && Boolean(lines[index].trim()) !== Boolean(work.translation[index].trim()))
       errors.push(`${label}: 第 ${index + 1} 行的原文与译文空行不对应，或存在漏译。`)
     const ranges = typeof lines[index] === 'string' ? noteRanges(lines[index], work.notes || [], index) : []
     if (ranges.some((range, position) => position > 0 && range.start < ranges[position - 1].end))
@@ -105,6 +143,22 @@ for (const work of works) {
 
 const seenAuthors = new Set()
 for (const author of authors) {
+  const selected = works.filter(work => work.authorId === author.id)
+  if (!selected.length)
+    errors.push(`作者 ${author.id} 未关联任何作品。`)
+  if ((author.readingList && !Array.isArray(author.readingList)) || (author.pending && !Array.isArray(author.pending)))
+    errors.push(`作者 ${author.id} 的延伸书目和待考篇目应为数组。`)
+  const titles = new Set(selected.flatMap(work => [work.title, work.chineseTitle, ...(work.aliases || [])]).filter(title => typeof title === 'string').map(normaliseSearch))
+  const pending = Array.isArray(author.pending) ? author.pending : []
+  const readingList = Array.isArray(author.readingList) ? author.readingList : []
+  for (const title of [...readingList, ...pending.map(entry => entry?.title)]) {
+    const key = typeof title === 'string' ? normaliseSearch(title) : ''
+    if (!key || titles.has(key))
+      errors.push(`作者 ${author.id} 书目题名无效或已收录：${title}`)
+    titles.add(key)
+  }
+  if (pending.some(entry => !entry?.year || !entry?.note))
+    errors.push(`作者 ${author.id} 的待考篇目须说明年代和待核原因。`)
   if (seenAuthors.has(author.id))
     errors.push(`作者 ${author.id}: ID 重复。`)
   seenAuthors.add(author.id)
@@ -124,5 +178,10 @@ if (errors.length) {
   process.exitCode = 1
 }
 else {
-  console.log(`Validated ${works.length} works, ${authors.length} authors, and ${works.filter(work => work.mode === 'full').length} full texts.`)
+  const count = mode => works.filter(work => work.mode === mode).length
+  const references = authors.reduce((total, author) => total + (author.readingList?.length || 0), 0)
+  const pending = authors.reduce((total, author) => total + (author.pending?.length || 0), 0)
+  const texts = works.filter(hasLocalText).length
+  const unconfirmed = works.filter(work => work.rights.pending).length
+  console.log(`Validated ${works.length} works by ${authors.length} authors: ${count('full')} regular entries, ${count('online')} external editions, ${count('catalog')} guides. ${texts} local texts, ${unconfirmed} rights pending. Separately: ${references} reading suggestions, ${pending} pending titles.`)
 }

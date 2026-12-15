@@ -1,0 +1,54 @@
+{
+  "id": "fu-sheng-liu-ji",
+  "title": "浮生六记",
+  "authorId": "shen-fu",
+  "form": "essay",
+  "subform": "自传散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "家庭",
+    "回忆",
+    "闲适"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "沈复回忆与陈芸相识、成婚和出游的经历，也写他们怎样布置小院、结交朋友，又怎样经历生计困顿和家人离散。",
+  "idea": "平凡夫妇凭审美趣味经营共同生活，贫困与家族规矩又不断侵入两个人的小天地。",
+  "reason": "看陈芸如何安排一顿饭、借来一片花影，再读漂泊时的片段，日常小事就有了更深的重量。",
+  "lines": [],
+  "catalogReason": "book",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 浮生六记",
+      "url": "https://zh.wikisource.org/wiki/%E6%B5%AE%E7%94%9F%E5%85%AD%E8%A8%98",
+      "detail": "目录据修订版 1658169，正文按所选篇章从维基文库载入。本版收录传世四记，未收入后出的第五、六卷。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "浮生六記/卷一 閨房記樂",
+      "浮生六記/卷二 閑情記趣",
+      "浮生六記/卷三 坎坷記愁",
+      "浮生六記/卷四 浪遊記快"
+    ],
+    "scope": "本版收录传世四记，未收入后出的第五、六卷。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "闺房记乐",
+    "闲情记趣",
+    "坎坷记愁",
+    "浪游记快"
+  ],
+  "tocLabel": "通行本存世四记"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "zi-jin",
+  "title": "子衿",
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "相思",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "城楼上来回踱步的人，等了一天，像等了三月。",
+  "reason": "衣领与佩带勾勒出始终没有露面的人。",
+  "lines": [
+    "青青子衿，悠悠我心。",
+    "纵我不往，子宁不嗣音？",
+    "",
+    "青青子佩，悠悠我思。",
+    "纵我不往，子宁不来？",
+    "",
+    "挑兮达兮，在城阙兮。",
+    "一日不见，如三月兮！"
+  ],
+  "translation": [
+    "你那青青的衣领，让我心头牵挂不尽。",
+    "纵然我没有去，你难道不能捎个信？",
+    "",
+    "你那青青的佩带，让我思念悠悠。",
+    "纵然我没有去，你难道不能来？",
+    "",
+    "我来来回回踱着步，就在这城楼上。",
+    "一天没有见你，像隔了三个月啊！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zi-jin-note-1",
+      "line": 0,
+      "quote": "衿",
+      "text": "衣领。",
+      "reading": "jīn"
+    },
+    {
+      "id": "zi-jin-note-2",
+      "line": 1,
+      "quote": "嗣音",
+      "text": "接续音信。"
+    },
+    {
+      "id": "zi-jin-note-3",
+      "line": 6,
+      "quote": "挑兮达兮",
+      "text": "独自来回走动的样子。",
+      "reading": "tāo xī tà xī"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 子衿",
+      "url": "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E5%AD%90%E8%A1%BF",
+      "detail": "《子衿》全文，依通行本整理简体与标点，参见修订版 8738263。《国风·郑风》，三章。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "qi-jue-ji-nian-lu-xun",
+  "title": "七绝二首·纪念鲁迅八十寿辰",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言绝句（组诗）",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1961",
+  "topics": [
+    "创作",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "两首绝句纪念鲁迅诞辰八十周年，把写作、批评和时代处境放在一起看。",
+  "idea": "两首诗从鲁迅的写作谈到他面对压力时的态度，着眼于作家怎样坚持自己的判断。",
+  "reason": "把两首放在一起，分别圈出写人和写文章的词，再对照鲁迅《自题小像》，会读到两代人的呼应。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

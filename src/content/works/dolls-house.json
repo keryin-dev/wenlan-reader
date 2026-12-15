@@ -1,0 +1,60 @@
+{
+  "id": "dolls-house",
+  "title": "A Doll’s House",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "十九世纪",
+  "topics": [
+    "女性",
+    "婚姻",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "娜拉曾借钱为丈夫治病。一封要揭开借据秘密的信送进家门，她也开始重新衡量这些年的婚姻。",
+  "idea": "家庭里谁有资格决定何为爱、何为责任，关系到一个人能否独立作出判断。",
+  "reason": "从开场海尔茂对娜拉的昵称听到末场两人的长谈，称呼和语气的变化比剧情揭晓得更早。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · A Doll’s House",
+      "url": "https://standardebooks.org/ebooks/henrik-ibsen/a-dolls-house/r-farquharson-sharp",
+      "detail": "在线阅读版，依电子书书脊顺序分章。英译者 R. Farquharson Sharp。"
+    },
+    {
+      "label": "Project Gutenberg #2542 · A Doll’s House",
+      "url": "https://www.gutenberg.org/ebooks/2542",
+      "detail": "《玩偶之家》对应英文版本。英译者 R. Farquharson Sharp。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "henrik-ibsen_a-dolls-house_r-farquharson-sharp",
+    "chapters": [
+      "dramatis-personae",
+      "act-1",
+      "act-2",
+      "act-3"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "englishTranslator": "R. Farquharson Sharp",
+  "englishEdition": "Standard Ebooks · A Doll’s House",
+  "contents": [
+    "圣诞树与旧债",
+    "信箱里的秘密",
+    "夫妻间最后的谈话"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "玩偶之家"
+}

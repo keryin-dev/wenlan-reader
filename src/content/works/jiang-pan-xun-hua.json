@@ -1,0 +1,59 @@
+{
+  "id": "jiang-pan-xun-hua",
+  "title": "江畔独步寻花七绝句·其六",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春日",
+    "鸟鸣"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "小路没在花里，蝶与莺还在忙碌。",
+  "reason": "叠词让枝头花间的动静一阵阵传来。",
+  "lines": [
+    "黄四娘家花满蹊，",
+    "千朵万朵压枝低。",
+    "留连戏蝶时时舞，",
+    "自在娇莺恰恰啼。"
+  ],
+  "translation": [
+    "黄四娘家小路开满鲜花，",
+    "千朵万朵压得花枝低垂。",
+    "舍不得离开的蝴蝶不时起舞，",
+    "自在的小黄莺啼声正好。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "jiang-pan-xun-hua-note-1",
+      "line": 0,
+      "quote": "蹊",
+      "text": "小路。",
+      "reading": "xī"
+    },
+    {
+      "id": "jiang-pan-xun-hua-note-2",
+      "line": 3,
+      "quote": "恰恰",
+      "text": "形容鸟啼声和谐悦耳。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 江畔独步寻花七绝句·其六",
+      "url": "https://zh.wikisource.org/wiki/%E6%B1%9F%E7%95%94%E7%8D%A8%E6%AD%A5%E5%B0%8B%E8%8A%B1%E4%B8%83%E7%B5%B6%E5%8F%A5",
+      "detail": "《江畔独步寻花七绝句·其六》全文，依通行本整理简体与标点，参见修订版 2608717。第六首，取“蹊”“恰恰”读法。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

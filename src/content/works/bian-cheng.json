@@ -1,0 +1,46 @@
+{
+  "id": "bian-cheng",
+  "title": "边城",
+  "authorId": "shen-cong-wen",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1934",
+  "topics": [
+    "爱情",
+    "亲情",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "茶峒渡口的翠翠和祖父相依为命，端午相遇后的等待悄悄改变了小城。",
+  "idea": "人们出于善意留下的沉默，偏偏让相爱的人错过了彼此。",
+  "reason": "留心端午的龙舟、夜里的歌声和渡船往返。相似的场景每次重现，翠翠的心事都深了一层。",
+  "lines": [],
+  "catalogReason": "novella",
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 边城",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BE%B9%E5%9F%8E_(%E5%B0%8F%E8%AF%B4)",
+      "detail": "《边城》书目与背景资料，参见修订版 95485302。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "渡船和白塔",
+    "端午的相逢",
+    "山歌与误会",
+    "渡口的等待"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

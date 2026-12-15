@@ -1,0 +1,70 @@
+{
+  "id": "hound-baskervilles",
+  "title": "The Hound of the Baskervilles",
+  "authorId": "conan-doyle",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九至二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "十九至二十世纪",
+  "topics": [
+    "悬疑",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "荒原上的古老传说笼罩着一桩离奇死亡，华生先行调查，福尔摩斯另有安排。",
+  "idea": "恐惧会让传说显得可信，辨别证据需要暂时搁置自己最愿意相信的解释。",
+  "reason": "华生在荒原上的日记保留了许多尚未串起来的观察，读者有机会在福尔摩斯开口前试着还原现场。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Hound of the Baskervilles",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #2852 · The Hound of the Baskervilles",
+      "url": "https://www.gutenberg.org/ebooks/2852",
+      "detail": "《巴斯克维尔的猎犬》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "arthur-conan-doyle_the-hound-of-the-baskervilles",
+    "chapters": [
+      "dedication",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "家族传说",
+    "伦敦的警告",
+    "沼地来信",
+    "夜间追踪"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "巴斯克维尔的猎犬"
+}

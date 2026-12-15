@@ -1,0 +1,36 @@
+{
+  "id": "wu-lv-kan-shan",
+  "title": "五律·看山",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1955",
+  "topics": [
+    "山河",
+    "登高"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "诗人第三次登上杭州北高峰。山下是杭州城，近旁有飞凤亭边的树和桃花岭上吹来的风。",
+  "idea": "登临的乐趣既来自远望时开阔的眼界，也来自风吹到身上的一瞬清凉。",
+  "reason": "从俯瞰杭州到亭边树、岭上风，前两联的视野渐渐收拢。后面写到日常小事时，语气也轻松起来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "副编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

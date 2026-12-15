@@ -1,0 +1,58 @@
+{
+  "id": "liang-zhou-ci",
+  "title": "凉州词二首·其一",
+  "authorId": "wang-zhi-huan",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "山河",
+    "思乡"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "孤城、羌笛与关外吹不到的春风，写尽边地遥远。",
+  "reason": "",
+  "lines": [
+    "黄河远上白云间，",
+    "一片孤城万仞山。",
+    "羌笛何须怨杨柳，",
+    "春风不度玉门关。"
+  ],
+  "translation": [
+    "黄河远远上接白云，",
+    "一座孤城陷在万丈高山间。",
+    "羌笛何必吹起哀怨的折杨柳，",
+    "春风从来吹不过玉门关。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "liang-zhou-ci-note-1",
+      "line": 1,
+      "quote": "仞",
+      "text": "古代长度单位。"
+    },
+    {
+      "id": "liang-zhou-ci-note-2",
+      "line": 2,
+      "quote": "杨柳",
+      "text": "指《折杨柳》曲。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 凉州词二首·其一",
+      "url": "https://zh.wikisource.org/wiki/%E5%87%BA%E5%A1%9E_(%E7%8E%8B%E4%B9%8B%E6%B8%99)",
+      "detail": "《凉州词二首·其一》全文，依通行本整理简体与标点，参见修订版 12232643。底本题《出塞》，首句从“黄河远上”。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "qiu-pu-ge",
+  "title": "秋浦歌十七首·其十五",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "时间",
+    "忧乐"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "对镜看白发，竟看出三千丈的愁。",
+  "reason": "把愁绪化作尺丈可量的东西。",
+  "lines": [
+    "白发三千丈，",
+    "缘愁似个长。",
+    "不知明镜里，",
+    "何处得秋霜。"
+  ],
+  "translation": [
+    "白发足有三千丈，",
+    "只因忧愁才有这么长。",
+    "不知那面明镜里，",
+    "从哪里染来满头秋霜。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "qiu-pu-ge-note-1",
+      "line": 1,
+      "quote": "缘",
+      "text": "因为。"
+    },
+    {
+      "id": "qiu-pu-ge-note-2",
+      "line": 1,
+      "quote": "个",
+      "text": "如此、这般。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 秋浦歌十七首·其十五",
+      "url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E6%B5%A6%E6%AD%8C_(%E7%99%BD%E9%AB%AE%E4%B8%89%E5%8D%83%E4%B8%88)",
+      "detail": "《秋浦歌十七首·其十五》全文，依通行本整理简体与标点，参见修订版 1747981。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

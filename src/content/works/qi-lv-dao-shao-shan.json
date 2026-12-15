@@ -1,0 +1,27 @@
+{
+  "id": "qi-lv-dao-shao-shan",
+  "title": "七律·到韶山",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1959",
+  "topics": ["思乡", "回忆", "劳动"],
+  "mood": "still",
+  "mode": "online",
+  "summary": "久别后重回韶山，眼前景物唤起三十多年前的往事。尾联的稻田和归人又把读者带回当下。",
+  "idea": "返乡的喜悦中有对离去者的追思，眼前的劳作场景也承接着诗人对故乡未来的期待。",
+  "reason": "开篇写阔别的年数，结尾却落在一个黄昏。几十年的光阴怎样收拢到田野里，值得细读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": ["诗前小序与首联的时间跨度", "中间两联回望乡人经历", "尾联由远处的稻浪写到近处的人"],
+  "sources": [
+    { "label": "中华诗库 · 七律·到韶山", "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#26", "detail": "《毛泽东诗词选》第 26 篇，署 1959 年 6 月，附小序。" }
+  ],
+  "rights": { "pending": "original", "text": "文澜选读仅提供书目信息和自编导读，原文权利归原权利人。" }
+}

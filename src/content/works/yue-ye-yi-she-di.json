@@ -1,0 +1,68 @@
+{
+  "id": "yue-ye-yi-she-di",
+  "title": "月夜忆舍弟",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "月夜",
+    "亲情",
+    "战乱"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "秋夜戍鼓响起，诗人想起散在各地的弟弟。",
+  "reason": "明明是同一轮月亮，偏说故乡那轮更明。",
+  "lines": [
+    "戍鼓断人行，",
+    "边秋一雁声。",
+    "露从今夜白，",
+    "月是故乡明。",
+    "有弟皆分散，",
+    "无家问死生。",
+    "寄书长不达，",
+    "况乃未休兵。"
+  ],
+  "translation": [
+    "戍楼鼓响路上断了行人，",
+    "边地秋夜传来一声孤雁。",
+    "今夜起露水便白了，",
+    "月亮还是故乡的明亮。",
+    "弟弟们全都离散，",
+    "家也没了无处打听生死。",
+    "寄出的信总是送不到，",
+    "何况眼下战事还没停。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "yue-ye-yi-she-di-note-1",
+      "line": 0,
+      "quote": "戍鼓",
+      "text": "驻守边地的军鼓。",
+      "reading": "shù gǔ"
+    },
+    {
+      "id": "yue-ye-yi-she-di-note-2",
+      "line": 7,
+      "quote": "休兵",
+      "text": "停止战事。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 月夜忆舍弟",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%88%E5%A4%9C%E6%86%B6%E8%88%8D%E5%BC%9F",
+      "detail": "《月夜忆舍弟》全文，依通行本整理简体与标点，参见修订版 1439435。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

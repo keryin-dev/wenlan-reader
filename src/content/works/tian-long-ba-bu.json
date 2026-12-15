@@ -1,0 +1,45 @@
+{
+  "id": "tian-long-ba-bu",
+  "title": "天龙八部",
+  "authorId": "jin-yong",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1963 年起连载",
+  "topics": [
+    "身份",
+    "选择",
+    "家国"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "段誉、萧峰和虚竹的经历交汇，身世与族群之争一次次改变他们对自己的理解。",
+  "idea": "身世与族群划定的界限常同亲情、友谊相冲突。知道自己从哪里来，也未必知道应当如何选择。",
+  "reason": "三位主人公对身世的所知各不相同，等故事线交汇时，先前的偶遇和误会都会长出新的因果。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 天龙八部",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%BE%99%E5%85%AB%E9%83%A8_(%E5%B0%8F%E8%AF%B4)",
+      "detail": "《天龙八部》书目与背景资料，参见修订版 95162975。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "大理段誉",
+    "杏子林的身世之谜",
+    "虚竹的际遇",
+    "雁门关的抉择"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

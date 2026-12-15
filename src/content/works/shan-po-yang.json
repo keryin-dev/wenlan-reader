@@ -1,0 +1,66 @@
+{
+  "id": "shan-po-yang",
+  "title": "山坡羊·潼关怀古",
+  "authorId": "zhang-yang-hao",
+  "form": "poetry",
+  "subform": "散曲",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "兴亡",
+    "怀古",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "潼关山河险固，往日宫阙却尽成尘土，曲子最后问到百姓的日子。",
+  "reason": "",
+  "lines": [
+    "峰峦如聚，波涛如怒，",
+    "山河表里潼关路。",
+    "望西都，意踌躇。",
+    "伤心秦汉经行处，",
+    "宫阙万间都做了土。",
+    "兴，百姓苦；",
+    "亡，百姓苦。"
+  ],
+  "translation": [
+    "山峰像从四方聚合，河涛像在发怒，",
+    "潼关路上内有山外有河。",
+    "遥望长安，思绪翻腾。",
+    "经过秦汉故地叫人伤心，",
+    "万间宫殿全都成了尘土。",
+    "王朝兴起，百姓受苦，",
+    "王朝灭亡，百姓也受苦。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shan-po-yang-note-1",
+      "line": 2,
+      "quote": "西都",
+      "text": "指长安。"
+    },
+    {
+      "id": "shan-po-yang-note-2",
+      "line": 2,
+      "quote": "踌躇",
+      "text": "这里指思绪万千。",
+      "reading": "chóu chú"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 山坡羊·潼关怀古",
+      "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E5%9D%A1%E7%BE%8A_%E6%BD%BC%E9%97%9C%E6%87%B7%E5%8F%A4",
+      "detail": "《山坡羊·潼关怀古》全文，依通行本整理简体与标点，参见修订版 2195842。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "chun-ye-luo-cheng",
+  "title": "春夜洛城闻笛",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春夜",
+    "思乡"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "一支不知来处的笛曲传遍洛城。",
+  "reason": "笛声从一家传向全城，思乡也从一人推及众人。",
+  "lines": [
+    "谁家玉笛暗飞声，",
+    "散入春风满洛城。",
+    "此夜曲中闻折柳，",
+    "何人不起故园情？"
+  ],
+  "translation": [
+    "谁家的玉笛悄悄送来歌声，",
+    "融进春风飘满洛阳城。",
+    "今夜听见曲中那一段折杨柳，",
+    "谁能不生出怀念故乡的情意？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "chun-ye-luo-cheng-note-1",
+      "line": 2,
+      "quote": "折柳",
+      "text": "指古曲《折杨柳》，常用以寄托离别之情。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 春夜洛城闻笛",
+      "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E5%A4%9C%E6%B4%9B%E5%9F%8E%E8%81%9E%E7%AC%9B",
+      "detail": "《春夜洛城闻笛》全文，依通行本整理简体与标点，参见修订版 2503710。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

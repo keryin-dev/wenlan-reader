@@ -1,0 +1,65 @@
+{
+  "id": "huan-xi-sha-shui-nian",
+  "title": "浣溪沙·谁念西风独自凉",
+  "authorId": "na-lan",
+  "form": "poetry",
+  "subform": "词·浣溪沙",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "哀悼",
+    "回忆",
+    "爱情"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "黄叶满窗的傍晚，词人想起从前睡醒、读书和泼茶的日子。",
+  "reason": "",
+  "lines": [
+    "谁念西风独自凉，",
+    "萧萧黄叶闭疏窗，",
+    "沉思往事立残阳。",
+    "",
+    "被酒莫惊春睡重，",
+    "赌书消得泼茶香，",
+    "当时只道是寻常。"
+  ],
+  "translation": [
+    "谁惦记我独自在西风里受凉，",
+    "黄叶萧萧，我合上格子疏朗的窗，",
+    "在夕阳里站着，出神地想着往事。",
+    "",
+    "酒后酣睡的春日，你不忍把我惊醒，",
+    "比试谁记得书里的句子，笑得茶泼出来，满室生香，",
+    "那时却只当是平常。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "huan-xi-sha-shui-nian-note-1",
+      "line": 4,
+      "quote": "被酒",
+      "text": "醉酒。"
+    },
+    {
+      "id": "huan-xi-sha-shui-nian-note-2",
+      "line": 5,
+      "quote": "赌书",
+      "text": "化用李清照和赵明诚以书中典故所在卷页较胜负的故事。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 浣溪沙·谁念西风独自凉",
+      "url": "https://zh.wikisource.org/wiki/%E6%B5%A3%E6%BA%AA%E6%B2%99_(%E8%AA%B0%E5%BF%B5%E8%A5%BF%E9%A2%A8%E7%8D%A8%E8%87%AA%E6%B6%BC)",
+      "detail": "《浣溪沙·谁念西风独自凉》全文，依通行本整理简体与标点，参见修订版 1317549。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

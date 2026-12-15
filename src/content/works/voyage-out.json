@@ -1,0 +1,81 @@
+{
+  "id": "voyage-out",
+  "title": "The Voyage Out",
+  "chineseTitle": "远航",
+  "authorId": "virginia-woolf",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1915",
+  "topics": [
+    "航海",
+    "女性",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "雷切尔乘父亲的船前往南美。离开熟悉的家庭生活后，她在旅伴的谈话、音乐与初恋中摸索自己的愿望。",
+  "idea": "成长中的雷切尔接触爱情和社交规矩，也开始怀疑旁人替她安排的女性人生。",
+  "reason": "船上初识和旅馆里的闲谈常有一层没说出口的意思。顺着人物短暂的走神读，能看到伍尔夫早期对意识的描写。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海船上的陌生旅客",
+    "圣玛丽娜的英国人",
+    "钢琴、谈话与订婚",
+    "热病中的意识与岸上的日常"
+  ],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Voyage Out",
+      "url": "https://standardebooks.org/ebooks/virginia-woolf/the-voyage-out",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #144 · The Voyage Out",
+      "url": "https://www.gutenberg.org/ebooks/144",
+      "detail": "伍尔夫首部长篇小说，初版于 1915 年。链接为英文原著的电子版。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "virginia-woolf_the-voyage-out",
+    "chapters": [
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15",
+      "chapter-16",
+      "chapter-17",
+      "chapter-18",
+      "chapter-19",
+      "chapter-20",
+      "chapter-21",
+      "chapter-22",
+      "chapter-23",
+      "chapter-24",
+      "chapter-25",
+      "chapter-26",
+      "chapter-27"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  }
+}

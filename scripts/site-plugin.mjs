@@ -1,45 +1,60 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { countText, normaliseCountry, readingMinutes, topicGroupsForWork } from '../src/lib/reading.js'
+import { buildCatalog, buildSearchData } from '../src/lib/catalog.js'
+import { copyrightNotice, countText, guideSections, hasLocalText, readingMinutes, readingNotice, sourceHeading, sourceLabel } from '../src/lib/reading.js'
 import { escapeHtml as e, readContent } from './content.mjs'
+
+function staticReading(work, author) {
+  const paragraphs = lines => lines.map(line => `<p>${e(line)}</p>`).join('')
+  const isFull = hasLocalText(work)
+  const title = work.chineseTitle ? `《${e(work.chineseTitle)}》` : ''
+  const overview = work.mode === 'full'
+    ? `<p>${title}${e(work.summary)}</p>`
+    : `${title}<dl>${guideSections(work).map(section => `<dt>${e(section.title)}</dt><dd>${e(section.text)}</dd>`).join('')}</dl>`
+  const guide = work.contents?.length
+    ? `<h2>${e(work.tocLabel)}</h2><ol>${work.contents.map(entry => `<li>${e(typeof entry === 'string' ? entry : entry.label || entry.title)}</li>`).join('')}</ol>`
+    : ''
+  const notice = [work.edition?.chapters && work.edition.scope, readingNotice(work), copyrightNotice(work)].filter(Boolean)
+  const body = paragraphs(notice) + (isFull ? paragraphs(work.lines) : '') + guide
+  const translation = work.translation?.length
+    ? `<details lang="zh-CN"><summary>译文 · ${e(work.translationCredit)}</summary>${paragraphs(work.translation)}</details>`
+    : ''
+  const edition = work.englishTranslator ? `<p>英译：${e(work.englishTranslator)} · ${e(work.englishEdition)}</p>` : ''
+  const sources = work.sources.map((source) => {
+    return `<p><a href="${e(source.url)}">${work.mode === 'full' ? '' : `${sourceLabel(source, work)} · `}${e(source.label)}</a></p>`
+  }).join('')
+  return `<main class="static-reading"><a href="/">文澜选读 · 返回书房</a><article lang="${e(work.language)}"><h1>${e(work.title)}</h1><p>${e(author.name)} · ${e(work.yearLabel || work.era)}</p><div lang="zh-CN">${overview}</div>${body}${translation}<details><summary>${work.mode === 'full' ? '来源与版本' : sourceHeading(work)}</summary>${edition}${sources}</details><details lang="zh-CN"><summary>版权与使用说明</summary><p>本站仅供学习交流使用。原作、译文与录音的权利归各自权利人所有，转载前请核对授权。</p><p>${e(work.rights.text)}</p></details></article><noscript>启用 JavaScript 可使用分章阅读、拼音、注释和检索。</noscript></main>`
+}
 
 export function literaturePlugin() {
   const { works, authors } = readContent()
+  const { home, daily } = JSON.parse(readFileSync('src/content/featured.json', 'utf8'))
   const authorMap = new Map(authors.map(author => [author.id, author]))
   let pinyin = {}
   try {
     pinyin = JSON.parse(readFileSync('src/content/pinyin.generated.json', 'utf8'))
   }
   catch { /* First content build. */ }
-  const index = works.map(work => ({
-    ...Object.fromEntries(['id', 'title', 'originalTitle', 'authorId', 'form', 'subform', 'language', 'originalLanguage', 'era', 'yearLabel', 'topics', 'mood', 'mode', 'summary'].map(key => [key, work[key]])),
-    country: normaliseCountry(work.country),
-    topicGroups: topicGroupsForWork(work),
-    authorName: authorMap.get(work.authorId)?.name || '',
-    authorOriginalName: authorMap.get(work.authorId)?.originalName || '',
-    authorCountry: normaliseCountry(authorMap.get(work.authorId)?.country),
-    authorRegion: authorMap.get(work.authorId)?.region || '',
-    authorEra: authorMap.get(work.authorId)?.era || '',
-    preview: work.lines?.[0] || work.summary,
-    minutes: readingMinutes(work),
-    textCount: countText(work),
-  }))
-  const docs = works.map(work => ({ id: work.id, text: [...(work.lines || []), ...(work.translation || [])].join(' ') }))
-  const indexPayload = { works: index, authors: authors.map(({ id, name, originalName, country, region, era, years, summary }) => ({ id, name, originalName, country: normaliseCountry(country), region, era, years, summary })) }
+  function workData(work) {
+    const { id, name, country, region, era, years, summary } = authorMap.get(work.authorId)
+    const author = { id, name, country, region, era, years, summary }
+    return JSON.stringify({ ...work, pinyin: pinyin[work.id] || [], author, minutes: readingMinutes(work), textCount: countText(work) })
+  }
   const resources = new Map([
-    ['search.json', JSON.stringify(docs)],
-    ...works.map(work => [`works/${work.id}.json`, JSON.stringify({ ...work, pinyin: pinyin[work.id] || [], author: authorMap.get(work.authorId), minutes: readingMinutes(work), textCount: countText(work) })]),
+    ['catalog.json', JSON.stringify(buildCatalog(works, authors, daily))],
+    ['search.json', JSON.stringify(buildSearchData(works, authors))],
+    ...works.map(work => [`works/${work.id}.json`, workData(work)]),
     ...authors.map(author => [`authors/${author.id}.json`, JSON.stringify(author)]),
   ])
+  function withInitialWork(html, id) {
+    const data = resources.get(`works/${id}.json`) || resources.get(`works/${home}.json`)
+    return html.replace('</body>', () => `<script type="application/json" id="initial-work">${data.replaceAll('<', '\\u003c')}</script>\n  </body>`)
+  }
   return {
     name: 'wenlan-static-content',
-    resolveId(id) {
-      if (id === 'virtual:wenlan-index')
-        return '\0wenlan-index'
-    },
-    load(id) {
-      if (id === '\0wenlan-index')
-        return `export const works=${JSON.stringify(indexPayload.works)}; export const authors=${JSON.stringify(indexPayload.authors)};`
+    transformIndexHtml(html, context) {
+      if (context.server)
+        return withInitialWork(html, context.originalUrl?.match(/^\/works\/([^/?]+)/)?.[1])
     },
     configureServer(server) {
       server.middlewares.use((request, response, next) => {
@@ -50,8 +65,8 @@ export function literaturePlugin() {
         response.end(resources.get(key))
       })
       server.watcher.add(resolve('src/content'))
-      server.watcher.on('change', (path) => {
-        if (/src\/content\/.+\.json$/.test(path))
+      server.watcher.on('all', (event, path) => {
+        if (['change', 'add', 'unlink'].includes(event) && /src\/content\/.+\.json$/.test(path))
           void server.restart()
       })
     },
@@ -63,13 +78,14 @@ export function literaturePlugin() {
       handler(options) {
         const outputDirectory = resolve(options.dir || 'dist')
         const template = readFileSync(resolve(outputDirectory, 'index.html'), 'utf8')
+        writeFileSync(resolve(outputDirectory, 'index.html'), withInitialWork(template, home))
         for (const work of works) {
           const author = authorMap.get(work.authorId)
-          const body = `<main class="static-reading"><a href="/">文澜选读 · 返回书房</a><article lang="${e(work.language)}"><h1>${e(work.title)}</h1><p>${e(author?.name)} · ${e(work.yearLabel)}</p><p>${e(work.summary)}</p>${work.mode === 'full' ? (work.lines || []).map(line => `<p>${e(line)}</p>`).join('') : ''}${work.mode === 'catalog' ? `<h2>${e(work.tocLabel || '目录')}</h2><ol>${(work.contents || []).map(entry => `<li>${e(typeof entry === 'string' ? entry : entry.label || entry.title)}</li>`).join('')}</ol>` : ''}${work.translation?.length ? `<details><summary>译文 · ${e(work.translationCredit)}</summary>${work.translation.map(line => `<p>${e(line)}</p>`).join('')}</details>` : ''}<h2>版本与来源</h2>${work.sources.map(source => `<p><a href="${e(source.url)}">${e(source.label)}</a></p>`).join('')}</article><noscript>启用 JavaScript 可使用拼音、注释和检索。</noscript></main>`
-          const html = template.replace(/<title>.*?<\/title>/, `<title>${e(work.title)} · ${e(author?.name)} — 文澜选读</title>`).replace('<div id="app"></div>', `<div id="app">${body}</div>`)
+          const html = template.replace(/<title>.*?<\/title>/, () => `<title>${e(work.title)} · ${e(author.name)} — 文澜选读</title>`)
+            .replace('<div id="app"></div>', () => `<div id="app">${staticReading(work, author)}</div>`)
           const workDirectory = resolve(outputDirectory, 'works', work.id)
           mkdirSync(workDirectory, { recursive: true })
-          writeFileSync(resolve(workDirectory, 'index.html'), html)
+          writeFileSync(resolve(workDirectory, 'index.html'), withInitialWork(html, work.id))
         }
       },
     },

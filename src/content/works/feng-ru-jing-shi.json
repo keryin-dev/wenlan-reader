@@ -1,0 +1,58 @@
+{
+  "id": "feng-ru-jing-shi",
+  "title": "逢入京使",
+  "authorId": "cen-shen",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "思乡",
+    "远行"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "两骑相逢没有纸笔，一句报平安就是全部家书。",
+  "reason": "",
+  "lines": [
+    "故园东望路漫漫，",
+    "双袖龙钟泪不干。",
+    "马上相逢无纸笔，",
+    "凭君传语报平安。"
+  ],
+  "translation": [
+    "向东望故乡道路漫长，",
+    "双袖湿透眼泪还不曾干。",
+    "骑马相逢手边没有纸笔，",
+    "请你带句话回家报个平安。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "feng-ru-jing-shi-note-1",
+      "line": 1,
+      "quote": "龙钟",
+      "text": "这里形容涕泪淋漓。"
+    },
+    {
+      "id": "feng-ru-jing-shi-note-2",
+      "line": 3,
+      "quote": "凭",
+      "text": "托付、请。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 逢入京使",
+      "url": "https://zh.wikisource.org/wiki/%E9%80%A2%E5%85%A5%E4%BA%AC%E4%BD%BF",
+      "detail": "《逢入京使》全文，依通行本整理简体与标点，参见修订版 1982641。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

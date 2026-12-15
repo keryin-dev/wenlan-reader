@@ -1,0 +1,51 @@
+{
+  "id": "cha-guan",
+  "title": "茶馆",
+  "authorId": "lao-she",
+  "form": "drama",
+  "subform": "话剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1957",
+  "topics": [
+    "社会",
+    "兴衰",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "裕泰茶馆的掌柜王利发一次次改良生意，三幕戏里进出同一扇门的客人已换了几代。",
+  "idea": "一间茶馆勉力维持生计的过程，映出几代普通人在动荡中越来越窄的出路。",
+  "reason": "三幕都回到裕泰茶馆。认一认换了身份又出现的人，再看看墙上的告示，时代的变化就有了形状。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基文库 · 茶馆",
+      "url": "https://zh.wikisource.org/wiki/%E8%8C%B6%E9%A6%86",
+      "detail": "目录据修订版 12962252，正文按所选篇章从维基文库载入。"
+    }
+  ],
+  "edition": {
+    "type": "wikisource",
+    "chapters": [
+      "茶馆/序幕",
+      "茶馆/第一幕",
+      "茶馆/第二幕",
+      "茶馆/第三幕"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线阅读按章载入维基文库的简体显示版本，原作及整理本的使用条件见来源页。"
+  },
+  "contents": [
+    "晚清的茶客与常四爷",
+    "民国初年的改良与生计",
+    "抗战胜利后的茶馆与老友"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

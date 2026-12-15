@@ -1,0 +1,45 @@
+{
+  "id": "ping-fan-de-shi-jie",
+  "title": "平凡的世界",
+  "authorId": "lu-yao",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1986–1988",
+  "topics": [
+    "劳动",
+    "家庭",
+    "奋斗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "陕北孙家兄弟一个留在村庄，一个走向城市，生活的选择牵动整个家庭。",
+  "idea": "少安和少平对尊严与出路各有理解，劳动、亲情和求知的愿望不断改变他们的人生选择。",
+  "reason": "沿着兄弟二人走过的村庄、学校与矿区读，时代的转折便能落实到一顿饭、一次借钱和一封信上。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 平凡的世界",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%87%A1%E7%9A%84%E4%B8%96%E7%95%8C",
+      "detail": "《平凡的世界》书目与背景资料，参见修订版 86978879。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "双水村与县城学校",
+    "少安的砖厂",
+    "少平的矿区生活",
+    "两代人的选择"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

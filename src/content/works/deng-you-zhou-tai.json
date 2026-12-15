@@ -1,0 +1,53 @@
+{
+  "id": "deng-you-zhou-tai",
+  "title": "登幽州台歌",
+  "authorId": "chen-zi-ang",
+  "form": "poetry",
+  "subform": "古体诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "时间",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "登台远望，向前向后都是无边的时间。",
+  "reason": "",
+  "lines": [
+    "前不见古人，",
+    "后不见来者。",
+    "念天地之悠悠，",
+    "独怆然而涕下！"
+  ],
+  "translation": [
+    "往前望不见古代的贤人，",
+    "往后也望不见后来的人。",
+    "想到天地这样辽阔久远，",
+    "独自悲伤得落下泪来！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "deng-you-zhou-tai-note-1",
+      "line": 3,
+      "quote": "怆然",
+      "text": "悲伤的样子。",
+      "reading": "chuàng rán"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 登幽州台歌",
+      "url": "https://zh.wikisource.org/wiki/%E7%99%BB%E5%B9%BD%E5%B7%9E%E8%87%BA%E6%AD%8C",
+      "detail": "《登幽州台歌》全文，依通行本整理简体与标点，参见修订版 1981897。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

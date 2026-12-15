@@ -1,0 +1,89 @@
+{
+  "id": "wuthering-heights",
+  "title": "Wuthering Heights",
+  "authorId": "emily-bronte",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "维多利亚时期",
+  "country": "United Kingdom",
+  "yearLabel": "维多利亚时期",
+  "topics": [
+    "爱情",
+    "家族",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "访客听管家追述荒原上两座宅院间的爱与报复，两代人的故事相互映照。",
+  "idea": "强烈的依恋一旦与占有和报复缠在一起，伤害便会从一代人延续到下一代。",
+  "reason": "洛克伍德听耐莉讲述往事，读者隔着两层目光认识主人公。留意谁在替别人解释感情，故事会更耐人寻味。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Wuthering Heights",
+      "url": "https://standardebooks.org/ebooks/emily-bronte/wuthering-heights",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #768 · Wuthering Heights",
+      "url": "https://www.gutenberg.org/ebooks/768",
+      "detail": "《呼啸山庄》对应英文版本。下列导读由本站编写。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "emily-bronte_wuthering-heights",
+    "chapters": [
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15",
+      "chapter-16",
+      "chapter-17",
+      "chapter-18",
+      "chapter-19",
+      "chapter-20",
+      "chapter-21",
+      "chapter-22",
+      "chapter-23",
+      "chapter-24",
+      "chapter-25",
+      "chapter-26",
+      "chapter-27",
+      "chapter-28",
+      "chapter-29",
+      "chapter-30",
+      "chapter-31",
+      "chapter-32",
+      "chapter-33",
+      "chapter-34"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "洛克伍德的借宿",
+    "凯瑟琳的选择",
+    "希斯克利夫的归来",
+    "下一代的相遇"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）",
+  "chineseTitle": "呼啸山庄"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "die-lian-hua-ting-zhou",
+  "title": "蝶恋花·从汀州向长沙",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·蝶恋花",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1930",
+  "topics": [
+    "行旅",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "online",
+  "summary": "夏日行军的近景和湘赣两地的消息在上下片中相接。",
+  "idea": "远行者对故地的牵挂和对眼前局势的判断，同时落在通往长沙的路上。",
+  "reason": "先听开头几种声响怎样汇成行进的节奏，再看下片的地名怎样把视野从一条山路推向湘赣两省。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "中华诗库 · 蝶恋花·从汀州向长沙",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#8",
+      "detail": "《毛泽东诗词选》第 8 篇。"
+    },
+    {
+      "label": "中央文献出版社 · 毛泽东诗词集",
+      "type": "audio",
+      "url": "https://www.zywxpress.com/yss/mzdscj/",
+      "detail": "正编音频目录，按题名查找。"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供题名、自编简介和外部版本入口。原作与朗读的权利归各自权利人。"
+  }
+}

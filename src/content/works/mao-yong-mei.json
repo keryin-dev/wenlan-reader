@@ -1,0 +1,54 @@
+{
+  "id": "mao-yong-mei",
+  "title": "卜算子·咏梅",
+  "authorId": "mao-ze-dong",
+  "form": "poetry",
+  "subform": "词·卜算子",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1961",
+  "topics": [
+    "咏物",
+    "雪",
+    "品格"
+  ],
+  "mood": "snow",
+  "mode": "online",
+  "summary": "读陆游同调咏梅词后所作，梅花的处境和心情在两首词中各有不同。",
+  "idea": "梅花在严寒中先开，又愿意隐入群芳。词人借报春的花写迎接变化、与人分享喜悦的心情。",
+  "reason": "和陆游的同调词对读最有意思。两首都写风雨中的梅花，却让花在结尾作出很不同的选择。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "中共中央党史和文献研究院 · 咏梅对读",
+      "url": "https://www.dswxyjy.org.cn/n1/2019/0709/c427758-31222441.html",
+      "detail": "李琦撰文，附毛泽东及陆游两首同调词。"
+    },
+    {
+      "label": "中华诗库 · 卜算子·咏梅",
+      "url": "https://www.shigeku.com/shiku/gs/maozedong.htm#32",
+      "detail": "《毛泽东诗词选》第 32 篇。"
+    },
+    {
+      "label": "维基百科 · 卜算子·咏梅",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9C%E7%AE%97%E5%AD%90%C2%B7%E5%92%8F%E6%A2%85",
+      "detail": "《卜算子·咏梅》书目与背景资料，参见修订版 93899951。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "上片冰雪与花枝",
+    "下片报春与群芳",
+    "与陆游同题词对读"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

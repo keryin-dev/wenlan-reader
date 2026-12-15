@@ -1,0 +1,45 @@
+{
+  "id": "wei-cheng",
+  "title": "围城",
+  "authorId": "qian-zhong-shu",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1947",
+  "topics": [
+    "讽刺",
+    "婚姻",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "方鸿渐从回国的轮船走进大学和婚姻，身边人总在打量别人拥有的生活。",
+  "idea": "方鸿渐不断把希望寄托在下一段关系和下一份差事上，处境一变，他又看见新的束缚。",
+  "reason": "从那张文凭到三闾大学的聘任，人物说得最体面的时候常常最露怯，叙述者的比喻尤其值得慢读。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "维基百科 · 围城",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9B%B4%E5%9F%8E_(%E5%B0%8F%E8%AF%B4)",
+      "detail": "《围城》书目与背景资料，参见修订版 95813415。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "仅提供书目信息和文澜选读编写的导读，不收录正文或第三方译文。外部版本的使用以来源页说明为准。"
+  },
+  "contents": [
+    "海上归途与假文凭",
+    "上海的情感纠葛",
+    "三闾大学的人事",
+    "婚姻里的时差"
+  ],
+  "tocLabel": "阅读线索（本站编写，非原书目录）"
+}

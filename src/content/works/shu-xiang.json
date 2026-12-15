@@ -1,0 +1,74 @@
+{
+  "id": "shu-xiang",
+  "title": "蜀相",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "怀古",
+    "成都",
+    "家国"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "寻到武侯祠时，只见空阶春草，隔叶黄鹂。",
+  "reason": "中间两联用眼前春色照见史书中的一生。",
+  "lines": [
+    "丞相祠堂何处寻？",
+    "锦官城外柏森森。",
+    "映阶碧草自春色，",
+    "隔叶黄鹂空好音。",
+    "三顾频烦天下计，",
+    "两朝开济老臣心。",
+    "出师未捷身先死，",
+    "长使英雄泪满襟。"
+  ],
+  "translation": [
+    "到哪里去找诸葛丞相的祠堂？",
+    "成都城外柏树长得深密。",
+    "绿草映着台阶自呈春色，",
+    "黄鹂隔着树叶白白唱得动听。",
+    "三次登门反复问的是天下大计，",
+    "辅佐两代君主尽的是老臣之心。",
+    "北伐尚未取胜人已先逝，",
+    "从此常使英雄们泪湿衣襟。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shu-xiang-note-1",
+      "line": 1,
+      "quote": "锦官城",
+      "text": "成都的别称。"
+    },
+    {
+      "id": "shu-xiang-note-2",
+      "line": 5,
+      "quote": "开济",
+      "text": "辅助开国并扶持后主。"
+    },
+    {
+      "id": "shu-xiang-note-3",
+      "line": 5,
+      "quote": "两朝",
+      "text": "蜀汉先主和后主两代。",
+      "reading": "liǎng cháo"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 蜀相",
+      "url": "https://zh.wikisource.org/wiki/%E8%9C%80%E7%9B%B8",
+      "detail": "《蜀相》全文，依通行本整理简体与标点，参见修订版 1908040。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

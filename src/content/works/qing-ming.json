@@ -1,0 +1,59 @@
+{
+  "id": "qing-ming",
+  "title": "清明",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "春日",
+    "细雨",
+    "行旅"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "清明雨里，牧童一指，行人便有了去处。",
+  "reason": "",
+  "lines": [
+    "清明时节雨纷纷，",
+    "路上行人欲断魂。",
+    "借问酒家何处有？",
+    "牧童遥指杏花村。"
+  ],
+  "translation": [
+    "清明时节细雨纷纷，",
+    "路上行人愁得失魂落魄。",
+    "请问哪里有家酒馆？",
+    "牧童远远指向杏花村。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "qing-ming-note-1",
+      "line": 2,
+      "quote": "借问",
+      "text": "请问。"
+    },
+    {
+      "id": "qing-ming-note-2",
+      "line": 1,
+      "quote": "断魂",
+      "text": "形容极为伤感。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 清明",
+      "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E6%98%8E_(%E6%9D%9C%E7%89%A7)",
+      "detail": "《清明》全文，依通行本整理简体与标点，参见修订版 2441564。依《千家诗》传统署名，归属有争议。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

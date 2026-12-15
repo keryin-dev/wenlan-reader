@@ -1,0 +1,52 @@
+{
+  "id": "zeng-hua-qing",
+  "title": "赠花卿",
+  "authorId": "du-fu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "感官",
+    "成都"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "音乐一半随江风，一半入云。",
+  "reason": "末句的问话在赞叹之外留出了弦外之音。",
+  "lines": [
+    "锦城丝管日纷纷，",
+    "半入江风半入云。",
+    "此曲只应天上有，",
+    "人间能得几回闻？"
+  ],
+  "translation": [
+    "成都城里弦管之声整日繁密，",
+    "一半飘进江风一半飞入云端。",
+    "这样的曲子只该天上才有，",
+    "人间能有几回机会听到？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "zeng-hua-qing-note-1",
+      "line": 0,
+      "quote": "丝管",
+      "text": "弦乐和管乐，这里泛指音乐。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "维基文库 · 赠花卿",
+      "url": "https://zh.wikisource.org/wiki/%E8%B4%88%E8%8A%B1%E5%8D%BF",
+      "detail": "《赠花卿》全文，依通行本整理简体与标点，参见修订版 1567961。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

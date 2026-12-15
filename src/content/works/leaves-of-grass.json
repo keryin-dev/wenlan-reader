@@ -1,0 +1,95 @@
+{
+  "id": "leaves-of-grass",
+  "title": "Leaves of Grass",
+  "authorId": "walt-whitman",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "19th century",
+  "country": "United States",
+  "yearLabel": "1855年初版",
+  "topics": [
+    "自然",
+    "劳动",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗集中的声音穿行于城市、海岸和田野，既书写个人的身体，也倾听众多劳动者的歌声。",
+  "idea": "诗人从身体和劳动写到共同生活，尝试让各行各业的人都能在诗中拥有声音。",
+  "reason": "可以从短诗进入，再朗读《自我之歌》的长句。排比不断伸展，一张平常的名单也能读出呼吸和节奏。",
+  "lines": [],
+  "translation": [],
+  "translationCredit": "",
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Leaves of Grass",
+      "url": "https://standardebooks.org/ebooks/walt-whitman/leaves-of-grass",
+      "detail": "在线阅读版，依电子书书脊顺序分章。"
+    },
+    {
+      "label": "Project Gutenberg #1322 · Leaves of Grass",
+      "url": "https://www.gutenberg.org/ebooks/1322",
+      "detail": "书目年份指初版。链接为扩充后的诗集，所列为选读篇目，篇次与初版有别。"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "walt-whitman_leaves-of-grass",
+    "chapters": [
+      "epigraph",
+      "inscriptions",
+      "starting-from-paumanok",
+      "song-of-myself",
+      "children-of-adam",
+      "calamus",
+      "salut-au-monde",
+      "song-of-the-open-road",
+      "crossing-brooklyn-ferry",
+      "song-of-the-answerer",
+      "our-old-feuillage",
+      "a-song-of-joys",
+      "song-of-the-broad-axe",
+      "song-of-the-exposition",
+      "song-of-the-redwood-tree",
+      "a-song-for-occupations",
+      "a-song-of-the-rolling-earth",
+      "birds-of-passage",
+      "a-broadway-pageant",
+      "sea-drift",
+      "by-the-roadside",
+      "drum-taps",
+      "memories-of-president-lincoln",
+      "by-blue-ontarios-shore",
+      "autumn-rivulets",
+      "proud-music-of-the-storm",
+      "passage-to-india",
+      "prayer-of-columbus",
+      "the-sleepers",
+      "to-think-of-time",
+      "whispers-of-heavenly-death",
+      "thou-mother-with-thy-equal-brood",
+      "from-noon-to-starry-night",
+      "songs-of-parting",
+      "sands-at-seventy",
+      "goodbye-my-fancy",
+      "old-age-echoes",
+      "afterword"
+    ]
+  },
+  "rights": {
+    "text": "本站编写简介与导读。在线阅读采用 Standard Ebooks 整理的英文版，按章载入，底本和使用条件见来源页。"
+  },
+  "contents": [
+    "自我之歌",
+    "我听见美国在歌唱",
+    "过布鲁克林渡口",
+    "啊，船长！我的船长！",
+    "当紫丁香最近在庭园中开放的时候"
+  ],
+  "tocLabel": "诗集选篇（据链接版本列题）",
+  "chineseTitle": "草叶集",
+  "catalogReason": "collection"
+}
