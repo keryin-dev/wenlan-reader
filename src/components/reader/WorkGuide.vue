@@ -50,11 +50,14 @@ const remote = computed(() => hasChapterEdition(props.work))
       <p v-if="work.mode === 'online'" class="catalog-scope">
         {{ readingNotice(work) }}
       </p>
+      <p v-if="work.originalTitle && work.originalTitle !== work.title" class="catalog-scope">
+        原题 · <bdi :lang="work.originalLanguage">{{ work.originalTitle }}</bdi>
+      </p>
       <p v-if="work.englishTranslator" class="catalog-scope">
         英译 · {{ work.englishTranslator }} · {{ work.englishEdition }}
       </p>
       <div class="catalog-source-links">
-        <a v-for="source in work.sources" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">{{ sourceLabel(source, work) }} · {{ source.label }} ↗</a>
+        <a v-for="source in work.sources" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">{{ sourceLabel(source, work) }} · <bdi>{{ source.label }}</bdi> ↗</a>
       </div>
     </details>
   </section>

@@ -41,7 +41,7 @@
 python3 scripts/build-cjk-font.py /path/to/NotoSerifSC.ttf
 ```
 
-脚本从作品、作者资料和界面源码统计用字，生成两个互补的字库。`wenlan-cjk-serif.woff2` 在页面中预加载，覆盖界面、作品标题、首页作品及其作者姓名、今日荐读的首行预览。其余字形放入 `wenlan-cjk-text.woff2`，由浏览器在正文、译文或作者介绍需要时加载。首页和荐读列表取自 `src/content/featured.json`。
+脚本从作品、作者资料和界面源码统计用字，生成两个互补的字库。脚本检查界面、正文、译文、注释及全部汉字的字形覆盖。仅用于多语种书目和作者资料的扩展拉丁字母，按 Source Serif 4 实际覆盖的字形回退。阿拉伯文、孟加拉文、西里尔字母、天城文、希腊文、韩文、希伯来文、平假名、片假名和泰文等书目文字可使用设备字体。`wenlan-cjk-serif.woff2` 在页面中预加载，覆盖界面、作品标题、首页作品及其作者姓名、今日荐读的首行预览。其余字形放入 `wenlan-cjk-text.woff2`，由浏览器在正文、译文或作者介绍需要时加载。首页和荐读列表取自 `src/content/featured.json`。
 
 增改作品、作者、选篇或界面文案后，运行 `python3 scripts/build-cjk-font.py --check`。该命令分别检查首屏字符和剩余字符，避免首页因个别缺字下载补充字库。缺字时用上述命令重新生成两个文件。原字库来源为 [Google Fonts · Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc)。
 

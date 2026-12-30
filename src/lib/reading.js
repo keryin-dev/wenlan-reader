@@ -3,7 +3,48 @@ export const literaryForms = ['story', 'novel', 'drama']
 export const moodLabels = { auto: '随作品', still: '静景', moon: '月色', wind: '清风', rain: '疏雨', snow: '落雪', thunder: '远雷', off: '关闭' }
 export const fullTextLimit = 2000
 export const countryLabels = { '中国': '中国', 'United States': '美国', 'United Kingdom': '英国', '古希腊': '古希腊' }
-export const languageLabels = { zh: '中文', en: 'English', grc: '古希腊语', bn: '孟加拉语', ru: '俄语', fr: '法语', es: '西班牙语', it: '意大利语', no: '挪威语', de: '德语', ja: '日语' }
+export const languageLabels = {
+  zh: '中文',
+  en: 'English',
+  ar: '阿拉伯语',
+  bg: '保加利亚语',
+  bn: '孟加拉语',
+  cs: '捷克语',
+  da: '丹麦语',
+  de: '德语',
+  es: '西班牙语',
+  et: '爱沙尼亚语',
+  fa: '波斯语',
+  fi: '芬兰语',
+  fr: '法语',
+  grc: '古希腊语',
+  he: '希伯来语',
+  hi: '印地语',
+  hr: '克罗地亚语',
+  hu: '匈牙利语',
+  id: '印度尼西亚语',
+  is: '冰岛语',
+  it: '意大利语',
+  ja: '日语',
+  ko: '韩语',
+  lt: '立陶宛语',
+  lv: '拉脱维亚语',
+  nl: '荷兰语',
+  nn: '新挪威语',
+  no: '挪威语',
+  pl: '波兰语',
+  pt: '葡萄牙语',
+  ro: '罗马尼亚语',
+  ru: '俄语',
+  sh: '塞尔维亚克罗地亚语',
+  sq: '阿尔巴尼亚语',
+  sr: '塞尔维亚语',
+  sv: '瑞典语',
+  th: '泰语',
+  tr: '土耳其语',
+  ur: '乌尔都语',
+  vi: '越南语',
+}
 export const subformLabels = { 'didactic poem': '哲理诗', 'song': '抒情歌谣', 'fable': '寓言', 'story': '短篇小说', 'narrative poem': '叙事诗', 'lyric poem': '抒情诗', 'elegy': '挽歌', 'essay': '随笔', 'sonnet': '十四行诗', 'novel of manners': '风俗小说', 'political economy treatise': '政治经济论著' }
 
 export const topicGroupLabels = {
@@ -35,20 +76,20 @@ const topicGroups = {
   season: new Set(['夏日', '夕照', '夜', '早春', '春夜', '春日', '春雨', '月夜', '月色', '深秋', '惜春', '秋日', '中秋', '细雨', '阴晴', '雪', '风暴']),
   emotion: new Set(['失落', '孤独', '希望', '哀悼', '离愁', '忧乐', '畅快', '旷达']),
   relations: new Set(['爱情', '相思', '思乡', '离别', '送别', '友情', '亲情', '誓言', '家庭', '家族', '婚姻']),
-  psychology: new Set(['自我安慰', '心理', '欲望', '罪疚', '敬畏', '感官', '独处', '童真']),
-  philosophy: new Set(['人生', '哲思', '哲理', '真理', '理想社会']),
+  psychology: new Set(['自我安慰', '心理', '欲望', '罪疚', '敬畏', '感官', '独处', '童真', '梦境', '成长', '医学']),
+  philosophy: new Set(['人生', '哲思', '哲理', '真理', '理想社会', '自由', '正义', '荒诞']),
   ethics: new Set(['修身', '伦理', '君子', '品格', '坚守', '坚持', '坚韧', '选择', '判断', '勤勉', '家训', '逆境', '鼓舞', '行动', '奋斗']),
   faith: new Set(['信仰', '异教', '禅意']),
-  history: new Set(['历史', '兴亡', '兴衰', '怀古', '战乱', '胜利']),
-  politics: new Set(['国家', '家国', '王权']),
-  society: new Set(['社会', '阶层', '女性']),
+  history: new Set(['历史', '兴亡', '兴衰', '衰落', '怀古', '战乱', '战争', '胜利', '殖民']),
+  politics: new Set(['国家', '家国', '政治', '王权', '权力', '外交']),
+  society: new Set(['社会', '阶层', '女性', '城市', '土地', '贫困', '迁徙', '族群', '礼俗']),
   economy: new Set(['消费', '财富', '财产与继承', '经济思想', '分工', '贸易', '资本', '市场', '劳动', '财政', '货币', '银行']),
-  literature: new Set(['咏物', '寓言', '讽刺', '幽默', '悬疑']),
-  learning: new Set(['阅读', '学习']),
-  art: new Set(['修辞', '想象', '创作', '创造', '名声', '身份']),
+  literature: new Set(['咏物', '寓言', '讽刺', '幽默', '悬疑', '语言', '人物', '文学', '文学批评', '侠义', '复仇']),
+  learning: new Set(['阅读', '学习', '教育', '科学', '技术']),
+  art: new Set(['修辞', '想象', '创作', '创造', '名声', '身份', '音乐', '审美']),
   travel: new Set(['羁旅', '旅夜', '旅程', '行旅', '行舟', '登高', '重阳', '金陵', '秦淮', '赤壁', '成都', '远行', '纽约', '航海']),
-  life: new Set(['桃源', '居所', '山居', '饮酒', '闲适', '游兴', '归隐', '隐逸', '钟声', '比赛', '滋养', '幽静', '寂静', '火焰']),
-  time: new Set(['死亡', '永恒', '时间', '回忆']),
+  life: new Set(['桃源', '居所', '山居', '饮酒', '饮食', '闲适', '游兴', '归隐', '隐逸', '钟声', '比赛', '滋养', '幽静', '寂静', '火焰']),
+  time: new Set(['死亡', '永恒', '时间', '回忆', '疾病', '生命']),
 }
 
 export function topicGroupFor(topic) {
@@ -157,10 +198,14 @@ export function catalogReason(work) {
     return '长篇作品'
   if (work.form === 'drama')
     return '剧本'
-  if (work.catalogReason === 'collection' && ['文言小说集', '短篇小说集', '笔记小说', '散文集', '散文诗集', '诗集'].includes(work.subform))
+  if (work.catalogReason === 'reference' && ['essay', 'story', 'poetry'].includes(work.form) && work.sources?.length && work.sources.every(source => source.type === 'reference'))
+    return '版本书目'
+  if (work.catalogReason === 'edition' && ['essay', 'story'].includes(work.form) && work.sources?.some(source => source.type !== 'reference'))
+    return '外部选篇'
+  if (work.catalogReason === 'collection' && ['文言小说集', '短篇小说集', '中短篇小说集', '笔记小说', '散文集', '政论文组篇', '京都赋', '散文诗集', '诗集', '组诗'].includes(work.subform))
     return '作品集'
   if (work.form === 'poetry')
-    return work.catalogReason === 'epic' && ['史诗', '叙事长诗'].includes(work.subform) ? '长篇诗作' : ''
+    return work.catalogReason === 'epic' && ['史诗', '叙事长诗', '抒情长诗', '长诗'].includes(work.subform) ? '长篇诗作' : ''
   if (work.catalogReason === 'book' && work.form === 'essay')
     return '整部著作'
   if (work.catalogReason === 'novella' && work.form === 'story' && work.subform === '中篇小说')

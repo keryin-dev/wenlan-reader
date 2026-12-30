@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import process from 'node:process'
-import { catalogReason, copyrightNotices, countText, fullTextLimit, hasChapterEdition, hasLocalText, normaliseCountry, normaliseSearch, noteRanges, topicGroupFor } from '../src/lib/reading.js'
+import { catalogReason, copyrightNotices, countText, fullTextLimit, hasChapterEdition, hasLocalText, languageLabels, normaliseCountry, normaliseSearch, noteRanges, topicGroupFor } from '../src/lib/reading.js'
 import { readContent } from './content.mjs'
 
 const { works, authors } = readContent()
@@ -15,7 +15,14 @@ const allowedLanguages = new Set(['zh', 'en', 'ja'])
 function validSource(source) {
   try {
     const url = new URL(source.url)
-    return ['http:', 'https:'].includes(url.protocol) && Boolean(source.label?.trim())
+    const label = source.label?.trim()
+    if (!['http:', 'https:'].includes(url.protocol) || !label || label.endsWith('·'))
+      return false
+    if (url.hostname === 'search.worldcat.org' && url.pathname === '/search') {
+      const query = url.searchParams.get('q')?.trim()
+      return Boolean(query) && !query.includes('ti:""')
+    }
+    return true
   }
   catch {
     return false
@@ -39,7 +46,7 @@ for (const work of works) {
     errors.push(`${label}: 题名或作者引用无效。`)
   if (!allowedForms.has(work.form))
     errors.push(`${label}: 体裁值无效。`)
-  if (!allowedLanguages.has(work.language) || !work.originalLanguage)
+  if (!allowedLanguages.has(work.language) || !Object.hasOwn(languageLabels, work.originalLanguage))
     errors.push(`${label}: 展示语言必须为 zh、en 或 ja，且需记录原作语言。`)
   if (!work.country || !work.era || !Array.isArray(work.topics) || !work.topics.length)
     errors.push(`${label}: 国家/地区、时期和主题标签不能为空。`)
@@ -71,7 +78,7 @@ for (const work of works) {
     if (type === 'wikisource' && !['zh', 'ja'].includes(work.language))
       errors.push(`${label}: 维基文库版本需明确中文或日文语种。`)
   }
-  if (work.edition?.type === 'local' && work.sourceCount && work.sourceCount !== countText(work))
+  if (local && work.sourceCount !== undefined && work.sourceCount !== countText(work))
     errors.push(`${label}: 全文字数与底本不一致。`)
   if (work.edition?.type === 'partial' && !work.edition.scope?.trim())
     errors.push(`${label}: 选本须说明收录范围。`)
@@ -99,7 +106,7 @@ for (const work of works) {
     errors.push(`${label}: 英文全文条目需要中文译文。`)
   if (local && work.language === 'en' && !work.translationCredit)
     errors.push(`${label}: 英文全文条目需要译文署名。`)
-  if (work.language === 'en' && work.originalLanguage !== 'en' && (!work.englishTranslator || !work.englishEdition))
+  if (!['zh', 'en'].includes(work.originalLanguage) && (!work.englishTranslator?.trim() || !work.englishEdition?.trim()))
     errors.push(`${label}: 非英语原作英译须标明英译者与具体英文版本。`)
   if (work.mode === 'catalog' && (!Array.isArray(work.contents) || !work.contents.length))
     errors.push(`${label}: 长篇目录必须明确提供目录数组。`)
@@ -111,8 +118,8 @@ for (const work of works) {
     errors.push(`${label}: 外部版本须以可阅读或可收听的来源为首项，长篇、剧本使用目录。`)
   if (work.mode === 'full' && ['novel', 'drama'].includes(work.form))
     errors.push(`${label}: 长篇小说与戏剧应采用目录模式。`)
-  if (work.mode === 'full' && work.form !== 'poetry' && countText(work) > fullTextLimit)
-    errors.push(`${label}: 散文或短篇超过约 ${fullTextLimit.toLocaleString()} 个${work.language === 'zh' ? '汉字' : '词'}，应改为目录模式。`)
+  if (work.mode === 'full' && countText(work) > fullTextLimit)
+    errors.push(`${label}: 站内全文超过 ${fullTextLimit.toLocaleString()} 个${work.language === 'zh' ? '汉字' : '词'}，应改为目录推荐。`)
   const lines = work.lines || []
   const noteIds = new Set()
   for (const note of work.notes || []) {

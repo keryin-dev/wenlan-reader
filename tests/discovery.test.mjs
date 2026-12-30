@@ -125,8 +125,14 @@ test('every author is discoverable and each work has one reading mode with accur
     if (work.mode === 'catalog') {
       assert.ok(catalogReason(work), work.id)
       assert.match(readingNotice(work), /目录推荐/)
-      if (work.form === 'poetry')
+      if (work.form === 'poetry' && work.catalogReason === 'reference') {
+        assert.ok(work.rights.pending, work.id)
+        assert.ok(work.sources.every(source => source.type === 'reference'), work.id)
+        assert.match(readingNotice(work), /书目资料/)
+      }
+      else if (work.form === 'poetry') {
         assert.ok(['epic', 'collection'].includes(work.catalogReason), work.id)
+      }
     }
     else {
       assert.equal(work.mode, 'online')

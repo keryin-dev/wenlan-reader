@@ -27,6 +27,17 @@ test('short works and summaries cannot qualify as long texts just by switching m
   assert.equal(catalogReason({ ...story, form: 'poetry', subform: '诗集', catalogReason: 'collection' }), '作品集')
 })
 
+test('catalog explains external editions and bibliography-only references accurately', () => {
+  const anthologyStory = { form: 'story', catalogReason: 'edition', sources: [{ url: 'https://example.org/book' }] }
+  const bibliographyStory = { form: 'story', catalogReason: 'reference', sources: [{ url: 'https://example.org/search', type: 'reference' }] }
+  assert.equal(catalogReason(anthologyStory), '外部选篇')
+  assert.equal(catalogReason(bibliographyStory), '版本书目')
+  assert.equal(catalogReason({ ...bibliographyStory, form: 'poetry', subform: '新诗' }), '版本书目')
+  assert.equal(catalogReason({ ...anthologyStory, form: 'poetry', catalogReason: 'reference' }), '')
+  assert.equal(catalogReason({ ...anthologyStory, sources: [{ url: 'https://example.org/search', type: 'reference' }] }), '')
+  assert.equal(catalogReason({ ...bibliographyStory, sources: [] }), '')
+})
+
 test('filters works by dynasty, type, topic, region, reading mode, and title', () => {
   assert.deepEqual(filterWorks(works, { query: '', form: 'poetry', language: 'zh', country: '中国', era: '唐', topic: '思乡', mode: 'full' }).map(work => work.id), ['moon'])
   assert.deepEqual(filterWorks(works, { query: 'jane austen', form: 'all', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'all', collection: 'bookmark', bookmarks: ['novel'] }).map(work => work.id), ['novel'])

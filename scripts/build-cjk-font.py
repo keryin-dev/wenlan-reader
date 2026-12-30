@@ -6,6 +6,7 @@ import sys
 import tempfile
 
 from fontTools.ttLib import TTFont
+from fontTools.unicodedata import script
 
 root = Path(__file__).resolve().parents[1]
 source = Path(sys.argv[1]).expanduser() if len(sys.argv) > 1 else root / 'work' / 'font-source' / 'NotoSerifSC.ttf'
@@ -20,17 +21,36 @@ for path in [*root.glob('src/**/*.vue'), *root.glob('src/**/*.js'), root / 'inde
 author_text = (content / 'authors.json').read_text(encoding='utf-8')
 authors = {author['id']: author for author in json.loads(author_text)}
 characters = set(author_text)
+reading_text = set()
 for path in content.glob('works/*.json'):
     text = path.read_text(encoding='utf-8')
     characters.update(text)
     work = json.loads(text)
+    for field in ('lines', 'translation', 'notes'):
+        reading_text.update(json.dumps(work.get(field), ensure_ascii=False))
     primary.update(work['title'])
     if work['id'] == featured['home']:
         primary.update(text)
         primary.update(authors[work['authorId']]['name'])
     if work['id'] in featured['daily']:
         primary.update(work['lines'][0][:90])
+
+# Only non-reading metadata can use fallback fonts. The interface, featured
+# texts and every character in the local originals, translations and notes
+# must still pass the CJK subset checks.
 primary.difference_update('⌕☼☾⚙')
+metadata = characters - primary - reading_text
+with TTFont(output.with_name('source-serif-regular.woff2')) as latin_font:
+    latin = latin_font.getBestCmap()
+extended_latin = {
+    char for char in metadata
+    if ord(char) > 0xff and script(char) == 'Latn' and ord(char) in latin
+}
+system_scripts = {'Arab', 'Beng', 'Cyrl', 'Deva', 'Grek', 'Hang', 'Hebr', 'Hira', 'Kana', 'Thai', 'Zyyy'}
+system_text = {char for char in metadata if script(char) in system_scripts}
+characters.difference_update(extended_latin, system_text)
+print(f'Multilingual metadata: {len(extended_latin)} Latin characters covered by Source Serif 4, '
+      f'{len(system_text)} characters rendered by system fonts.')
 primary.update(char for char in characters if ord(char) < 0x4000)
 extra = characters - primary
 
