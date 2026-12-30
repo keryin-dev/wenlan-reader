@@ -1,5 +1,5 @@
 <script setup>
-import { computed, useId } from 'vue'
+import { computed, onUnmounted, shallowRef, useId } from 'vue'
 
 const props = defineProps({
   scene: { type: String, default: 'still' },
@@ -39,7 +39,16 @@ function noise(index, salt) {
 function between(index, salt, min, max) {
   return min + noise(index, salt) * (max - min)
 }
-const particles = computed(() => Array.from({ length: particleCounts[effect.value] }, (_, index) => {
+const mobileParticleLimit = 40
+const compactQuery = window.matchMedia?.('(max-width: 760px)')
+const compact = shallowRef(compactQuery?.matches === true)
+function handleCompact(event) {
+  compact.value = event.matches
+}
+compactQuery?.addEventListener('change', handleCompact)
+onUnmounted(() => compactQuery?.removeEventListener('change', handleCompact))
+const particleCount = computed(() => compact.value ? Math.min(particleCounts[effect.value], mobileParticleLimit) : particleCounts[effect.value])
+const particles = computed(() => Array.from({ length: particleCount.value }, (_, index) => {
   const layer = effect.value === 'snow' ? snowLayers.find(item => noise(index, 8) < item.share) : null
   const leafKind = effect.value === 'leaves' ? `${leafKinds[Math.floor(noise(index, 12) * leafKinds.length)]}${noise(index, 13) < 0.18 ? ' leaf-near' : ''}` : null
   const [shortest, longest] = layer?.duration || durations[effect.value]

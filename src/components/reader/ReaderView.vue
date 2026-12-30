@@ -206,7 +206,7 @@ onUnmounted(() => {
                     v-for="{ index } in group"
                     :key="index"
                     class="text-line-wrap"
-                    :class="{ 'is-linked': showTranslation && linkedLine === index }"
+                    :class="{ 'is-linked': showTranslation && linkedLine === index, 'reveal-late': index >= 14 }"
                     :style="{ '--line-index': Math.min(index, 14) }"
                     @pointerenter="linkLine(index, $event)"
                     @pointerleave="unlinkLine(index)"

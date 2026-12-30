@@ -225,7 +225,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .light-spark::before { content: ''; inset: 0; position: absolute; rotate: 45deg; scale: .62; }
 .ink-scenery-still, .ink-scenery-still * { animation: none !important; }
 .ink-scenery-still .weather-particle, .ink-scenery-still .goose-flock, .ink-scenery-still .rain-ripple, .ink-scenery-still .storm-flash { display: none; }
-@keyframes scenery-in { from { filter: blur(6px); opacity: 0; } to { filter: none; opacity: 1; } }
+/* 全屏图层只淡入，不做模糊滤镜，首屏更省力也更平稳 */
+@keyframes scenery-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes scene-pan { from { transform: translate3d(calc((100cqw - 100%) * var(--from-x)), calc((100cqh - 100%) * var(--from-y)), 0); } to { transform: translate3d(calc((100cqw - 100%) * var(--to-x)), calc((100cqh - 100%) * var(--to-y)), 0); } }
 @keyframes tree-sway { from { transform: skewX(calc(var(--sway, .8deg) * -1)); } to { transform: skewX(var(--sway, .8deg)); } }
 @keyframes mist-drift { from { transform: translate3d(-80cqw, 0, 0); } to { transform: translate3d(112cqw, 0, 0); } }
@@ -575,6 +576,8 @@ rt { animation: fade-in .6s ease both; color: var(--teal); font-family: var(--sa
 .reader-reveal .reader-heading { animation: rise-in .9s var(--ease-soft) both; }
 .reader-reveal .reader-header::after { animation: brush-stroke 1.1s var(--ease-soft) .25s both; }
 .reader-reveal .text-line-wrap { animation: ink-in 1s var(--ease-soft) both; animation-delay: calc(var(--line-index, 0) * 80ms + 120ms); }
+/* 第 15 行以后多在首屏之外，只淡入，避免长文同时跑上百个模糊滤镜 */
+.reader-reveal .text-line-wrap.reveal-late { animation-name: fade-in; }
 .reader-reveal .colophon { animation: ink-in 1.2s ease both; animation-delay: .8s; }
 .reader-reveal .colophon .seal { animation: seal-press 1.1s var(--ease-soft) 1.3s both; }
 @keyframes ink-in { from { filter: blur(3px); opacity: 0; transform: translateY(5px); } to { filter: none; opacity: 1; transform: none; } }
