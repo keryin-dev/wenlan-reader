@@ -65,7 +65,7 @@ export function topicGroupsForWork(work) {
 
 export const regionLabels = { England: '英格兰', Scotland: '苏格兰' }
 
-export const defaultCatalogFilters = Object.freeze({ query: '', form: 'all', subform: 'all', language: 'zh', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'reading', collection: 'all' })
+export const defaultCatalogFilters = Object.freeze({ query: '', form: 'all', subform: 'all', language: 'zh', originalLanguage: 'all', topic: 'all', topicGroup: 'all', country: 'all', region: 'all', era: 'all', author: 'all', authorEra: 'all', mode: 'all', collection: 'all' })
 
 export function readingLineText(line) {
   return typeof line === 'string' ? line : line.text || ''

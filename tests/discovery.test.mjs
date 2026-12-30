@@ -48,16 +48,18 @@ test('language and author-country filters support Chinese-first browsing', () =>
   assert.deepEqual(filterWorks(authorshipCases, { ...all, country: '中国' }).map(work => work.id), [works[1].id])
 })
 
-test('default catalog shows readable Chinese works and explicitly reveals recommendations', () => {
+test('default catalog shows all Chinese works including recommendations', () => {
   const defaultWorks = filterWorks(works)
-  assert.equal(defaultWorks.length, content.works.filter(work => work.language === 'zh' && work.mode !== 'catalog').length)
-  assert.ok(defaultWorks.every(work => work.language === 'zh' && work.mode !== 'catalog'))
+  assert.equal(defaultWorks.length, content.works.filter(work => work.language === 'zh').length)
+  assert.ok(defaultWorks.every(work => work.language === 'zh'))
+  assert.ok(filterWorks(works, { mode: 'reading' }).every(work => work.mode !== 'catalog'))
+  assert.equal(filterWorks(works, { language: 'all', mode: 'all' }).length, content.works.length)
   assert.deepEqual(filterWorks(works, { mode: 'catalog' }), works.filter(work => work.language === 'zh' && work.mode === 'catalog'))
   const recommendations = filterWorks(works, { language: 'all', mode: 'catalog' })
   assert.ok(recommendations.some(work => work.id === 'wealth-of-nations'))
   assert.ok(recommendations.every(work => work.mode === 'catalog'))
-  assert.deepEqual(filterWorks(works, { query: '沁园春.雪' }).map(work => work.id), ['qin-yuan-chun-xue'])
-  assert.ok(filterWorks(works).some(work => work.id === 'qi-lv-chang-zheng'))
+  assert.deepEqual(filterWorks(works, { mode: 'all', query: '沁园春.雪' }).map(work => work.id), ['qin-yuan-chun-xue'])
+  assert.ok(filterWorks(works, { mode: 'all' }).some(work => work.id === 'qi-lv-chang-zheng'))
   assert.deepEqual(filterWorks(works, { ...all, mode: 'full' }), works.filter(hasLocalText))
   assert.deepEqual(filterWorks(works, { ...all, mode: 'online' }), works.filter(work => work.mode === 'online'))
 })
@@ -77,21 +79,19 @@ test('catalog drops bodies, biographies and unused previews but keeps filtering 
 
 test('finds canonical authors, title translations, plays and public-domain texts in the expanded collection', () => {
   for (const [query, id] of [['李白', 'jiang-jin-jiu'], ['杜甫', 'wang-yue'], ['辛弃疾', 'qing-yu-an-yuan-xi'], ['徐志摩', 'zai-bie-kang-qiao']])
-    assert.ok(filterWorks(catalog, { query }).some(work => work.id === id))
-  for (const [query, id] of [['老舍', 'cha-guan'], ['余华', 'huo-zhe'], ['战争与和平', 'war-and-peace'], ['泰戈尔', 'gitanjali-35']]) {
-    assert.ok(!filterWorks(catalog, { query }).some(work => work.id === id))
+    assert.ok(filterWorks(catalog, { mode: 'all', query }).some(work => work.id === id))
+  for (const [query, id] of [['老舍', 'cha-guan'], ['余华', 'huo-zhe'], ['战争与和平', 'war-and-peace'], ['泰戈尔', 'gitanjali-35']])
     assert.ok(filterWorks(catalog, { ...all, query }).some(work => work.id === id))
-  }
   assert.ok(filterWorks(catalog, { ...all, form: 'literature', subform: '话剧' }).some(work => work.id === 'cha-guan'))
 })
 
 test('finds the selected poems, alternate titles and distinct settings without loading the text index', () => {
-  const selected = filterWorks(catalog, { author: 'mao-ze-dong' })
+  const selected = filterWorks(catalog, { author: 'mao-ze-dong', mode: 'all' })
   assert.ok(selected.length >= 63)
   for (const [query, id] of [['沁园春.雪', 'qin-yuan-chun-xue'], ['七律长征', 'qi-lv-chang-zheng'], ['五言诗·挽易昌陶', 'wu-gu-wan-yi-chang-tao'], ['虞美人·赠杨开慧', 'yu-mei-ren-zhen-shang'], ['临江仙·赠丁玲同志', 'lin-jiang-xian-gei-ding-ling']])
-    assert.deepEqual(filterWorks(selected, { query }).map(work => work.id), [id])
-  assert.equal(filterWorks(selected, { query: '浣溪沙·和柳亚子先生' }).length, 2)
-  assert.deepEqual(new Set(filterWorks(catalog, { query: '卜算子·咏梅' }).map(work => work.authorId)), new Set(['mao-ze-dong', 'lu-you']))
+    assert.deepEqual(filterWorks(selected, { mode: 'all', query }).map(work => work.id), [id])
+  assert.equal(filterWorks(selected, { mode: 'all', query: '浣溪沙·和柳亚子先生' }).length, 2)
+  assert.deepEqual(new Set(filterWorks(catalog, { mode: 'all', query: '卜算子·咏梅' }).map(work => work.authorId)), new Set(['mao-ze-dong', 'lu-you']))
   const anchor = 'https://www.shigeku.com/shiku/gs/maozedong.htm#'
   const links = works.filter(work => work.authorId === 'mao-ze-dong').flatMap(work => work.sources.map(source => source.url))
   for (let index = 1; index <= 36; index++)

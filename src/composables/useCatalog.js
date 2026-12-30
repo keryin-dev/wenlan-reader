@@ -11,19 +11,20 @@ export function useCatalog(filters, bookmarks) {
   const searchError = shallowRef(false)
   const byId = computed(() => new Map(works.value.map(work => [work.id, work])))
   const activeFilters = computed(() => ({ ...filters.value, bookmarks: bookmarks.value }))
-  const filteredWorks = computed(() => filterWorks(works.value, activeFilters.value, searchIndex.value?.texts))
-  const references = computed(() => findReferences(searchIndex.value?.references || [], activeFilters.value))
   const expandWithinLanguage = computed(() => {
     const { query, author, country, collection, language } = filters.value
     return !query.trim() && author === 'all' && country === 'all' && collection === 'all' && language !== 'all' && language !== defaultCatalogFilters.language
   })
+  const broadWorks = computed(() => filterWorks(works.value, { ...activeFilters.value, mode: 'all', language: expandWithinLanguage.value ? filters.value.language : 'all' }, searchIndex.value?.texts))
+  const filteredWorks = computed(() => filterWorks(broadWorks.value, activeFilters.value, searchIndex.value?.texts))
+  const references = computed(() => findReferences(searchIndex.value?.references || [], activeFilters.value))
   const expandedMatches = computed(() => {
     const { query, author, country, collection, mode, language } = filters.value
     if (mode === 'all' && language === 'all')
       return 0
     if (!query.trim() && author === 'all' && collection === 'all' && ((country === 'all' && language === defaultCatalogFilters.language) || filteredWorks.value.length))
       return 0
-    const count = filterWorks(works.value, { ...activeFilters.value, mode: 'all', language: expandWithinLanguage.value ? language : 'all' }, searchIndex.value?.texts).length
+    const count = broadWorks.value.length
     return count > filteredWorks.value.length ? count : 0
   })
 
@@ -37,7 +38,11 @@ export function useCatalog(filters, bookmarks) {
     }
   }
   async function search() {
-    if (!filters.value.query.trim() || searchIndex.value || searchLoading.value)
+    if (filters.value.query.trim())
+      await loadSearchData()
+  }
+  async function loadSearchData() {
+    if (searchIndex.value || searchLoading.value)
       return
     searchLoading.value = true
     searchError.value = false
@@ -59,5 +64,5 @@ export function useCatalog(filters, bookmarks) {
 
   watch(() => filters.value.query, search)
   refreshCatalog()
-  return { works, byId, catalogError, refreshCatalog, search, searchLoading, searchError, filteredWorks, references, expandedMatches, expandWithinLanguage, expandSearch }
+  return { works, byId, catalogError, refreshCatalog, search, prefetchSearch: loadSearchData, searchLoading, searchError, filteredWorks, references, expandedMatches, expandWithinLanguage, expandSearch }
 }

@@ -57,6 +57,7 @@ test('a failed catalog request can be retried without loading the full text inde
 test('expanding an empty language selection preserves the language and other filters', async (context) => {
   const state = setupCatalog(context, async () => Response.json(catalog))
   await setImmediate()
+  state.filters.value.mode = 'reading'
   Object.assign(state.filters.value, { language: 'ja', form: 'literature' })
   assert.equal(state.filteredWorks.value.length, 0)
   assert.equal(state.expandedMatches.value, 1)
@@ -77,6 +78,7 @@ test('metadata search survives index failure and can expand mixed and recommenda
   await setImmediate()
   assert.equal(attempts, 0)
   assert.equal(state.expandedMatches.value, 0)
+  state.filters.value.mode = 'reading'
   state.filters.value.query = '鲁迅'
   await setImmediate()
   assert.equal(state.searchError.value, true)

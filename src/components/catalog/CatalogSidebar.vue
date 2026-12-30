@@ -1,5 +1,5 @@
 <script setup>
-import { computed, shallowRef, useTemplateRef } from 'vue'
+import { computed, onUnmounted, shallowRef, useTemplateRef, watch } from 'vue'
 import { countryLabels, defaultCatalogFilters, formLabels, languageLabels, literaryForms, normaliseCountry, regionLabels, subformLabels, topicGroupFor, topicGroupLabels } from '../../lib/reading.js'
 import AppIcon from '../ui/AppIcon.vue'
 import CatalogList from './CatalogList.vue'
@@ -32,8 +32,47 @@ const props = defineProps({
   drawer: Boolean,
   shortcutLabel: { type: String, default: '⌘K' },
 })
-const emit = defineEmits(['select', 'recommend', 'close', 'reset', 'openReference', 'expandSearch', 'retrySearch', 'retryCatalog', 'updateForm', 'updateSubform', 'updateLanguage', 'updateOriginalLanguage', 'updateTopic', 'updateTopicGroup', 'updateCountry', 'updateRegion', 'updateEra', 'updateAuthor', 'updateAuthorEra', 'updateMode', 'updateCollection'])
+const emit = defineEmits(['select', 'recommend', 'close', 'reset', 'openReference', 'expandSearch', 'prefetchSearch', 'retrySearch', 'retryCatalog', 'updateForm', 'updateSubform', 'updateLanguage', 'updateOriginalLanguage', 'updateTopic', 'updateTopicGroup', 'updateCountry', 'updateRegion', 'updateEra', 'updateAuthor', 'updateAuthorEra', 'updateMode', 'updateCollection'])
 const query = defineModel('query', { type: String, default: '' })
+const searchDelay = 160
+const draftQuery = shallowRef(query.value)
+let queryTimer = 0
+function commitQuery() {
+  window.clearTimeout(queryTimer)
+  queryTimer = 0
+  if (draftQuery.value !== query.value)
+    query.value = draftQuery.value
+}
+watch(query, (value) => {
+  window.clearTimeout(queryTimer)
+  queryTimer = 0
+  draftQuery.value = value
+})
+watch(draftQuery, (value) => {
+  window.clearTimeout(queryTimer)
+  if (value === query.value)
+    return
+  if (!value.trim()) {
+    commitQuery()
+    return
+  }
+  if (!props.searchError && !props.searchLoading)
+    emit('prefetchSearch')
+  queryTimer = window.setTimeout(commitQuery, searchDelay)
+})
+onUnmounted(commitQuery)
+function clearSearch(event) {
+  if (!draftQuery.value)
+    return
+  event.stopPropagation()
+  draftQuery.value = ''
+}
+function resetFilters() {
+  window.clearTimeout(queryTimer)
+  queryTimer = 0
+  draftQuery.value = query.value
+  emit('reset')
+}
 const searchInput = useTemplateRef('searchInput')
 const filtersOpen = shallowRef(false)
 const advancedFilterKeys = ['originalLanguage', 'subform', 'topicGroup', 'topic', 'region', 'author', 'authorEra', 'era', 'mode', 'collection']
@@ -76,7 +115,7 @@ defineExpose({ focusSearch })
   <aside class="catalog-panel" :role="drawer ? 'dialog' : undefined" :aria-modal="drawer ? 'true' : undefined" aria-label="作品目录">
     <div class="catalog-heading">
       <h2>作品</h2>
-      <button v-if="hasFilters" class="reset-filters" @click="emit('reset')">
+      <button v-if="hasFilters" class="reset-filters" @click="resetFilters">
         重置
       </button>
       <span class="catalog-count">{{ resultLabel }}</span>
@@ -94,9 +133,9 @@ defineExpose({ focusSearch })
 
     <label class="search-box">
       <AppIcon name="search" class="search-icon" />
-      <input ref="searchInput" v-model="query" type="search" placeholder="搜索作品、作者、诗句" aria-label="搜索作品、作者、诗句">
+      <input ref="searchInput" v-model="draftQuery" type="search" placeholder="搜索作品、作者、诗句" aria-label="搜索作品、作者、诗句" @keydown.enter="commitQuery" @keydown.esc="clearSearch">
       <span v-if="searchLoading" class="search-loading" aria-label="正在载入正文索引" />
-      <kbd v-else-if="!query">{{ shortcutLabel }}</kbd>
+      <kbd v-else-if="!draftQuery">{{ shortcutLabel }}</kbd>
     </label>
 
     <div class="filter-row" role="group" aria-label="作品体裁">
@@ -139,7 +178,7 @@ defineExpose({ focusSearch })
     <details class="catalog-filters" @toggle="filtersOpen = $event.target.open">
       <summary><span>更多筛选</span><span v-if="advancedFilterCount" class="filter-count">{{ advancedFilterCount }}</span><AppIcon name="chevron-down" /></summary>
       <div v-if="filtersOpen" class="filter-select-grid">
-        <label>作品范围<select :value="mode" @change="emit('updateMode', $event.target.value)"><option value="reading">不含推荐</option><option value="full">仅看站内全文</option><option value="online">仅看外部版本</option><option value="catalog">仅看推荐</option><option value="all">全部作品</option></select></label>
+        <label>作品范围<select :value="mode" @change="emit('updateMode', $event.target.value)"><option value="all">全部作品</option><option value="reading">不含推荐</option><option value="full">仅看站内全文</option><option value="online">仅看外部版本</option><option value="catalog">仅看推荐</option></select></label>
         <label>书签<select :value="collection" @change="emit('updateCollection', $event.target.value)"><option value="all">全部</option><option value="bookmark">我的书签</option></select></label>
         <label>语言<select :value="language" @change="emit('updateLanguage', $event.target.value)"><option value="all">全部</option><option value="zh">中文</option><option value="en">English</option><option value="ja">日语</option></select></label>
         <label>原作语言<select :value="originalLanguage" @change="emit('updateOriginalLanguage', $event.target.value)"><option value="all">全部</option><option v-for="item in originalLanguages" :key="item" :value="item">{{ languageLabels[item] || item }}</option></select></label>
@@ -175,7 +214,7 @@ defineExpose({ focusSearch })
       </p>
       <template v-else>
         <p>{{ references.length ? '以上为书目线索，尚未独立收录。' : '当前筛选下没有匹配的作品' }}</p>
-        <button v-if="hasFilters" class="outline-button" @click="emit('reset')">
+        <button v-if="hasFilters" class="outline-button" @click="resetFilters">
           清除筛选
         </button>
       </template>

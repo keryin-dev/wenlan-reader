@@ -34,13 +34,16 @@ test('filters works by dynasty, type, topic, region, reading mode, and title', (
   assert.deepEqual(filterWorks(works, { query: '', form: 'literature', language: 'all', country: 'all', era: 'all', topic: 'all', mode: 'all' }).map(work => work.id), ['novel', 'short-story'])
 })
 
-test('catalog defaults and reset exclude recommendations, including search results', () => {
+test('catalog shows all works by default and can exclude recommendations on request', () => {
+  assert.equal(defaultCatalogFilters.mode, 'all')
   assert.deepEqual(filterWorks(works).map(work => work.id), ['moon'])
-  assert.deepEqual(filterWorks(works, { language: 'all' }).map(work => work.id), ['moon', 'tyger'])
-  assert.deepEqual(filterWorks(works, { language: 'all', query: 'pride' }), [])
+  assert.deepEqual(filterWorks(works, { language: 'all' }).map(work => work.id), ['moon', 'tyger', 'novel', 'short-story'])
+  assert.deepEqual(filterWorks(works, { language: 'all', mode: 'reading' }).map(work => work.id), ['moon', 'tyger'])
+  assert.deepEqual(filterWorks(works, { language: 'all', query: 'pride' }).map(work => work.id), ['novel'])
+  assert.deepEqual(filterWorks(works, { language: 'all', mode: 'reading', query: 'pride' }), [])
   const filters = { ...defaultCatalogFilters, mode: 'catalog', language: 'all' }
   assert.deepEqual(filterWorks(works, filters).map(work => work.id), ['novel', 'short-story'])
-  Object.assign(filters, defaultCatalogFilters)
+  Object.assign(filters, { ...defaultCatalogFilters, mode: 'reading' })
   assert.deepEqual(filterWorks(works, filters).map(work => work.id), ['moon'])
 })
 

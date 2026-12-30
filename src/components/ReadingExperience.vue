@@ -17,7 +17,7 @@ const selectedId = shallowRef(initialWork?.id || home)
 const selectedWork = shallowRef(initialWork)
 const filters = ref({ ...defaultCatalogFilters, language: initialWork?.language || defaultCatalogFilters.language })
 const { showPinyin, theme, fontSize, lineHeight, moodChoice, scenery, verticalText, bookmarks } = useReadingPreferences()
-const { works, byId, catalogError, refreshCatalog, search, searchLoading, searchError, filteredWorks, references, expandedMatches, expandWithinLanguage, expandSearch } = useCatalog(filters, bookmarks)
+const { works, byId, catalogError, refreshCatalog, search, prefetchSearch, searchLoading, searchError, filteredWorks, references, expandedMatches, expandWithinLanguage, expandSearch } = useCatalog(filters, bookmarks)
 const now = new Date()
 const localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000)
 const recommendation = computed(() => byId.value.get(daily[localDay % daily.length]))
@@ -51,6 +51,7 @@ const catalogEvents = {
   'openReference': item => openAuthor(item, item),
   'recommend': selectRecommendation,
   'expandSearch': expandSearch,
+  'prefetchSearch': prefetchSearch,
   'retrySearch': search,
   'retryCatalog': refreshCatalog,
   'reset': resetFilters,
