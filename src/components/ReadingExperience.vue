@@ -253,7 +253,7 @@ function notify(message) {
   }, 2200)
 }
 async function shareWork() {
-  const url = new URL(`/works/${selectedId.value}/`, location.origin).href
+  const url = new URL(`/works/${encodeURIComponent(selectedId.value)}/`, location.origin).href
   try {
     if (navigator.share) {
       await navigator.share({ title: `${selectedWork.value?.title} · 文澜选读`, url })
@@ -284,6 +284,14 @@ function handleViewport() {
   if (!isMobile.value)
     mobileCatalogOpen.value = false
 }
+function canTurnPage(event) {
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey)
+    return false
+  if (selectedNote.value || authorPanel.value || mobileCatalogOpen.value || document.querySelector('dialog[open], details.popover-menu[open]'))
+    return false
+  const target = event.target
+  return !(target instanceof Element && target.closest('input, select, textarea, [contenteditable], .vertical-text, .chapter-reader'))
+}
 function handleKeydown(event) {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
     event.preventDefault()
@@ -292,11 +300,18 @@ function handleKeydown(event) {
   if (event.key === 'Escape') {
     closeOverlays()
   }
+  if ((event.key === 'ArrowLeft' || event.key === 'ArrowRight') && canTurnPage(event)) {
+    const target = event.key === 'ArrowLeft' ? neighbours.value.previous : neighbours.value.next
+    if (target) {
+      event.preventDefault()
+      selectWork(target.id)
+    }
+  }
   if (event.key === 'Tab' && (selectedNote.value || authorPanel.value || mobileCatalogOpen.value)) {
     const dialog = mobileCatalogOpen.value
       ? document.querySelector('.mobile-catalog-overlay .catalog-panel')
       : document.querySelector('.detail-drawer')
-    const focusable = [...(dialog?.querySelectorAll('button:not([disabled]), input:not([disabled]), select:not([disabled]), a[href], summary') || [])].filter(element => element.offsetParent !== null)
+    const focusable = [...(dialog?.querySelectorAll('button:not([disabled]), input:not([disabled]), select:not([disabled]), a[href], summary, [tabindex="0"]') || [])].filter(element => element.offsetParent !== null)
     if (!focusable.length)
       return
     const first = focusable[0]
