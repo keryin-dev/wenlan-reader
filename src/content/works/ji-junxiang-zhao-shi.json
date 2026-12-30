@@ -1,0 +1,51 @@
+{
+  "id": "ji-junxiang-zhao-shi",
+  "title": "赵氏孤儿",
+  "authorId": "ji-junxiang",
+  "form": "drama",
+  "subform": "杂剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "复仇",
+    "家族",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "赵氏遭难，程婴等人以性命相托救出孤儿。多年后，一幅图卷向年轻人揭示他的身世。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "冤报冤赵氏孤儿",
+    "赵氏孤儿大报仇"
+  ],
+  "idea": "一个孩子如何承担在他出生前就开始的恩仇？",
+  "reason": "读到展卷讲图时，把年轻人首度听闻的事与观众已经见过的场面逐一相对。",
+  "contents": [
+    "遗孤",
+    "托付",
+    "替死",
+    "展卷",
+    "报仇"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "维基文库 · 赵氏孤儿",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%B6%99%E6%B0%8F%E5%AD%A4%E5%85%92",
+      "detail": "纪君祥杂剧《赵氏孤儿》，各传本题名和折数有别。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "纪君祥杂剧《赵氏孤儿》，各传本题名和折数有别。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

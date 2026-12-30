@@ -1,0 +1,56 @@
+{
+  "id": "eca-de-queiros-father-amaro",
+  "title": "阿马罗神父的罪恶",
+  "authorId": "eca-de-queiros",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十九世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1875",
+  "topics": [
+    "信仰",
+    "权力",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻神父到莱里亚赴任，借当地教会中的友朋和门路同阿梅莉亚隐秘交往。",
+  "idea": "权力借告解和敬奉进入私生活，让秘密的后果由最缺乏话语权的人承担。",
+  "reason": "看看供神职朋友消遣的饭局怎样重新组织消息，现实主义的批判常从话题的选择开始。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "初到莱里亚",
+    "相会的遮掩",
+    "家庭承担后果"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · O Crime do Padre Amaro",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Crime+do+Padre+Amaro%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Crime of Father Amaro",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Crime+of+Father+Amaro%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "The Crime of Father Amaro / Dedalus Books, 2002，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "O Crime do Padre Amaro",
+  "aliases": [
+    "阿马罗神父的罪行",
+    "The Crime of Father Amaro"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "The Crime of Father Amaro / Dedalus Books, 2002"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "huang-tingjian-deng-kuai",
+  "title": "登快阁",
+  "authorId": "huang-tingjian",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "北宋",
+  "country": "中国",
+  "yearLabel": "1082",
+  "topics": [
+    "登高",
+    "友情",
+    "归隐"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "公事告一段落，诗人登阁看见落木、长天和江月，想到知音和归船。",
+  "lines": [
+    "痴儿了却公家事，",
+    "快阁东西倚晚晴。",
+    "落木千山天远大，",
+    "澄江一道月分明。",
+    "朱弦已为佳人绝，",
+    "青眼聊因美酒横。",
+    "万里归船弄长笛，",
+    "此心吾与白鸥盟。"
+  ],
+  "translation": [
+    "我这痴儿办完官府事务，",
+    "趁晚晴在快阁上走走停停，倚栏远望。",
+    "群山落尽木叶，天空辽远开阔，",
+    "一带澄澈江水，明月格外清晰。",
+    "知音难遇，我已扯断琴弦，",
+    "姑且只向美酒投去青眼。",
+    "多想乘万里归船吹一管长笛，",
+    "这份心愿，我与白鸥结盟为证。"
+  ],
+  "notes": [
+    {
+      "id": "huang-tingjian-deng-kuai-note-1",
+      "line": 1,
+      "quote": "东西",
+      "text": "在阁上往来走动。"
+    },
+    {
+      "id": "huang-tingjian-deng-kuai-note-2",
+      "line": 4,
+      "quote": "朱弦",
+      "text": "琴弦，用伯牙绝弦的典故。"
+    }
+  ],
+  "reason": "先读“了却”的轻快，再看断弦和白鸥，想想这个下午究竟放下了多少事。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 登快阁",
+      "url": "https://zh.wikisource.org/zh-hans/%E7%99%BB%E5%BF%AB%E9%96%A3",
+      "detail": "黄庭坚任太和县令时登快阁作，见《山谷诗集》。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

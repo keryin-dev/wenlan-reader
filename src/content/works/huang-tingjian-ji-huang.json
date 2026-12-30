@@ -1,0 +1,68 @@
+{
+  "id": "huang-tingjian-ji-huang",
+  "title": "寄黄几复",
+  "authorId": "huang-tingjian",
+  "form": "poetry",
+  "subform": "七言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "北宋",
+  "country": "中国",
+  "yearLabel": "1085",
+  "topics": [
+    "友情",
+    "相思",
+    "离别"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "相隔南北的老友，凭一杯旧酒、十年夜雨和想象中的读书声彼此相接。",
+  "lines": [
+    "我居北海君南海，",
+    "寄雁传书谢不能。",
+    "桃李春风一杯酒，",
+    "江湖夜雨十年灯。",
+    "持家但有四立壁，",
+    "治病不蕲三折肱。",
+    "想见读书头已白，",
+    "隔溪猿哭瘴溪藤。"
+  ],
+  "translation": [
+    "我住北海，你在南海，",
+    "托雁捎信，雁也推辞说办不到。",
+    "桃李春风里同饮一杯酒，",
+    "江湖夜雨中各守十年灯。",
+    "你持家清贫，只有四壁立着，",
+    "医治时弊已有良方，何须再几次摔断手臂？",
+    "想见你读书时头发已经白了，",
+    "隔着山溪，猿在雾气缠绕的藤间哀啼。"
+  ],
+  "notes": [
+    {
+      "id": "huang-tingjian-ji-huang-note-1",
+      "line": 0,
+      "quote": "北海",
+      "text": "诗人当时在北方任职，与友人所在的南海相对。"
+    },
+    {
+      "id": "huang-tingjian-ji-huang-note-2",
+      "line": 7,
+      "quote": "瘴溪",
+      "text": "南方湿热山地的溪流。",
+      "reading": "zhàng xī"
+    }
+  ],
+  "reason": "把“一杯”与“十年”分别放回上下句，试读一次聚首与长久分离如何取得同样的重量。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 寄黄几复",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%AF%84%E9%BB%83%E5%B9%BE%E5%BE%A9",
+      "detail": "《山谷诗集》黄庭坚寄友人黄几复诗。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "tove-jansson-fair-play",
+  "title": "公平游戏",
+  "authorId": "tove-jansson",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "二十世纪",
+  "country": "芬兰",
+  "yearLabel": "1989",
+  "topics": [
+    "创作",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两位相伴多年的创作者在阁楼、工作室和海岛间往返。",
+  "idea": "独处也是亲密生活的一种需要。",
+  "reason": "两间画室之间的通道给共处留出了准确距离。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "阁楼",
+    "剪片",
+    "岛居"
+  ],
+  "originalTitle": "Rent spel",
+  "aliases": [
+    "Fair Play"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Rent spel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Rent+spel%22+au%3A%22Tove+Jansson%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Fair Play",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fair+Play%22+au%3A%22Thomas+Teal%22",
+      "detail": "Fair Play",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Thomas Teal",
+  "englishEdition": "Fair Play",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

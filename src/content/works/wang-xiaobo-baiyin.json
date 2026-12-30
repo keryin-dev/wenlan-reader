@@ -1,0 +1,44 @@
+{
+  "id": "wang-xiaobo-baiyin",
+  "title": "白银时代",
+  "authorId": "wang-xiaobo",
+  "form": "story",
+  "subform": "中短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1997",
+  "topics": [
+    "荒诞",
+    "创作",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "未来的写作者被安排重复规定的故事，另几篇小说也让人物在虚构的时间中追索往事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一个人可以被要求交出多少想象力？",
+  "reason": "把三篇中的写作任务放在一起，看看那些失败的作品怎样保存了作者的个人痕迹。",
+  "contents": [
+    "白银时代",
+    "未来世界",
+    "2015"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 白银时代",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BD%E9%93%B6%E6%97%B6%E4%BB%A3%22+au%3A%22%E7%8E%8B%E5%B0%8F%E6%B3%A2%22",
+      "detail": "时代三部曲第二部，按小说集列目。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

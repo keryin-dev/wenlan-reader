@@ -1,0 +1,50 @@
+{
+  "id": "yuriko-nobuko",
+  "title": "伸子",
+  "authorId": "yuriko-miyamoto",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "country": "日本",
+  "era": "二十世纪",
+  "yearLabel": "1928",
+  "topics": [
+    "女性",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伸子以青年女性在婚姻、写作和社会运动之间寻找自己的生活方式为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "女性知识分子的公共选择如何进入亲密关系？",
+  "reason": "先从比较家庭谈话与社会行动的语气入手，再看作品如何把青年女性在婚姻、写作和社会运动之间寻找自己的生活方式写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "青年女性在婚姻、写作和社会运动之间寻找自己的生活方式",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 伸子",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BC%B8%E5%AD%90%22+au%3A%22Yuriko+Miyamoto%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "伸子",
+  "aliases": [
+    "伸子"
+  ],
+  "englishTranslator": "Edward Seidensticker",
+  "englishEdition": "Selected Japanese Fiction"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "thomas-bernhard-the-loser",
+  "title": "失败者",
+  "authorId": "thomas-bernhard",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1983",
+  "topics": [
+    "音乐",
+    "友情",
+    "名声"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "叙述者想起同格伦·古尔德及韦特海默学习钢琴的经历，琢磨一次障碍性的天才相遇怎样改变另外两人的日子。",
+  "idea": "把自己的价值同别人达到的水平完全相系，会让相同的练习导向自我消减。",
+  "reason": "听同一句评语在长段独白中怎样被复述，古尔德本人何时已经在回忆中变成一把尺。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "三个钢琴学生",
+    "朋友早年的决定",
+    "旅店中再叙往事"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Der Untergeher",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+Untergeher%22+au%3A%22Thomas+Bernhard%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Loser",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Loser%22+au%3A%22Thomas+Bernhard%22",
+      "detail": "The Loser / Vintage International, 2006，Jack Dawson 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Der Untergeher",
+  "aliases": [
+    "The Loser"
+  ],
+  "englishTranslator": "Jack Dawson",
+  "englishEdition": "The Loser / Vintage International, 2006"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "manuel-puig-boquitas-pintadas",
+  "title": "伤心探戈",
+  "authorId": "manuel-puig",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1969",
+  "topics": [
+    "爱情",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小镇青年去世，旧情人的信和私人记录重组了他的情史。",
+  "idea": "流行文化悄悄规定了人们表达欲望的方法。",
+  "reason": "把每段探戈歌词与随后出现的信件并读，留意人物借来的套话。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "讣告",
+    "情书和小镇流言",
+    "探戈"
+  ],
+  "originalTitle": "Boquitas pintadas",
+  "sources": [
+    {
+      "label": "WorldCat · Boquitas pintadas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Boquitas+pintadas%22+au%3A%22Manuel+Puig%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Heartbreak Tango",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Heartbreak+Tango%22+au%3A%22Manuel+Puig%22",
+      "detail": "Heartbreak Tango, Dutton, 1973",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Suzanne Jill Levine",
+  "englishEdition": "Heartbreak Tango, Dutton, 1973",
+  "aliases": [
+    "Heartbreak Tango"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "shijing-jing-nv",
+  "title": "静女",
+  "aliases": [
+    "邶风·静女"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "爱情",
+    "相思"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "等候者在城角踟蹰，想起姑娘送他的彤管和嫩草。",
+  "reason": "从赞叹物件到说出珍爱的缘由，末章像一次改口，反而道尽心意。",
+  "lines": [
+    "静女其姝，俟我于城隅。",
+    "爱而不见，搔首踟蹰。",
+    "",
+    "静女其娈，贻我彤管。",
+    "彤管有炜，说怿女美。",
+    "",
+    "自牧归荑，洵美且异。",
+    "匪女之为美，美人之贻。"
+  ],
+  "translation": [
+    "娴静的姑娘真美，在城角等我。",
+    "她藏起来不露面，急得我搔头徘徊。",
+    "",
+    "娴静的姑娘真好看，送我一枝红管。",
+    "红管光彩照人，我多喜欢你的美。",
+    "",
+    "她又从郊外送来嫩草，真美，也真特别。",
+    "哪是你这草有多美，只因你是美人送的。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-jing-nv-note-1",
+      "line": 1,
+      "quote": "爱而不见",
+      "text": "爱，通“薆”，隐藏。见，显现。",
+      "reading": "ài ér bú xiàn"
+    },
+    {
+      "id": "shijing-jing-nv-note-2",
+      "line": 3,
+      "quote": "彤管",
+      "text": "红色的管状物，具体所指有不同解释。"
+    },
+    {
+      "id": "shijing-jing-nv-note-3",
+      "line": 4,
+      "quote": "说怿",
+      "text": "喜爱，欢悦。",
+      "reading": "yuè yì"
+    },
+    {
+      "id": "shijing-jing-nv-note-4",
+      "line": 6,
+      "quote": "归荑",
+      "text": "赠送初生的白茅嫩芽。",
+      "reading": "kuì tí"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 邶风·静女",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·邶风·静女》全文，共3章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ibsen-hedda-gabler",
+  "title": "Hedda Gabler",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1890",
+  "topics": [
+    "女性",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海达蜜月归来，旧友的手稿卷进夫妻生活。",
+  "idea": "被困者也可能以控制别人来体验自由。",
+  "reason": "客厅里两间房的调度令每次偷听都带来后果。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "婚后",
+    "手稿",
+    "钢琴"
+  ],
+  "originalTitle": "Hedda Gabler",
+  "englishTranslator": "William Archer、Edmund Gosse",
+  "englishEdition": "Project Gutenberg #4093 · Hedda Gabler",
+  "chineseTitle": "海达·高布乐",
+  "sources": [
+    {
+      "label": "Project Gutenberg #4093 · Hedda Gabler",
+      "url": "https://www.gutenberg.org/ebooks/4093",
+      "detail": "按电子版题名查阅《海达·高布乐》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

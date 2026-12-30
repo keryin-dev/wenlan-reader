@@ -1,0 +1,46 @@
+{
+  "id": "shirley-jackson-the-haunting-of-hill-house",
+  "title": "The Haunting of Hill House",
+  "authorId": "shirley-jackson",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1959",
+  "topics": [
+    "居所",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "几名陌生人住进传闻闹鬼的山宅，埃莉诺第一次离开长期照护的生活。",
+  "idea": "归属的渴望如何影响对恐惧的判断？",
+  "reason": "房间的歪斜和自由间接引语共同模糊了声音的来源。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "路途",
+    "房门",
+    "墙字"
+  ],
+  "chineseTitle": "鬼入侵",
+  "aliases": [
+    "山屋惊魂"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · The Haunting of Hill House",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Haunting+of+Hill+House%22+au%3A%22Shirley+Jackson%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

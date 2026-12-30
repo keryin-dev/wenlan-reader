@@ -1,0 +1,43 @@
+{
+  "id": "xiao-hong-4b24dc4b82",
+  "title": "手",
+  "authorId": "xiao-hong",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "阶层",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "染匠的女儿带着洗不掉的颜色进学校，成为同学嘲笑的对象。",
+  "idea": "教育会怎样复制阶层偏见。",
+  "reason": "每次出现手的颜色，观察者与被观察者的距离都在变化。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "染坊",
+    "宿舍",
+    "校门"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 手",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%89%8B%22+au%3A%22%E8%90%A7%E7%BA%A2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

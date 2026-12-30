@@ -1,0 +1,65 @@
+{
+  "id": "cao-zhi-qi-bu",
+  "title": "七步诗",
+  "authorId": "cao-zhi",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "曹魏",
+  "country": "中国",
+  "yearLabel": "曹魏",
+  "topics": [
+    "亲情",
+    "家庭",
+    "寓言"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "同根的豆与豆秸，一个在釜下燃烧，一个在釜里哭泣。",
+  "lines": [
+    "煮豆持作羹，",
+    "漉菽以为汁。",
+    "萁在釜下然，",
+    "豆在釜中泣。",
+    "本是同根生，",
+    "相煎何太急？"
+  ],
+  "translation": [
+    "把豆子煮成羹，",
+    "滤掉豆渣取汁。",
+    "豆秸在锅底燃烧，",
+    "豆子在锅里哭泣。",
+    "本是同一条根生出来的，",
+    "何苦这样急着煎熬我？"
+  ],
+  "notes": [
+    {
+      "id": "cao-zhi-qi-bu-note-1",
+      "line": 1,
+      "quote": "漉菽",
+      "text": "滤去豆渣。",
+      "reading": "lù shū"
+    },
+    {
+      "id": "cao-zhi-qi-bu-note-2",
+      "line": 2,
+      "quote": "萁",
+      "text": "豆秸。",
+      "reading": "qí"
+    }
+  ],
+  "reason": "先听前两句做羹的家常口吻，再听锅中忽然响起的诘问。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 七步诗",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1641423",
+      "detail": "《世说新语·文学》所记六句本，旧题曹植。另有《三国演义》四句本。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

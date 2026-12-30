@@ -1,0 +1,43 @@
+{
+  "id": "wole-soyinka-death-and-the-kings-horseman",
+  "title": "Death and the King’s Horseman",
+  "authorId": "wole-soyinka",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1975",
+  "topics": [
+    "信仰",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "殖民官员阻拦国王侍从完成葬仪。",
+  "idea": "两套责任观如何互相误读。",
+  "reason": "集市的歌声和官邸的舞会构成两重仪式。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "集市",
+    "舞会",
+    "归来的儿子"
+  ],
+  "chineseTitle": "死神与国王的侍从",
+  "sources": [
+    {
+      "label": "WorldCat · Death and the King’s Horseman",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Death+and+the+King%E2%80%99s+Horseman%22+au%3A%22Wole+Soyinka%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

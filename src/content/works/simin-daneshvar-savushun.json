@@ -1,0 +1,55 @@
+{
+  "id": "simin-daneshvar-savushun",
+  "title": "萨武颂",
+  "authorId": "simin-daneshvar",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fa",
+  "era": "二十世纪",
+  "country": "伊朗",
+  "yearLabel": "1969",
+  "topics": [
+    "女性",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "二战时期，扎里努力让庄园和孩子远离粮食征购的冲突。",
+  "idea": "维持日常生活本身也会要求立场。",
+  "reason": "从婚宴上的巨型面包读到粮仓，食物一直是道德选择的中心。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "婚宴",
+    "粮食",
+    "葬礼"
+  ],
+  "originalTitle": "سووشون",
+  "aliases": [
+    "哀悼希亚沃什",
+    "Savushun"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · سووشون",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%B3%D9%88%D9%88%D8%B4%D9%88%D9%86%22+au%3A%22Simin+Daneshvar%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Savushun",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Savushun%22+au%3A%22M.+R.+Ghanoonparvar%22",
+      "detail": "Savushun",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "M. R. Ghanoonparvar",
+  "englishEdition": "Savushun",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

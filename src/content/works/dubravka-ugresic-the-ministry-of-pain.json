@@ -1,0 +1,54 @@
+{
+  "id": "dubravka-ugresic-the-ministry-of-pain",
+  "title": "痛苦部",
+  "authorId": "dubravka-ugresic",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "hr",
+  "era": "二十一世纪",
+  "country": "克罗地亚",
+  "yearLabel": "2004",
+  "topics": [
+    "迁徙",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "流亡教师在阿姆斯特丹教来自故国的学生收集旧物和词汇。",
+  "idea": "共同记忆何时变成另一种强迫？",
+  "reason": "课堂上的怀旧作业逐渐失去教师预想的疗效。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "语言课",
+    "塑料袋",
+    "离校"
+  ],
+  "originalTitle": "Ministarstvo boli",
+  "aliases": [
+    "The Ministry of Pain"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Ministarstvo boli",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ministarstvo+boli%22+au%3A%22Dubravka+Ugre%C5%A1i%C4%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Ministry of Pain",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Ministry+of+Pain%22+au%3A%22Michael+Henry+Heim%22",
+      "detail": "The Ministry of Pain",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Henry Heim",
+  "englishEdition": "The Ministry of Pain",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

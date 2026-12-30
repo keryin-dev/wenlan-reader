@@ -1,0 +1,55 @@
+{
+  "id": "elena-ferrante-my-brilliant-friend",
+  "title": "我的天才女友",
+  "authorId": "elena-ferrante",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十至二十一世纪",
+  "country": "意大利",
+  "yearLabel": "2011",
+  "topics": [
+    "友情",
+    "女性",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "勒农回想与莉拉在战后那不勒斯街区长大，两个善于学习的女孩分别争取继续上学与参与家庭小生意。",
+  "idea": "友谊让女孩看见原先不知道的出路，也使她们不断衡量谁得到同样的机会。",
+  "reason": "比较两位女孩在教室和鞋店中的办法，诺言和本领需要不同条件才能兑现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "娃娃与街区",
+    "中学的门槛",
+    "鞋店及婚礼"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · L’amica geniale",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%E2%80%99amica+geniale%22+au%3A%22Elena+Ferrante%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · My Brilliant Friend",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22My+Brilliant+Friend%22+au%3A%22Elena+Ferrante%22",
+      "detail": "My Brilliant Friend / Europa Editions, 2012，Ann Goldstein 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "L’amica geniale",
+  "aliases": [
+    "My Brilliant Friend"
+  ],
+  "englishTranslator": "Ann Goldstein",
+  "englishEdition": "My Brilliant Friend / Europa Editions, 2012"
+}

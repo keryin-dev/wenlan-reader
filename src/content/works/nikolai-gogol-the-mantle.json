@@ -1,0 +1,49 @@
+{
+  "id": "nikolai-gogol-the-mantle",
+  "title": "The Mantle",
+  "authorId": "nikolai-gogol",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1842",
+  "topics": [
+    "阶层",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "抄写员攒钱做新外套，同事开始留意他。",
+  "idea": "一个人得到片刻正视竟要靠衣物。",
+  "reason": "前半的细账到末尾转成街谈巷议，让小人物进入怪谈。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旧衣",
+    "晚会",
+    "雪夜"
+  ],
+  "originalTitle": "Шинель",
+  "catalogReason": "edition",
+  "englishTranslator": "Claud Field",
+  "englishEdition": "Project Gutenberg #36238 · The Mantle, and Other Stories",
+  "chineseTitle": "外套",
+  "sources": [
+    {
+      "label": "Project Gutenberg #36238 · The Mantle, and Other Stories",
+      "url": "https://www.gutenberg.org/ebooks/36238",
+      "detail": "按电子版题名查阅《外套》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

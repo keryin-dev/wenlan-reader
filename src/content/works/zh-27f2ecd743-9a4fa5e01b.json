@@ -1,0 +1,42 @@
+{
+  "id": "zh-27f2ecd743-9a4fa5e01b",
+  "title": "暗恋桃花源",
+  "authorId": "zh-27f2ecd743",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1986",
+  "topics": [
+    "回忆",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两个剧团同时租到一座剧场，被迫交替排演相隔千年的故事。",
+  "idea": "寻找旧爱和寻找桃源为何都在返回时受阻？",
+  "reason": "舞台空间一分为二后，原本无关的台词开始隔空问答。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "争场",
+    "分台",
+    "寻找刘子骥"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 暗恋桃花源",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9A%97%E6%81%8B%E6%A1%83%E8%8A%B1%E6%BA%90%22+au%3A%22%E8%B5%96%E5%A3%B0%E5%B7%9D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

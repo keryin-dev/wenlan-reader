@@ -1,0 +1,54 @@
+{
+  "id": "clarice-lispector-the-passion-according-to-g-h",
+  "title": "G.H.受难记",
+  "authorId": "clarice-lispector",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1964",
+  "topics": [
+    "居所",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "雕塑家清理女佣离开后的房间，在衣柜里发现一只蟑螂。",
+  "idea": "自我的边界在厌恶中显现。",
+  "reason": "上章的收尾句成为下章开头，读者跟着意识反复折返。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "墙上的画",
+    "衣柜",
+    "向假想听者说话"
+  ],
+  "originalTitle": "A paixão segundo G.H.",
+  "aliases": [
+    "The Passion According to G.H."
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · A paixão segundo G.H.",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+paix%C3%A3o+segundo+G.H.%22+au%3A%22Clarice+Lispector%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Passion According to G.H.",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Passion+According+to+G.H.%22+au%3A%22Idra+Novey%22",
+      "detail": "New Directions, The Passion According to G.H.",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Idra Novey",
+  "englishEdition": "New Directions, The Passion According to G.H.",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

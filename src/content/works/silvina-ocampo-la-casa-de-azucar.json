@@ -1,0 +1,54 @@
+{
+  "id": "silvina-ocampo-la-casa-de-azucar",
+  "title": "糖房子",
+  "authorId": "silvina-ocampo",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1959",
+  "topics": [
+    "家庭",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "丈夫瞒着迷信的妻子，租下一所曾有人住过的白房子。",
+  "idea": "家庭对过去的隐瞒会替过去留下位置。",
+  "reason": "访客带来的称呼让屋子前任主人的轮廓一点点显现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "丈夫的诺言",
+    "旧住户的访客"
+  ],
+  "originalTitle": "La casa de azúcar",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · La furia",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+furia%22+au%3A%22Silvina+Ocampo%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The House Made of Sugar",
+      "url": "https://search.library.yale.edu/catalog/99124837493408651",
+      "detail": "Thus Were Their Faces, New York Review Books, 2015 · The House Made of Sugar",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Daniel Balderston",
+  "englishEdition": "Thus Were Their Faces, New York Review Books, 2015 · The House Made of Sugar",
+  "aliases": [
+    "The House Made of Sugar"
+  ]
+}

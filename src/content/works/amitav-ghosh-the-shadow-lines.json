@@ -1,0 +1,43 @@
+{
+  "id": "amitav-ghosh-the-shadow-lines",
+  "title": "The Shadow Lines",
+  "authorId": "amitav-ghosh",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1988",
+  "topics": [
+    "回忆",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "青年拼接伦敦、达卡与加尔各答的家人往事。",
+  "idea": "地图上的线在生活中有何效力。",
+  "reason": "两次跨城行程把遥远事件压进一段家族记忆。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "地图",
+    "祖母",
+    "街头"
+  ],
+  "chineseTitle": "暗影线",
+  "sources": [
+    {
+      "label": "WorldCat · The Shadow Lines",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Shadow+Lines%22+au%3A%22Amitav+Ghosh%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

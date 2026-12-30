@@ -1,0 +1,43 @@
+{
+  "id": "shen-cong-wen-69423dd4e7",
+  "title": "从文自传",
+  "authorId": "shen-cong-wen",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1934",
+  "topics": [
+    "成长",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "沈从文追叙逃学、看街市和在湘西军队里的生活。",
+  "idea": "观察如何成为书本教育以外的训练。",
+  "reason": "注意他把哪些人称为老师，便能读出后来小说的材料来源。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "私塾",
+    "河边",
+    "行伍"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 从文自传",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BB%8E%E6%96%87%E8%87%AA%E4%BC%A0%22+au%3A%22%E6%B2%88%E4%BB%8E%E6%96%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "harry-mulisch-the-assault",
+  "title": "袭击",
+  "authorId": "harry-mulisch",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "nl",
+  "era": "二十世纪",
+  "country": "荷兰",
+  "yearLabel": "1982",
+  "topics": [
+    "战乱",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "男孩家门外出现尸体，此后几十年他偶遇事件的不同当事人。",
+  "idea": "一个决定的责任沿时间扩散。",
+  "reason": "五个年份只选出碰巧揭开往事的几天。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "冬夜",
+    "重逢",
+    "游行"
+  ],
+  "originalTitle": "De aanslag",
+  "aliases": [
+    "The Assault"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · De aanslag",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22De+aanslag%22+au%3A%22Harry+Mulisch%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Assault",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Assault%22+au%3A%22Claire+Nicolas+White%22",
+      "detail": "The Assault",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Claire Nicolas White",
+  "englishEdition": "The Assault",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

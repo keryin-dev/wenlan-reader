@@ -1,0 +1,45 @@
+{
+  "id": "cao-pi-yange",
+  "title": "燕歌行",
+  "authorId": "cao-pi",
+  "form": "poetry",
+  "subform": "乐府诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "曹魏",
+  "yearLabel": "曹魏",
+  "topics": [
+    "相思",
+    "离别",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两首《燕歌行》一写秋夜思妇，一写山川阻隔与久别难眠，是现存早期完整七言诗的重要作品。",
+  "idea": "七言诗的连续用韵，怎样承载思妇独守和游子漂泊的时间感？",
+  "reason": "对读“明月皎皎照我床”和“耿耿伏枕不能眠”，听同一夜色如何改变人物的位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "秋风思妇",
+    "明月牵牛",
+    "山川漫漫",
+    "东西步行"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 燕歌行",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%87%95%E6%AD%8C%E8%A1%8C%22+au%3A%22%E6%9B%B9%E4%B8%95%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

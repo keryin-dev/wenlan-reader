@@ -1,0 +1,54 @@
+{
+  "id": "jaan-kross-the-czars-madman",
+  "title": "沙皇的疯子",
+  "authorId": "jaan-kross",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "et",
+  "era": "二十世纪",
+  "country": "爱沙尼亚",
+  "yearLabel": "1978",
+  "topics": [
+    "历史",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "贵族向沙皇直言获罪，妻弟暗中记录他的生活。",
+  "idea": "以疯狂解释异议会怎样改变亲人的判断。",
+  "reason": "日记中的犹豫比英雄演说更能容纳复杂动机。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "奏书",
+    "监护",
+    "日记"
+  ],
+  "originalTitle": "Keisri hull",
+  "aliases": [
+    "The Czar’s Madman"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Keisri hull",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Keisri+hull%22+au%3A%22Jaan+Kross%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Czar’s Madman",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Czar%E2%80%99s+Madman%22+au%3A%22Anselm+Hollo%22",
+      "detail": "The Czar’s Madman",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Anselm Hollo",
+  "englishEdition": "The Czar’s Madman",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

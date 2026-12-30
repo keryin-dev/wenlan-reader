@@ -1,0 +1,43 @@
+{
+  "id": "raymond-chandler-the-long-goodbye",
+  "title": "The Long Goodbye",
+  "authorId": "raymond-chandler",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1953",
+  "topics": [
+    "友情",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马洛帮助朋友越过边境，随后听到关于他的不同说法。",
+  "idea": "忠于朋友是否意味着放弃追问？",
+  "reason": "几次喝酒的场合反复改变告别的含义。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "酒吧",
+    "边境",
+    "来信"
+  ],
+  "chineseTitle": "漫长的告别",
+  "sources": [
+    {
+      "label": "WorldCat · The Long Goodbye",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Long+Goodbye%22+au%3A%22Raymond+Chandler%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

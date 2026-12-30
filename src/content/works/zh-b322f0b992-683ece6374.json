@@ -1,0 +1,45 @@
+{
+  "id": "zh-b322f0b992-683ece6374",
+  "title": "公孙龙子",
+  "authorId": "zh-b322f0b992",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "哲思",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "借问答辨析白马与马、坚与白是否可以分离。",
+  "idea": "说话时所指的范围会悄然变化。",
+  "reason": "把求马和求白马换成实际的取物请求，辩论就有了可观察的结果。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "白马论",
+    "指物论",
+    "坚白论"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #7216 · 公孫龍子",
+      "url": "https://www.gutenberg.org/ebooks/7216",
+      "detail": "按电子版题名查阅《公孙龙子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

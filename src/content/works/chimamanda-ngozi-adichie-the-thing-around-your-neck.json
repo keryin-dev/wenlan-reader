@@ -1,0 +1,44 @@
+{
+  "id": "chimamanda-ngozi-adichie-the-thing-around-your-neck",
+  "title": "The Thing Around Your Neck",
+  "authorId": "chimamanda-ngozi-adichie",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "尼日利亚",
+  "yearLabel": "2009",
+  "topics": [
+    "迁徙",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "留学生、新娘和作家在边境与家门间讲述错位经验。",
+  "idea": "离乡也意味着重学说话的分寸。",
+  "reason": "同名篇用第二人称把陌生感传给读者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "签证",
+    "婚房",
+    "写作班"
+  ],
+  "chineseTitle": "绕颈之物",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · The Thing Around Your Neck",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Thing+Around+Your+Neck%22+au%3A%22Chimamanda+Ngozi+Adichie%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

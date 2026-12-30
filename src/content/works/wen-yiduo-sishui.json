@@ -1,0 +1,45 @@
+{
+  "id": "wen-yiduo-sishui",
+  "title": "死水",
+  "authorId": "wen-yiduo",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "讽刺",
+    "社会",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一沟死水被写成腐败、珠光和蝇虫的混合物，诗行的整饬反而强化了讽刺。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "形式的精致为何能让腐败景象更刺眼？",
+  "reason": "对照“绝望的死水”和诗中不断出现的装饰物，听美的韵律怎样包住丑的内容。",
+  "contents": [
+    "死水意象",
+    "翡翠与罗绮",
+    "蝇虫与腐败",
+    "绝望的形式"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 死水",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%AD%BB%E6%B0%B4%22+au%3A%22%E9%97%BB%E4%B8%80%E5%A4%9A%22",
+      "detail": "闻一多诗集《死水》同名诗。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

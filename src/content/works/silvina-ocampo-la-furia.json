@@ -1,0 +1,54 @@
+{
+  "id": "silvina-ocampo-la-furia",
+  "title": "狂怒",
+  "authorId": "silvina-ocampo",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1959",
+  "topics": [
+    "童真",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "儿童、女佣与家庭来客在平常宅院里卷入残酷的游戏。",
+  "idea": "天真有时会遮住旁观者的责任。",
+  "reason": "比较不同故事中孩子转述成人言谈的方式，语气比事件更难判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "孩子的目光",
+    "旁观者的笑声"
+  ],
+  "originalTitle": "La furia",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · La furia",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+furia%22+au%3A%22Silvina+Ocampo%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Fury",
+      "url": "https://search.library.yale.edu/catalog/99124837493408651",
+      "detail": "Thus Were Their Faces, New York Review Books, 2015（选译）",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Daniel Balderston",
+  "englishEdition": "Thus Were Their Faces, New York Review Books, 2015（选译）",
+  "aliases": [
+    "The Fury"
+  ]
+}

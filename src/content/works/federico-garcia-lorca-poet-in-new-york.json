@@ -1,0 +1,57 @@
+{
+  "id": "federico-garcia-lorca-poet-in-new-york",
+  "title": "诗人在纽约",
+  "authorId": "federico-garcia-lorca",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1940",
+  "topics": [
+    "城市",
+    "孤独",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "洛尔卡在美国与古巴旅居后留下的诗稿写到纽约街道、屠宰场、哈莱姆和大萧条中的都会景观。",
+  "idea": "机械秩序之下，动物、睡眠和皮肤泄露了关于现代生活的另一份记录。",
+  "reason": "挑出意象最为密集的几处读出声，听诗句在加速的都市图景里如何重新分配停顿。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "初到纽约",
+    "哈莱姆与华尔街",
+    "离开城市"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Poeta en Nueva York",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poeta+en+Nueva+York%22+au%3A%22Federico+Garc%C3%ADa+Lorca%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Poet in New York",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poet+in+New+York%22+au%3A%22Federico+Garc%C3%ADa+Lorca%22",
+      "detail": "Poet in New York / Farrar, Straus and Giroux, 2013，Greg Simon、Steven F. White 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Poeta en Nueva York",
+  "aliases": [
+    "纽约诗人",
+    "Poet in New York"
+  ],
+  "englishTranslator": "Greg Simon、Steven F. White",
+  "englishEdition": "Poet in New York / Farrar, Straus and Giroux, 2013",
+  "catalogReason": "collection"
+}

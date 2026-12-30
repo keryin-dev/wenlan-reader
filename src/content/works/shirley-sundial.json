@@ -1,0 +1,45 @@
+{
+  "id": "shirley-sundial",
+  "title": "The Sundial",
+  "authorId": "shirley-jackson",
+  "form": "novel",
+  "subform": "哥特小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1958",
+  "topics": [
+    "家庭",
+    "信仰",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "豪宅家族相信末日预言，食物、解释权和居住权成为权力实验。",
+  "idea": "末日信念如何把家庭变成封闭的政治秩序？",
+  "reason": "先从prophecy入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "prophecy",
+    "mansion",
+    "family hierarchy",
+    "apocalypse"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · The Sundial",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Sundial%22+au%3A%22Shirley+Jackson%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

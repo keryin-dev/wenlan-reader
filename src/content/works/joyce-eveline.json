@@ -1,0 +1,46 @@
+{
+  "id": "joyce-eveline",
+  "title": "Eveline",
+  "authorId": "joyce",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1914",
+  "topics": [
+    "家庭",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻店员坐在窗边，回想自己答应和水手一起离开的经过。",
+  "idea": "希望离开与害怕违背承诺可以共存。",
+  "reason": "把临窗听到的街头音乐与码头最后的呼喊对读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旧屋",
+    "手风琴",
+    "码头"
+  ],
+  "chineseTitle": "伊芙琳",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Eveline",
+      "url": "https://standardebooks.org/ebooks/james-joyce/dubliners",
+      "detail": "按电子版题名查阅《伊芙琳》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

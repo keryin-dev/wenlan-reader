@@ -1,0 +1,47 @@
+{
+  "id": "katherine-mansfield-the-garden-party",
+  "title": "The Garden Party",
+  "authorId": "katherine-mansfield",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "新西兰",
+  "yearLabel": "1922",
+  "topics": [
+    "阶层",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "劳拉忙着布置花园宴会，却听说附近的车夫刚刚身亡。",
+  "idea": "一次越过阶层边界的相遇能改变什么？",
+  "reason": "宽檐帽先使她欣喜，后来又使她在死者面前不安。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "帐篷",
+    "帽子",
+    "山坡下"
+  ],
+  "chineseTitle": "园会",
+  "aliases": [
+    "花园茶会"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Garden Party and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Garden+Party+and+Other+Stories%22+au%3A%22Katherine+Mansfield%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

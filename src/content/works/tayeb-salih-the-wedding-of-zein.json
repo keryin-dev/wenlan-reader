@@ -1,0 +1,55 @@
+{
+  "id": "tayeb-salih-the-wedding-of-zein",
+  "title": "宰因的婚礼",
+  "authorId": "tayeb-salih",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十世纪",
+  "country": "苏丹",
+  "yearLabel": "1960年代",
+  "topics": [
+    "田园",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "村里人议论一个出了名的傻小伙即将成婚。",
+  "idea": "小镇的局外人能连接分离的人群。",
+  "reason": "一桩喜讯由不同嘴巴传开，整座村庄次第登场。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "传闻",
+    "圣徒",
+    "婚宴"
+  ],
+  "originalTitle": "عرس الزين",
+  "aliases": [
+    "The Wedding of Zein"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · عرس الزين",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%B9%D8%B1%D8%B3+%D8%A7%D9%84%D8%B2%D9%8A%D9%86%22+au%3A%22Tayeb+Salih%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Wedding of Zein",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Wedding+of+Zein%22+au%3A%22Denys+Johnson-Davies%22",
+      "detail": "The Wedding of Zein",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Denys Johnson-Davies",
+  "englishEdition": "The Wedding of Zein",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

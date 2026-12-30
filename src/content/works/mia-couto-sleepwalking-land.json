@@ -1,0 +1,54 @@
+{
+  "id": "mia-couto-sleepwalking-land",
+  "title": "梦游之地",
+  "authorId": "mia-couto",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "莫桑比克",
+  "yearLabel": "1992",
+  "topics": [
+    "战乱",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "老人和男孩在废弃客车里读到一名青年的笔记。",
+  "idea": "阅读可以在战乱中恢复想象未来的能力。",
+  "reason": "公路几乎静止，笔记里的旅途却让四周景物移位。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "客车",
+    "手记",
+    "海岸"
+  ],
+  "originalTitle": "Terra Sonâmbula",
+  "aliases": [
+    "Sleepwalking Land"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Terra Sonâmbula",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Terra+Son%C3%A2mbula%22+au%3A%22Mia+Couto%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Sleepwalking Land",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sleepwalking+Land%22+au%3A%22David+Brookshaw%22",
+      "detail": "Sleepwalking Land",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "David Brookshaw",
+  "englishEdition": "Sleepwalking Land",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

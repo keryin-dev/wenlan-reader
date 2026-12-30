@@ -1,0 +1,43 @@
+{
+  "id": "zh-56f8963e44-e6f0ad392a",
+  "title": "在其香居茶馆里",
+  "authorId": "zh-56f8963e44",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1940",
+  "topics": [
+    "权力",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "茶馆里两位地方人物因抽丁起了争执，旁人忙着打探调停。",
+  "idea": "制度落到熟人社会会走出怎样的弯路？",
+  "reason": "把来客的座位和发言次序连起来，一张隐形的关系图就出现了。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "茶客",
+    "争执",
+    "消息"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 在其香居茶馆里",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%9C%A8%E5%85%B6%E9%A6%99%E5%B1%85%E8%8C%B6%E9%A6%86%E9%87%8C%22+au%3A%22%E6%B2%99%E6%B1%80%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

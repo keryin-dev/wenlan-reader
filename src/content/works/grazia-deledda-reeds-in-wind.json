@@ -1,0 +1,55 @@
+{
+  "id": "grazia-deledda-reeds-in-wind",
+  "title": "风中芦苇",
+  "authorId": "grazia-deledda",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1913",
+  "topics": [
+    "家族",
+    "信仰",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "仆人埃菲克斯照顾衰落家族的姐妹三人，失踪多年的另一位姐妹的儿子回到村中。",
+  "idea": "留在原地侍奉能让旧家勉强延续，也会使过去的责任隔着几代人重新摆在眼前。",
+  "reason": "比较风在山谷中初现与埃菲克斯走出村落时的声响，地形描写替角色说了无法当面说的话。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "田地与旧家",
+    "返乡的年轻人",
+    "赎偿与路途"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Canne al vento",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Canne+al+vento%22+au%3A%22Grazia+Deledda%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Reeds in the Wind",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Reeds+in+the+Wind%22+au%3A%22Grazia+Deledda%22",
+      "detail": "Reeds in the Wind / Italica Press, 1999，Martha King 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Canne al vento",
+  "aliases": [
+    "Reeds in the Wind"
+  ],
+  "englishTranslator": "Martha King",
+  "englishEdition": "Reeds in the Wind / Italica Press, 1999"
+}

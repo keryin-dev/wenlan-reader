@@ -1,0 +1,51 @@
+{
+  "id": "fan-chengda-si-shi",
+  "title": "四时田园杂兴",
+  "authorId": "fan-chengda",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南宋",
+  "country": "中国",
+  "yearLabel": "南宋",
+  "topics": [
+    "田园",
+    "劳动",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从春日的社祭到冬天的生计，六十首绝句写吴中乡村一年的忙闲与收支。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "四时田园杂兴六十首"
+  ],
+  "idea": "农家的劳作和观景人的闲情在什么时候相遇？",
+  "reason": "按季节追踪蚕丝从养蚕到交纳的去向，再看孩子们在树荫下学大人做什么。",
+  "contents": [
+    "春日田园杂兴",
+    "晚春田园杂兴",
+    "夏日田园杂兴",
+    "秋日田园杂兴",
+    "冬日田园杂兴"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 四时田园杂兴",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%9B%9B%E6%99%82%E7%94%B0%E5%9C%92%E9%9B%9C%E8%88%88",
+      "detail": "范成大《四时田园杂兴》，五组各十二首。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "范成大《四时田园杂兴》，五组各十二首。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

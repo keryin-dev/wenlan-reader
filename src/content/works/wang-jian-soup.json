@@ -1,0 +1,71 @@
+{
+  "id": "wang-jian-soup",
+  "title": "新嫁娘词三首·其三",
+  "authorId": "wang-jian",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "家庭",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "新婚第三日，新妇下厨做汤，端上桌前先请丈夫的妹妹尝味。",
+  "reason": "新媳妇请小姑试羹，一动一问之间写出初进家门的谨慎。",
+  "lines": [
+    "三日入厨下，",
+    "洗手作羹汤。",
+    "未谙姑食性，",
+    "先遣小姑尝。"
+  ],
+  "translation": [
+    "嫁来第三天才走进厨房。",
+    "洗过手，动手煮一碗羹。",
+    "还摸不准婆婆吃什么口味，",
+    "便先请小姑来尝一尝。"
+  ],
+  "notes": [
+    {
+      "id": "wang-jian-soup-note-1",
+      "line": 0,
+      "quote": "三日",
+      "text": "旧时婚俗，新妇婚后第三天到厨房做饭。"
+    },
+    {
+      "id": "wang-jian-soup-note-2",
+      "line": 2,
+      "quote": "未谙",
+      "text": "还不熟悉。",
+      "reading": "wèi ān"
+    },
+    {
+      "id": "wang-jian-soup-note-3",
+      "line": 2,
+      "quote": "姑",
+      "text": "这里指婆婆。"
+    },
+    {
+      "id": "wang-jian-soup-note-4",
+      "line": 3,
+      "quote": "小姑",
+      "text": "丈夫的妹妹。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "王建 · 新嫁娘詞三首 三。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "dashiell-hammett-the-maltese-falcon",
+  "title": "The Maltese Falcon",
+  "authorId": "dashiell-hammett",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1930",
+  "topics": [
+    "财富",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "萨姆·斯佩德接下寻人委托，被卷入对一件雕像的争夺。",
+  "idea": "在人人交易的地方怎样保留职业底线？",
+  "reason": "小说几乎拒绝交代内心，只能从停顿和手势推断真话。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "委托",
+    "雕像",
+    "交涉"
+  ],
+  "chineseTitle": "马耳他之鹰",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Maltese Falcon",
+      "url": "https://standardebooks.org/ebooks/dashiell-hammett/the-maltese-falcon",
+      "detail": "按电子版题名查阅《马耳他之鹰》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "calvino-winter",
+  "title": "如果在冬夜，一个旅人",
+  "authorId": "italo-calvino",
+  "form": "novel",
+  "subform": "实验小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "country": "意大利",
+  "era": "二十世纪",
+  "yearLabel": "1979",
+  "topics": [
+    "阅读",
+    "身份",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "读者不断开始十部小说，却总被装订、翻译和叙事的中断带走。",
+  "idea": "阅读行为如何成为小说自身的主角？",
+  "reason": "先从十个开头入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "十个开头",
+    "读者身份",
+    "翻译与装帧",
+    "阅读欲望"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Se una notte d’inverno un viaggiatore",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Se+una+notte+d%E2%80%99inverno+un+viaggiatore%22+au%3A%22Italo+Calvino%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Se una notte d’inverno un viaggiatore",
+  "aliases": [
+    "Se una notte d’inverno un viaggiatore"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "If on a winter’s night a traveler, 1981"
+}

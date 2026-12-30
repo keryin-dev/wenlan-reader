@@ -1,0 +1,44 @@
+{
+  "id": "melville-billy-budd-sailor",
+  "title": "Billy Budd, Sailor（水手比利·巴德）",
+  "authorId": "melville",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "十九世纪",
+  "topics": [
+    "社会",
+    "人生",
+    "文学"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "Herman Melville在《Billy Budd, Sailor（水手比利·巴德）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《Billy Budd, Sailor（水手比利·巴德）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《Billy Budd, Sailor（水手比利·巴德）》的叙述视角、结构节奏和具体意象入手，可以看见Herman Melville写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Billy Budd, Sailor（水手比利·巴德）",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Billy%20Budd%2C%20Sailor%EF%BC%88%E6%B0%B4%E6%89%8B%E6%AF%94%E5%88%A9%C2%B7%E5%B7%B4%E5%BE%B7%EF%BC%89%22+au%3A%22Herman%20Melville%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

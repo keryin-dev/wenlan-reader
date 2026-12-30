@@ -1,0 +1,43 @@
+{
+  "id": "athol-fugard-master-harold-and-the-boys",
+  "title": "“Master Harold”...and the Boys",
+  "authorId": "athol-fugard",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1982",
+  "topics": [
+    "族群",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "雨天的茶室里，两名黑人服务员和白人少年谈起交谊舞。",
+  "idea": "私人友谊在制度赋予的特权下会有多脆弱？",
+  "reason": "风筝和舞场勾画出一种短暂免于碰撞的生活。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雨天",
+    "电话",
+    "风筝"
+  ],
+  "chineseTitle": "哈罗德少爷与男孩们",
+  "sources": [
+    {
+      "label": "WorldCat · “Master Harold”...and the Boys",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E2%80%9CMaster+Harold%E2%80%9D...and+the+Boys%22+au%3A%22Athol+Fugard%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

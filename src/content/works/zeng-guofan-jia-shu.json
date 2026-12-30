@@ -1,0 +1,45 @@
+{
+  "id": "zeng-guofan-jia-shu",
+  "title": "曾国藩家书",
+  "authorId": "zeng-guofan",
+  "form": "essay",
+  "subform": "书信集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清",
+  "yearLabel": "清",
+  "topics": [
+    "家庭",
+    "修身",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "给父母、兄弟和子侄的书信记录读书、治家、仕途和自我节制，家常语气与政治经历彼此牵连。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "家书怎样在私人伦理和公共人生之间建立一套持续的自我训练？",
+  "reason": "按致父母、致沅弟、致子侄分组读，观察同一个“勤”字如何在不同关系中变形。",
+  "contents": [
+    "致父母书",
+    "致沅弟书",
+    "治学与治家",
+    "训子书札"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 曾国藩家书",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9B%BE%E5%9B%BD%E8%97%A9%E5%AE%B6%E4%B9%A6%22+au%3A%22%E6%9B%BE%E5%9B%BD%E8%97%A9%22",
+      "detail": "《曾国藩家书》为后人编选的书信集，具体收信范围依版本。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

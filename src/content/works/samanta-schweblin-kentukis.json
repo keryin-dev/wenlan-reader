@@ -1,0 +1,60 @@
+{
+  "id": "samanta-schweblin-kentukis",
+  "title": "侦图机",
+  "authorId": "samanta-schweblin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十一世纪",
+  "country": "阿根廷",
+  "yearLabel": "2018",
+  "topics": [
+    "技术",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "世界各地的人从玩偶的摄像头进入陌生家庭，也有人把玩偶带回家。",
+  "idea": "被观看的欲望与观察他人的冲动相互供养。",
+  "reason": "分散在不同城市的短章构成同一技术的多种亲密实验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "玩偶的控制者",
+    "摄像头背后的陌生人"
+  ],
+  "originalTitle": "Kentukis",
+  "sources": [
+    {
+      "label": "上海图书馆 · 侦图机",
+      "url": "https://vufind.library.sh.cn/Record/7a8fbab8-a146-4ebf-887c-6eadaa702caa",
+      "detail": "卜珊译，北京日报出版社，2021，ISBN 9787547739907。",
+      "type": "reference"
+    },
+    {
+      "label": "WorldCat · Kentukis",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kentukis%22+au%3A%22Samanta+Schweblin%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Little Eyes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Little+Eyes%22+au%3A%22Samanta+Schweblin%22",
+      "detail": "Little Eyes, Riverhead Books, 2020",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Megan McDowell",
+  "englishEdition": "Little Eyes, Riverhead Books, 2020",
+  "aliases": [
+    "小眼睛",
+    "Little Eyes"
+  ]
+}

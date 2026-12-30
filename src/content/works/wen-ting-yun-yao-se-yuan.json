@@ -1,0 +1,65 @@
+{
+  "id": "wen-ting-yun-yao-se-yuan",
+  "title": "瑶瑟怨",
+  "authorId": "wen-ting-yun",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "孤独",
+    "月色"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "凉席上的人迟迟不能入睡，听秋雁远去，看月光洒遍重楼。",
+  "reason": "诗把无眠放在开头，余下全是渐远的雁声和无言的月亮。",
+  "lines": [
+    "冰簟银床梦不成，",
+    "碧天如水夜云轻。",
+    "雁声远过潇湘去，",
+    "十二楼中月自明。"
+  ],
+  "translation": [
+    "凉席冷，银床上迟迟不能入梦。",
+    "碧空如水，夜云轻淡。",
+    "雁声遥遥越过潇湘，渐渐远去，",
+    "层层楼阁之间，月亮依旧自明。"
+  ],
+  "notes": [
+    {
+      "id": "wen-ting-yun-yao-se-yuan-note-1",
+      "line": 0,
+      "quote": "冰簟",
+      "text": "凉如冰的竹席。",
+      "reading": "bīng diàn"
+    },
+    {
+      "id": "wen-ting-yun-yao-se-yuan-note-2",
+      "line": 2,
+      "quote": "潇湘",
+      "text": "潇水与湘水，诗中泛指湖南一带。"
+    },
+    {
+      "id": "wen-ting-yun-yao-se-yuan-note-3",
+      "line": 3,
+      "quote": "十二楼",
+      "text": "传说中神仙的居所，这里借指华美的楼阁。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "溫庭筠 · 瑤瑟怨。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

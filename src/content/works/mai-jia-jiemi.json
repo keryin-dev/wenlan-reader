@@ -1,0 +1,43 @@
+{
+  "id": "mai-jia-jiemi",
+  "title": "解密",
+  "authorId": "mai-jia",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2002",
+  "topics": [
+    "心理",
+    "孤独",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "数学天才容金珍进入隐秘机构后，关于他的故事由家族传闻、访谈与笔记逐步拼成。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一个人的才能被当作全部价值时，他的脆弱还会被谁看见？",
+  "reason": "对照采访者的追问和受访人的回避，试着复原传记中那些互相冲突的细节。",
+  "contents": [
+    "家族来历",
+    "少年求学",
+    "失落的笔记"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 解密",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%A7%A3%E5%AF%86%22+au%3A%22%E9%BA%A6%E5%AE%B6%22",
+      "detail": "按麦家长篇小说原著检索。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

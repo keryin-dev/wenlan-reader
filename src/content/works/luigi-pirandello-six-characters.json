@@ -1,0 +1,64 @@
+{
+  "id": "luigi-pirandello-six-characters",
+  "title": "六个寻找作者的剧中人",
+  "authorId": "luigi-pirandello",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1921",
+  "topics": [
+    "创作",
+    "身份",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "六个声称自己尚未写完的角色打断剧团排练，试图请台上的人把家中未完成的冲突演出来。",
+  "idea": "同样的创伤在角色、看客和演员身上形成不同的真实，没有人可以包办如何表演。",
+  "reason": "当演员开始模仿来者时，细看哪些小动作一变就遭到抗议，舞台机制已加入情节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "排练被打断",
+    "角色要求复现往事",
+    "谁能说这是演戏"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #42148 · Six Characters in Search of an Author",
+      "url": "https://www.gutenberg.org/ebooks/42148",
+      "detail": "英语版全书。Edward Storer 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Sei personaggi in cerca d’autore",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sei+personaggi+in+cerca+d%E2%80%99autore%22+au%3A%22Luigi+Pirandello%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Six Characters in Search of an Author",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Six+Characters+in+Search+of+an+Author%22+au%3A%22Luigi+Pirandello%22",
+      "detail": "Six Characters in Search of an Author / Project Gutenberg #42148，Edward Storer 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Sei personaggi in cerca d’autore",
+  "aliases": [
+    "六个寻找作家的角色",
+    "Six Characters in Search of an Author"
+  ],
+  "englishTranslator": "Edward Storer",
+  "englishEdition": "Six Characters in Search of an Author / Project Gutenberg #42148",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

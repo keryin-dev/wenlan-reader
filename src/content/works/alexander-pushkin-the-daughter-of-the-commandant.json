@@ -1,0 +1,48 @@
+{
+  "id": "alexander-pushkin-the-daughter-of-the-commandant",
+  "title": "The Daughter of the Commandant",
+  "authorId": "alexander-pushkin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1836",
+  "topics": [
+    "历史",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "青年军官赴边堡任职，在普加乔夫起义中重逢旅途故人。",
+  "idea": "私人恩义有时穿过敌我之分。",
+  "reason": "记住暴风雪里送出去的兔皮袄，再看几次以身相报。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雪路",
+    "边堡",
+    "申诉"
+  ],
+  "originalTitle": "Капитанская дочка",
+  "englishTranslator": "Mary Pamela Milne-Home",
+  "englishEdition": "Project Gutenberg #13511 · The Daughter of the Commandant",
+  "chineseTitle": "上尉的女儿",
+  "sources": [
+    {
+      "label": "Project Gutenberg #13511 · The Daughter of the Commandant",
+      "url": "https://www.gutenberg.org/ebooks/13511",
+      "detail": "按电子版题名查阅《上尉的女儿》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

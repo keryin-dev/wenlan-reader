@@ -1,0 +1,44 @@
+{
+  "id": "twain-the-celebrated-jumping-frog-of-calaveras-county",
+  "title": "The Celebrated Jumping Frog of Calaveras County（卡拉维拉斯县驰名的跳蛙）",
+  "authorId": "twain",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "十九世纪",
+  "topics": [
+    "社会",
+    "人生",
+    "文学"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "Mark Twain在《The Celebrated Jumping Frog of Calaveras County（卡拉维拉斯县驰名的跳蛙）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《The Celebrated Jumping Frog of Calaveras County（卡拉维拉斯县驰名的跳蛙）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《The Celebrated Jumping Frog of Calaveras County（卡拉维拉斯县驰名的跳蛙）》的叙述视角、结构节奏和具体意象入手，可以看见Mark Twain写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Celebrated Jumping Frog of Calaveras County（卡拉维拉斯县驰名的跳蛙）",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Celebrated%20Jumping%20Frog%20of%20Calaveras%20County%EF%BC%88%E5%8D%A1%E6%8B%89%E7%BB%B4%E6%8B%89%E6%96%AF%E5%8E%BF%E9%A9%B0%E5%90%8D%E7%9A%84%E8%B7%B3%E8%9B%99%EF%BC%89%22+au%3A%22Mark%20Twain%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

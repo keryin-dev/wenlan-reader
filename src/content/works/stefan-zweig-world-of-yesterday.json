@@ -1,0 +1,56 @@
+{
+  "id": "stefan-zweig-world-of-yesterday",
+  "title": "昨日的世界",
+  "authorId": "stefan-zweig",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1942",
+  "topics": [
+    "回忆",
+    "历史",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "身处流亡中的茨威格重访维也纳的成长环境和两次大战前后曾可在欧洲自由往来的职业生活。",
+  "idea": "后来变得难以出入的国界，会使自由旅行这种曾被当作寻常之事变成一代人的共同记忆。",
+  "reason": "比较求学旅行的段落与收尾因证件等待的场景，注意作者怎样以私人的可移动性衡量时代。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "少年时代的维也纳",
+    "战事与作家交游",
+    "流亡中回写欧洲"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die Welt von Gestern",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Welt+von+Gestern%22+au%3A%22Stefan+Zweig%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The World of Yesterday",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+World+of+Yesterday%22+au%3A%22Stefan+Zweig%22",
+      "detail": "The World of Yesterday / Pushkin Press, 2009，Anthea Bell 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Die Welt von Gestern",
+  "aliases": [
+    "The World of Yesterday"
+  ],
+  "englishTranslator": "Anthea Bell",
+  "englishEdition": "The World of Yesterday / Pushkin Press, 2009",
+  "catalogReason": "book"
+}

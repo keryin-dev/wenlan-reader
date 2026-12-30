@@ -1,0 +1,48 @@
+{
+  "id": "aristophanes-the-birds",
+  "title": "The Birds",
+  "authorId": "aristophanes",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前414",
+  "topics": [
+    "寓言",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两名雅典人说服鸟群在天空筑城。",
+  "idea": "逃离旧制度的人也会复制它。",
+  "reason": "新城刚立便涌来一批谋生者，逐个看他们兜售什么。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "寻鸟",
+    "云中城",
+    "使团"
+  ],
+  "originalTitle": "Ὄρνιθες",
+  "englishTranslator": "The Athenian Society",
+  "englishEdition": "Standard Ebooks · The Birds",
+  "chineseTitle": "鸟",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Birds",
+      "url": "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society",
+      "detail": "按电子版题名查阅《鸟》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

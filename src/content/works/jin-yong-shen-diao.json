@@ -1,0 +1,44 @@
+{
+  "id": "jin-yong-shen-diao",
+  "title": "神雕侠侣",
+  "authorId": "jin-yong",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1959–1961",
+  "topics": [
+    "爱情",
+    "侠义",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "杨过在古墓中拜小龙女为师。师徒的情意触犯江湖礼法，一场约定又让二人相隔十六年。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一个处处受人非议的人怎样选择自己愿意承担的责任？",
+  "reason": "从郭襄听来的神雕侠故事回看杨过少年时遭过的白眼，同一个人的名声已全然不同。",
+  "contents": [
+    "古墓师徒",
+    "绝情谷之约",
+    "风陵渡口",
+    "襄阳城下"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 神雕侠侣",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A5%9E%E9%9B%95%E4%BE%A0%E4%BE%A3%22+au%3A%22%E9%87%91%E5%BA%B8%22",
+      "detail": "射雕三部曲第二部，年代为报刊连载期。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

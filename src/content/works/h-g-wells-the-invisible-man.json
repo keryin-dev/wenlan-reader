@@ -1,0 +1,45 @@
+{
+  "id": "h-g-wells-the-invisible-man",
+  "title": "The Invisible Man",
+  "authorId": "h-g-wells",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1897",
+  "topics": [
+    "科学",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "陌生旅客裹着绷带住进小镇旅馆，极力阻止别人进房。",
+  "idea": "免于被看见的自由也会成为身体的牢笼。",
+  "reason": "足迹、食物与寒冷接连替无形之人描边。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旅馆",
+    "雪地",
+    "自述"
+  ],
+  "chineseTitle": "隐形人",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Invisible Man",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-invisible-man",
+      "detail": "按电子版题名查阅《隐形人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

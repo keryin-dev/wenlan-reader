@@ -1,0 +1,45 @@
+{
+  "id": "han-bangqing-haishang",
+  "title": "海上花列传",
+  "authorId": "han-bangqing",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清",
+  "yearLabel": "清",
+  "topics": [
+    "城市",
+    "婚姻",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "吴语城市中的妓院、商人和士人通过宴饮、交往和交易组成晚清上海的社会网络。",
+  "idea": "城市生活如何让情感、金钱和身份彼此交换？",
+  "reason": "先从吴语叙事入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "吴语叙事",
+    "妓院与商人",
+    "宴饮交往",
+    "城市网络"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 海上花列传",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B5%B7%E4%B8%8A%E8%8A%B1%E5%88%97%E4%BC%A0%22+au%3A%22%E9%9F%A9%E9%82%A6%E5%BA%86%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

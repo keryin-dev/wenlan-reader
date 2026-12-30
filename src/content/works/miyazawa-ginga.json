@@ -1,0 +1,50 @@
+{
+  "id": "miyazawa-ginga",
+  "title": "银河铁道之夜",
+  "authorId": "kenji-miyazawa",
+  "form": "story",
+  "subform": "童话小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "country": "日本",
+  "era": "二十世纪",
+  "yearLabel": "1934",
+  "topics": [
+    "死亡",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "银河铁道之夜以少年在银河列车上与朋友旅行，沿途遇见死亡、牺牲和星辰为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "童话如何把失去写成一场可同行的旅程？",
+  "reason": "先从比较车站、鸟捕手和终点站的意象入手，再看作品如何把少年在银河列车上与朋友旅行，沿途遇见死亡、牺牲和星辰写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "少年在银河列车上与朋友旅行，沿途遇见死亡、牺牲和星辰",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 銀河鉄道の夜",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C%22+au%3A%22Kenji+Miyazawa%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "銀河鉄道の夜",
+  "aliases": [
+    "銀河鉄道の夜"
+  ],
+  "englishTranslator": "Edward Seidensticker",
+  "englishEdition": "Selected Japanese Fiction"
+}

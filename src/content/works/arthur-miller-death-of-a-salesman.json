@@ -1,0 +1,43 @@
+{
+  "id": "arthur-miller-death-of-a-salesman",
+  "title": "Death of a Salesman",
+  "authorId": "arthur-miller",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1949",
+  "topics": [
+    "家庭",
+    "名声"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年迈推销员反复回到儿子曾经前途光明的年月。",
+  "idea": "把受人欢迎当成人生尺度会遮住什么？",
+  "reason": "长笛声与突然切入的回忆瓦解一天之内看似整齐的时间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "返家",
+    "往事",
+    "安魂曲"
+  ],
+  "chineseTitle": "推销员之死",
+  "sources": [
+    {
+      "label": "WorldCat · Death of a Salesman",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Death+of+a+Salesman%22+au%3A%22Arthur+Miller%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

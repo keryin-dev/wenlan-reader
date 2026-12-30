@@ -1,0 +1,50 @@
+{
+  "id": "ghassan-men-sun",
+  "title": "阳光下的人们",
+  "authorId": "ghassan-kanafani",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "country": "巴勒斯坦",
+  "era": "二十世纪",
+  "yearLabel": "1962",
+  "topics": [
+    "迁徙",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阳光下的人们以三位巴勒斯坦难民试图穿越沙漠寻找工作和出路为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "流亡者为何在最接近目的地时失去声音？",
+  "reason": "先从把水罐、卡车和边境时间并读入手，再看作品如何把三位巴勒斯坦难民试图穿越沙漠寻找工作和出路写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "三位巴勒斯坦难民试图穿越沙漠寻找工作和出路",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · رجال في الشمس",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%B1%D8%AC%D8%A7%D9%84+%D9%81%D9%8A+%D8%A7%D9%84%D8%B4%D9%85%D8%B3%22+au%3A%22Ghassan+Kanafani%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为ar，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "رجال في الشمس",
+  "aliases": [
+    "رجال في الشمس"
+  ],
+  "englishTranslator": "Denys Johnson-Davies",
+  "englishEdition": "Modern Arabic Short Stories"
+}

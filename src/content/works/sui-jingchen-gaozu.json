@@ -1,0 +1,45 @@
+{
+  "id": "sui-jingchen-gaozu",
+  "title": "哨遍·高祖还乡",
+  "authorId": "sui-jingchen",
+  "form": "poetry",
+  "subform": "套曲",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "元",
+  "yearLabel": "元",
+  "topics": [
+    "讽刺",
+    "权力",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡民用半懂不懂的口吻迎接皇帝还乡，把仪仗、祭祖和地方见闻说出滑稽而尖锐的错位。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "权力的盛典从旁观者嘴里说出来为何会变得可笑？",
+  "reason": "标出乡民误认和自以为懂得的词语，喜剧正从这些误差里长出来。",
+  "contents": [
+    "官仪与乡语",
+    "祭祖场面",
+    "乡民的误认",
+    "盛典反讽"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 哨遍·高祖还乡",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%93%A8%E9%81%8D%C2%B7%E9%AB%98%E7%A5%96%E8%BF%98%E4%B9%A1%22+au%3A%22%E7%9D%A2%E6%99%AF%E8%87%A3%22",
+      "detail": "《全元散曲》所收套曲，题作《哨遍·高祖还乡》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

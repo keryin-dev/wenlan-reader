@@ -1,0 +1,48 @@
+{
+  "id": "ivan-turgenev-fathers-and-children",
+  "title": "Fathers and Children",
+  "authorId": "ivan-turgenev",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1862",
+  "topics": [
+    "家庭",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阿尔卡季带朋友巴扎罗夫回乡，客人不认可长辈的权威。",
+  "idea": "反对旧观念与牵挂亲人可以同在一人身上发生。",
+  "reason": "两对父子分别怎样度过相见和离别，比一场辩论更复杂。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庄园",
+    "巴扎罗夫的父母",
+    "告别"
+  ],
+  "originalTitle": "Отцы и дети",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Standard Ebooks · Fathers and Children",
+  "chineseTitle": "父与子",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Fathers and Children",
+      "url": "https://standardebooks.org/ebooks/ivan-turgenev/fathers-and-children/constance-garnett",
+      "detail": "按电子版题名查阅《父与子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

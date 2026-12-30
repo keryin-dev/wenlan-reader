@@ -1,0 +1,44 @@
+{
+  "id": "luo-yang-hongyan",
+  "title": "红岩",
+  "authorId": "luo-yang",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1961",
+  "topics": [
+    "历史",
+    "坚守",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "重庆解放前夕，地下印刷、联络和监狱中的斗争沿着几条线索推进，江姐、许云峰等人的命运彼此交汇。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "在信息被隔绝的地方，人与人如何维持信任？",
+  "reason": "追踪报纸、纸条和消息的传递，看看叙事怎样让读者同时看见墙里墙外。",
+  "contents": [
+    "地下刊物",
+    "渣滓洞",
+    "白公馆",
+    "黎明之前"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 红岩",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BA%A2%E5%B2%A9%22+au%3A%22%E7%BD%97%E5%B9%BF%E6%96%8C%E3%80%81%E6%9D%A8%E7%9B%8A%E8%A8%80%22",
+      "detail": "罗广斌、杨益言合著，中国青年出版社出版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

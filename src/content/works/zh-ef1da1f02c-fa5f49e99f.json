@@ -1,0 +1,42 @@
+{
+  "id": "zh-ef1da1f02c-fa5f49e99f",
+  "title": "南渡记",
+  "authorId": "zh-ef1da1f02c",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1988",
+  "topics": [
+    "教育",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "战争迫使知识分子家庭离开北平，辗转南行。",
+  "idea": "学术生活靠怎样的日常照料延续？",
+  "reason": "迁徙路线同时是一份不得不舍弃的家当清单。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "北平",
+    "途中",
+    "昆明"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 南渡记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8D%97%E6%B8%A1%E8%AE%B0%22+au%3A%22%E5%AE%97%E7%92%9E%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

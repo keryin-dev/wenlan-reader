@@ -1,0 +1,48 @@
+{
+  "id": "ibsen-little-eyolf",
+  "title": "Little Eyolf",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1894",
+  "topics": [
+    "亲情",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "父亲放下著书计划想重新教养孩子，家庭却突遭变故。",
+  "idea": "爱和占有往往借用同一种口气。",
+  "reason": "捕鼠婆出现之前的谈话是理解后两幕的钥匙。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "归家",
+    "码头",
+    "海湾"
+  ],
+  "originalTitle": "Lille Eyolf",
+  "englishTranslator": "William Archer",
+  "englishEdition": "Project Gutenberg #7942 · Little Eyolf",
+  "chineseTitle": "小艾友夫",
+  "sources": [
+    {
+      "label": "Project Gutenberg #7942 · Little Eyolf",
+      "url": "https://www.gutenberg.org/ebooks/7942",
+      "detail": "按电子版题名查阅《小艾友夫》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

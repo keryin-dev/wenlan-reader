@@ -1,0 +1,55 @@
+{
+  "id": "antonio-lobo-antunes-inquisitors-manual",
+  "title": "审讯官手册",
+  "authorId": "antonio-lobo-antunes",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1996",
+  "topics": [
+    "权力",
+    "家族",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一位昔日部长的庄园渐渐败落，厨师、雇员和亲属回头讲述长期围绕他的生活。",
+  "idea": "不同身份的人保存不同形状的过去，权力衰落后，记住什么也成为一种争执。",
+  "reason": "同一段往事在几个见证者嘴里重新开头时，比较他们对谁在屋内及谁在旁听的交代。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庄园旧事",
+    "证词彼此穿插",
+    "旧权势的退场"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · O Manual dos Inquisidores",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Manual+dos+Inquisidores%22+au%3A%22Ant%C3%B3nio+Lobo+Antunes%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Inquisitors’ Manual",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Inquisitors%E2%80%99+Manual%22+au%3A%22Ant%C3%B3nio+Lobo+Antunes%22",
+      "detail": "The Inquisitors’ Manual / Grove Press, 2003，Richard Zenith 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "O Manual dos Inquisidores",
+  "aliases": [
+    "The Inquisitors’ Manual"
+  ],
+  "englishTranslator": "Richard Zenith",
+  "englishEdition": "The Inquisitors’ Manual / Grove Press, 2003"
+}

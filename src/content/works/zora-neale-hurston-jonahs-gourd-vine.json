@@ -1,0 +1,45 @@
+{
+  "id": "zora-neale-hurston-jonahs-gourd-vine",
+  "title": "Jonah’s Gourd Vine",
+  "authorId": "zora-neale-hurston",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1934",
+  "topics": [
+    "信仰",
+    "家庭",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "宗教演说家的公共声望与家庭生活中的欲望和失序相互冲突。",
+  "idea": "公共语言获得权威后，能否约束说话者自己的生活？",
+  "reason": "先从John’s rise入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "John’s rise",
+    "church",
+    "marriage",
+    "family conflict"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Jonah’s Gourd Vine",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Jonah%E2%80%99s+Gourd+Vine%22+au%3A%22Zora+Neale+Hurston%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "friedrich-durrenmatt-the-visit",
+  "title": "老妇还乡",
+  "authorId": "friedrich-durrenmatt",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "瑞士",
+  "yearLabel": "1956",
+  "topics": [
+    "财富",
+    "正义"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "富有的旧居民愿资助故乡，条件是镇民替她索取公道。",
+  "idea": "集体道德怎样在赊账中瓦解。",
+  "reason": "先数镇上出现的新鞋，再听市民大会的发言。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "车站",
+    "赊购",
+    "表决"
+  ],
+  "originalTitle": "Der Besuch der alten Dame",
+  "aliases": [
+    "The Visit"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Der Besuch der alten Dame",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+Besuch+der+alten+Dame%22+au%3A%22Friedrich+D%C3%BCrrenmatt%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Visit",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Visit%22+au%3A%22Joel+Agee%22",
+      "detail": "The Visit",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Joel Agee",
+  "englishEdition": "The Visit",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

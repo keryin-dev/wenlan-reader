@@ -1,0 +1,55 @@
+{
+  "id": "julio-cortazar-la-autopista-del-sur",
+  "title": "南方高速公路",
+  "authorId": "julio-cortazar",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1966",
+  "topics": [
+    "城市",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "堵车持续到车主们开始交换食物、照料病人。",
+  "idea": "临时共同体的命运系于阻塞能否持续。",
+  "reason": "车型代替姓名，车速的恢复也成了人与人的告别。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "汽车队列",
+    "供水与医疗",
+    "重新通车"
+  ],
+  "originalTitle": "La autopista del sur",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Todos los fuegos el fuego",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Todos+los+fuegos+el+fuego%22+au%3A%22Julio+Cort%C3%A1zar%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Southern Thruway",
+      "url": "https://find.library.duke.edu/catalog/DUKE000808008",
+      "detail": "All Fires the Fire and Other Stories, Pantheon · The Southern Thruway",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Suzanne Jill Levine",
+  "englishEdition": "All Fires the Fire and Other Stories, Pantheon · The Southern Thruway",
+  "aliases": [
+    "The Southern Thruway"
+  ]
+}

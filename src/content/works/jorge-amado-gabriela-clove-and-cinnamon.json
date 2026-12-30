@@ -1,0 +1,54 @@
+{
+  "id": "jorge-amado-gabriela-clove-and-cinnamon",
+  "title": "加布里埃拉，丁香和肉桂",
+  "authorId": "jorge-amado",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1958",
+  "topics": [
+    "女性",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "可可港口的酒馆老板请流亡来的加布里埃拉掌厨。",
+  "idea": "城市自称进步时，婚姻规范仍在约束女性。",
+  "reason": "厨房的气味和地方政治争论占着同等篇幅。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "酒馆",
+    "港口改造",
+    "婚姻契约"
+  ],
+  "originalTitle": "Gabriela, cravo e canela",
+  "aliases": [
+    "Gabriela, Clove and Cinnamon"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Gabriela, cravo e canela",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Gabriela%2C+cravo+e+canela%22+au%3A%22Jorge+Amado%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Gabriela, Clove and Cinnamon",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Gabriela%2C+Clove+and+Cinnamon%22+au%3A%22Jorge+Amado%22",
+      "detail": "Gabriela, Clove and Cinnamon",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "James L. Taylor、William L. Grossman",
+  "englishEdition": "Gabriela, Clove and Cinnamon",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

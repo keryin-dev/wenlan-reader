@@ -1,0 +1,71 @@
+{
+  "id": "zhong-jin-shi-shang-zhang",
+  "title": "近试上张籍水部",
+  "authorId": "zhu-qing-yu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "学习",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "天快亮了，新嫁娘要去拜见公婆，悄声问丈夫眉毛画得合不合时宜。",
+  "reason": "用新妇问眉妆比拟应试者请前辈评文，求取评判的忐忑藏在低声问话中。",
+  "lines": [
+    "洞房昨夜停红烛，",
+    "待晓堂前拜舅姑。",
+    "妆罢低声问夫壻，",
+    "画眉深浅入时无。"
+  ],
+  "translation": [
+    "洞房昨夜点着红烛，",
+    "等到天亮，就要到堂上拜见公婆。",
+    "妆扮好了，低声问丈夫，",
+    "我画的眉毛浓淡可合时兴？"
+  ],
+  "notes": [
+    {
+      "id": "zhong-jin-shi-shang-zhang-note-1",
+      "line": 0,
+      "quote": "停",
+      "text": "这里指安放、摆设。"
+    },
+    {
+      "id": "zhong-jin-shi-shang-zhang-note-2",
+      "line": 1,
+      "quote": "舅姑",
+      "text": "古时女子称丈夫的父母为舅姑。"
+    },
+    {
+      "id": "zhong-jin-shi-shang-zhang-note-3",
+      "line": 2,
+      "quote": "夫壻",
+      "text": "即夫婿。壻，同“婿”。",
+      "reading": "fū xù"
+    },
+    {
+      "id": "zhong-jin-shi-shang-zhang-note-4",
+      "line": 3,
+      "quote": "入时无",
+      "text": "合乎时下的风尚吗？无，放在句末表示疑问。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "朱慶餘 · 近試上張籍水部。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

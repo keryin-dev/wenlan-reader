@@ -1,0 +1,56 @@
+{
+  "id": "friedrich-schiller-mary-stuart",
+  "title": "玛丽·斯图亚特",
+  "authorId": "friedrich-schiller",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1800",
+  "topics": [
+    "王权",
+    "女性",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "被囚的苏格兰女王盼与伊丽莎白会面，朝臣分头计算放人、审理和签署死令的后果。",
+  "idea": "国家决定由许多人准备，唯独在落笔时必须有人承认证令出自自己之手。",
+  "reason": "重读两位女王的虚构会面和死令传递中无人肯先表态的场景，它们用相反方式处理责任。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "囚禁中的恳请",
+    "女王会面",
+    "签署与交付"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Maria Stuart",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Maria+Stuart%22+au%3A%22Friedrich+Schiller%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Mary Stuart",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mary+Stuart%22+au%3A%22Friedrich+Schiller%22",
+      "detail": "Mary Stuart / Oberon Books, 2005，Peter Oswald 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Maria Stuart",
+  "aliases": [
+    "玛丽·斯图亚特女王",
+    "Mary Stuart"
+  ],
+  "englishTranslator": "Peter Oswald",
+  "englishEdition": "Mary Stuart / Oberon Books, 2005"
+}

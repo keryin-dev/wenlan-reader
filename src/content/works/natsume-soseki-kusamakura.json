@@ -1,0 +1,48 @@
+{
+  "id": "natsume-soseki-kusamakura",
+  "title": "Kusamakura",
+  "authorId": "natsume-soseki",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ja",
+  "originalTitle": "草枕",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1906",
+  "topics": [
+    "创作",
+    "山水"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "画家住进山中温泉客舍，试着摆脱人情牵累来观看事物。",
+  "idea": "审美的距离难以避开具体的哀伤。",
+  "reason": "比较画家想完成的画和结尾乘车时女子的表情。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山路",
+    "温泉",
+    "车站"
+  ],
+  "englishTranslator": "Kazutomo Takahashi",
+  "englishEdition": "Standard Ebooks · Kusamakura",
+  "chineseTitle": "草枕",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Kusamakura",
+      "url": "https://standardebooks.org/ebooks/natsume-soseki/kusamakura/takahashi-kazutomo",
+      "detail": "按电子版题名查阅《草枕》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

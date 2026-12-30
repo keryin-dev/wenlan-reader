@@ -1,0 +1,55 @@
+{
+  "id": "pablo-neruda-veinte-poemas-de-amor-y-una-cancion-desesperada",
+  "title": "二十首情诗和一首绝望的歌",
+  "authorId": "pablo-neruda",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "1924",
+  "topics": [
+    "爱情",
+    "离别"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "恋人的身体、海风与星夜伴随说话者从靠近走向离散。",
+  "idea": "回忆的爱人会和眼前的风景重合。",
+  "reason": "从末歌回读开头，船只和港湾的比喻已换了方向。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海岸",
+    "第二十首",
+    "末歌"
+  ],
+  "originalTitle": "Veinte poemas de amor y una canción desesperada",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Veinte poemas de amor y una canción desesperada",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Veinte+poemas+de+amor+y+una+canci%C3%B3n+desesperada%22+au%3A%22Pablo+Neruda%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Twenty Love Poems and a Song of Despair",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Twenty+Love+Poems+and+a+Song+of+Despair%22+au%3A%22Pablo+Neruda%22",
+      "detail": "Twenty Love Poems and a Song of Despair, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "W. S. Merwin",
+  "englishEdition": "Twenty Love Poems and a Song of Despair, Penguin Classics",
+  "aliases": [
+    "Twenty Love Poems and a Song of Despair"
+  ]
+}

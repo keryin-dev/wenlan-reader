@@ -1,0 +1,43 @@
+{
+  "id": "anita-desai-clear-light-of-day",
+  "title": "Clear Light of Day",
+  "authorId": "anita-desai",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1980",
+  "topics": [
+    "亲情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "妹妹重返老德里的旧宅，姐妹重议往事。",
+  "idea": "留下的人付出了怎样的代价。",
+  "reason": "四部分先后退再前行，花园也随记忆变貌。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旧宅",
+    "分治",
+    "夏日"
+  ],
+  "chineseTitle": "白日清光",
+  "sources": [
+    {
+      "label": "WorldCat · Clear Light of Day",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Clear+Light+of+Day%22+au%3A%22Anita+Desai%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

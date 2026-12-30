@@ -1,0 +1,50 @@
+{
+  "id": "thomas-death-venice",
+  "title": "魂断威尼斯",
+  "authorId": "thomas-mann",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "country": "德国",
+  "era": "二十世纪",
+  "yearLabel": "1912",
+  "topics": [
+    "审美",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "魂断威尼斯以作家在威尼斯旅馆中凝视少年之美，城市与瘟疫逐渐逼近为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "审美凝视何时转成失控的欲望？",
+  "reason": "先从比较海滩、旅馆和城市瘟疫的景观入手，再看作品如何把作家在威尼斯旅馆中凝视少年之美，城市与瘟疫逐渐逼近写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "作家在威尼斯旅馆中凝视少年之美，城市与瘟疫逐渐逼近",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Der Tod in Venedig",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+Tod+in+Venedig%22+au%3A%22Thomas+Mann%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为de，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Der Tod in Venedig",
+  "aliases": [
+    "Der Tod in Venedig"
+  ],
+  "englishTranslator": "John E. Woods",
+  "englishEdition": "Modern German Fiction"
+}

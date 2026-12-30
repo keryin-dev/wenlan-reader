@@ -1,0 +1,46 @@
+{
+  "id": "ursula-k-le-guin-the-dispossessed",
+  "title": "The Dispossessed",
+  "authorId": "ursula-k-le-guin",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1974",
+  "topics": [
+    "自由",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "物理学家谢维克离开故乡，到另一颗星球完成时间理论。",
+  "idea": "不同社会怎样限制知识的自由流动？",
+  "reason": "交替的时间线让出发和回家在结尾相遇。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "围墙",
+    "实验室",
+    "返航"
+  ],
+  "chineseTitle": "一无所有",
+  "aliases": [
+    "一无所有的人"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · The Dispossessed",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Dispossessed%22+au%3A%22Ursula+K.+Le+Guin%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

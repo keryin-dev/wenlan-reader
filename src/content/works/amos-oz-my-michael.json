@@ -1,0 +1,54 @@
+{
+  "id": "amos-oz-my-michael",
+  "title": "我的米海尔",
+  "authorId": "amos-oz",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "he",
+  "era": "二十世纪",
+  "country": "以色列",
+  "yearLabel": "1968",
+  "topics": [
+    "婚姻",
+    "梦境"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "汉娜回忆自己与地质学家的婚姻，儿时的邻居频繁入梦。",
+  "idea": "想象会为平静婚姻另写一份生活。",
+  "reason": "冷静的年月日与汹涌梦境交错，城市也分成两面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "相识",
+    "公寓",
+    "梦境"
+  ],
+  "originalTitle": "מיכאל שלי",
+  "aliases": [
+    "My Michael"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · מיכאל שלי",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D7%9E%D7%99%D7%9B%D7%90%D7%9C+%D7%A9%D7%9C%D7%99%22+au%3A%22Amos+Oz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · My Michael",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22My+Michael%22+au%3A%22Nicholas+de+Lange%22",
+      "detail": "My Michael",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Nicholas de Lange",
+  "englishEdition": "My Michael",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

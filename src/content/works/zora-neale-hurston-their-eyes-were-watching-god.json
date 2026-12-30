@@ -1,0 +1,43 @@
+{
+  "id": "zora-neale-hurston-their-eyes-were-watching-god",
+  "title": "Their Eyes Were Watching God",
+  "authorId": "zora-neale-hurston",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1937",
+  "topics": [
+    "女性",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "珍妮回到小镇，向女友讲述三段婚姻和一场飓风。",
+  "idea": "争得自己的讲述方式要经过多少次沉默？",
+  "reason": "门廊上的集体议论与珍妮讲给朋友的版本各有听众。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "梨树",
+    "门廊",
+    "飓风"
+  ],
+  "chineseTitle": "他们眼望上苍",
+  "sources": [
+    {
+      "label": "WorldCat · Their Eyes Were Watching God",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Their+Eyes+Were+Watching+God%22+au%3A%22Zora+Neale+Hurston%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

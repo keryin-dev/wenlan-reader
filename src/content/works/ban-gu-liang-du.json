@@ -1,0 +1,45 @@
+{
+  "id": "ban-gu-liang-du",
+  "title": "两都赋",
+  "authorId": "zh-6aab2e47b8",
+  "form": "essay",
+  "subform": "京都赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东汉",
+  "country": "中国",
+  "yearLabel": "东汉",
+  "topics": [
+    "城市",
+    "历史",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "西都宾夸示长安的丰盛，东都主人以洛阳的礼乐制度作答，赋末又以诗收束。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "两座都城怎样代表两套评价盛世的尺度？",
+  "reason": "给宾主双方列出各自引以为荣的事物，再看他们谈论百姓时各留下多少篇幅。",
+  "contents": [
+    "西都赋",
+    "东都赋"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 两都赋",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%85%A9%E9%83%BD%E8%B3%A6",
+      "detail": "班固《两都赋》序及东西二赋，亦见《文选》卷一。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "班固《两都赋》序及东西二赋，亦见《文选》卷一。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

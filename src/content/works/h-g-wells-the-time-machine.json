@@ -1,0 +1,45 @@
+{
+  "id": "h-g-wells-the-time-machine",
+  "title": "The Time Machine",
+  "authorId": "h-g-wells",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1895",
+  "topics": [
+    "时间",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旅行者在遥远未来遇见地面与地下两种人类。",
+  "idea": "谁的劳动维持了看似无忧的乐园？",
+  "reason": "叙述者几次推翻自己的推测，未来世界像一份不停修改的田野报告。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "晚餐",
+    "白色斯芬克斯",
+    "海滩"
+  ],
+  "chineseTitle": "时间机器",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Time Machine",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine",
+      "detail": "按电子版题名查阅《时间机器》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

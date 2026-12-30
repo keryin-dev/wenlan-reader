@@ -1,0 +1,56 @@
+{
+  "id": "tolstoy-the-death-of-ivan-ilyich",
+  "title": "伊凡·伊里奇之死",
+  "authorId": "tolstoy",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1886",
+  "topics": [
+    "死亡",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "同僚在死讯里盘算职位空缺，故事退回伊凡迁入新宅的时候。",
+  "idea": "依社会尺度维持的体面能让人坦然面对一生吗？",
+  "reason": "把吊唁时的客套话与病床边盖拉西姆的照料并读，能看清两种待人的距离。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "死讯",
+    "新居",
+    "病榻"
+  ],
+  "originalTitle": "Смерть Ивана Ильича",
+  "aliases": [
+    "伊万·伊里奇之死",
+    "The Death of Ivan Ilyich"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Смерть Ивана Ильича",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C+%D0%98%D0%B2%D0%B0%D0%BD%D0%B0+%D0%98%D0%BB%D1%8C%D0%B8%D1%87%D0%B0%22+au%3A%22Leo+Tolstoy%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Death of Ivan Ilyich",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Death+of+Ivan+Ilyich%22+au%3A%22Leo+Tolstoy%22",
+      "detail": "The Death of Ivan Ilyich and Other Stories, Oxford World’s Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Louise Maude、Aylmer Maude",
+  "englishEdition": "The Death of Ivan Ilyich and Other Stories, Oxford World’s Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

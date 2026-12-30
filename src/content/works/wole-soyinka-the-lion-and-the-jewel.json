@@ -1,0 +1,43 @@
+{
+  "id": "wole-soyinka-the-lion-and-the-jewel",
+  "title": "The Lion and the Jewel",
+  "authorId": "wole-soyinka",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1963",
+  "topics": [
+    "婚姻",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "村中美女在教师与酋长之间周旋。",
+  "idea": "标榜新旧的两方都想支配女性选择。",
+  "reason": "相片、哑剧与口头夸耀展开竞争。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "杂志",
+    "求婚",
+    "村舞"
+  ],
+  "chineseTitle": "狮子与宝石",
+  "sources": [
+    {
+      "label": "WorldCat · The Lion and the Jewel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Lion+and+the+Jewel%22+au%3A%22Wole+Soyinka%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

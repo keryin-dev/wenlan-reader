@@ -1,0 +1,43 @@
+{
+  "id": "zh-9536f2250c-fc573ee86b",
+  "title": "海滨故人",
+  "authorId": "zh-9536f2250c",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1923",
+  "topics": [
+    "女性",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "几位女学生结为密友，毕业后各自面对恋爱与生计。",
+  "idea": "同窗情谊怎样承受成人生活的分流？",
+  "reason": "聚谈与散落各地的来信组成两种亲密距离。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "结社",
+    "通信",
+    "海边"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 海滨故人",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B5%B7%E6%BB%A8%E6%95%85%E4%BA%BA%22+au%3A%22%E5%BA%90%E9%9A%90%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

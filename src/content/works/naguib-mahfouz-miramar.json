@@ -1,0 +1,54 @@
+{
+  "id": "naguib-mahfouz-miramar",
+  "title": "米拉玛尔公寓",
+  "authorId": "naguib-mahfouz",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十世纪",
+  "country": "埃及",
+  "yearLabel": "1967",
+  "topics": [
+    "女性",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "几个男人轮流叙说亚历山大港公寓里的女佣和命案。",
+  "idea": "谁有权讲述一个女子的选择？",
+  "reason": "同一场晚会被重述几回，每次都有一张新面孔。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "住客",
+    "舞会",
+    "离去"
+  ],
+  "originalTitle": "ميرامار",
+  "aliases": [
+    "Miramar"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · ميرامار",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D9%85%D9%8A%D8%B1%D8%A7%D9%85%D8%A7%D8%B1%22+au%3A%22Naguib+Mahfouz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Miramar",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Miramar%22+au%3A%22Fatma+Moussa+Mahmoud%22",
+      "detail": "Miramar",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Fatma Moussa Mahmoud",
+  "englishEdition": "Miramar",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

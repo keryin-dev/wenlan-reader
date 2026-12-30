@@ -1,0 +1,54 @@
+{
+  "id": "marguerite-yourcenar-the-abyss",
+  "title": "苦炼",
+  "authorId": "marguerite-yourcenar",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1968",
+  "topics": [
+    "自由",
+    "学习"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十六世纪医生泽农在欧洲游历，最终回到出生地。",
+  "idea": "求知的自由碰上时代的信仰边界。",
+  "reason": "炼金术的阶段成为理解主人公自我拆解的暗线。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "流浪",
+    "布鲁日",
+    "监禁"
+  ],
+  "originalTitle": "L’Œuvre au noir",
+  "aliases": [
+    "The Abyss"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · L’Œuvre au noir",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%E2%80%99%C5%92uvre+au+noir%22+au%3A%22Marguerite+Yourcenar%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Abyss",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Abyss%22+au%3A%22Grace+Frick%22",
+      "detail": "The Abyss",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Grace Frick",
+  "englishEdition": "The Abyss",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

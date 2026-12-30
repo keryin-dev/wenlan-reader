@@ -1,0 +1,45 @@
+{
+  "id": "kate-chopin-bayou-folk",
+  "title": "Bayou Folk",
+  "authorId": "kate-chopin",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "十九世纪",
+  "yearLabel": "1894",
+  "topics": [
+    "礼俗",
+    "女性",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "路易斯安那地方故事写习俗、阶层和性别如何限制人物的选择。",
+  "idea": "地方礼俗如何规定女性能够拒绝、协商或接受什么？",
+  "reason": "先从Creole society入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Creole society",
+    "women",
+    "labor",
+    "custom"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Bayou Folk",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bayou+Folk%22+au%3A%22Kate+Chopin%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

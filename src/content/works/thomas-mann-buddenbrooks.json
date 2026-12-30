@@ -1,0 +1,55 @@
+{
+  "id": "thomas-mann-buddenbrooks",
+  "title": "布登勃洛克一家",
+  "authorId": "thomas-mann",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1901",
+  "topics": [
+    "家族",
+    "财富",
+    "衰落"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "吕贝克商人家族几代人维持企业与声望，后辈承担账目、婚配和仪式，却对这些责任各有不同的愿望。",
+  "idea": "家业积累的财富可以延续一时，对下一代生活方式的要求则每日都要重新施加。",
+  "reason": "把家宴座次、家族账簿和末代少年爱听的音乐放在一起，衰落借许多日常尺度分别出现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "祖辈的大宅",
+    "生意及婚姻",
+    "末代少年的音乐"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Buddenbrooks",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Buddenbrooks%22+au%3A%22Thomas+Mann%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Buddenbrooks: The Decline of a Family",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Buddenbrooks%3A+The+Decline+of+a+Family%22+au%3A%22Thomas+Mann%22",
+      "detail": "Buddenbrooks: The Decline of a Family / Knopf, 1993，John E. Woods 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Buddenbrooks",
+  "aliases": [
+    "Buddenbrooks: The Decline of a Family"
+  ],
+  "englishTranslator": "John E. Woods",
+  "englishEdition": "Buddenbrooks: The Decline of a Family / Knopf, 1993"
+}

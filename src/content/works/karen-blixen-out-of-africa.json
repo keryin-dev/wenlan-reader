@@ -1,0 +1,44 @@
+{
+  "id": "karen-blixen-out-of-africa",
+  "title": "Out of Africa",
+  "authorId": "karen-blixen",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "丹麦",
+  "yearLabel": "1937",
+  "topics": [
+    "自然",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "农场主人回忆肯尼亚高地的人事、飞行和离去。",
+  "idea": "依恋土地的人也有自己的观看局限。",
+  "reason": "把雄阔的风景描写与雇工叙事并读，留意谁获得了姓名。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "咖啡园",
+    "飞行",
+    "离别"
+  ],
+  "chineseTitle": "走出非洲",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Out of Africa",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Out+of+Africa%22+au%3A%22Karen+Blixen%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

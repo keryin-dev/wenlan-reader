@@ -1,0 +1,54 @@
+{
+  "id": "assia-djebar-fantasia-an-algerian-cavalcade",
+  "title": "爱，幻想曲",
+  "authorId": "assia-djebar",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "阿尔及利亚",
+  "yearLabel": "1985",
+  "topics": [
+    "历史",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "童年入学的记忆与法国征服阿尔及尔的记载、妇女口述交错。",
+  "idea": "用殖民者语言写作能保留多少母语回声？",
+  "reason": "看同一历史事件如何从军官报告移向失去姓名的讲述者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "学校",
+    "档案",
+    "口述"
+  ],
+  "originalTitle": "L’Amour, la fantasia",
+  "aliases": [
+    "Fantasia: An Algerian Cavalcade"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · L’Amour, la fantasia",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%E2%80%99Amour%2C+la+fantasia%22+au%3A%22Assia+Djebar%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Fantasia: An Algerian Cavalcade",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fantasia%3A+An+Algerian+Cavalcade%22+au%3A%22Dorothy+S.+Blair%22",
+      "detail": "Fantasia: An Algerian Cavalcade",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Dorothy S. Blair",
+  "englishEdition": "Fantasia: An Algerian Cavalcade",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

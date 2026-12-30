@@ -1,0 +1,54 @@
+{
+  "id": "august-strindberg-a-dream-play",
+  "title": "一出梦的戏剧",
+  "authorId": "august-strindberg",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "二十世纪",
+  "country": "瑞典",
+  "yearLabel": "1902",
+  "topics": [
+    "梦境",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "神女来到人间，依次体验等待、婚姻和劳作。",
+  "idea": "理解他人是否要经历其时间？",
+  "reason": "一扇门可通向不同场景，换景遵循梦的联想。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "门厅",
+    "律师家",
+    "城堡"
+  ],
+  "originalTitle": "Ett drömspel",
+  "aliases": [
+    "A Dream Play"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Ett drömspel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ett+dr%C3%B6mspel%22+au%3A%22August+Strindberg%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · A Dream Play",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Dream+Play%22+au%3A%22Michael+Meyer%22",
+      "detail": "A Dream Play",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Meyer",
+  "englishEdition": "A Dream Play",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

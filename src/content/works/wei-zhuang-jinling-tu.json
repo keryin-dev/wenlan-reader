@@ -1,0 +1,58 @@
+{
+  "id": "wei-zhuang-jinling-tu",
+  "title": "金陵图",
+  "authorId": "wei-zhuang",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐末五代",
+  "yearLabel": "唐末五代",
+  "topics": [
+    "怀古",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "面对六幅南朝旧事图，诗人请人细看笼罩故都的寒云和老树。",
+  "reason": "诗从画工为何画不出亡国之悲起笔，再请读者用眼前的画推翻前说。",
+  "lines": [
+    "谁谓伤心画不成，",
+    "画人心逐世人情。",
+    "君看六幅南朝事，",
+    "老木寒云满故城。"
+  ],
+  "translation": [
+    "谁说伤心事画不出来？",
+    "有些画工只是跟着世人的好恶转。",
+    "来看这六幅描绘南朝的画，",
+    "枯木寒云，铺满从前的都城。"
+  ],
+  "notes": [
+    {
+      "id": "wei-zhuang-jinling-tu-note-1",
+      "line": 1,
+      "quote": "画人",
+      "text": "画师。第二句说画师的取舍也会受世俗好恶左右。"
+    },
+    {
+      "id": "wei-zhuang-jinling-tu-note-2",
+      "line": 2,
+      "quote": "南朝",
+      "text": "指先后建都于建康的宋、齐、梁、陈四朝。建康即今南京。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "韋莊 · 金陵圖。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

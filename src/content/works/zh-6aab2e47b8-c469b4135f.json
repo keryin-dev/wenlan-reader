@@ -1,0 +1,45 @@
+{
+  "id": "zh-6aab2e47b8-c469b4135f",
+  "title": "汉书",
+  "authorId": "zh-6aab2e47b8",
+  "form": "essay",
+  "subform": "历史文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东汉",
+  "country": "中国",
+  "yearLabel": "东汉",
+  "topics": [
+    "历史",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "以纪、表、志、传记写西汉一代政治和社会。",
+  "idea": "制度如何进入具体人物的命运？",
+  "reason": "把《食货志》与人物传记交叉阅读，能看见数字背后的生计。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "食货志",
+    "苏武传",
+    "司马迁传"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #23841 · 漢書",
+      "url": "https://www.gutenberg.org/ebooks/23841",
+      "detail": "按电子版题名查阅《汉书》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

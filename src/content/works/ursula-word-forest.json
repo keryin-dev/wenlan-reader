@@ -1,0 +1,45 @@
+{
+  "id": "ursula-word-forest",
+  "title": "The Word for World Is Forest",
+  "authorId": "ursula-k-le-guin",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1972",
+  "topics": [
+    "殖民",
+    "语言",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "殖民者的语言和开发逻辑改写森林星球原住民的生活与抵抗。",
+  "idea": "土地观和文明定义如何使殖民暴力显得合理？",
+  "reason": "先从forest world入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "forest world",
+    "colonialism",
+    "resistance",
+    "language"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · The Word for World Is Forest",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Word+for+World+Is+Forest%22+au%3A%22Ursula+K.+Le+Guin%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "li-cunbao-gaoshan",
+  "title": "高山下的花环",
+  "authorId": "li-cunbao",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "战乱",
+    "家庭",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "边境战争中的军人、家庭和牺牲在战后记忆中彼此照见。",
+  "idea": "战争结束后，牺牲如何继续参与家庭和社会的生活？",
+  "reason": "先从边境战场入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "边境战场",
+    "家书",
+    "牺牲记忆",
+    "战后生活"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 高山下的花环",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%AB%98%E5%B1%B1%E4%B8%8B%E7%9A%84%E8%8A%B1%E7%8E%AF%22+au%3A%22%E6%9D%8E%E5%AD%98%E8%91%86%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

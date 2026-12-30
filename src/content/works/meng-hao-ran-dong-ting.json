@@ -1,0 +1,70 @@
+{
+  "id": "meng-hao-ran-dong-ting",
+  "title": "望洞庭湖赠张丞相",
+  "authorId": "meng-hao-ran",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "洞庭湖",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "湖水涨满，岸边的人想要过湖却无船可乘。",
+  "lines": [
+    "八月湖水平，",
+    "涵虚混太清。",
+    "气蒸云梦泽，",
+    "波撼岳阳城。",
+    "欲济无舟楫，",
+    "端居耻圣明。",
+    "坐观垂钓者，",
+    "空有羡鱼情。"
+  ],
+  "translation": [
+    "八月湖水涨到与岸齐平，",
+    "倒映长空，与天浑成一片。",
+    "云梦泽上水气蒸腾，",
+    "波涛摇撼岳阳城。",
+    "我想渡湖却没有舟桨，",
+    "生逢明世，闲居实在惭愧。",
+    "只能坐看垂钓的人，",
+    "白白生出羡鱼的心情。"
+  ],
+  "notes": [
+    {
+      "id": "meng-hao-ran-dong-ting-note-1",
+      "line": 1,
+      "quote": "太清",
+      "text": "天空。"
+    },
+    {
+      "id": "meng-hao-ran-dong-ting-note-2",
+      "line": 4,
+      "quote": "舟楫",
+      "text": "船和桨，暗含援引之意。",
+      "reading": "zhōu jí"
+    }
+  ],
+  "aliases": [
+    "临洞庭湖赠张丞相"
+  ],
+  "reason": "读一读从波撼全城到一人羡鱼的收束，想想赠诗如何开口求荐。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本 · 望洞庭湖赠张丞相",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "孟浩然《望洞庭湖赠张丞相》，八句本。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

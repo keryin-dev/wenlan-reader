@@ -1,0 +1,43 @@
+{
+  "id": "zhang-ai-ling-a00fd7c100",
+  "title": "茉莉香片",
+  "authorId": "zhang-ai-ling",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1943",
+  "topics": [
+    "亲情",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "聂传庆因父母的旧事，想象自己本可拥有另一个家庭。",
+  "idea": "对未曾拥有的人生也会产生嫉妒。",
+  "reason": "泡茶般的开场把读者拉成听众，才逐步显出故事的苦味。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "课堂",
+    "旧照",
+    "山路"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 茉莉香片",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8C%89%E8%8E%89%E9%A6%99%E7%89%87%22+au%3A%22%E5%BC%A0%E7%88%B1%E7%8E%B2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

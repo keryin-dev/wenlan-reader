@@ -1,0 +1,48 @@
+{
+  "id": "aeschylus-agamemnon",
+  "title": "Agamemnon",
+  "authorId": "aeschylus",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前458",
+  "topics": [
+    "家族",
+    "复仇"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "守望者等来攻下特洛伊的烽火，王后铺开迎客的紫毯。",
+  "idea": "凯旋者把战争欠下的债带回家门。",
+  "reason": "留心谁有权解释烽火与预言，两个消息的可信度正好相反。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "烽火",
+    "紫毯",
+    "卡珊德拉"
+  ],
+  "originalTitle": "Ἀγαμέμνων",
+  "englishTranslator": "E. D. A. Morshead",
+  "englishEdition": "Project Gutenberg #8604 · The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+  "chineseTitle": "阿伽门农",
+  "sources": [
+    {
+      "label": "Project Gutenberg #8604 · The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+      "url": "https://www.gutenberg.org/ebooks/8604",
+      "detail": "按电子版题名查阅《阿伽门农》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

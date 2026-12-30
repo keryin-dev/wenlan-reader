@@ -1,0 +1,56 @@
+{
+  "id": "miguel-delibes-the-path",
+  "title": "小路",
+  "authorId": "miguel-delibes",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1950",
+  "topics": [
+    "成长",
+    "回忆",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "即将离开村庄去念书的丹尼尔在一夜之间回想玩伴、山谷和各家绰号所藏的故事。",
+  "idea": "被设想为出路的教育也会迫人离开一处刚开始理解的地方，认识故乡和告别故乡同步发生。",
+  "reason": "将村童衍生绰号的方式与成人谈论出息的语调对照，村里的人由此有了位置和远近。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "离家前夜",
+    "山谷里的玩伴",
+    "清晨启程"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · El camino",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+camino%22+au%3A%22Miguel+Delibes%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Path",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Path%22+au%3A%22Miguel+Delibes%22",
+      "detail": "The Path / Columbia University Press, 1994，Frances M. López-Morillas 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "El camino",
+  "aliases": [
+    "道路",
+    "The Path"
+  ],
+  "englishTranslator": "Frances M. López-Morillas",
+  "englishEdition": "The Path / Columbia University Press, 1994"
+}

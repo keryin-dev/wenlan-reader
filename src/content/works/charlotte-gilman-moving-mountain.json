@@ -1,0 +1,45 @@
+{
+  "id": "charlotte-gilman-moving-mountain",
+  "title": "Moving the Mountain",
+  "authorId": "charlotte-perkins-gilman",
+  "form": "novel",
+  "subform": "乌托邦小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "十九世纪",
+  "yearLabel": "1911",
+  "topics": [
+    "女性",
+    "教育",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "百年后的社会改革重新安排女性教育、劳动和家庭。",
+  "idea": "改革者想象的未来如何暴露当下制度的局限？",
+  "reason": "先从future society入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "future society",
+    "education",
+    "work",
+    "family"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Moving the Mountain",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Moving+the+Mountain%22+au%3A%22Charlotte+Perkins+Gilman%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "witold-gombrowicz-ferdydurke",
+  "title": "费尔迪杜凯",
+  "authorId": "witold-gombrowicz",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1937",
+  "topics": [
+    "成长",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "成年男子被老师带回学校重做学生。",
+  "idea": "成熟也会成为强加的姿态。",
+  "reason": "课堂上被迫赞美诗人的场面把审美教育写成闹剧。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "课堂",
+    "寄宿",
+    "庄园"
+  ],
+  "originalTitle": "Ferdydurke",
+  "sources": [
+    {
+      "label": "WorldCat · Ferdydurke",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ferdydurke%22+au%3A%22Witold+Gombrowicz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Ferdydurke",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ferdydurke%22+au%3A%22Danuta+Borchardt%22",
+      "detail": "Ferdydurke",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Danuta Borchardt",
+  "englishEdition": "Ferdydurke",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "italo-calvino-cloven-viscount",
+  "title": "分成两半的子爵",
+  "authorId": "italo-calvino",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1952",
+  "topics": [
+    "伦理",
+    "寓言",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "战中被劈成两半的子爵回到领地，乡亲先后遇见特别坏和特别好的两个半人。",
+  "idea": "统一到极端的善也会使旁人难以过活，人的完整性包含矛盾和调整的余地。",
+  "reason": "让少年叙述者带路走到村里观察各人的反应，两半子爵常在不同地点制造相似的麻烦。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "归乡的半个子爵",
+    "两半造成的困扰",
+    "如何尝试合拢"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il visconte dimezzato",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+visconte+dimezzato%22+au%3A%22Italo+Calvino%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Nonexistent Knight and The Cloven Viscount",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Nonexistent+Knight+and+The+Cloven+Viscount%22+au%3A%22Italo+Calvino%22",
+      "detail": "The Cloven Viscount, in The Nonexistent Knight and The Cloven Viscount / Mariner Books, 1977，Archibald Colquhoun 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il visconte dimezzato",
+  "aliases": [
+    "The Cloven Viscount"
+  ],
+  "englishTranslator": "Archibald Colquhoun",
+  "englishEdition": "The Cloven Viscount, in The Nonexistent Knight and The Cloven Viscount / Mariner Books, 1977"
+}

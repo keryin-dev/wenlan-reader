@@ -1,0 +1,43 @@
+{
+  "id": "amos-tutuola-the-palm-wine-drinkard",
+  "title": "The Palm-Wine Drinkard",
+  "authorId": "amos-tutuola",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1952",
+  "topics": [
+    "死亡",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "嗜酒人到死者城寻找酿酒师。",
+  "idea": "欲望驱动的远行也会教人认识死亡。",
+  "reason": "重复和突兀转场保留了即兴讲古的节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "酒师",
+    "森林",
+    "死者城"
+  ],
+  "chineseTitle": "棕榈酒鬼",
+  "sources": [
+    {
+      "label": "WorldCat · The Palm-Wine Drinkard",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Palm-Wine+Drinkard%22+au%3A%22Amos+Tutuola%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

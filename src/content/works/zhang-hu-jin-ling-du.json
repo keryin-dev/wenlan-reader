@@ -1,0 +1,65 @@
+{
+  "id": "zhang-hu-jin-ling-du",
+  "title": "题金陵渡",
+  "authorId": "zhang-hu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "旅夜",
+    "行舟"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "旅人夜宿渡口，潮落月斜，江对岸还有稀疏的几处灯火。",
+  "reason": "先说羁旅的愁，再把目光收拢到斜月里彼岸的两三点渔火。",
+  "lines": [
+    "金陵津渡小山楼，",
+    "一宿行人自可愁。",
+    "潮落夜江斜月里，",
+    "两三星火是瓜州。"
+  ],
+  "translation": [
+    "金陵渡口的小山楼上，",
+    "行人住一夜，自然会生愁。",
+    "夜潮落下，江面浸着一弯斜月，",
+    "那两三点灯火所在，就是瓜州。"
+  ],
+  "notes": [
+    {
+      "id": "zhang-hu-jin-ling-du-note-1",
+      "line": 0,
+      "quote": "金陵津",
+      "text": "长江南岸的渡口，在今江苏镇江一带。"
+    },
+    {
+      "id": "zhang-hu-jin-ling-du-note-2",
+      "line": 1,
+      "quote": "一宿",
+      "text": "住一夜。",
+      "reading": "yī xiǔ"
+    },
+    {
+      "id": "zhang-hu-jin-ling-du-note-3",
+      "line": 3,
+      "quote": "瓜州",
+      "text": "即瓜洲，长江北岸的渡口，与镇江隔江相望。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "張祜 · 題金陵渡。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

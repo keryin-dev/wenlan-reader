@@ -1,0 +1,48 @@
+{
+  "id": "ibsen-pillars-of-society",
+  "title": "Pillars of Society",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1877",
+  "topics": [
+    "贸易",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "造船商的荣誉受到海外归客挑战。",
+  "idea": "地方公益也能藏着私人投机。",
+  "reason": "把出海日程同市民的庆典对读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "归人",
+    "船坞",
+    "庆祝"
+  ],
+  "originalTitle": "Samfundets støtter",
+  "englishTranslator": "R. Farquharson Sharp",
+  "englishEdition": "Project Gutenberg #2296 · Pillars of Society",
+  "chineseTitle": "社会支柱",
+  "sources": [
+    {
+      "label": "Project Gutenberg #2296 · Pillars of Society",
+      "url": "https://www.gutenberg.org/ebooks/2296",
+      "detail": "按电子版题名查阅《社会支柱》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

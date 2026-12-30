@@ -1,0 +1,55 @@
+{
+  "id": "ferdinand-oyono-houseboy",
+  "title": "男仆的一生",
+  "authorId": "ferdinand-oyono",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "喀麦隆",
+  "yearLabel": "1956",
+  "topics": [
+    "殖民",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "图恩迪留下两本日记，记录在殖民官家中工作的见闻。",
+  "idea": "私人空间怎样拆穿公共权威。",
+  "reason": "日记开头对制服的敬畏到后面变成观看制服下的人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "传教所",
+    "官邸",
+    "日记"
+  ],
+  "originalTitle": "Une vie de boy",
+  "aliases": [
+    "Houseboy"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Une vie de boy",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Une+vie+de+boy%22+au%3A%22Ferdinand+Oyono%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Houseboy",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Houseboy%22+au%3A%22John+Reed%22",
+      "detail": "Houseboy",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "John Reed",
+  "englishEdition": "Houseboy",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

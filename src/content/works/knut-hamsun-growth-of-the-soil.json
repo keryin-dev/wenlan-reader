@@ -1,0 +1,48 @@
+{
+  "id": "knut-hamsun-growth-of-the-soil",
+  "title": "Growth of the Soil",
+  "authorId": "knut-hamsun",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "二十世纪",
+  "country": "挪威",
+  "yearLabel": "1917",
+  "topics": [
+    "土地",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伊萨克独自开荒，农庄旁渐渐出现商店和矿山。",
+  "idea": "劳动时间与投机时间如何碰撞。",
+  "reason": "记录锄头和机器进场的次序，便能追踪土地价值的变化。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "开荒",
+    "矿藏",
+    "收割"
+  ],
+  "originalTitle": "Markens grøde",
+  "englishTranslator": "W. W. Worster",
+  "englishEdition": "Standard Ebooks · Growth of the Soil",
+  "chineseTitle": "大地的成长",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Growth of the Soil",
+      "url": "https://standardebooks.org/ebooks/knut-hamsun/growth-of-the-soil/w-w-worster",
+      "detail": "按电子版题名查阅《大地的成长》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

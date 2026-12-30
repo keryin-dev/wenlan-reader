@@ -1,0 +1,43 @@
+{
+  "id": "lu-xun-2fb964c056",
+  "title": "故事新编",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "寓言",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女娲、老子、墨子等人被放回忙乱的日常之中。",
+  "idea": "经典形象也经得起当代口语的追问。",
+  "reason": "对读《出关》与《非攻》，看两种行动怎样离开讲坛。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "补天",
+    "出关",
+    "非攻"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 故事新编",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%95%85%E4%BA%8B%E6%96%B0%E7%BC%96%22+au%3A%22%E9%B2%81%E8%BF%85%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

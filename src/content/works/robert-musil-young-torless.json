@@ -1,0 +1,56 @@
+{
+  "id": "robert-musil-young-torless",
+  "title": "少年特尔勒斯的迷惘",
+  "authorId": "robert-musil",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1906",
+  "topics": [
+    "教育",
+    "权力",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "寄宿学校的几个少年发现同学偷钱，借此轮流审讯和折辱他，特尔勒斯对自己既旁观又参与感到迷惘。",
+  "idea": "准确解出课业问题和辨认一群人怎样行使权力，需要两种不同的注意力。",
+  "reason": "把数学中虚数出现的一课放在夜间阁楼里对峙的段落旁，一种不确定性让另一种更难回避。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "封闭的寄宿学校",
+    "阁楼及同侪施压",
+    "回家前的考试式问答"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die Verwirrungen des Zöglings Törleß",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Verwirrungen+des+Z%C3%B6glings+T%C3%B6rle%C3%9F%22+au%3A%22Robert+Musil%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Confusions of Young Törless",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Confusions+of+Young+T%C3%B6rless%22+au%3A%22Robert+Musil%22",
+      "detail": "The Confusions of Young Törless / Penguin Classics, 2001，Shaun Whiteside 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Die Verwirrungen des Zöglings Törleß",
+  "aliases": [
+    "青年特尔勒斯的迷惘",
+    "The Confusions of Young Törless"
+  ],
+  "englishTranslator": "Shaun Whiteside",
+  "englishEdition": "The Confusions of Young Törless / Penguin Classics, 2001"
+}

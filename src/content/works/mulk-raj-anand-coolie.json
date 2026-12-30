@@ -1,0 +1,43 @@
+{
+  "id": "mulk-raj-anand-coolie",
+  "title": "Coolie",
+  "authorId": "mulk-raj-anand",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1936",
+  "topics": [
+    "童真",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "山村少年从帮佣辗转到工厂谋生。",
+  "idea": "剥削可以越过城乡边界。",
+  "reason": "每次换工作都换来一套新的称呼。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "厨房",
+    "工厂",
+    "山城"
+  ],
+  "chineseTitle": "苦力",
+  "sources": [
+    {
+      "label": "WorldCat · Coolie",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Coolie%22+au%3A%22Mulk+Raj+Anand%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

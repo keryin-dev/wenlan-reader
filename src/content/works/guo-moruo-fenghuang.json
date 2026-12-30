@@ -1,0 +1,49 @@
+{
+  "id": "guo-moruo-fenghuang",
+  "title": "凤凰涅槃",
+  "authorId": "guo-moruo",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1920",
+  "topics": [
+    "死亡",
+    "希望",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "凤凰在除夕衔来香木，一唱一和地回顾所见的世界，群鸟也来评说。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "凤凰涅盘",
+    "女神·凤凰涅槃"
+  ],
+  "idea": "旧我走向终点时，谁能想象一种新的共同生活？",
+  "reason": "把凤歌、凰歌和群鸟歌分给不同的人读，末尾合唱时的人称变化便分外清楚。",
+  "contents": [
+    "序曲",
+    "凤歌与凰歌",
+    "群鸟歌",
+    "凤凰更生歌"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "馆藏检索 · 女神",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%A5%B3%E7%A5%9E%22+au%3A%22%E9%83%AD%E6%B2%AB%E8%8B%A5%22",
+      "detail": "《女神》所收独立长诗，按篇名查找。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "edith-wharton-ethan-frome",
+  "title": "Ethan Frome",
+  "authorId": "edith-wharton",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1911",
+  "topics": [
+    "雪",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "外乡人试图从镇民口中复原一个农夫受伤的往事。",
+  "idea": "贫穷把爱情的选择压到多窄？",
+  "reason": "破碎的红玻璃盘让不在场的妻子突然进入两人的晚餐。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "暴雪",
+    "晚餐",
+    "雪橇"
+  ],
+  "chineseTitle": "伊坦·弗洛美",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Ethan Frome",
+      "url": "https://standardebooks.org/ebooks/edith-wharton/ethan-frome",
+      "detail": "按电子版题名查阅《伊坦·弗洛美》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "zora-neale-hurston-mules-men",
+  "title": "Mules and Men",
+  "authorId": "zora-neale-hurston",
+  "form": "essay",
+  "subform": "民俗与旅行写作",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1935",
+  "topics": [
+    "族群",
+    "语言",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "赫斯顿回到佛罗里达故乡记录故事、劳动歌谣和宗教实践，也反思记录者如何改变口述。",
+  "idea": "谁拥有民间故事的讲述权，记录者又怎样改变故事？",
+  "reason": "先从Eatonville入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Eatonville",
+    "work songs",
+    "hoodoo",
+    "storyteller"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Mules and Men",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mules+and+Men%22+au%3A%22Zora+Neale+Hurston%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

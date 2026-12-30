@@ -1,0 +1,45 @@
+{
+  "id": "nathaniel-hawthorne-the-house-of-the-seven-gables",
+  "title": "The House of the Seven Gables",
+  "authorId": "nathaniel-hawthorne",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1851",
+  "topics": [
+    "家族",
+    "居所"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "衰落家族的老宅里开起小店，一桩土地旧债重新浮现。",
+  "idea": "继承财富也可能继承不义。",
+  "reason": "老画像与新摄影技术构成两种截然不同的家族记录。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "店面",
+    "肖像",
+    "密室"
+  ],
+  "chineseTitle": "七角楼",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The House of the Seven Gables",
+      "url": "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-house-of-the-seven-gables",
+      "detail": "按电子版题名查阅《七角楼》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

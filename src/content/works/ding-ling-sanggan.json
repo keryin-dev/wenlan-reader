@@ -1,0 +1,44 @@
+{
+  "id": "ding-ling-sanggan",
+  "title": "太阳照在桑干河上",
+  "authorId": "zh-d5301dd82a",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现代",
+  "topics": [
+    "土地",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "太阳照在桑干河上以土改时期的乡村在土地、家庭和人际关系的重新分配中变化为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "社会制度变化如何进入村庄的日常情感？",
+  "reason": "先从沿土地分配、家庭冲突和公共会议阅读入手，再看作品如何把土改时期的乡村在土地、家庭和人际关系的重新分配中变化写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "土改时期的乡村在土地、家庭和人际关系的重新分配中变化",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 太阳照在桑干河上",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%A4%AA%E9%98%B3%E7%85%A7%E5%9C%A8%E6%A1%91%E5%B9%B2%E6%B2%B3%E4%B8%8A%22+au%3A%22%E4%B8%81%E7%8E%B2%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

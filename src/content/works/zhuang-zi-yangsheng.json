@@ -1,0 +1,45 @@
+{
+  "id": "zhuang-zi-yangsheng",
+  "title": "养生主",
+  "authorId": "zhuang-zi",
+  "form": "essay",
+  "subform": "哲理散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "战国",
+  "yearLabel": "战国",
+  "topics": [
+    "哲思",
+    "技术",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "庖丁解牛、右师独足、泽雉与秦失吊老聃几段寓言，共同谈人在变化中的自处。",
+  "idea": "顺应事物的纹理，怎样同时成为技术、伦理和保全生命的办法？",
+  "reason": "从庖丁十九年刀刃若新读到最后的薪火相传，留意“有间”与“无穷”怎样相接。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "庖丁解牛",
+    "右师独足",
+    "泽雉樊笼",
+    "秦失吊老聃"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 养生主",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%BB%E7%94%9F%E4%B8%BB%22+au%3A%22%E5%BA%84%E5%AD%90%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

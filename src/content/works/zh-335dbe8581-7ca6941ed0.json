@@ -1,0 +1,42 @@
+{
+  "id": "zh-335dbe8581-7ca6941ed0",
+  "title": "额尔古纳河右岸",
+  "authorId": "zh-335dbe8581",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2005",
+  "topics": [
+    "自然",
+    "家族"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "九旬鄂温克女性在迁居之际回想族人的百年生活。",
+  "idea": "一个群体怎样与森林共同计时。",
+  "reason": "以清晨到半月亮的天色组织几代人的生死，个人时间与族史相接。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "驯鹿",
+    "迁徙",
+    "老营地"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 额尔古纳河右岸",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3%E6%B2%B3%E5%8F%B3%E5%B2%B8%22+au%3A%22%E8%BF%9F%E5%AD%90%E5%BB%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "chimamanda-ngozi-adichie-purple-hibiscus",
+  "title": "Purple Hibiscus",
+  "authorId": "chimamanda-ngozi-adichie",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "尼日利亚",
+  "yearLabel": "2003",
+  "topics": [
+    "家庭",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少女坎比莉到姑妈家小住，第一次听见孩子们自在争辩。",
+  "idea": "沉默也有不同成因。",
+  "reason": "对比两个餐桌上谁可以发笑。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "棕枝主日",
+    "恩苏卡",
+    "花园"
+  ],
+  "chineseTitle": "紫木槿",
+  "sources": [
+    {
+      "label": "WorldCat · Purple Hibiscus",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Purple+Hibiscus%22+au%3A%22Chimamanda+Ngozi+Adichie%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

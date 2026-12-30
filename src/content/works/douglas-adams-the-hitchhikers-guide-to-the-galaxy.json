@@ -1,0 +1,43 @@
+{
+  "id": "douglas-adams-the-hitchhikers-guide-to-the-galaxy",
+  "title": "The Hitchhiker’s Guide to the Galaxy",
+  "authorId": "douglas-adams",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1979",
+  "topics": [
+    "荒诞",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "亚瑟还在反对拆房时，地球也面临星际道路工程。",
+  "idea": "荒谬可以在不同尺度上保持同一套手续。",
+  "reason": "开篇两份拆迁通知已把全书的宇宙观缩成一则笑话。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "绕行路",
+    "指南",
+    "答案"
+  ],
+  "chineseTitle": "银河系漫游指南",
+  "sources": [
+    {
+      "label": "WorldCat · The Hitchhiker’s Guide to the Galaxy",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Hitchhiker%E2%80%99s+Guide+to+the+Galaxy%22+au%3A%22Douglas+Adams%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

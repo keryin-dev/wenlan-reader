@@ -1,0 +1,54 @@
+{
+  "id": "jon-fosse-someone-is-going-to-come",
+  "title": "有人将至",
+  "authorId": "jon-fosse",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "nn",
+  "era": "二十世纪",
+  "country": "挪威",
+  "yearLabel": "1996",
+  "topics": [
+    "居所",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两人买下海边旧宅，想独处却又确信有人将来。",
+  "idea": "排他性的亲密能否抵挡猜疑。",
+  "reason": "同一句话先是预感，后成为邀请和恐惧。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "看房",
+    "脚步",
+    "陌生人"
+  ],
+  "originalTitle": "Nokon kjem til å komme",
+  "aliases": [
+    "Someone Is Going to Come"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Nokon kjem til å komme",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nokon+kjem+til+%C3%A5+komme%22+au%3A%22Jon+Fosse%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Someone Is Going to Come",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Someone+Is+Going+to+Come%22+au%3A%22David+Harrower%22",
+      "detail": "Someone Is Going to Come",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "David Harrower",
+  "englishEdition": "Someone Is Going to Come",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

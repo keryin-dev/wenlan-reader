@@ -1,0 +1,45 @@
+{
+  "id": "cai-yan-hu-jia",
+  "title": "胡笳十八拍",
+  "authorId": "cai-yan",
+  "form": "poetry",
+  "subform": "歌辞",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "东汉末",
+  "yearLabel": "东汉末",
+  "topics": [
+    "音乐",
+    "战乱",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十八拍以胡笳声串联南匈奴生活、归汉愿望与骨肉离情，重复的声调让叙事像一场长歌。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "音乐如何保存一个人在不同共同体之间来回撕裂的记忆？",
+  "reason": "按拍次听重复的“我生之初”和归途意象，辨认歌辞中叙事与哀ร้อง的交替。",
+  "contents": [
+    "身世起点",
+    "胡笳与异乡",
+    "归汉途中",
+    "骨肉之情"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 胡笳十八拍",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%83%A1%E7%AC%B3%E5%8D%81%E5%85%AB%E6%8B%8D%22+au%3A%22%E8%94%A1%E6%96%87%E5%A7%AC%22",
+      "detail": "传统署名蔡琰，成篇年代和作者归属有异说。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

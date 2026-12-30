@@ -1,0 +1,43 @@
+{
+  "id": "zh-abf5162ac5-f71b7f4809",
+  "title": "薄奠",
+  "authorId": "zh-abf5162ac5",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1927",
+  "topics": [
+    "贫困",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乘客数次遇见同一位人力车夫，记住了他想买一辆车的心愿。",
+  "idea": "一次短暂结识怎样留下长久的债？",
+  "reason": "车夫希望得到的物件最后换了一种形态出现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "车站",
+    "愿望",
+    "纸车"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 薄奠",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%96%84%E5%A5%A0%22+au%3A%22%E9%83%81%E8%BE%BE%E5%A4%AB%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

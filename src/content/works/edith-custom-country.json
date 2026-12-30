@@ -1,0 +1,45 @@
+{
+  "id": "edith-custom-country",
+  "title": "The Custom of the Country",
+  "authorId": "edith-wharton",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "十九世纪",
+  "yearLabel": "1913",
+  "topics": [
+    "婚姻",
+    "财富",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "社交野心借婚姻和消费重新安排阶层秩序。",
+  "idea": "婚姻策略如何改写新旧阶层的权力关系？",
+  "reason": "先从Undine Spragg入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Undine Spragg",
+    "marriage",
+    "money",
+    "social mobility"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · The Custom of the Country",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Custom+of+the+Country%22+au%3A%22Edith+Wharton%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

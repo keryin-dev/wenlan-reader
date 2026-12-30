@@ -1,0 +1,48 @@
+{
+  "id": "gu-long-duoqing",
+  "title": "多情剑客无情剑",
+  "authorId": "gu-long",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1960年代末",
+  "topics": [
+    "侠义",
+    "友情",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "李寻欢重返中原，与阿飞相识，随即被卷入梅花盗疑案和一段迟迟无法了结的旧情。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "风云第一刀",
+    "小李飞刀"
+  ],
+  "idea": "自以为慷慨的退让会给被代作决定的人带来什么？",
+  "reason": "把李寻欢对龙啸云的回忆与林诗音实际说过的话并读，能看见两种很不同的牺牲。",
+  "contents": [
+    "雪中相逢",
+    "梅花盗疑案",
+    "兴云庄",
+    "兵器谱"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 多情剑客无情剑",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%A4%9A%E6%83%85%E5%89%91%E5%AE%A2%E6%97%A0%E6%83%85%E5%89%91%22+au%3A%22%E5%8F%A4%E9%BE%99%22",
+      "detail": "又题《风云第一刀》，检索时注意与影视改编区分。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "yu-qiuyu-kulv",
+  "title": "文化苦旅",
+  "authorId": "yu-qiuyu",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1992",
+  "topics": [
+    "行旅",
+    "历史",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者在敦煌、阳关和江南古镇之间行走，从眼前遗迹追问文化记忆如何流传和散失。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一处遗迹能在多大程度上代替沉默的古人说话？",
+  "reason": "区分现场的所见、引述的材料和作者的想象，试着给同一处古迹写一段不同的解释。",
+  "contents": [
+    "道士塔",
+    "莫高窟",
+    "阳关雪",
+    "江南小镇"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 文化苦旅",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%96%87%E5%8C%96%E8%8B%A6%E6%97%85%22+au%3A%22%E4%BD%99%E7%A7%8B%E9%9B%A8%22",
+      "detail": "按散文集早期篇目列举，修订本编排有异。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

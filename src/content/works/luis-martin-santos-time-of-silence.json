@@ -1,0 +1,55 @@
+{
+  "id": "luis-martin-santos-time-of-silence",
+  "title": "沉默的时代",
+  "authorId": "luis-martin-santos",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1962",
+  "topics": [
+    "城市",
+    "贫困",
+    "科学"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马德里的年轻研究者佩德罗为补充实验鼠进入棚户区，接着卷入一场无法独自收拾的死亡事件。",
+  "idea": "学术抱负靠城市中最不被看见的劳动维持，两处环境之间并没有可以免于负责的边界。",
+  "reason": "注意实验、棚屋和拘禁段落里用词的急升与跌落，华丽比喻会反过来暴露人物所处的寒酸条件。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "实验用品匮乏",
+    "棚户区的委托",
+    "调查与前途"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Tiempo de silencio",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Tiempo+de+silencio%22+au%3A%22Luis+Mart%C3%ADn-Santos%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Time of Silence",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Time+of+Silence%22+au%3A%22Luis+Mart%C3%ADn-Santos%22",
+      "detail": "Time of Silence / Columbia University Press, 1989，George Leeson 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Tiempo de silencio",
+  "aliases": [
+    "Time of Silence"
+  ],
+  "englishTranslator": "George Leeson",
+  "englishEdition": "Time of Silence / Columbia University Press, 1989"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "su-shi-zh-9e679e2a5929b7679765ad5c71660e7af996905899",
+  "title": "鹧鸪天·林断山明竹隐墙",
+  "authorId": "su-shi",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "北宋",
+  "country": "中国",
+  "yearLabel": "北宋",
+  "topics": [
+    "文学",
+    "审美",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "苏轼在《鹧鸪天·林断山明竹隐墙》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《鹧鸪天·林断山明竹隐墙》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《鹧鸪天·林断山明竹隐墙》的叙述视角、结构节奏和具体意象入手，可以看见苏轼写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 鹧鸪天·林断山明竹隐墙",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%B9%A7%E9%B8%AA%E5%A4%A9%C2%B7%E6%9E%97%E6%96%AD%E5%B1%B1%E6%98%8E%E7%AB%B9%E9%9A%90%E5%A2%99%22+au%3A%22%E8%8B%8F%E8%BD%BC%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

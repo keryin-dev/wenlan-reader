@@ -1,0 +1,42 @@
+{
+  "id": "mo-yan-3fe3b9384f",
+  "title": "蛙",
+  "authorId": "mo-yan",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2009",
+  "topics": [
+    "女性",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡村妇产科医生的一生由侄子的书信和一部剧本重新讲述。",
+  "idea": "职业责任与个人负疚怎样共同延续。",
+  "reason": "由信件转向舞台后，原先被替代发言的人开始直接对话。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "接生",
+    "书信",
+    "泥娃娃"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 蛙",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%9B%99%22+au%3A%22%E8%8E%AB%E8%A8%80%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

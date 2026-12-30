@@ -1,0 +1,44 @@
+{
+  "id": "guo-moruo-qu-yuan",
+  "title": "屈原",
+  "authorId": "guo-moruo",
+  "form": "drama",
+  "subform": "话剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1942",
+  "topics": [
+    "历史",
+    "家国",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "在楚国联齐与亲秦的争执中，屈原遭诬陷，侍女婵娟也被卷进宫廷斗争。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "人要怎样在谗言和孤立中保有自己的判断？",
+  "reason": "演到雷电交加的夜晚，想想独白为何需要风声回应，再看婵娟的行动如何接续这段话。",
+  "contents": [
+    "宫廷争辩",
+    "东皇太一庙",
+    "雷电颂",
+    "婵娟"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 屈原",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B1%88%E5%8E%9F%22+au%3A%22%E9%83%AD%E6%B2%AB%E8%8B%A5%22",
+      "detail": "五幕历史剧《屈原》，可按郭沫若剧作版本查找。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

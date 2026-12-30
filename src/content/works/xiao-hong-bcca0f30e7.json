@@ -1,0 +1,43 @@
+{
+  "id": "xiao-hong-bcca0f30e7",
+  "title": "小城三月",
+  "authorId": "xiao-hong",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1941",
+  "topics": [
+    "女性",
+    "春日"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "翠姨准备出嫁，家里的孩子慢慢觉察她的心愿。",
+  "idea": "有些选择在被说出之前就已消失。",
+  "reason": "几次想买而未买成的东西比直接的爱情表白更能说明困局。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "春衣",
+    "上学",
+    "婚期"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 小城三月",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B0%8F%E5%9F%8E%E4%B8%89%E6%9C%88%22+au%3A%22%E8%90%A7%E7%BA%A2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

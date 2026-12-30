@@ -1,0 +1,45 @@
+{
+  "id": "fitzgerald-this-side-of-paradise",
+  "title": "This Side of Paradise",
+  "authorId": "fitzgerald",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1920",
+  "topics": [
+    "成长",
+    "名声"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阿莫里在大学、恋爱和社交中试验自己想成为的人。",
+  "idea": "自我形象怎样从书本和同伴那里借来？",
+  "reason": "诗歌、信件和剧本片段轮换，仿照主人公不断试穿的身份。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "学校",
+    "普林斯顿",
+    "归途"
+  ],
+  "chineseTitle": "人间天堂",
+  "sources": [
+    {
+      "label": "Standard Ebooks · This Side of Paradise",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/this-side-of-paradise",
+      "detail": "按电子版题名查阅《人间天堂》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

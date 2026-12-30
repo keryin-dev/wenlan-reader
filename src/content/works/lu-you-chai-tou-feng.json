@@ -1,0 +1,45 @@
+{
+  "id": "lu-you-chai-tou-feng",
+  "title": "钗头凤",
+  "authorId": "lu-you",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南宋",
+  "yearLabel": "南宋",
+  "topics": [
+    "爱情",
+    "回忆",
+    "失落"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "沈园重逢触发旧日婚姻的记忆，红酥手、黄縢酒和满城春色都被写成无法挽回的旧痕。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一段关系结束后，旧地和旧物如何替沉默的人继续说话？",
+  "reason": "比较上阕的“错、错、错”和下阕的“莫、莫、莫”，听重复如何变成自我劝止。",
+  "contents": [
+    "沈园重逢",
+    "红酥手",
+    "宫墙柳",
+    "错与莫"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 钗头凤",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%92%97%E5%A4%B4%E5%87%A4%22+au%3A%22%E9%99%86%E6%B8%B8%22",
+      "detail": "陆游《钗头凤·红酥手》，与唐琬词作有互文关系。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

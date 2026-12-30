@@ -1,0 +1,54 @@
+{
+  "id": "yoko-ogawa-the-housekeeper-and-the-professor",
+  "title": "博士的爱情算式",
+  "authorId": "yoko-ogawa",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十一世纪",
+  "country": "日本",
+  "yearLabel": "2003",
+  "topics": [
+    "回忆",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "家政员与儿子去照顾一位只能保存短时新记忆的数学家。",
+  "idea": "相互认识可以由反复给予注意维持。",
+  "reason": "连缀社会关系的数字一次次出现，数字不只用来求解。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "名片",
+    "棒球",
+    "友爱数"
+  ],
+  "originalTitle": "博士の愛した数式",
+  "aliases": [
+    "The Housekeeper and the Professor"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 博士の愛した数式",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8D%9A%E5%A3%AB%E3%81%AE%E6%84%9B%E3%81%97%E3%81%9F%E6%95%B0%E5%BC%8F%22+au%3A%22Y%C5%8Dko+Ogawa%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Housekeeper and the Professor",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Housekeeper+and+the+Professor%22+au%3A%22Stephen+Snyder%22",
+      "detail": "The Housekeeper and the Professor, Picador",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Stephen Snyder",
+  "englishEdition": "The Housekeeper and the Professor, Picador",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

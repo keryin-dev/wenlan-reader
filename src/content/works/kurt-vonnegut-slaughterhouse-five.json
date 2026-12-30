@@ -1,0 +1,43 @@
+{
+  "id": "kurt-vonnegut-slaughterhouse-five",
+  "title": "Slaughterhouse-Five",
+  "authorId": "kurt-vonnegut",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1969",
+  "topics": [
+    "战乱",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "比利不断从战俘年代跳往战后生活和外星展馆。",
+  "idea": "记忆中的战争不会随年月顺次结束。",
+  "reason": "每次死亡之后同一句短语复现，麻木和悲痛难以分开。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "战俘",
+    "动物园",
+    "德累斯顿"
+  ],
+  "chineseTitle": "五号屠场",
+  "sources": [
+    {
+      "label": "WorldCat · Slaughterhouse-Five",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Slaughterhouse-Five%22+au%3A%22Kurt+Vonnegut%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "jose-saramago-baltasar-and-blimunda",
+  "title": "修道院纪事",
+  "authorId": "jose-saramago",
+  "form": "novel",
+  "subform": "历史小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1982",
+  "topics": [
+    "劳动",
+    "王权",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "王室举全国之力建造马夫拉修道院，独臂士兵与能看进事物深处的女子另为神父制造飞行器。",
+  "idea": "历史为君王留下大工程，小说把体力、材料和不易留下姓名的手艺一并写回去。",
+  "reason": "在修道院搬运大石与飞行机器两段间来回读，两项工程借来的人力与许诺不同。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "王室许愿",
+    "秘密飞行器",
+    "修道院运石"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Memorial do Convento",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Memorial+do+Convento%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Baltasar and Blimunda",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Baltasar+and+Blimunda%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "Baltasar and Blimunda / Harcourt, 1987，Giovanni Pontiero 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Memorial do Convento",
+  "aliases": [
+    "巴尔塔萨尔与布利蒙达",
+    "Baltasar and Blimunda"
+  ],
+  "englishTranslator": "Giovanni Pontiero",
+  "englishEdition": "Baltasar and Blimunda / Harcourt, 1987"
+}

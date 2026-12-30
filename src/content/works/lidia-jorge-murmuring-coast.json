@@ -1,0 +1,55 @@
+{
+  "id": "lidia-jorge-murmuring-coast",
+  "title": "低语的海岸",
+  "authorId": "lidia-jorge",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1988",
+  "topics": [
+    "殖民",
+    "战乱",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "莫桑比克海滨酒店举行婚礼，欢庆前后出现离奇的死亡。多年后，女主角补讲简短前篇所未写下的事。",
+  "idea": "把战争当成酒店墙外的杂音，需要持续让某些声音听不清，后来人可以从摩擦声逐一追查。",
+  "reason": "先读婚礼短篇，再比较女主人公要求改述的几个细节，书中自身留有两份不等的见证。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海滨婚礼",
+    "多年后的补叙",
+    "海岸原先的声响"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · A Costa dos Murmúrios",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Costa+dos+Murm%C3%BArios%22+au%3A%22L%C3%ADdia+Jorge%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Murmuring Coast",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Murmuring+Coast%22+au%3A%22L%C3%ADdia+Jorge%22",
+      "detail": "The Murmuring Coast / University of Minnesota Press, 1995，Natália Costa、Ronald W. Sousa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "A Costa dos Murmúrios",
+  "aliases": [
+    "The Murmuring Coast"
+  ],
+  "englishTranslator": "Natália Costa、Ronald W. Sousa",
+  "englishEdition": "The Murmuring Coast / University of Minnesota Press, 1995"
+}

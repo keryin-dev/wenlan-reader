@@ -1,0 +1,55 @@
+{
+  "id": "garcia-marquez-leaf-storm",
+  "title": "枯枝败叶",
+  "authorId": "garcia-marquez",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "哥伦比亚",
+  "yearLabel": "1955",
+  "topics": [
+    "家族",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一家三代在被全镇厌弃的医生遗体旁等候下葬。",
+  "idea": "个人承诺与集体怨恨冲突。",
+  "reason": "同一间闷热的屋子里，孩子看见的东西恰好是大人略去的。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "停灵室",
+    "旧约",
+    "马孔多的往事"
+  ],
+  "originalTitle": "La hojarasca",
+  "aliases": [
+    "Leaf Storm"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · La hojarasca",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+hojarasca%22+au%3A%22Gabriel+Garc%C3%ADa+M%C3%A1rquez%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Leaf Storm",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Leaf+Storm%22+au%3A%22Gregory+Rabassa%22",
+      "detail": "Leaf Storm and Other Stories",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Gregory Rabassa",
+  "englishEdition": "Leaf Storm and Other Stories",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

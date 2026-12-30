@@ -1,0 +1,48 @@
+{
+  "id": "ai-qing-da-yan-he",
+  "title": "大堰河——我的保姆",
+  "authorId": "ai-qing",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1933",
+  "topics": [
+    "亲情",
+    "劳动",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一场雪让诗人想起乳母大堰河，回忆从她的坟墓转回生前做过的一件件家务。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "大堰河，我的保姆"
+  ],
+  "idea": "养育的亲密与阶层的距离，怎样同时存在于一个家里？",
+  "reason": "数一数一双手在诗中做了多少种活，再读反复出现的称呼，会听出悼词渐渐变成了致敬。",
+  "contents": [
+    "雪与坟墓",
+    "乳母的双手",
+    "回到生父母身边",
+    "狱中的献诗"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "馆藏检索 · 艾青诗选",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%89%BE%E9%9D%92%E8%AF%97%E9%80%89%22+au%3A%22%E8%89%BE%E9%9D%92%22",
+      "detail": "按《艾青诗选》所收篇名检索，1933 年写成。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "edgar-allan-poe-the-fall-of-the-house-of-usher",
+  "title": "The Fall of the House of Usher",
+  "authorId": "edgar-allan-poe",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1839",
+  "topics": [
+    "居所",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "访客来到旧友的府邸，看见裂缝和病中的兄妹。",
+  "idea": "建筑与家族怎样共享同一个身体？",
+  "reason": "最后的朗读声与屋内实际声音逐句重合。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "倒影",
+    "藏书",
+    "裂缝"
+  ],
+  "chineseTitle": "厄舍府的倒塌",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Fall of the House of Usher",
+      "url": "https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction",
+      "detail": "按电子版题名查阅《厄舍府的倒塌》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

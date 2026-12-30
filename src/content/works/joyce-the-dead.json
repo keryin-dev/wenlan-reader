@@ -1,0 +1,46 @@
+{
+  "id": "joyce-the-dead",
+  "title": "The Dead",
+  "authorId": "joyce",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1914",
+  "topics": [
+    "回忆",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "晚宴散后，加布里埃尔听妻子说起多年前一个唱歌的人。",
+  "idea": "了解亲近的人也包括承认同行前各自的生活。",
+  "reason": "一首歌使视线从宴会席转向妻子的记忆，雪最后覆盖此前互不相知的地方。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "晚宴",
+    "楼梯",
+    "雪"
+  ],
+  "chineseTitle": "死者",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Dead",
+      "url": "https://standardebooks.org/ebooks/james-joyce/dubliners",
+      "detail": "按电子版题名查阅《死者》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

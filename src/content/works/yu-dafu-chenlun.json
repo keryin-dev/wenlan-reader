@@ -1,0 +1,46 @@
+{
+  "id": "yu-dafu-chenlun",
+  "title": "沉沦",
+  "authorId": "zh-abf5162ac5",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1921",
+  "topics": [
+    "孤独",
+    "心理",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "留日学生在人群中愈发孤独。他读诗、散步，又一次次因自己的欲望和猜疑陷入羞耻。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "个人的自卑同一个弱国青年的处境怎样纠缠？",
+  "reason": "留意第三人称叙述怎样忽然让位给日记和独白，再看主人公怎样解释别人的沉默。",
+  "contents": [
+    "独行",
+    "日记",
+    "海边"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "维基文库 · 沉沦",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%B2%89%E6%B7%AA",
+      "detail": "查阅同名小说集中的《沉沦》一篇。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "查阅同名小说集中的《沉沦》一篇。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

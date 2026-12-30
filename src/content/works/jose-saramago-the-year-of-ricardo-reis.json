@@ -1,0 +1,55 @@
+{
+  "id": "jose-saramago-the-year-of-ricardo-reis",
+  "title": "里卡尔多·雷耶斯逝世那年",
+  "authorId": "jose-saramago",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1984",
+  "topics": [
+    "城市",
+    "历史",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "佩索阿死后，他的异名诗人雷耶斯从巴西回到里斯本，在新闻声和旅馆来客之间生活一年。",
+  "idea": "看似不卷入时代的人也必须决定相信哪一条消息、走哪一条街。",
+  "reason": "把鬼魂的来访放到每一段新闻报道旁读，留意小说让文学人物借什么媒介知道现实。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "返回里斯本",
+    "诗人与异名会面",
+    "欧洲阴影"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · O Ano da Morte de Ricardo Reis",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Ano+da+Morte+de+Ricardo+Reis%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Year of the Death of Ricardo Reis",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Year+of+the+Death+of+Ricardo+Reis%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "The Year of the Death of Ricardo Reis / Mariner Books, 1991，Giovanni Pontiero 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "O Ano da Morte de Ricardo Reis",
+  "aliases": [
+    "The Year of the Death of Ricardo Reis"
+  ],
+  "englishTranslator": "Giovanni Pontiero",
+  "englishEdition": "The Year of the Death of Ricardo Reis / Mariner Books, 1991"
+}

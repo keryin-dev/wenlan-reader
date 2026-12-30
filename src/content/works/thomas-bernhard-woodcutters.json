@@ -1,0 +1,56 @@
+{
+  "id": "thomas-bernhard-woodcutters",
+  "title": "伐木者",
+  "authorId": "thomas-bernhard",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1984",
+  "topics": [
+    "创作",
+    "社会",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一名作家参加维也纳艺术圈的晚宴，坐在扶手椅上回想刚过世的共同友人以及自己从前如何进入这个圈子。",
+  "idea": "批评团体虚伪要承认过去得到过团体照拂，独白者每绕回这个事实便少一点安全距离。",
+  "reason": "先听主人如何称赞迟到的演员，再听旁观者骂自己的话，几次有意把句子说出相似的力度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "晚宴开席前的等候",
+    "告别一位朋友",
+    "演员终于发言"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Holzfällen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Holzf%C3%A4llen%22+au%3A%22Thomas+Bernhard%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Woodcutters",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Woodcutters%22+au%3A%22Thomas+Bernhard%22",
+      "detail": "Woodcutters / University of Chicago Press, 2010，David McLintock 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Holzfällen",
+  "aliases": [
+    "砍树",
+    "Woodcutters"
+  ],
+  "englishTranslator": "David McLintock",
+  "englishEdition": "Woodcutters / University of Chicago Press, 2010"
+}

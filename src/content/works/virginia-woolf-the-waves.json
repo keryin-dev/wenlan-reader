@@ -1,0 +1,43 @@
+{
+  "id": "virginia-woolf-the-waves",
+  "title": "The Waves",
+  "authorId": "virginia-woolf",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1931",
+  "topics": [
+    "语言",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "童年相识的六个人交错讲述各自的人生，海边的太阳一再升落。",
+  "idea": "语言如何让人既相互认识又无法重合？",
+  "reason": "读每次独白之前的海面变化，声部的转换会更清楚。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "童年",
+    "聚餐",
+    "潮汐"
+  ],
+  "chineseTitle": "海浪",
+  "sources": [
+    {
+      "label": "WorldCat · The Waves",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Waves%22+au%3A%22Virginia+Woolf%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

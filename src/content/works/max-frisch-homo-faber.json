@@ -1,0 +1,54 @@
+{
+  "id": "max-frisch-homo-faber",
+  "title": "能干的法贝尔",
+  "authorId": "max-frisch",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "瑞士",
+  "yearLabel": "1957",
+  "topics": [
+    "技术",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "相信概率的工程师在航程中结识陌生少女，旧日关系逐渐重现。",
+  "idea": "精密记录也能替逃避服务。",
+  "reason": "事故报告式的日期越来越难掩饰讲述者的感情。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "迫降",
+    "海轮",
+    "雅典"
+  ],
+  "originalTitle": "Homo faber",
+  "aliases": [
+    "Homo Faber"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Homo faber",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Homo+faber%22+au%3A%22Max+Frisch%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Homo Faber",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Homo+Faber%22+au%3A%22Michael+Bullock%22",
+      "detail": "Homo Faber",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Bullock",
+  "englishEdition": "Homo Faber",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

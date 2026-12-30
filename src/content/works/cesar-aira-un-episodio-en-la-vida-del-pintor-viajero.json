@@ -1,0 +1,55 @@
+{
+  "id": "cesar-aira-un-episodio-en-la-vida-del-pintor-viajero",
+  "title": "风景画家的片段人生",
+  "authorId": "cesar-aira",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "2000",
+  "topics": [
+    "行旅",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "德国画家鲁根达斯穿越潘帕斯草原，旅途中的事故改变了他的观看。",
+  "idea": "记录自然的眼睛也有脆弱的身体。",
+  "reason": "风景画的理论在暴风雨后变成对作画动作的重新发明。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "穿过山口",
+    "雷暴",
+    "新的速写"
+  ],
+  "originalTitle": "Un episodio en la vida del pintor viajero",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Un episodio en la vida del pintor viajero",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Un+episodio+en+la+vida+del+pintor+viajero%22+au%3A%22C%C3%A9sar+Aira%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · An Episode in the Life of a Landscape Painter",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22An+Episode+in+the+Life+of+a+Landscape+Painter%22+au%3A%22C%C3%A9sar+Aira%22",
+      "detail": "An Episode in the Life of a Landscape Painter, New Directions",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Chris Andrews",
+  "englishEdition": "An Episode in the Life of a Landscape Painter, New Directions",
+  "aliases": [
+    "An Episode in the Life of a Landscape Painter"
+  ]
+}

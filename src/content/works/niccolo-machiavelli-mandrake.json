@@ -1,0 +1,52 @@
+{
+  "id": "niccolo-machiavelli-mandrake",
+  "title": "曼陀罗",
+  "authorId": "niccolo-machiavelli",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十五至十六世纪",
+  "country": "意大利",
+  "yearLabel": "约1518",
+  "topics": [
+    "欲望",
+    "讽刺",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卡利马科为接近卢克蕾齐娅假扮医生，以求子为饵，拉上丈夫、掮客和修士一起促成骗局。",
+  "idea": "欲望很少直接说出自己的名字，医术、宗教和家庭责任的话语都可被借去包装交易。",
+  "reason": "跟着同一计策如何向三个不同人介绍来读，喜剧的动力就来自说辞不断为利益改装。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "假医生献计",
+    "掮客联络",
+    "卢克蕾齐娅应对"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Mandragola",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mandragola%22+au%3A%22Niccol%C3%B2+Machiavelli%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Mandragola",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mandragola%22+au%3A%22Niccol%C3%B2+Machiavelli%22",
+      "detail": "Mandragola / Waveland Press, 2001，Mera J. Flaumenhaft 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Mandragola",
+  "englishTranslator": "Mera J. Flaumenhaft",
+  "englishEdition": "Mandragola / Waveland Press, 2001"
+}

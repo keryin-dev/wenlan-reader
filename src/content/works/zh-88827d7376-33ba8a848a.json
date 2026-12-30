@@ -1,0 +1,45 @@
+{
+  "id": "zh-88827d7376-33ba8a848a",
+  "title": "列女传",
+  "authorId": "zh-88827d7376",
+  "form": "essay",
+  "subform": "历史文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "西汉",
+  "topics": [
+    "女性",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "按品行归类讲述古代女子的言行与遭际。",
+  "idea": "分类者的判断和人物的实际行动有时并不重合。",
+  "reason": "着眼于女性在辩论中怎样重新解释眼前的规矩。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "母仪",
+    "仁智",
+    "辩通"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24228 · 列女傳",
+      "url": "https://www.gutenberg.org/ebooks/24228",
+      "detail": "按电子版题名查阅《列女传》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "graciliano-ramos-sao-bernardo",
+  "title": "圣贝尔纳多",
+  "authorId": "graciliano-ramos",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1934",
+  "topics": [
+    "土地",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "农场主口述自己夺得产业和迎娶女教师的经过。",
+  "idea": "占有的逻辑怎样侵入爱情。",
+  "reason": "开头的写书分工已经预演了整部小说的悲剧。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "写书计划",
+    "农场",
+    "妻子的信"
+  ],
+  "originalTitle": "São Bernardo",
+  "sources": [
+    {
+      "label": "WorldCat · São Bernardo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22S%C3%A3o+Bernardo%22+au%3A%22Graciliano+Ramos%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · São Bernardo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22S%C3%A3o+Bernardo%22+au%3A%22R.+L.+Scott-Buccleuch%22",
+      "detail": "São Bernardo",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "R. L. Scott-Buccleuch",
+  "englishEdition": "São Bernardo",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "tang-xian-zu-zi-chai",
+  "title": "紫钗记",
+  "authorId": "tang-xian-zu",
+  "form": "drama",
+  "subform": "传奇",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "明",
+  "country": "中国",
+  "yearLabel": "明",
+  "topics": [
+    "爱情",
+    "誓言",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "霍小玉遗落紫钗，与拾钗的李益相恋。李益远行后，权贵出面干预婚事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "爱情怎样在消息被人把持时经受考验？",
+  "reason": "跟着紫钗从灯市走进当铺，再读蒋防的《霍小玉传》，比较传奇如何替人物重写结局。",
+  "contents": [
+    "拾钗",
+    "订盟",
+    "音信阻隔",
+    "黄衫客"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "维基文库 · 紫钗记",
+      "url": "https://zh.wikisource.org/zh-hans/%E7%B4%AB%E9%87%B5%E8%A8%98",
+      "detail": "《紫钗记》传奇，临川四梦之一。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《紫钗记》传奇，临川四梦之一。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

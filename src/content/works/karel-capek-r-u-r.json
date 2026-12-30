@@ -1,0 +1,52 @@
+{
+  "id": "karel-capek-r-u-r",
+  "title": "R.U.R.",
+  "authorId": "karel-capek",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "cs",
+  "era": "二十世纪",
+  "country": "捷克",
+  "yearLabel": "1920",
+  "topics": [
+    "技术",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "参观者来到批量制造人造劳工的工厂。",
+  "idea": "把劳动从生命里剥离会留下什么？",
+  "reason": "机器人一词在这里进入世界舞台，关键争论从成本转向感情。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "参观",
+    "订单",
+    "实验室"
+  ],
+  "originalTitle": "R.U.R.",
+  "englishTranslator": "Paul Selver、Nigel Playfair",
+  "englishEdition": "Standard Ebooks · R.U.R.",
+  "chineseTitle": "罗素姆万能机器人",
+  "sources": [
+    {
+      "label": "Standard Ebooks · R.U.R.",
+      "url": "https://standardebooks.org/ebooks/karel-capek/r-u-r/paul-selver_nigel-playfair",
+      "detail": "按电子版题名查阅《罗素姆万能机器人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  },
+  "aliases": [
+    "罗素姆万能机器人公司",
+    "Rossum’s Universal Robots"
+  ]
+}

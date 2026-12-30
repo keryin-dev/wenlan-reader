@@ -1,0 +1,43 @@
+{
+  "id": "maaza-mengiste-the-shadow-king",
+  "title": "The Shadow King",
+  "authorId": "maaza-mengiste",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "埃塞俄比亚",
+  "yearLabel": "2019",
+  "topics": [
+    "战乱",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "意大利军队入侵时，年轻女佣加入抗战，并参与塑造替身国王。",
+  "idea": "谁被历史照片留在画框以外？",
+  "reason": "散布其间的照片说明和歌队段落打断英雄叙述。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家宅",
+    "替身",
+    "相片"
+  ],
+  "chineseTitle": "影子国王",
+  "sources": [
+    {
+      "label": "WorldCat · The Shadow King",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Shadow+King%22+au%3A%22Maaza+Mengiste%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

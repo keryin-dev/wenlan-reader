@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-15c4cc8c35",
+  "title": "头发的故事",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1920",
+  "topics": [
+    "友情",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "双十节前后，N先生谈起剪辫与女子剪发的经历。",
+  "idea": "身体上的微小改变可能承担沉重的社会代价。",
+  "reason": "把开头的纪念日同后文没有被纪念的人对照。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "日历",
+    "辫子",
+    "女学生"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #27166 · 吶喊",
+      "url": "https://www.gutenberg.org/ebooks/27166",
+      "detail": "按电子版题名查阅《头发的故事》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

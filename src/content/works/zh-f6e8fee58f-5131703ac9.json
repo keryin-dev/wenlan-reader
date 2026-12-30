@@ -1,0 +1,43 @@
+{
+  "id": "zh-f6e8fee58f-5131703ac9",
+  "title": "褐色鸟群",
+  "authorId": "zh-f6e8fee58f",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1988",
+  "topics": [
+    "回忆",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "隐居者遇见来访的棋，几段似曾相识的记忆开始错位。",
+  "idea": "叙述能否证明自己记得的事发生过？",
+  "reason": "水边、雨声和女人的称谓反复出现，细节越熟悉越难确定。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "水边",
+    "来客",
+    "旧事"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 褐色鸟群",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%A4%90%E8%89%B2%E9%B8%9F%E7%BE%A4%22+au%3A%22%E6%A0%BC%E9%9D%9E%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

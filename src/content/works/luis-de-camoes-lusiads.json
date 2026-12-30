@@ -1,0 +1,65 @@
+{
+  "id": "luis-de-camoes-lusiads",
+  "title": "卢济塔尼亚人之歌",
+  "authorId": "luis-de-camoes",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十六世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1572",
+  "topics": [
+    "航海",
+    "历史",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "达·伽马驶向印度，沿途和非洲港口打交道，并将浦路故事与葡萄牙历史讲给异乡听众。",
+  "idea": "史诗借神话赋予航路以意义，又留下反对冒险求名、警惕海上代价的声部。",
+  "reason": "把望帝之洋的巨人和登船前老人那段劝阻并读，体会英雄歌唱如何容纳同时存在的忧疑。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "远航起势",
+    "沿路讲述",
+    "海上神怪与光荣"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #32528 · The Lusiad; Or, The Discovery of India",
+      "url": "https://www.gutenberg.org/ebooks/32528",
+      "detail": "英语版全书。William Julius Mickle 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Os Lusíadas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Os+Lus%C3%ADadas%22+au%3A%22Lu%C3%ADs+de+Cam%C3%B5es%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Lusiad; Or, The Discovery of India",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Lusiad%3B+Or%2C+The+Discovery+of+India%22+au%3A%22Lu%C3%ADs+de+Cam%C3%B5es%22",
+      "detail": "The Lusiad; Or, The Discovery of India / Project Gutenberg #32528，William Julius Mickle 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Os Lusíadas",
+  "aliases": [
+    "葡国魂",
+    "The Lusiad; Or, The Discovery of India"
+  ],
+  "englishTranslator": "William Julius Mickle",
+  "englishEdition": "The Lusiad; Or, The Discovery of India / Project Gutenberg #32528",
+  "catalogReason": "epic",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

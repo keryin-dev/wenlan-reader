@@ -1,0 +1,56 @@
+{
+  "id": "annie-ernaux-a-mans-place",
+  "title": "一个男人的位置",
+  "authorId": "annie-ernaux",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1983",
+  "topics": [
+    "阶层",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女儿在父亲去世后追述他从农工到小店主的一生。",
+  "idea": "受教育也会拉开亲子间的语言距离。",
+  "reason": "刻意平淡的短句保留了父亲的说话习惯。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "讣告",
+    "小店",
+    "措辞"
+  ],
+  "originalTitle": "La Place",
+  "aliases": [
+    "位置",
+    "A Man’s Place"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · La Place",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Place%22+au%3A%22Annie+Ernaux%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · A Man’s Place",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Man%E2%80%99s+Place%22+au%3A%22Tanya+Leslie%22",
+      "detail": "A Man’s Place",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Tanya Leslie",
+  "englishEdition": "A Man’s Place",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

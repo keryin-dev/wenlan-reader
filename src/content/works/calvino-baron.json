@@ -1,0 +1,50 @@
+{
+  "id": "calvino-baron",
+  "title": "树上的男爵",
+  "authorId": "italo-calvino",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "country": "意大利",
+  "era": "二十世纪",
+  "yearLabel": "1957",
+  "topics": [
+    "自由",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "树上的男爵以少年柯希莫爬上树生活，以新的高度观察家族和社会为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "离开地面是否能获得更自由也更孤独的生活？",
+  "reason": "先从比较树上的视角与地面政治入手，再看作品如何把少年柯希莫爬上树生活，以新的高度观察家族和社会写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "少年柯希莫爬上树生活，以新的高度观察家族和社会",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Il barone rampante",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+barone+rampante%22+au%3A%22Italo+Calvino%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为it，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Il barone rampante",
+  "aliases": [
+    "Il barone rampante"
+  ],
+  "englishTranslator": "Archibald Colquhoun",
+  "englishEdition": "Modern Italian Fiction"
+}

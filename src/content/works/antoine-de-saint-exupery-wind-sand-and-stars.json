@@ -1,0 +1,56 @@
+{
+  "id": "antoine-de-saint-exupery-wind-sand-and-stars",
+  "title": "人的大地",
+  "authorId": "antoine-de-saint-exupery",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1939",
+  "topics": [
+    "行旅",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "飞行员回顾穿越山脉、沙漠和夜空的邮航生活。",
+  "idea": "职业协作怎样扩展人的责任感。",
+  "reason": "读迫降后的口渴，再看同行者眼里一杯水的意义。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "航线",
+    "安第斯",
+    "迫降"
+  ],
+  "originalTitle": "Terre des hommes",
+  "aliases": [
+    "风沙星辰",
+    "Wind, Sand and Stars"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Terre des hommes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Terre+des+hommes%22+au%3A%22Antoine+de+Saint-Exup%C3%A9ry%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Wind, Sand and Stars",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Wind%2C+Sand+and+Stars%22+au%3A%22Lewis+Galanti%C3%A8re%22",
+      "detail": "Wind, Sand and Stars",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Lewis Galantière",
+  "englishEdition": "Wind, Sand and Stars",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

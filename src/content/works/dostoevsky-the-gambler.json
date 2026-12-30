@@ -1,0 +1,49 @@
+{
+  "id": "dostoevsky-the-gambler",
+  "title": "The Gambler",
+  "authorId": "dostoevsky",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1866",
+  "topics": [
+    "欲望",
+    "财富"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "家庭教师跟随等待遗产的一家人来到赌城。",
+  "idea": "金钱、爱欲与自由的愿望纠缠于一次下注。",
+  "reason": "轮盘出现前后的语速变化让冲动成为小说的节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "祖母",
+    "赌桌",
+    "重来"
+  ],
+  "originalTitle": "Игрок",
+  "catalogReason": "novella",
+  "englishTranslator": "C. J. Hogarth",
+  "englishEdition": "Project Gutenberg #2197 · The Gambler",
+  "chineseTitle": "赌徒",
+  "sources": [
+    {
+      "label": "Project Gutenberg #2197 · The Gambler",
+      "url": "https://www.gutenberg.org/ebooks/2197",
+      "detail": "按电子版题名查阅《赌徒》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-0b61ec7fd7-d05790cf43",
+  "title": "大地上的事情",
+  "authorId": "zh-0b61ec7fd7",
+  "form": "essay",
+  "subform": "自然文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "当代",
+  "topics": [
+    "自然",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者在日复一日的行走中记下虫鸟、耕作与天气。",
+  "idea": "怎样把观察从人的方便移向别的生命？",
+  "reason": "短章返回同一片田野，前后细微变化比远行更能说明季节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "麦田",
+    "鸟巢",
+    "节令"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 大地上的事情",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%A4%A7%E5%9C%B0%E4%B8%8A%E7%9A%84%E4%BA%8B%E6%83%85%22+au%3A%22%E8%8B%87%E5%B2%B8%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

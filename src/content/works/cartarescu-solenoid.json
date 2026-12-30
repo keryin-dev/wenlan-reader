@@ -1,0 +1,51 @@
+{
+  "id": "cartarescu-solenoid",
+  "title": "Solenoid",
+  "authorId": "mircea-cartarescu",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ro",
+  "country": "罗马尼亚",
+  "era": "二十世纪",
+  "yearLabel": "2015",
+  "topics": [
+    "梦境",
+    "城市",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "布加勒斯特教师在梦、城市与身体异变中寻找另一种现实出口。",
+  "idea": "梦境如何使制度化日常和肉身现实变得陌生？",
+  "reason": "先从Bucharest入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Bucharest",
+    "teacher",
+    "dreams",
+    "alternate reality"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Solenoid",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Solenoid%22+au%3A%22Mircea+C%C4%83rt%C4%83rescu%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Solenoid",
+  "aliases": [
+    "Solenoid"
+  ],
+  "englishTranslator": "Sean Cotter",
+  "englishEdition": "Solenoid, 2022"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "eka-kurniawan-beauty-is-a-wound",
+  "title": "美伤",
+  "authorId": "eka-kurniawan",
+  "form": "novel",
+  "subform": "魔幻现实主义",
+  "language": "zh",
+  "originalLanguage": "id",
+  "era": "二十一世纪",
+  "country": "印度尼西亚",
+  "yearLabel": "2002",
+  "topics": [
+    "女性",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "死去多年的女人回到小镇，女儿们的往事接连浮现。",
+  "idea": "家族传说保存了暴力留下的长久后果。",
+  "reason": "童话开场与不断折返的殖民史形成落差。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "归来",
+    "四个女儿",
+    "小镇"
+  ],
+  "originalTitle": "Cantik Itu Luka",
+  "aliases": [
+    "Beauty Is a Wound"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Cantik Itu Luka",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cantik+Itu+Luka%22+au%3A%22Eka+Kurniawan%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Beauty Is a Wound",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Beauty+Is+a+Wound%22+au%3A%22Annie+Tucker%22",
+      "detail": "Beauty Is a Wound, New Directions",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Annie Tucker",
+  "englishEdition": "Beauty Is a Wound, New Directions",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

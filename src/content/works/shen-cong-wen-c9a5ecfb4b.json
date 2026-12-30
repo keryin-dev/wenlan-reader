@@ -1,0 +1,43 @@
+{
+  "id": "shen-cong-wen-c9a5ecfb4b",
+  "title": "湘行散记",
+  "authorId": "shen-cong-wen",
+  "form": "essay",
+  "subform": "旅行文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "山水",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "沿沅水回乡，作者记下水手、纤夫和小镇故人的生活。",
+  "idea": "重返故乡也是重估旧日风景的过程。",
+  "reason": "同一条河上既有水手的笑话，也有无法排遣的历史感。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "桃源",
+    "辰河",
+    "箱子岩"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 湘行散记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B9%98%E8%A1%8C%E6%95%A3%E8%AE%B0%22+au%3A%22%E6%B2%88%E4%BB%8E%E6%96%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

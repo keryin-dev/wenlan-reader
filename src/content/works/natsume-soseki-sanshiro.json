@@ -1,0 +1,54 @@
+{
+  "id": "natsume-soseki-sanshiro",
+  "title": "三四郎",
+  "authorId": "natsume-soseki",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1908",
+  "topics": [
+    "城市",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "熊本少年到东京念大学，遇见美祢子和几位性格迥异的知识者。",
+  "idea": "学会读懂暗示比领会一套观念更难。",
+  "reason": "画室和电车展示了都市观看的两种速度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旅途",
+    "大学池塘",
+    "肖像"
+  ],
+  "aliases": [
+    "Sanshiro"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 三四郎",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%89%E5%9B%9B%E9%83%8E%22+au%3A%22Natsume+S%C5%8Dseki%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Sanshiro",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sanshiro%22+au%3A%22Jay+Rubin%22",
+      "detail": "Sanshiro, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Jay Rubin",
+  "englishEdition": "Sanshiro, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "originalTitle": "三四郎"
+}

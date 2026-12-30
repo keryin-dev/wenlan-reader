@@ -1,0 +1,46 @@
+{
+  "id": "o-henry-a-retrieved-reformation",
+  "title": "A Retrieved Reformation",
+  "authorId": "o-henry",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1903",
+  "topics": [
+    "选择",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "出狱后的吉米开始另一种生活，意外迫使他决定是否暴露过去。",
+  "idea": "一个人何时才算得到第二次机会？",
+  "reason": "结尾的称呼把最终判断交给最了解他旧身份的人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "小镇",
+    "银行",
+    "相认"
+  ],
+  "chineseTitle": "重新做人",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · A Retrieved Reformation",
+      "url": "https://standardebooks.org/ebooks/o-henry/short-fiction",
+      "detail": "按电子版题名查阅《重新做人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

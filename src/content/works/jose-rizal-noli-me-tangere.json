@@ -1,0 +1,48 @@
+{
+  "id": "jose-rizal-noli-me-tangere",
+  "title": "Noli Me Tangere",
+  "authorId": "jose-rizal",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "es",
+  "era": "十九世纪",
+  "country": "菲律宾",
+  "yearLabel": "1887",
+  "topics": [
+    "殖民",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伊瓦拉留学归来想兴办学校，却不断遇到阻力。",
+  "idea": "知识与改良如何面对地方权势。",
+  "reason": "从宴席座次能提前看清建校之争。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "晚宴",
+    "校舍",
+    "湖上"
+  ],
+  "originalTitle": "Noli Me Tangere",
+  "englishTranslator": "Charles E. Derbyshire",
+  "englishEdition": "Standard Ebooks · Noli Me Tangere",
+  "chineseTitle": "不许犯我",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Noli Me Tangere",
+      "url": "https://standardebooks.org/ebooks/jose-rizal/noli-me-tangere/charles-e-derbyshire",
+      "detail": "按电子版题名查阅《不许犯我》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

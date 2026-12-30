@@ -1,0 +1,51 @@
+{
+  "id": "ugresic-baba-yaga",
+  "title": "Baba Yaga Laid an Egg",
+  "authorId": "dubravka-ugresic",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "hr",
+  "country": "克罗地亚",
+  "era": "二十世纪",
+  "yearLabel": "2008",
+  "topics": [
+    "女性",
+    "疾病",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三段故事借巴巴雅加神话重看老年女性身体与照料关系。",
+  "idea": "民间神话如何反转对老年女性的恐惧和轻视？",
+  "reason": "先从Baba Yaga入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Baba Yaga",
+    "old age",
+    "women",
+    "care"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Baba Jaga je snijela jaje",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Baba+Jaga+je+snijela+jaje%22+au%3A%22Dubravka+Ugre%C5%A1i%C4%87%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Baba Jaga je snijela jaje",
+  "aliases": [
+    "Baba Jaga je snijela jaje"
+  ],
+  "englishTranslator": "Celia Hawkesworth",
+  "englishEdition": "Baba Yaga Laid an Egg, 2009"
+}

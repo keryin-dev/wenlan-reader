@@ -1,0 +1,45 @@
+{
+  "id": "feng-deying-kucai",
+  "title": "苦菜花",
+  "authorId": "feng-deying",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "战乱",
+    "家庭",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "胶东乡村在抗战中的家庭牺牲、女性行动和群众动员交织在一起。",
+  "idea": "战争中的女性劳动如何成为集体抵抗的基础？",
+  "reason": "先从乡村抗战入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "乡村抗战",
+    "母女关系",
+    "群众动员",
+    "牺牲与坚持"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 苦菜花",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8B%A6%E8%8F%9C%E8%8A%B1%22+au%3A%22%E5%86%AF%E5%BE%B7%E8%8B%B1%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

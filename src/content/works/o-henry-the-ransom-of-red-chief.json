@@ -1,0 +1,46 @@
+{
+  "id": "o-henry-the-ransom-of-red-chief",
+  "title": "The Ransom of Red Chief",
+  "authorId": "o-henry",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1910",
+  "topics": [
+    "童真",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两名绑匪遇到一个迟迟不想回家的孩子。",
+  "idea": "自信能掌控局面的人也会算错成本。",
+  "reason": "赎金谈判中每一次金额变化都让交易双方互换位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "营地",
+    "游戏",
+    "回信"
+  ],
+  "chineseTitle": "红酋长的赎金",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Ransom of Red Chief",
+      "url": "https://standardebooks.org/ebooks/o-henry/short-fiction",
+      "detail": "按电子版题名查阅《红酋长的赎金》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

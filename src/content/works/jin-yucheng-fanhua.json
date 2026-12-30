@@ -1,0 +1,45 @@
+{
+  "id": "jin-yucheng-fanhua",
+  "title": "繁花",
+  "authorId": "jin-yu-cheng",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "城市",
+    "语言",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "上海城市生活在方言、饭局、爱情和记忆的交错中展开。",
+  "idea": "地方语言如何保存城市更替中的个人记忆？",
+  "reason": "先从沪语叙事入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "沪语叙事",
+    "城市饭局",
+    "旧人重逢",
+    "时代回声"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 繁花",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%B9%81%E8%8A%B1%22+au%3A%22%E9%87%91%E5%AE%87%E6%BE%84%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

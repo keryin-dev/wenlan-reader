@@ -1,0 +1,56 @@
+{
+  "id": "heinrich-boll-lost-honor",
+  "title": "丧失了名誉的卡塔琳娜·布鲁姆",
+  "authorId": "heinrich-boll",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1974",
+  "topics": [
+    "名声",
+    "权力",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女管家结识一名被追查的男子，报纸和审讯者从公开与私下的零散事实编出一个众人认识的她。",
+  "idea": "公开传播可以剥夺当事人解释日常行动的权利，迅速扩散的用词本身具有现实后果。",
+  "reason": "比较一次原话和报道转引，再记下每处替换的动词如何改变旁人的判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "聚会和问询",
+    "报纸上的女人",
+    "报复如何发生"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die verlorene Ehre der Katharina Blum",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+verlorene+Ehre+der+Katharina+Blum%22+au%3A%22Heinrich+B%C3%B6ll%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Lost Honor of Katharina Blum",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Lost+Honor+of+Katharina+Blum%22+au%3A%22Heinrich+B%C3%B6ll%22",
+      "detail": "The Lost Honor of Katharina Blum / Penguin Classics, 2009，Leila Vennewitz 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Die verlorene Ehre der Katharina Blum",
+  "aliases": [
+    "The Lost Honor of Katharina Blum"
+  ],
+  "englishTranslator": "Leila Vennewitz",
+  "englishEdition": "The Lost Honor of Katharina Blum / Penguin Classics, 2009",
+  "catalogReason": "novella"
+}

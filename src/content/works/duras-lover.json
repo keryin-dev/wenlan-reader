@@ -1,0 +1,51 @@
+{
+  "id": "duras-lover",
+  "title": "情人",
+  "authorId": "marguerite-duras",
+  "form": "novel",
+  "subform": "自传体小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "country": "法国",
+  "era": "二十世纪",
+  "yearLabel": "1984",
+  "topics": [
+    "爱情",
+    "回忆",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "法国少女与华裔富商的关系在湄公河、家庭和殖民等级中被多年后重新书写。",
+  "idea": "回忆如何同时保存欲望、羞耻和殖民结构？",
+  "reason": "先从湄公河相遇入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "湄公河相遇",
+    "家庭贫困",
+    "殖民阶层",
+    "多年后回望"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · L’Amant",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%E2%80%99Amant%22+au%3A%22Marguerite+Duras%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "L’Amant",
+  "aliases": [
+    "L’Amant"
+  ],
+  "englishTranslator": "Barbara Bray",
+  "englishEdition": "The Lover, 1985"
+}

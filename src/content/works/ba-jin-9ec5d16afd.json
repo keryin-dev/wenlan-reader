@@ -1,0 +1,43 @@
+{
+  "id": "ba-jin-9ec5d16afd",
+  "title": "随想录",
+  "authorId": "ba-jin",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1978–1986",
+  "topics": [
+    "回忆",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "巴金以一系列短文重访故人和自己经历过的选择。",
+  "idea": "个人记忆需要面对自我辩护的诱惑。",
+  "reason": "相隔数年的文字常回头修正前说，坦白也有形成过程。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "故人",
+    "小狗包弟",
+    "无题集"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 随想录",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%9A%8F%E6%83%B3%E5%BD%95%22+au%3A%22%E5%B7%B4%E9%87%91%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

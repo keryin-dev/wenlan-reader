@@ -1,0 +1,56 @@
+{
+  "id": "lidia-jorge-migrant-painter",
+  "title": "候鸟画师",
+  "authorId": "lidia-jorge",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1998",
+  "topics": [
+    "家族",
+    "回忆",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女子由一条毯子追忆始终在外走动的父亲与村中亲族，借画下的鸟拼出一个难以称呼的人。",
+  "idea": "家庭会出于保护重新指定一个人的亲缘，迟到的记忆则保留了相反的线索。",
+  "reason": "循毯子和鸟图两种遗物阅读，看看它们如何分别触发停留在原处或已经出走的故事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家中传下的毯子",
+    "未被承认的父亲",
+    "鸟与远行"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · O Vale da Paixão",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Vale+da+Paix%C3%A3o%22+au%3A%22L%C3%ADdia+Jorge%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Migrant Painter of Birds",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Migrant+Painter+of+Birds%22+au%3A%22L%C3%ADdia+Jorge%22",
+      "detail": "The Migrant Painter of Birds / Harvill Press, 2001，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "O Vale da Paixão",
+  "aliases": [
+    "鸟画家的迁徙",
+    "The Migrant Painter of Birds"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "The Migrant Painter of Birds / Harvill Press, 2001"
+}

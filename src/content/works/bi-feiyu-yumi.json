@@ -1,0 +1,44 @@
+{
+  "id": "bi-feiyu-yumi",
+  "title": "玉米",
+  "authorId": "zh-6436d2ab31",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2000年代初",
+  "topics": [
+    "女性",
+    "家庭",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "王家大女儿玉米一度替父母维持家中秩序，父亲失势之后，她必须重新盘算自己的婚事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一个女孩怎样学会用压在自己身上的权力保护自己？",
+  "reason": "将玉米安排家务时的从容与她后来选择婚姻时的迟疑相对照，再续读《玉秀》《玉秧》。",
+  "contents": [
+    "王家长女",
+    "父亲失势",
+    "婚姻的盘算"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "馆藏检索 · 玉米",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%8E%89%E7%B1%B3%22+au%3A%22%E6%AF%95%E9%A3%9E%E5%AE%87%22",
+      "detail": "按同名三部曲中的首篇列目。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

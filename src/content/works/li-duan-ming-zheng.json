@@ -1,0 +1,59 @@
+{
+  "id": "li-duan-ming-zheng",
+  "title": "听筝",
+  "authorId": "li-duan",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "爱情",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "弹筝人频频拨错弦，悄悄等着听曲的人回头。",
+  "reason": "故意弹错一个音求得知音回顾，绝句把一个动作写成心思的双关。",
+  "lines": [
+    "鸣筝金粟柱，",
+    "素手玉房前。",
+    "欲得周郎顾，",
+    "时时误拂弦。"
+  ],
+  "translation": [
+    "金粟色的筝柱上琴弦鸣响，",
+    "白净的手在华美的琴室前弹奏。",
+    "她想让善听曲的周郎回头，",
+    "便时不时故意拨错一根弦。"
+  ],
+  "notes": [
+    {
+      "id": "li-duan-ming-zheng-note-1",
+      "line": 0,
+      "quote": "金粟柱",
+      "text": "饰有金粟纹的筝柱。柱用来支起琴弦，移动它可以调音。",
+      "reading": "jīn sù zhù"
+    },
+    {
+      "id": "li-duan-ming-zheng-note-2",
+      "line": 2,
+      "quote": "周郎",
+      "text": "周瑜。相传他精于音律，曲有差错便回头看。这里借指听曲的知音。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "李端 · 聽箏。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

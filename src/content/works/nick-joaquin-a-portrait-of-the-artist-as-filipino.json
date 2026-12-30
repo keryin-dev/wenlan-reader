@@ -1,0 +1,43 @@
+{
+  "id": "nick-joaquin-a-portrait-of-the-artist-as-filipino",
+  "title": "A Portrait of the Artist as Filipino",
+  "authorId": "nick-joaquin",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "菲律宾",
+  "yearLabel": "1950",
+  "topics": [
+    "家庭",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两姐妹守护父亲的画，亲人想把画换成钱。",
+  "idea": "保存记忆的责任由谁承担。",
+  "reason": "舞台上谈论最多的画始终留给观众想象。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "老屋",
+    "访客",
+    "游行"
+  ],
+  "chineseTitle": "菲律宾艺术家的肖像",
+  "sources": [
+    {
+      "label": "WorldCat · A Portrait of the Artist as Filipino",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Portrait+of+the+Artist+as+Filipino%22+au%3A%22Nick+Joaquin%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "guy-de-maupassant-bel-ami",
+  "title": "漂亮朋友",
+  "authorId": "guy-de-maupassant",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1885",
+  "topics": [
+    "权力",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "退伍军人杜洛瓦从小职员变成巴黎报人。",
+  "idea": "社会晋升常依靠隐形的女性劳动。",
+  "reason": "比较几次替人执笔与署名的场面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "晚宴",
+    "报馆",
+    "婚礼"
+  ],
+  "originalTitle": "Bel-Ami",
+  "sources": [
+    {
+      "label": "WorldCat · Bel-Ami",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bel-Ami%22+au%3A%22Guy+de+Maupassant%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Bel-Ami",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bel-Ami%22+au%3A%22Douglas+Parm%C3%A9e%22",
+      "detail": "Oxford World’s Classics, Bel-Ami",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Douglas Parmée",
+  "englishEdition": "Oxford World’s Classics, Bel-Ami",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

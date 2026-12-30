@@ -1,0 +1,89 @@
+{
+  "id": "shijing-juan-er",
+  "title": "卷耳",
+  "aliases": [
+    "周南·卷耳"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "相思",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "采卷耳的人迟迟盛不满小筐，心已随远人到了山上。",
+  "reason": "第一章以后的声音究竟来自谁？采者和行者的视角在想象中相连。",
+  "lines": [
+    "采采卷耳，不盈顷筐。",
+    "嗟我怀人，置彼周行。",
+    "",
+    "陟彼崔嵬，我马虺隤。",
+    "我姑酌彼金罍，维以不永怀。",
+    "",
+    "陟彼高冈，我马玄黄。",
+    "我姑酌彼兕觥，维以不永伤。",
+    "",
+    "陟彼砠矣，我马瘏矣，我仆痡矣，云何吁矣。"
+  ],
+  "translation": [
+    "卷耳采呀采，浅筐还装不满。",
+    "唉，我心里惦着人，把筐搁在大道边。",
+    "",
+    "登上那座石头山，我的马已腿软。",
+    "我且斟一杯金罍里的酒，好让相思短些。",
+    "",
+    "登上那座高高的山冈，我的黑马病得毛色发黄。",
+    "我且端起犀角杯，好让忧伤短些。",
+    "",
+    "登上那座石山，马病了，仆人也累倒了，叫我怎能不叹息！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-juan-er-note-1",
+      "line": 0,
+      "quote": "顷筐",
+      "text": "口斜而浅的筐。",
+      "reading": "qīng kuāng"
+    },
+    {
+      "id": "shijing-juan-er-note-2",
+      "line": 1,
+      "quote": "周行",
+      "text": "大道。",
+      "reading": "zhōu háng"
+    },
+    {
+      "id": "shijing-juan-er-note-3",
+      "line": 3,
+      "quote": "虺隤",
+      "text": "疲惫不堪的样子。",
+      "reading": "huī tuí"
+    },
+    {
+      "id": "shijing-juan-er-note-4",
+      "line": 9,
+      "quote": "砠",
+      "text": "有土的石山。",
+      "reading": "jū"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 周南·卷耳",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·周南·卷耳》全文，共4章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

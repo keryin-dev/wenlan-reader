@@ -1,0 +1,43 @@
+{
+  "id": "noviolet-bulawayo-we-need-new-names",
+  "title": "We Need New Names",
+  "authorId": "noviolet-bulawayo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "津巴布韦",
+  "yearLabel": "2013",
+  "topics": [
+    "童真",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "达玲从棚户区偷摘番石榴的童年走向美国的冬天。",
+  "idea": "离开故乡也在改变给事物命名的方式。",
+  "reason": "两地孩子游戏的规则把国界移到日常语言里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "果园",
+    "机场",
+    "雪地"
+  ],
+  "chineseTitle": "我们需要新名字",
+  "sources": [
+    {
+      "label": "WorldCat · We Need New Names",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22We+Need+New+Names%22+au%3A%22NoViolet+Bulawayo%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

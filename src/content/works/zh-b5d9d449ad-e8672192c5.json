@@ -1,0 +1,43 @@
+{
+  "id": "zh-b5d9d449ad-e8672192c5",
+  "title": "仙症",
+  "authorId": "zh-b5d9d449ad",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2018",
+  "topics": [
+    "亲情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "家人试图解释舅舅古怪的言行，一段林场旧事逐渐浮出。",
+  "idea": "亲人的命运会怎样被传闻改写？",
+  "reason": "把不同亲属讲述的先后顺序调换，舅舅的形象会随之改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "病名",
+    "旧林场",
+    "鹿"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 仙症",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BB%99%E7%97%87%22+au%3A%22%E9%83%91%E6%89%A7%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

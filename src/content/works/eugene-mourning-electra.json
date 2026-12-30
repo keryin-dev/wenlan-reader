@@ -1,0 +1,45 @@
+{
+  "id": "eugene-mourning-electra",
+  "title": "Mourning Becomes Electra",
+  "authorId": "eugene-oneill",
+  "form": "drama",
+  "subform": "戏剧三部曲",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1931",
+  "topics": [
+    "家庭",
+    "复仇",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "美国内战后的家族史重写古希腊悲剧中的罪责、欲望和复仇。",
+  "idea": "古希腊悲剧如何转写为美国家庭和战争历史？",
+  "reason": "先从Homecoming入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Homecoming",
+    "The Hunted",
+    "The Haunted",
+    "family curse"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Mourning Becomes Electra",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mourning+Becomes+Electra%22+au%3A%22Eugene+O%E2%80%99Neill%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

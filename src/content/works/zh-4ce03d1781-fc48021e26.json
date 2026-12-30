@@ -1,0 +1,43 @@
+{
+  "id": "zh-4ce03d1781-fc48021e26",
+  "title": "对倒",
+  "authorId": "zh-4ce03d1781",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1972",
+  "topics": [
+    "城市",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一老一少沿香港街道走过，眼前同一物件引出不同时间。",
+  "idea": "怀旧和幻想能在同一地点擦肩而过。",
+  "reason": "像翻看倒置的双联邮票，交替段落可以读成两条反向路线。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街市",
+    "戏院",
+    "邮票"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 对倒",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%B9%E5%80%92%22+au%3A%22%E5%88%98%E4%BB%A5%E9%AC%AF%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

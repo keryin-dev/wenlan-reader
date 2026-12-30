@@ -1,0 +1,55 @@
+{
+  "id": "elena-ferrante-the-story-of-lost-child",
+  "title": "失踪的孩子",
+  "authorId": "elena-ferrante",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十至二十一世纪",
+  "country": "意大利",
+  "yearLabel": "2014",
+  "topics": [
+    "友情",
+    "回忆",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "勒农回到那不勒斯同莉拉再度相邻，两人照养女儿，一起面对街区的钱权关系与无从解释的一次失踪。",
+  "idea": "一生往来可以增加对彼此的了解，也会留下只有对方有权保管的经验。",
+  "reason": "把开头决定动笔和尾声童年物件的重现放在同一条线上，重新理解何谓把朋友写下来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "归来与重新相邻",
+    "失踪改变街区",
+    "长期友谊如何留痕"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Storia della bambina perduta",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Storia+della+bambina+perduta%22+au%3A%22Elena+Ferrante%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Story of the Lost Child",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Story+of+the+Lost+Child%22+au%3A%22Elena+Ferrante%22",
+      "detail": "The Story of the Lost Child / Europa Editions, 2015，Ann Goldstein 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Storia della bambina perduta",
+  "aliases": [
+    "The Story of the Lost Child"
+  ],
+  "englishTranslator": "Ann Goldstein",
+  "englishEdition": "The Story of the Lost Child / Europa Editions, 2015"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-673f94bdc1-84b8a05943",
+  "title": "芦花荡",
+  "authorId": "zh-673f94bdc1",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1945",
+  "topics": [
+    "友情",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "老船夫护送两个孩子穿过封锁线，为一次失手自责。",
+  "idea": "自尊和照护在危险中彼此牵连。",
+  "reason": "苇塘的寂静与人物话语中的倔强形成节奏上的反差。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "夜渡",
+    "受伤",
+    "次日"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 芦花荡",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8A%A6%E8%8A%B1%E8%8D%A1%22+au%3A%22%E5%AD%99%E7%8A%81%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

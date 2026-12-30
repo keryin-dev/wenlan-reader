@@ -1,0 +1,43 @@
+{
+  "id": "zhang-ai-ling-c3a8320897",
+  "title": "红玫瑰与白玫瑰",
+  "authorId": "zhang-ai-ling",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1944",
+  "topics": [
+    "婚姻",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "振保把爱情和婚姻分置于两位女性身上，生活却不肯照想象安排。",
+  "idea": "体面常由选择性记忆维持。",
+  "reason": "开头的颜色譬喻要到结尾才能读出对男性自述的反讽。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "归国",
+    "旧爱",
+    "家庭"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 红玫瑰与白玫瑰",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BA%A2%E7%8E%AB%E7%91%B0%E4%B8%8E%E7%99%BD%E7%8E%AB%E7%91%B0%22+au%3A%22%E5%BC%A0%E7%88%B1%E7%8E%B2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

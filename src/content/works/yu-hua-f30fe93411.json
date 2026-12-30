@@ -1,0 +1,43 @@
+{
+  "id": "yu-hua-f30fe93411",
+  "title": "河边的错误",
+  "authorId": "yu-hua",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1988",
+  "topics": [
+    "悬疑",
+    "正义"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "警察马哲追查河边命案，目击者的讲述让案件越来越难以收束。",
+  "idea": "确认事实和追求合理解释之间有裂缝。",
+  "reason": "常规破案结构失效后，再看马哲坚持的是何种秩序。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "河岸",
+    "证词",
+    "判断"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 河边的错误",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B2%B3%E8%BE%B9%E7%9A%84%E9%94%99%E8%AF%AF%22+au%3A%22%E4%BD%99%E5%8D%8E%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

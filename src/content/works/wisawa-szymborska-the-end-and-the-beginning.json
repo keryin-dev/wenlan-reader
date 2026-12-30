@@ -1,0 +1,55 @@
+{
+  "id": "wisawa-szymborska-the-end-and-the-beginning",
+  "title": "结束与开始",
+  "authorId": "wisawa-szymborska",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1993",
+  "topics": [
+    "战乱",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗人写战后清扫现场的人和空屋中的猫。",
+  "idea": "历史要靠无人注意的动作收尾。",
+  "reason": "由倒塌的墙写到草叶，尺度改变了哀悼的方式。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "清理",
+    "空房",
+    "遗忘"
+  ],
+  "originalTitle": "Koniec i początek",
+  "aliases": [
+    "The End and the Beginning"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Koniec i początek",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Koniec+i+pocz%C4%85tek%22+au%3A%22Wis%C5%82awa+Szymborska%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The End and the Beginning",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+End+and+the+Beginning%22+au%3A%22Wis%C5%82awa+Szymborska%22",
+      "detail": "View with a Grain of Sand 选译",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Stanisław Barańczak、Clare Cavanagh",
+  "englishEdition": "View with a Grain of Sand 选译",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

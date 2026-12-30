@@ -1,0 +1,54 @@
+{
+  "id": "patrick-modiano-missing-person",
+  "title": "暗店街",
+  "authorId": "patrick-modiano",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1978",
+  "topics": [
+    "身份",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "失忆的私家侦探决定调查自己的身世。",
+  "idea": "身份由许多不可靠的旁证拼合。",
+  "reason": "旧地址一再引出新的姓名，寻人方法本身逐渐失灵。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "事务所",
+    "舞厅",
+    "边境"
+  ],
+  "originalTitle": "Rue des Boutiques Obscures",
+  "aliases": [
+    "Missing Person"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Rue des Boutiques Obscures",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Rue+des+Boutiques+Obscures%22+au%3A%22Patrick+Modiano%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Missing Person",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Missing+Person%22+au%3A%22Daniel+Weissbort%22",
+      "detail": "Missing Person",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Daniel Weissbort",
+  "englishEdition": "Missing Person",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

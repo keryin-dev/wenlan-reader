@@ -1,0 +1,43 @@
+{
+  "id": "lao-she-4f8375cb2c",
+  "title": "断魂枪",
+  "authorId": "lao-she",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": [
+    "侠义",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "镖师沙子龙改开客栈，面对前来求教的老拳师仍不肯传艺。",
+  "idea": "绝活失去用场后，守住它还意味着什么？",
+  "reason": "公开拒绝与深夜独练相隔不过一扇门。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "客栈",
+    "来访",
+    "独处"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 断魂枪",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%96%AD%E9%AD%82%E6%9E%AA%22+au%3A%22%E8%80%81%E8%88%8D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

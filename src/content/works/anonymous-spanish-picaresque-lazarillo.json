@@ -1,0 +1,57 @@
+{
+  "id": "anonymous-spanish-picaresque-lazarillo",
+  "title": "小癞子",
+  "authorId": "anonymous-spanish-picaresque",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十六世纪",
+  "country": "西班牙",
+  "yearLabel": "1554",
+  "topics": [
+    "贫困",
+    "阶层",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "河边长大的拉萨罗先后给盲人、神父和穷骑士当仆人，最后写信解释自己的近况。",
+  "idea": "饥饿教会孩子如何听懂体面话，也教会成年人如何用体面话解释自己。",
+  "reason": "跟着拉萨罗数一数食物出现、消失和被藏起来的地方，便能看出叙述者对每任主人的评判。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "写信缘起",
+    "与主人分食",
+    "结尾的近况"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La vida de Lazarillo de Tormes y de sus fortunas y adversidades",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+vida+de+Lazarillo+de+Tormes+y+de+sus+fortunas+y+adversidades%22+au%3A%22Anonymous%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Lazarillo de Tormes, in Two Spanish Picaresque Novels",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Lazarillo+de+Tormes%2C+in+Two+Spanish+Picaresque+Novels%22+au%3A%22Anonymous%22",
+      "detail": "Lazarillo de Tormes, in Two Spanish Picaresque Novels / Penguin Classics, 2003，Michael Alpert 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La vida de Lazarillo de Tormes y de sus fortunas y adversidades",
+  "aliases": [
+    "托梅斯河上的拉萨里略",
+    "Lazarillo de Tormes, in Two Spanish Picaresque Novels"
+  ],
+  "englishTranslator": "Michael Alpert",
+  "englishEdition": "Lazarillo de Tormes, in Two Spanish Picaresque Novels / Penguin Classics, 2003",
+  "catalogReason": "novella"
+}

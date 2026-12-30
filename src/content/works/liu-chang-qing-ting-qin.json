@@ -1,0 +1,66 @@
+{
+  "id": "liu-chang-qing-ting-qin",
+  "title": "听弹琴",
+  "authorId": "liu-chang-qing",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "创作",
+    "幽静"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "琴中松风清寒，听琴的人想起这支古曲如今已很少有人弹奏。",
+  "reason": "把琴声听成松风之后，诗的后半转向谁还肯弹奏古调的孤独。",
+  "lines": [
+    "泠泠七丝上，",
+    "静听松风寒。",
+    "古调虽自爱，",
+    "今人多不弹。"
+  ],
+  "translation": [
+    "七根琴弦上响起清越的声音，",
+    "静听，如凉风吹过松林。",
+    "这古老的曲调，我自己很喜爱，",
+    "如今却很少有人弹了。"
+  ],
+  "notes": [
+    {
+      "id": "liu-chang-qing-ting-qin-note-1",
+      "line": 0,
+      "quote": "泠泠",
+      "text": "形容琴声清越。",
+      "reading": "líng líng"
+    },
+    {
+      "id": "liu-chang-qing-ting-qin-note-2",
+      "line": 0,
+      "quote": "七丝",
+      "text": "古琴有七根弦，这里代指古琴。"
+    },
+    {
+      "id": "liu-chang-qing-ting-qin-note-3",
+      "line": 2,
+      "quote": "古调",
+      "text": "古老的曲调。",
+      "reading": "gǔ diào"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "劉長卿 · 聽彈琴。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

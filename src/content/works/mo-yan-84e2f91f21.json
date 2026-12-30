@@ -1,0 +1,43 @@
+{
+  "id": "mo-yan-84e2f91f21",
+  "title": "生死疲劳",
+  "authorId": "mo-yan",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2006",
+  "topics": [
+    "历史",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "西门闹接连转生为不同动物，回到熟悉的土地上。",
+  "idea": "人怎样借另一种生命重看自己的执念。",
+  "reason": "每一次换身都要更换感官和叙述节奏，村史也随之改写。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "驴",
+    "牛",
+    "猪",
+    "狗"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 生死疲劳",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%94%9F%E6%AD%BB%E7%96%B2%E5%8A%B3%22+au%3A%22%E8%8E%AB%E8%A8%80%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

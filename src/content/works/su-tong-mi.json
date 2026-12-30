@@ -1,0 +1,43 @@
+{
+  "id": "su-tong-mi",
+  "title": "米",
+  "authorId": "zh-2587f19c60",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1991",
+  "topics": [
+    "城市",
+    "欲望",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "灾荒把五龙从枫杨树乡赶到城里。他进了大鸿米店，开始以另一种方式占有曾让他挨饿的东西。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "饥饿消退以后，匮乏留下的恐惧怎样支配人的欲望？",
+  "reason": "数一数米在书中被闻、被摸、被搬运的场合，食物渐渐成了人物理解世界的尺度。",
+  "contents": [
+    "初入城",
+    "大鸿米店",
+    "还乡"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 米",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%B1%B3%22+au%3A%22%E8%8B%8F%E7%AB%A5%22",
+      "detail": "按苏童长篇小说《米》检索。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

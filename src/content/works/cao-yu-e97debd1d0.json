@@ -1,0 +1,42 @@
+{
+  "id": "cao-yu-e97debd1d0",
+  "title": "日出",
+  "authorId": "cao-yu",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "阶层",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "陈白露住在旅馆，往来宾客和城中劳工显出截然不同的命运。",
+  "idea": "繁华由哪些人的劳动和耗损维持？",
+  "reason": "从旅馆切到宝和下处的一幕，打断了只围着女主角转的故事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旅馆",
+    "宝和下处",
+    "夯歌"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 日出",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%97%A5%E5%87%BA%22+au%3A%22%E6%9B%B9%E7%A6%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-055c876c32",
+  "title": "五猖会",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "童真",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "孩子急着去看迎神赛会，父亲突然要他背书。",
+  "idea": "成人所重的功课能抹去期待已久的快乐。",
+  "reason": "出发前后的两个热闹场面之间横着一段死寂。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "准备出船",
+    "鉴略",
+    "开船"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25271 · 朝花夕拾",
+      "url": "https://www.gutenberg.org/ebooks/25271",
+      "detail": "按电子版题名查阅《五猖会》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

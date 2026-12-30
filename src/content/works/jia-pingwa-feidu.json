@@ -1,0 +1,43 @@
+{
+  "id": "jia-pingwa-feidu",
+  "title": "废都",
+  "authorId": "jia-pingwa",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1993",
+  "topics": [
+    "城市",
+    "名声",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "西京城里一桩名誉官司牵动文人庄之蝶的交际圈，饭局、题字和私人关系彼此纠缠。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "当名望可以换取人情和利益，写作者还剩下怎样的自由？",
+  "reason": "追踪谁请庄之蝶题字，谁借他的名字办事，名人的日常往来便显出一座城的交易规则。",
+  "contents": [
+    "西京文人",
+    "名誉官司",
+    "日常交往"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "作家出版社 · 2009 年版",
+      "url": "https://search.worldcat.org/title/495531861",
+      "detail": "作家出版社 2009 年再版，ISBN 978-7-5063-4734-1，OCLC 495531861。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

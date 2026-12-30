@@ -1,0 +1,42 @@
+{
+  "id": "zh-c8fb92eef6-135a85ff8f",
+  "title": "玫瑰门",
+  "authorId": "zh-c8fb92eef6",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1988",
+  "topics": [
+    "女性",
+    "家族"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "苏眉回到外祖母家，在院里看见几代女人隐秘的冲突。",
+  "idea": "家庭权威也在受过伤的人手中传递。",
+  "reason": "院门内外的观看与偷听让权力有了空间位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "外祖母",
+    "院落",
+    "成长"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 玫瑰门",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%8E%AB%E7%91%B0%E9%97%A8%22+au%3A%22%E9%93%81%E5%87%9D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

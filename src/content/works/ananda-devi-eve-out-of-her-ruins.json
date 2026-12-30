@@ -1,0 +1,54 @@
+{
+  "id": "ananda-devi-eve-out-of-her-ruins",
+  "title": "废墟中的伊芙",
+  "authorId": "ananda-devi",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十一世纪",
+  "country": "毛里求斯",
+  "yearLabel": "2006",
+  "topics": [
+    "贫困",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "路易港街区四个年轻人轮流讲述彼此的秘密。",
+  "idea": "贫穷限制了哪些可以想象的未来？",
+  "reason": "四人对同一街区的命名构成旅游明信片以外的岛屿。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街区",
+    "学校",
+    "友谊"
+  ],
+  "originalTitle": "Ève de ses décombres",
+  "aliases": [
+    "Eve Out of Her Ruins"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Ève de ses décombres",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%C3%88ve+de+ses+d%C3%A9combres%22+au%3A%22Ananda+Devi%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Eve Out of Her Ruins",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Eve+Out+of+Her+Ruins%22+au%3A%22Jeffrey+Zuckerman%22",
+      "detail": "Eve Out of Her Ruins",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Jeffrey Zuckerman",
+  "englishEdition": "Eve Out of Her Ruins",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

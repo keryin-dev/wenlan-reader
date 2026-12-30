@@ -1,0 +1,51 @@
+{
+  "id": "kis-tomb-boris",
+  "title": "A Tomb for Boris Davidovich",
+  "authorId": "danilo-kis",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "sh",
+  "country": "塞尔维亚",
+  "era": "二十世纪",
+  "yearLabel": "1976",
+  "topics": [
+    "历史",
+    "权力",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "七篇故事围绕革命者、暴力机器和被重写的档案展开。",
+  "idea": "历史档案如何让权力替死者编造身份？",
+  "reason": "先从revolutionaries入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "revolutionaries",
+    "archives",
+    "violence",
+    "false biography"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Grobnica za Borisa Davidoviča",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Grobnica+za+Borisa+Davidovi%C4%8Da%22+au%3A%22Danilo+Ki%C5%A1%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Grobnica za Borisa Davidoviča",
+  "aliases": [
+    "Grobnica za Borisa Davidoviča"
+  ],
+  "englishTranslator": "Duska Mikic-Mitchell",
+  "englishEdition": "A Tomb for Boris Davidovich, 1980"
+}

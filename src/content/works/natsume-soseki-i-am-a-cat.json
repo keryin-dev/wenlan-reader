@@ -1,0 +1,54 @@
+{
+  "id": "natsume-soseki-i-am-a-cat",
+  "title": "我是猫",
+  "authorId": "natsume-soseki",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1905–1906",
+  "topics": [
+    "讽刺",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "无名猫住进英语教师家，旁听他和朋友议论社会。",
+  "idea": "人们越重视体面，越容易对自己习以为常。",
+  "reason": "猫对屋内外活动所知有限，恰因此能从边缘挑破谈话的虚荣。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "教师的客厅",
+    "邻家的猫",
+    "新年"
+  ],
+  "originalTitle": "吾輩は猫である",
+  "aliases": [
+    "I Am a Cat"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 吾輩は猫である",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%90%BE%E8%BC%A9%E3%81%AF%E7%8C%AB%E3%81%A7%E3%81%82%E3%82%8B%22+au%3A%22Natsume+S%C5%8Dseki%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · I Am a Cat",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22I+Am+a+Cat%22+au%3A%22Natsume+S%C5%8Dseki%22",
+      "detail": "I Am a Cat, Tuttle",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Aiko Ito、Graeme Wilson",
+  "englishEdition": "I Am a Cat, Tuttle",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

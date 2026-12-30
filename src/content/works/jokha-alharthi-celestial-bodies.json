@@ -1,0 +1,55 @@
+{
+  "id": "jokha-alharthi-celestial-bodies",
+  "title": "月亮的女儿们",
+  "authorId": "jokha-alharthi",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十一世纪",
+  "country": "阿曼",
+  "yearLabel": "2010",
+  "topics": [
+    "家庭",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "村中三姐妹各有婚姻打算，旧日奴仆也讲起身世。",
+  "idea": "家族繁荣的记忆由谁的劳动支撑？",
+  "reason": "飞机上的回忆把几代人的不同声音带进同一夜。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "婚书",
+    "枣园",
+    "航班"
+  ],
+  "originalTitle": "سيدات القمر",
+  "aliases": [
+    "天体",
+    "Celestial Bodies"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · سيدات القمر",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%82%D9%85%D8%B1%22+au%3A%22Jokha+Alharthi%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Celestial Bodies",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Celestial+Bodies%22+au%3A%22Marilyn+Booth%22",
+      "detail": "Celestial Bodies",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Marilyn Booth",
+  "englishEdition": "Celestial Bodies",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "roberto-bolano-2666",
+  "title": "2666",
+  "authorId": "roberto-bolano",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十一世纪",
+  "country": "智利",
+  "yearLabel": "2004",
+  "topics": [
+    "死亡",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "欧洲文学研究者为寻找作家来到墨西哥边城，失踪案和战争记忆渐次汇入。",
+  "idea": "读书人的好奇与真实苦难之间隔着多远？",
+  "reason": "五部中反复出现的地名比人物更早显出结构。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "评论家",
+    "圣特雷莎",
+    "作家的前史"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 2666",
+      "url": "https://search.worldcat.org/search?q=ti%3A%222666%22+au%3A%22Roberto+Bola%C3%B1o%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · 2666",
+      "url": "https://search.worldcat.org/search?q=ti%3A%222666%22+au%3A%22Natasha+Wimmer%22",
+      "detail": "2666",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Natasha Wimmer",
+  "englishEdition": "2666",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "originalTitle": "2666"
+}

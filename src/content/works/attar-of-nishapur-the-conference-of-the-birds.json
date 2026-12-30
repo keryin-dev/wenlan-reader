@@ -1,0 +1,56 @@
+{
+  "id": "attar-of-nishapur-the-conference-of-the-birds",
+  "title": "百鸟朝凤",
+  "authorId": "attar-of-nishapur",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "zh",
+  "originalLanguage": "fa",
+  "era": "中世纪",
+  "country": "伊朗",
+  "yearLabel": "十二世纪",
+  "topics": [
+    "社会",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "戴胜召集群鸟穿过七谷寻找鸟王。",
+  "idea": "寻找的对象与寻找者自身如何相遇？",
+  "reason": "每只鸟推托上路的理由都引出一则短故事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "集会",
+    "七谷",
+    "三十只鸟"
+  ],
+  "originalTitle": "منطق الطیر",
+  "aliases": [
+    "鸟的会议",
+    "The Conference of the Birds"
+  ],
+  "catalogReason": "epic",
+  "sources": [
+    {
+      "label": "WorldCat · منطق الطیر",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D9%85%D9%86%D8%B7%D9%82+%D8%A7%D9%84%D8%B7%DB%8C%D8%B1%22+au%3A%22Attar+of+Nishapur%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Conference of the Birds",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Conference+of+the+Birds%22+au%3A%22Attar+of+Nishapur%22",
+      "detail": "The Conference of the Birds",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Afkham Darbandi、Dick Davis",
+  "englishEdition": "The Conference of the Birds",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "yasunari-kawabata-snow-country",
+  "title": "雪国",
+  "authorId": "yasunari-kawabata",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1935–1947",
+  "topics": [
+    "孤独",
+    "雪"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "岛村乘夜车到山中温泉，与艺伎驹子重逢。",
+  "idea": "精细的凝视也会让人忽略别人的劳动。",
+  "reason": "车窗倒影和人物互相打断的谈话放在一起，距离感逐渐有形。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "夜车",
+    "温泉旅馆",
+    "雪夜"
+  ],
+  "aliases": [
+    "Snow Country"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 雪国",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%9B%AA%E5%9B%BD%22+au%3A%22Yasunari+Kawabata%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Snow Country",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Snow+Country%22+au%3A%22Edward+G.+Seidensticker%22",
+      "detail": "Snow Country, Knopf",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Edward G. Seidensticker",
+  "englishEdition": "Snow Country, Knopf",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "originalTitle": "雪国"
+}

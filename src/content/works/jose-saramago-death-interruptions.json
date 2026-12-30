@@ -1,0 +1,56 @@
+{
+  "id": "jose-saramago-death-interruptions",
+  "title": "死亡间歇",
+  "authorId": "jose-saramago",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "2005",
+  "topics": [
+    "死亡",
+    "时间",
+    "音乐"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个无名国家从元旦起无人死亡，殡葬机构、家庭与政府先后改变做法，随后死亡开始给人寄信。",
+  "idea": "永久延续的生命也会将责任悬置，什么时候结束关系到其余人如何安排共同时间。",
+  "reason": "阅读前半制度的扩张，再听后半大提琴家所在的小世界，小说把同一个设想换了规模。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "生命突然延长",
+    "信封送上门",
+    "音乐家收到什么"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · As Intermitências da Morte",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22As+Intermit%C3%AAncias+da+Morte%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Death with Interruptions",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Death+with+Interruptions%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "Death with Interruptions / Harcourt, 2008，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "As Intermitências da Morte",
+  "aliases": [
+    "死亡暂停",
+    "Death with Interruptions"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "Death with Interruptions / Harcourt, 2008"
+}

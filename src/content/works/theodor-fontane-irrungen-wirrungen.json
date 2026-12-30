@@ -1,0 +1,56 @@
+{
+  "id": "theodor-fontane-irrungen-wirrungen",
+  "title": "迷惘与纠缠",
+  "authorId": "theodor-fontane",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1888",
+  "topics": [
+    "爱情",
+    "阶层",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女裁缝莱娜与贵族军官博托在柏林及城郊相爱，两人自始知道婚姻可能由家境替他们决定。",
+  "idea": "短暂的亲密并不因此虚假，分开以后人还要决定怎样承认曾共处的一段时间。",
+  "reason": "比较城郊出游时的名字游戏与回城之后的正式称呼，一段关系的公开边界就在变化里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "柏林见面",
+    "城外相伴",
+    "各自持家"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Irrungen, Wirrungen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Irrungen%2C+Wirrungen%22+au%3A%22Theodor+Fontane%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · On Tangled Paths",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22On+Tangled+Paths%22+au%3A%22Theodor+Fontane%22",
+      "detail": "On Tangled Paths / Penguin Classics, 2010，Peter James Bowman 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Irrungen, Wirrungen",
+  "aliases": [
+    "错综的情事",
+    "On Tangled Paths"
+  ],
+  "englishTranslator": "Peter James Bowman",
+  "englishEdition": "On Tangled Paths / Penguin Classics, 2010"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "r-k-narayan-swami-and-friends",
+  "title": "Swami and Friends",
+  "authorId": "r-k-narayan",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1935",
+  "topics": [
+    "童真",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "男孩在学校、家长和板球队间奔忙。",
+  "idea": "儿童友谊也承受成人世界的压力。",
+  "reason": "球赛的紧迫感让政治事件有了儿童的尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "课堂",
+    "罢课",
+    "比赛"
+  ],
+  "chineseTitle": "斯瓦米和朋友们",
+  "sources": [
+    {
+      "label": "WorldCat · Swami and Friends",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Swami+and+Friends%22+au%3A%22R.+K.+Narayan%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

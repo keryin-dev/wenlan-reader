@@ -1,0 +1,54 @@
+{
+  "id": "magda-szabo-the-door",
+  "title": "门",
+  "authorId": "magda-szabo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "hu",
+  "era": "二十世纪",
+  "country": "匈牙利",
+  "yearLabel": "1987",
+  "topics": [
+    "劳动",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女作家雇用性情强硬的埃梅伦茨，渐渐进入她的秘密生活。",
+  "idea": "出于关心的介入也会伤害尊严。",
+  "reason": "开门的梦先于整场忏悔出现，读者须回头衡量帮助的代价。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "契约",
+    "小狗",
+    "房门"
+  ],
+  "originalTitle": "Az ajtó",
+  "aliases": [
+    "The Door"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Az ajtó",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Az+ajt%C3%B3%22+au%3A%22Magda+Szab%C3%B3%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Door",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Door%22+au%3A%22Len+Rix%22",
+      "detail": "The Door",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Len Rix",
+  "englishEdition": "The Door",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

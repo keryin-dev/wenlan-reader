@@ -1,0 +1,54 @@
+{
+  "id": "pramoedya-ananta-toer-child-of-all-nations",
+  "title": "万国之子",
+  "authorId": "pramoedya-ananta-toer",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "id",
+  "era": "二十世纪",
+  "country": "印度尼西亚",
+  "yearLabel": "1980",
+  "topics": [
+    "殖民",
+    "阅读"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "明克走出熟悉的欧洲人圈子，尝试用新的语言写作。",
+  "idea": "作者为谁而写会决定他看见谁。",
+  "reason": "一次采访让新闻的对象成为对写作者的质询者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "报馆",
+    "甘蔗园",
+    "语言"
+  ],
+  "originalTitle": "Anak Semua Bangsa",
+  "aliases": [
+    "Child of All Nations"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Anak Semua Bangsa",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Anak+Semua+Bangsa%22+au%3A%22Pramoedya+Ananta+Toer%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Child of All Nations",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Child+of+All+Nations%22+au%3A%22Max+Lane%22",
+      "detail": "Penguin, Child of All Nations",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Max Lane",
+  "englishEdition": "Penguin, Child of All Nations",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

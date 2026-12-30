@@ -1,0 +1,55 @@
+{
+  "id": "bohumil-hrabal-closely-watched-trains",
+  "title": "严密监视的列车",
+  "authorId": "bohumil-hrabal",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "cs",
+  "era": "二十世纪",
+  "country": "捷克",
+  "yearLabel": "1965",
+  "topics": [
+    "战乱",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "战时小站的实习生忙于自己的情感挫折。",
+  "idea": "日常羞耻和公共勇气能同时存在。",
+  "reason": "公章闹剧和待发列车沿两条节奏逼近。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "站房",
+    "调查",
+    "列车"
+  ],
+  "originalTitle": "Ostře sledované vlaky",
+  "aliases": [
+    "Closely Watched Trains"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Ostře sledované vlaky",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ost%C5%99e+sledovan%C3%A9+vlaky%22+au%3A%22Bohumil+Hrabal%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Closely Watched Trains",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Closely+Watched+Trains%22+au%3A%22Edith+Pargeter%22",
+      "detail": "Closely Watched Trains",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Edith Pargeter",
+  "englishEdition": "Closely Watched Trains",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

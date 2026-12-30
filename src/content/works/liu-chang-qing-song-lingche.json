@@ -1,0 +1,60 @@
+{
+  "id": "liu-chang-qing-song-lingche",
+  "title": "送灵澈上人",
+  "authorId": "liu-chang-qing",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "送别",
+    "山水"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "晚钟从山寺传来，诗人目送戴着斗笠的僧人走进夕阳。",
+  "reason": "钟声把视线送进远处山寺，背着斗笠的人和夕阳在同一条视线上渐行渐远。",
+  "lines": [
+    "苍苍竹林寺，",
+    "杳杳钟声晚。",
+    "荷笠带夕阳，",
+    "青山独归远。"
+  ],
+  "translation": [
+    "青青的竹林寺，",
+    "暮钟悠悠地从远处传来。",
+    "他戴着斗笠，披着夕照，",
+    "独自归向远远的青山。"
+  ],
+  "notes": [
+    {
+      "id": "liu-chang-qing-song-lingche-note-1",
+      "line": 1,
+      "quote": "杳杳",
+      "text": "形容钟声从远处隐隐传来。",
+      "reading": "yǎo yǎo"
+    },
+    {
+      "id": "liu-chang-qing-song-lingche-note-2",
+      "line": 2,
+      "quote": "荷笠",
+      "text": "背负着斗笠。荷，肩负。",
+      "reading": "hè lì"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "劉長卿 · 送靈澈上人。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

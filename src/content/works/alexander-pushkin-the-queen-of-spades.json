@@ -1,0 +1,49 @@
+{
+  "id": "alexander-pushkin-the-queen-of-spades",
+  "title": "The Queen of Spades",
+  "authorId": "alexander-pushkin",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1834",
+  "topics": [
+    "欲望",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "军官听说老妇掌握三张必胜的牌，想方设法接近她。",
+  "idea": "妄想会借理性计算滋长。",
+  "reason": "每次数牌都更精确，读者却越来越难判断所见是真是假。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "牌局",
+    "老伯爵夫人",
+    "三张牌"
+  ],
+  "originalTitle": "Пиковая дама",
+  "catalogReason": "edition",
+  "englishTranslator": "H. Twitchell",
+  "englishEdition": "Project Gutenberg #23058 · The Queen Of Spades",
+  "chineseTitle": "黑桃皇后",
+  "sources": [
+    {
+      "label": "Project Gutenberg #23058 · The Queen Of Spades",
+      "url": "https://www.gutenberg.org/ebooks/23058",
+      "detail": "按电子版题名查阅《黑桃皇后》，英文篇名为 The Queen of Spades。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

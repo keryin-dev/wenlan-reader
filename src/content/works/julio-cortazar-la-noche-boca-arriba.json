@@ -1,0 +1,55 @@
+{
+  "id": "julio-cortazar-la-noche-boca-arriba",
+  "title": "仰面朝天的夜晚",
+  "authorId": "julio-cortazar",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1956",
+  "topics": [
+    "梦境",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "车祸伤者在病房和古代追逐之间反复醒来。",
+  "idea": "意识凭什么认定自己醒着？",
+  "reason": "嗅觉比视觉更早泄露两个世界的关系。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "车祸",
+    "病床与祭坛",
+    "气味的回返"
+  ],
+  "originalTitle": "La noche boca arriba",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Final del juego",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Final+del+juego%22+au%3A%22Julio+Cort%C3%A1zar%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Night Face Up",
+      "url": "https://elibrary.mel.org/record=b24896983",
+      "detail": "End of the Game and Other Stories, Pantheon, 1967 · The Night Face Up",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Paul Blackburn",
+  "englishEdition": "End of the Game and Other Stories, Pantheon, 1967 · The Night Face Up",
+  "aliases": [
+    "The Night Face Up"
+  ]
+}

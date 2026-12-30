@@ -1,0 +1,54 @@
+{
+  "id": "albert-camus-the-plague",
+  "title": "鼠疫",
+  "authorId": "albert-camus",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1947",
+  "topics": [
+    "疾病",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "奥兰城封闭后，医生、记者和志愿者面对漫长的疫期。",
+  "idea": "公共责任如何从普通工作中生长。",
+  "reason": "反复出现的统计数字与个人书信展示了两种时间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "死鼠",
+    "隔绝",
+    "开城"
+  ],
+  "originalTitle": "La Peste",
+  "aliases": [
+    "The Plague"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La Peste",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Peste%22+au%3A%22Albert+Camus%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Plague",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Plague%22+au%3A%22Stuart+Gilbert%22",
+      "detail": "The Plague",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Stuart Gilbert",
+  "englishEdition": "The Plague",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

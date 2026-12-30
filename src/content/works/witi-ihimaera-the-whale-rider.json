@@ -1,0 +1,43 @@
+{
+  "id": "witi-ihimaera-the-whale-rider",
+  "title": "The Whale Rider",
+  "authorId": "witi-ihimaera",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "新西兰",
+  "yearLabel": "1987",
+  "topics": [
+    "女性",
+    "航海"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海边部落等待领袖继承人，小女孩卡胡想让曾祖父看见自己的能力。",
+  "idea": "延续传统是否也需要改变选择继承人的眼光？",
+  "reason": "鲸群的迁徙和孩子的成长分开叙述，直至海岸把它们合在一起。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "传说",
+    "课堂",
+    "搁浅"
+  ],
+  "chineseTitle": "鲸骑士",
+  "sources": [
+    {
+      "label": "WorldCat · The Whale Rider",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Whale+Rider%22+au%3A%22Witi+Ihimaera%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

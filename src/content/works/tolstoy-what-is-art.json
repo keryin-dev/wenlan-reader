@@ -1,0 +1,52 @@
+{
+  "id": "tolstoy-what-is-art",
+  "title": "What Is Art?",
+  "authorId": "tolstoy",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1897",
+  "topics": [
+    "创作",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从歌剧演出和文艺实践追问艺术如何传递感情。",
+  "idea": "审美判断也涉及感受能否分享。",
+  "reason": "从作者的反例入手，分辨道德判断与艺术描述在哪里分岔。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "快感",
+    "感染",
+    "共同体"
+  ],
+  "originalTitle": "Что такое искусство?",
+  "aliases": [
+    "什么是艺术"
+  ],
+  "catalogReason": "book",
+  "englishTranslator": "Aylmer Maude",
+  "englishEdition": "Standard Ebooks · What Is Art?",
+  "chineseTitle": "艺术论",
+  "sources": [
+    {
+      "label": "Standard Ebooks · What Is Art?",
+      "url": "https://standardebooks.org/ebooks/leo-tolstoy/what-is-art/aylmer-maude",
+      "detail": "按电子版题名查阅《艺术论》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

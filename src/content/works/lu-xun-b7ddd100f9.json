@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-b7ddd100f9",
+  "title": "肥皂",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1924",
+  "topics": [
+    "家庭",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "四铭带回一块肥皂，向妻子说起街头见闻。",
+  "idea": "道德批评也能泄露说话人的欲念。",
+  "reason": "一件日用品在争吵里渐渐带上令人不安的含义。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街头",
+    "家宴",
+    "洗脸"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24042 · 徬徨",
+      "url": "https://www.gutenberg.org/ebooks/24042",
+      "detail": "按电子版题名查阅《肥皂》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-4e52aad67f-143650565a",
+  "title": "绣枕",
+  "authorId": "zh-4e52aad67f",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1925",
+  "topics": [
+    "婚姻",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "深闺女子耗时绣制一对枕头，家人把它们当作礼物送出。",
+  "idea": "谁有权决定一件精心制作之物的价值？",
+  "reason": "针脚写得越细，末尾关于去向的闲话就越刺耳。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "制枕",
+    "送礼",
+    "回话"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 花之寺",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8A%B1%E4%B9%8B%E5%AF%BA%22+au%3A%22%E5%87%8C%E5%8F%94%E5%8D%8E%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

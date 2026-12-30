@@ -1,0 +1,55 @@
+{
+  "id": "eduardo-galeano-the-book-of-embraces",
+  "title": "拥抱之书",
+  "authorId": "eduardo-galeano",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "乌拉圭",
+  "yearLabel": "1989",
+  "topics": [
+    "回忆",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "亲友讲述、旅途所见和童年往事在短章中接力。",
+  "idea": "日常相遇能保存宏大叙事略去的细节。",
+  "reason": "从第一回见到大海的孩子读起，观看也是可以请人帮忙的事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海边",
+    "梦的记录",
+    "流亡友人"
+  ],
+  "originalTitle": "El libro de los abrazos",
+  "aliases": [
+    "The Book of Embraces"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · El libro de los abrazos",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+libro+de+los+abrazos%22+au%3A%22Eduardo+Galeano%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Book of Embraces",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Book+of+Embraces%22+au%3A%22Cedric+Belfrage%22",
+      "detail": "The Book of Embraces",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Cedric Belfrage",
+  "englishEdition": "The Book of Embraces",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

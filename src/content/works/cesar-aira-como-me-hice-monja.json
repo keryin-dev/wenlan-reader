@@ -1,0 +1,54 @@
+{
+  "id": "cesar-aira-como-me-hice-monja",
+  "title": "我怎样成为修女",
+  "authorId": "cesar-aira",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1993",
+  "topics": [
+    "童真",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小孩吃下第一口草莓冰激凌，从此反复解释那次奇怪的味觉经验。",
+  "idea": "儿童的语言和成人默认的事实无法完全接合。",
+  "reason": "书名许诺的故事迟迟不来，叙述人称和性别的滑动反而格外醒目。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "冰激凌店",
+    "医院与学校"
+  ],
+  "originalTitle": "Cómo me hice monja",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Cómo me hice monja",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22C%C3%B3mo+me+hice+monja%22+au%3A%22C%C3%A9sar+Aira%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · How I Became a Nun",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22How+I+Became+a+Nun%22+au%3A%22C%C3%A9sar+Aira%22",
+      "detail": "How I Became a Nun, New Directions",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Chris Andrews",
+  "englishEdition": "How I Became a Nun, New Directions",
+  "aliases": [
+    "How I Became a Nun"
+  ]
+}

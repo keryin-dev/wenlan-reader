@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-3d1ce4be6f",
+  "title": "范爱农",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "友情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从东京的冲突写到绍兴重逢，故人渐渐从生活中消失。",
+  "idea": "公共变动与个人的沉沦未必同步。",
+  "reason": "先入之见几次被修正，篇末的疑问却一直悬着。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "东京",
+    "绍兴",
+    "溺水消息"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25271 · 朝花夕拾",
+      "url": "https://www.gutenberg.org/ebooks/25271",
+      "detail": "按电子版题名查阅《范爱农》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

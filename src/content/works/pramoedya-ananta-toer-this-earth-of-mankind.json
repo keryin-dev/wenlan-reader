@@ -1,0 +1,54 @@
+{
+  "id": "pramoedya-ananta-toer-this-earth-of-mankind",
+  "title": "人世间",
+  "authorId": "pramoedya-ananta-toer",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "id",
+  "era": "二十世纪",
+  "country": "印度尼西亚",
+  "yearLabel": "1980",
+  "topics": [
+    "殖民",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "殖民学校学生明克结识经营庄园的姨娘和女儿。",
+  "idea": "受教育获得的平等承诺经得起法庭检验吗？",
+  "reason": "比较课堂用语和家庭里的称呼，等级在语言转换中显形。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "学校",
+    "庄园",
+    "法庭"
+  ],
+  "originalTitle": "Bumi Manusia",
+  "aliases": [
+    "This Earth of Mankind"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Bumi Manusia",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bumi+Manusia%22+au%3A%22Pramoedya+Ananta+Toer%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · This Earth of Mankind",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22This+Earth+of+Mankind%22+au%3A%22Max+Lane%22",
+      "detail": "Penguin, This Earth of Mankind",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Max Lane",
+  "englishEdition": "Penguin, This Earth of Mankind",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

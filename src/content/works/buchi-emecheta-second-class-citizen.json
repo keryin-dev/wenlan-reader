@@ -1,0 +1,43 @@
+{
+  "id": "buchi-emecheta-second-class-citizen",
+  "title": "Second-Class Citizen",
+  "authorId": "buchi-emecheta",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1974",
+  "topics": [
+    "女性",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阿达赴伦敦求学谋职，还想写一本小说。",
+  "idea": "移居不能自动带来家庭内部的平等。",
+  "reason": "手稿的命运把创造与生计连在一起。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "图书馆",
+    "租屋",
+    "手稿"
+  ],
+  "chineseTitle": "二等公民",
+  "sources": [
+    {
+      "label": "WorldCat · Second-Class Citizen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Second-Class+Citizen%22+au%3A%22Buchi+Emecheta%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

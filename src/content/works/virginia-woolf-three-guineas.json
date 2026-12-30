@@ -1,0 +1,45 @@
+{
+  "id": "virginia-woolf-three-guineas",
+  "title": "Three Guineas",
+  "authorId": "virginia-woolf",
+  "form": "essay",
+  "subform": "政论随笔",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United Kingdom",
+  "era": "二十世纪",
+  "yearLabel": "1938",
+  "topics": [
+    "女性",
+    "教育",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女性教育、职业排斥和战争之间的制度联系通过三封募捐来信逐层展开。",
+  "idea": "女性教育与职业排斥如何共同构成战争社会的权力结构？",
+  "reason": "先从education入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "education",
+    "professions",
+    "patriarchy",
+    "war"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Three Guineas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Three+Guineas%22+au%3A%22Virginia+Woolf%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "albert-camus-the-stranger",
+  "title": "局外人",
+  "authorId": "albert-camus",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1942",
+  "topics": [
+    "荒诞",
+    "正义"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "默尔索参加母亲葬礼，后来因海滩命案出庭。",
+  "idea": "社会如何通过一个人展示悲哀的方式裁判他。",
+  "reason": "葬礼在法庭上被第二次讲述，沉默获得了新的罪名。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "葬礼",
+    "海滩",
+    "庭审"
+  ],
+  "originalTitle": "L’Étranger",
+  "aliases": [
+    "The Stranger"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · L’Étranger",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%E2%80%99%C3%89tranger%22+au%3A%22Albert+Camus%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Stranger",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Stranger%22+au%3A%22Matthew+Ward%22",
+      "detail": "Vintage, The Stranger",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Matthew Ward",
+  "englishEdition": "Vintage, The Stranger",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

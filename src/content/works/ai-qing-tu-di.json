@@ -1,0 +1,44 @@
+{
+  "id": "ai-qing-tu-di",
+  "title": "我爱这土地",
+  "authorId": "ai-qing",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1938",
+  "topics": [
+    "土地",
+    "家国",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "说话人设想自己是一只鸟，把歌喉交给土地、河流、风和黎明，最后又回到自己的眼睛。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "歌唱者的生命怎样与饱受苦难的土地相连？",
+  "reason": "从假设开始读到最后一问，注意诗里哪一刻鸟的声音换成了人的声音。",
+  "contents": [
+    "鸟的假设",
+    "歌唱的对象",
+    "结尾的自问"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "馆藏检索 · 艾青诗选",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%89%BE%E9%9D%92%E8%AF%97%E9%80%89%22+au%3A%22%E8%89%BE%E9%9D%92%22",
+      "detail": "见《艾青诗选》，1938 年诗作。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "e-t-a-hoffmann-the-sandman",
+  "title": "沙人",
+  "authorId": "e-t-a-hoffmann",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1816",
+  "topics": [
+    "梦境",
+    "技术",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "纳塔纳埃尔回忆童年的恐惧并把新来的商人视为旧人的再现，随后通过望远镜迷恋邻窗的一位女子。",
+  "idea": "早年的恐惧会改造新的视觉线索，新的器具也让人更笃定地看错。",
+  "reason": "读开头错投的信之后追踪每次提到眼睛的地方，谁在看和看到了什么始终有一段落差。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "几封信",
+    "窗对窗和看不清的人",
+    "高处的最后一次观看"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Der Sandmann",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+Sandmann%22+au%3A%22E.+T.+A.+Hoffmann%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Golden Pot and Other Tales",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Golden+Pot+and+Other+Tales%22+au%3A%22E.+T.+A.+Hoffmann%22",
+      "detail": "The Sandman, in The Golden Pot and Other Tales / Oxford World’s Classics, 2009，Ritchie Robertson 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Der Sandmann",
+  "aliases": [
+    "睡魔",
+    "The Sandman"
+  ],
+  "englishTranslator": "Ritchie Robertson",
+  "englishEdition": "The Sandman, in The Golden Pot and Other Tales / Oxford World’s Classics, 2009",
+  "catalogReason": "novella"
+}

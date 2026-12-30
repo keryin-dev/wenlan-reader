@@ -1,0 +1,54 @@
+{
+  "id": "jon-fosse-septology",
+  "title": "七部曲",
+  "authorId": "jon-fosse",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "nn",
+  "era": "二十一世纪",
+  "country": "挪威",
+  "yearLabel": "2019–2021",
+  "topics": [
+    "创作",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "鳏居画家在圣诞节前探望与自己同名的另一位画家。",
+  "idea": "另一种人生可能就在自己的日常之中。",
+  "reason": "一个几乎不断开的长句容纳画布、祈祷与驾驶。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "十字画",
+    "雪路",
+    "酒馆"
+  ],
+  "originalTitle": "Septologien",
+  "aliases": [
+    "Septology"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Septologien",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Septologien%22+au%3A%22Jon+Fosse%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Septology",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Septology%22+au%3A%22Damion+Searls%22",
+      "detail": "Septology",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Damion Searls",
+  "englishEdition": "Septology",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

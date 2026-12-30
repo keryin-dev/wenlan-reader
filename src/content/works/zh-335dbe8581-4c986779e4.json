@@ -1,0 +1,42 @@
+{
+  "id": "zh-335dbe8581-4c986779e4",
+  "title": "白雪乌鸦",
+  "authorId": "zh-335dbe8581",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2010",
+  "topics": [
+    "疾病",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "清末哈尔滨鼠疫流行，傅家甸的居民在封锁中维持生计。",
+  "idea": "城市危机中的照料怎样延续日常。",
+  "reason": "从小买卖和丧事看不同街坊怎样共同承担风险。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "傅家甸",
+    "冬天",
+    "春回"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 白雪乌鸦",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BD%E9%9B%AA%E4%B9%8C%E9%B8%A6%22+au%3A%22%E8%BF%9F%E5%AD%90%E5%BB%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

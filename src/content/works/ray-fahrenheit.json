@@ -1,0 +1,45 @@
+{
+  "id": "ray-fahrenheit",
+  "title": "Fahrenheit 451",
+  "authorId": "ray-bradbury",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1953",
+  "topics": [
+    "阅读",
+    "回忆",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "禁书社会以娱乐和屏幕消解独立判断，记忆者试图共同保存文学。",
+  "idea": "禁书制度如何让娱乐取代记忆和判断？",
+  "reason": "先从firemen入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "firemen",
+    "screens",
+    "books",
+    "memory"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Fahrenheit 451",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fahrenheit+451%22+au%3A%22Ray+Bradbury%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

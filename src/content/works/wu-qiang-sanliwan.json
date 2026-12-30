@@ -1,0 +1,45 @@
+{
+  "id": "wu-qiang-sanliwan",
+  "title": "三里湾",
+  "authorId": "wu-qiang",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "社会",
+    "劳动",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北方村庄在合作化进程中经历土地、家庭和公共事务的重新安排。",
+  "idea": "集体生活如何改变村庄里家庭和个人的关系？",
+  "reason": "先从村庄生活入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "村庄生活",
+    "合作化",
+    "家庭矛盾",
+    "公共会议"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 三里湾",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%89%E9%87%8C%E6%B9%BE%22+au%3A%22%E5%90%B4%E5%BC%BA%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

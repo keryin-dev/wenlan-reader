@@ -1,0 +1,54 @@
+{
+  "id": "jorge-luis-borges-otras-inquisiciones",
+  "title": "探讨别集",
+  "authorId": "jorge-luis-borges",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1952",
+  "topics": [
+    "阅读",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "随笔从帕斯卡、柯勒律治一路谈到卡夫卡的先驱。",
+  "idea": "后起作品也能改写读者眼中的传统。",
+  "reason": "看作者如何把素不相干的旧书排成一条新的文学谱系。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "帕斯卡的球",
+    "卡夫卡与先驱"
+  ],
+  "originalTitle": "Otras inquisiciones",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Otras inquisiciones",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Otras+inquisiciones%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Other Inquisitions",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Other+Inquisitions%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "Other Inquisitions, 1937–1952, University of Texas Press",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Ruth L. C. Simms",
+  "englishEdition": "Other Inquisitions, 1937–1952, University of Texas Press",
+  "aliases": [
+    "Other Inquisitions"
+  ]
+}

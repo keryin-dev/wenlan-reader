@@ -1,0 +1,52 @@
+{
+  "id": "tolstoy-master-and-man",
+  "title": "Master and Man",
+  "authorId": "tolstoy",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1895",
+  "topics": [
+    "雪",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "商人与雇工尼基塔为买卖赶路，在风雪中反复迷失。",
+  "idea": "性命相托让生意里的主仆关系重新得到解释。",
+  "reason": "一次次绕回同一片雪地，让判断的代价变得可见。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "谈买卖",
+    "雪原",
+    "冻夜"
+  ],
+  "originalTitle": "Хозяин и работник",
+  "aliases": [
+    "主仆"
+  ],
+  "catalogReason": "novella",
+  "englishTranslator": "Aylmer Maude、Louise Maude",
+  "englishEdition": "Project Gutenberg #986 · Master and Man",
+  "chineseTitle": "主人和仆人",
+  "sources": [
+    {
+      "label": "Project Gutenberg #986 · Master and Man",
+      "url": "https://www.gutenberg.org/ebooks/986",
+      "detail": "按电子版题名查阅《主人和仆人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

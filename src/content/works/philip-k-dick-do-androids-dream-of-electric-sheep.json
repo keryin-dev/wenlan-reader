@@ -1,0 +1,43 @@
+{
+  "id": "philip-k-dick-do-androids-dream-of-electric-sheep",
+  "title": "Do Androids Dream of Electric Sheep?",
+  "authorId": "philip-k-dick",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1968",
+  "topics": [
+    "技术",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "赏金猎人想买一只真正的动物，接下辨认仿生人的任务。",
+  "idea": "把共情当成人的标准时，测试者自己是否合格？",
+  "reason": "动物价目表和心理问卷都在替生命分类。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "屋顶",
+    "测试",
+    "荒野"
+  ],
+  "chineseTitle": "仿生人会梦见电子羊吗？",
+  "sources": [
+    {
+      "label": "WorldCat · Do Androids Dream of Electric Sheep?",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Do+Androids+Dream+of+Electric+Sheep%3F%22+au%3A%22Philip+K.+Dick%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

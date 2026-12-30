@@ -1,0 +1,50 @@
+{
+  "id": "gong-zi-zhen-ji-hai",
+  "title": "己亥杂诗",
+  "authorId": "gong-zi-zhen",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "1839",
+  "topics": [
+    "行旅",
+    "家国",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "离京南下又北上接眷的行程中，诗人把故人、时事、沿途风物和自评写入连续的七绝。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "己亥杂诗三百十五首"
+  ],
+  "idea": "个人去留怎样牵连一代人的处境？",
+  "reason": "隔着一百多首重读第五首与第一百二十五首，比较落花和风雷寄托的两种期待。",
+  "contents": [
+    "出都",
+    "怀人",
+    "过镇江",
+    "往返南北"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 己亥杂诗",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%B7%B1%E4%BA%A5%E9%9B%9C%E8%A9%A9",
+      "detail": "龚自珍己亥年组诗，共三百一十五首，按篇次查阅。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "龚自珍己亥年组诗，共三百一十五首，按篇次查阅。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

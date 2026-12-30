@@ -1,0 +1,56 @@
+{
+  "id": "lope-de-vega-fuenteovejuna",
+  "title": "羊泉村",
+  "authorId": "lope-de-vega",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十六至十七世纪",
+  "country": "西班牙",
+  "yearLabel": "1619",
+  "topics": [
+    "权力",
+    "正义",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "村民反抗滥用职权的骑士团司令，王室派人查问凶手时全村说出同一个名字。",
+  "idea": "个人的怯惧可以被共同发言接住，共同体由此成为剧中的政治主体。",
+  "reason": "朗读劳伦西亚回来后的长段陈词，再朗读审讯场面，比较一个人和一群人如何占据舞台。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "司令的到访",
+    "劳伦西亚的陈词",
+    "同声答问"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Fuenteovejuna",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fuenteovejuna%22+au%3A%22Lope+de+Vega%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Fuente Ovejuna, in Three Major Plays",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fuente+Ovejuna%2C+in+Three+Major+Plays%22+au%3A%22Lope+de+Vega%22",
+      "detail": "Fuente Ovejuna, in Three Major Plays / Oxford University Press, 1999，Gwynne Edwards 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Fuenteovejuna",
+  "aliases": [
+    "丰特奥韦胡纳",
+    "Fuente Ovejuna, in Three Major Plays"
+  ],
+  "englishTranslator": "Gwynne Edwards",
+  "englishEdition": "Fuente Ovejuna, in Three Major Plays / Oxford University Press, 1999"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "luigi-pirandello-late-mattia-pascal",
+  "title": "已故的马蒂亚·帕斯卡尔",
+  "authorId": "luigi-pirandello",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1904",
+  "topics": [
+    "身份",
+    "自由",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马蒂亚发现村里误以为自己已死，遂在外头另起姓名，从头体验没有来历的生活。",
+  "idea": "没有过去就似乎不受家事牵连，也无法取得作证、申诉和登记亲密关系的权利。",
+  "reason": "追踪每次出示姓名所需的凭据，意外之财与假身份因此逐渐显出不同的限度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "读到自身死讯",
+    "在旅馆中取得新名字",
+    "回去后的去处"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il fu Mattia Pascal",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+fu+Mattia+Pascal%22+au%3A%22Luigi+Pirandello%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Late Mattia Pascal",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Late+Mattia+Pascal%22+au%3A%22Luigi+Pirandello%22",
+      "detail": "The Late Mattia Pascal / NYRB Classics, 2005，William Weaver 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il fu Mattia Pascal",
+  "aliases": [
+    "已故的帕斯卡尔",
+    "The Late Mattia Pascal"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "The Late Mattia Pascal / NYRB Classics, 2005"
+}

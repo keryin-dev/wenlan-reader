@@ -1,0 +1,45 @@
+{
+  "id": "zhang-dai-69b9af4254",
+  "title": "陶庵梦忆",
+  "authorId": "zhang-dai",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "明末清初",
+  "country": "中国",
+  "yearLabel": "明末清初",
+  "topics": [
+    "回忆",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旧日的灯市、戏台、茶席和雪夜在短章中重现。",
+  "idea": "对物件的精确记忆怎样承担失去故国的悲哀？",
+  "reason": "把自序的贫寒和正文最繁华的场面放在一起读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "自序",
+    "灯市",
+    "看雪"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25401 · 陶庵夢憶",
+      "url": "https://www.gutenberg.org/ebooks/25401",
+      "detail": "按电子版题名查阅《陶庵梦忆》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

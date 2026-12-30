@@ -1,0 +1,45 @@
+{
+  "id": "jack-london-the-call-of-the-wild",
+  "title": "The Call of the Wild",
+  "authorId": "jack-london",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1903",
+  "topics": [
+    "自然",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "家犬巴克被带往北地，在挽具和雪路中学习新规则。",
+  "idea": "文明与野性怎样在同一生命里交替出现？",
+  "reason": "听觉与嗅觉取代人的解释，祖先的经验也有了声音。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庭院",
+    "雪橇",
+    "狼群"
+  ],
+  "chineseTitle": "野性的呼唤",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Call of the Wild",
+      "url": "https://standardebooks.org/ebooks/jack-london/the-call-of-the-wild",
+      "detail": "按电子版题名查阅《野性的呼唤》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

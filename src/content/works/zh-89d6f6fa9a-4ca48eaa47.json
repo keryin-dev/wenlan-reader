@@ -1,0 +1,42 @@
+{
+  "id": "zh-89d6f6fa9a-4ca48eaa47",
+  "title": "烈佬传",
+  "authorId": "zh-89d6f6fa9a",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2012",
+  "topics": [
+    "语言",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年老的阿叔用自己的口吻回忆童年、牢狱和反复戒毒的经历。",
+  "idea": "口述中的迟疑和重复也属于一个人的生平。",
+  "reason": "粤语和书面语交错，叙述者可以随时修正自己刚刚说过的话。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街头",
+    "监房",
+    "晚年"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 烈佬传",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%83%88%E4%BD%AC%E4%BC%A0%22+au%3A%22%E9%BB%84%E7%A2%A7%E4%BA%91%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

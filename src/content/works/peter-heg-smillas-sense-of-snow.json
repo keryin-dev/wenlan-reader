@@ -1,0 +1,54 @@
+{
+  "id": "peter-heg-smillas-sense-of-snow",
+  "title": "斯米拉的雪感",
+  "authorId": "peter-heg",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "zh",
+  "originalLanguage": "da",
+  "era": "二十世纪",
+  "country": "丹麦",
+  "yearLabel": "1992",
+  "topics": [
+    "雪",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "格陵兰长大的斯米拉从楼顶雪迹怀疑男孩身亡另有原因。",
+  "idea": "当地知识有时能看见官方报告的空白。",
+  "reason": "关于冰雪分类的插叙就是侦探的推理过程。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "脚印",
+    "船坞",
+    "冰海"
+  ],
+  "originalTitle": "Frøken Smillas fornemmelse for sne",
+  "aliases": [
+    "Smilla’s Sense of Snow"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Frøken Smillas fornemmelse for sne",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fr%C3%B8ken+Smillas+fornemmelse+for+sne%22+au%3A%22Peter+H%C3%B8eg%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Smilla’s Sense of Snow",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Smilla%E2%80%99s+Sense+of+Snow%22+au%3A%22Tiina+Nunnally%22",
+      "detail": "Smilla’s Sense of Snow",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Tiina Nunnally",
+  "englishEdition": "Smilla’s Sense of Snow",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

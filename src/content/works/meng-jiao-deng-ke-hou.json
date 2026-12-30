@@ -1,0 +1,53 @@
+{
+  "id": "meng-jiao-deng-ke-hou",
+  "title": "登科后",
+  "authorId": "meng-jiao",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "796",
+  "topics": [
+    "畅快",
+    "行旅"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "及第这一天，诗人骑马看花，一天仿佛走遍长安。",
+  "lines": [
+    "昔日龌龊不足夸，",
+    "今朝放荡思无涯。",
+    "春风得意马蹄疾，",
+    "一日看尽长安花。"
+  ],
+  "translation": [
+    "从前的困顿不值得再提，",
+    "今天无拘无束，心思飞到天边。",
+    "春风中意气飞扬，马蹄轻快，",
+    "一天看遍长安的花。"
+  ],
+  "notes": [
+    {
+      "id": "meng-jiao-deng-ke-hou-note-1",
+      "line": 0,
+      "quote": "龌龊",
+      "text": "此处形容困顿局促。",
+      "reading": "wò chuò"
+    }
+  ],
+  "reason": "试把前两句放慢，后三个动作连读，听七言句如何写出马蹄的速度。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 登科后",
+      "url": "https://zh.wikisource.org/zh-hans/%E7%99%BB%E7%A7%91%E5%BE%8C",
+      "detail": "孟郊《登科后》，见《全唐诗》孟郊卷。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

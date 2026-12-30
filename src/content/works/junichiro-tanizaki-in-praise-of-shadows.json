@@ -1,0 +1,55 @@
+{
+  "id": "junichiro-tanizaki-in-praise-of-shadows",
+  "title": "阴翳礼赞",
+  "authorId": "junichiro-tanizaki",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1933–1934",
+  "topics": [
+    "审美",
+    "居所"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从厕所、漆器与屋檐写不同照明条件下的生活感受。",
+  "idea": "技术设备会改变审美经验。",
+  "reason": "对照阴影中的汤汁与金箔，光线的变化可由观察验证。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "照明",
+    "漆器",
+    "金箔"
+  ],
+  "originalTitle": "陰翳礼讃",
+  "aliases": [
+    "In Praise of Shadows"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 陰翳礼讃",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%99%B0%E7%BF%B3%E7%A4%BC%E8%AE%83%22+au%3A%22Jun%E2%80%99ichir%C5%8D+Tanizaki%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · In Praise of Shadows",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22In+Praise+of+Shadows%22+au%3A%22Jun%E2%80%99ichir%C5%8D+Tanizaki%22",
+      "detail": "In Praise of Shadows, Leete’s Island Books",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Thomas J. Harper、Edward G. Seidensticker",
+  "englishEdition": "In Praise of Shadows, Leete’s Island Books",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

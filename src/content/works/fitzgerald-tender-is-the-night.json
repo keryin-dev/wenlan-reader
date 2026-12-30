@@ -1,0 +1,43 @@
+{
+  "id": "fitzgerald-tender-is-the-night",
+  "title": "Tender Is the Night",
+  "authorId": "fitzgerald",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1934",
+  "topics": [
+    "婚姻",
+    "财富"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻演员在法国海滨结识一对迷人的夫妇，后来才明白他们的婚姻史。",
+  "idea": "照护与经济依赖会怎样改变爱情？",
+  "reason": "从海滩上陌生人的赞叹折回诊所，光鲜的出场获得另一层意思。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海滩",
+    "疗养院",
+    "返美"
+  ],
+  "chineseTitle": "夜色温柔",
+  "sources": [
+    {
+      "label": "WorldCat · Tender Is the Night",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Tender+Is+the+Night%22+au%3A%22F.+Scott+Fitzgerald%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

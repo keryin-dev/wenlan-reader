@@ -1,0 +1,43 @@
+{
+  "id": "zh-3c4903fa98-07d0f1ac0d",
+  "title": "小鲍庄",
+  "authorId": "zh-3c4903fa98",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1985",
+  "topics": [
+    "田园",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一场洪水前后，村里人不断讲述捞渣与仁义的故事。",
+  "idea": "共同记忆怎样选择自己的代表人物。",
+  "reason": "散点式章节把村子变成了彼此回答的讲述者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "村名",
+    "洪水",
+    "立传"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 小鲍庄",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B0%8F%E9%B2%8D%E5%BA%84%22+au%3A%22%E7%8E%8B%E5%AE%89%E5%BF%86%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

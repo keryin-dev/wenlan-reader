@@ -1,0 +1,55 @@
+{
+  "id": "tomas-transtromer-baltics",
+  "title": "波罗的海",
+  "authorId": "tomas-transtromer",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "二十世纪",
+  "country": "瑞典",
+  "yearLabel": "1974",
+  "topics": [
+    "航海",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "领航员的记事、岛屿和母系记忆相互汇合。",
+  "idea": "海面之下保存着不同年代的声音。",
+  "reason": "找出几次地图与乐谱的相似处，长诗的节奏随之清楚。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "领航",
+    "岛屿",
+    "音乐"
+  ],
+  "originalTitle": "Östersjöar",
+  "aliases": [
+    "Baltics"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Östersjöar",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%C3%96stersj%C3%B6ar%22+au%3A%22Tomas+Transtr%C3%B6mer%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Baltics",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Baltics%22+au%3A%22Robin+Fulton%22",
+      "detail": "The Great Enigma 选收",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Robin Fulton",
+  "englishEdition": "The Great Enigma 选收",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

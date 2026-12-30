@@ -1,0 +1,55 @@
+{
+  "id": "pablo-neruda-canto-general",
+  "title": "漫歌",
+  "authorId": "pablo-neruda",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "1950",
+  "topics": [
+    "历史",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "美洲山川、征服者和矿工在十五部分中轮流出现。",
+  "idea": "自然史如何与劳动者的历史互相说明？",
+  "reason": "把马丘比丘的石阶与开篇尚无人名的大陆对读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "大地之灯",
+    "马丘比丘",
+    "矿工"
+  ],
+  "originalTitle": "Canto general",
+  "catalogReason": "epic",
+  "sources": [
+    {
+      "label": "WorldCat · Canto general",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Canto+general%22+au%3A%22Pablo+Neruda%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Canto General",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Canto+General%22+au%3A%22Pablo+Neruda%22",
+      "detail": "Canto General, University of California Press, 1991",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Jack Schmitt",
+  "englishEdition": "Canto General, University of California Press, 1991",
+  "aliases": [
+    "Canto General"
+  ]
+}

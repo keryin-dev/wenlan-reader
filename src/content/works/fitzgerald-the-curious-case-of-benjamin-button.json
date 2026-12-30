@@ -1,0 +1,46 @@
+{
+  "id": "fitzgerald-the-curious-case-of-benjamin-button",
+  "title": "The Curious Case of Benjamin Button",
+  "authorId": "fitzgerald",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1922",
+  "topics": [
+    "时间",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个越长越年轻的人在家庭和社会中寻找合适的位置。",
+  "idea": "年龄规范比肉身变化更难逆转。",
+  "reason": "记录每个阶段旁人要求他扮演的年龄，荒诞来自协调失败。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "出生",
+    "婚礼",
+    "学校"
+  ],
+  "chineseTitle": "本杰明·巴顿奇事",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Curious Case of Benjamin Button",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction",
+      "detail": "按电子版题名查阅《本杰明·巴顿奇事》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

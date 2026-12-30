@@ -1,0 +1,56 @@
+{
+  "id": "lope-de-vega-dog-in-the-manger",
+  "title": "园丁的狗",
+  "authorId": "lope-de-vega",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十六至十七世纪",
+  "country": "西班牙",
+  "yearLabel": "1618",
+  "topics": [
+    "爱情",
+    "阶层",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女伯爵戴安娜对秘书特奥多罗动心，却反复拿他的身份拒绝自己承认的关系。",
+  "idea": "一个人可以驾驭别人的选择，却仍不敢公然违抗给她权力的等级。",
+  "reason": "细看女伯爵请秘书帮忙写信的迂回办法，字句比她公开表明的心思走得更远。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "女伯爵的问话",
+    "秘书与女仆",
+    "身世计策"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · El perro del hortelano",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+perro+del+hortelano%22+au%3A%22Lope+de+Vega%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Dog in the Manger, in Three Major Plays",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Dog+in+the+Manger%2C+in+Three+Major+Plays%22+au%3A%22Lope+de+Vega%22",
+      "detail": "The Dog in the Manger, in Three Major Plays / Oxford University Press, 1999，Gwynne Edwards 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "El perro del hortelano",
+  "aliases": [
+    "占着槽的狗",
+    "The Dog in the Manger, in Three Major Plays"
+  ],
+  "englishTranslator": "Gwynne Edwards",
+  "englishEdition": "The Dog in the Manger, in Three Major Plays / Oxford University Press, 1999"
+}

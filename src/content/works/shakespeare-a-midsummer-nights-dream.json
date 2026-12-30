@@ -1,0 +1,45 @@
+{
+  "id": "shakespeare-a-midsummer-nights-dream",
+  "title": "A Midsummer Night’s Dream",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "约1595",
+  "topics": [
+    "梦境",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "恋人逃进森林，排练戏剧的工匠碰上仙王仙后。",
+  "idea": "人的感情可以受无意间的观看支配。",
+  "reason": "剧末伶人演戏把观众刚才相信过的梦又演了一遍。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雅典",
+    "树林",
+    "戏中戏"
+  ],
+  "chineseTitle": "仲夏夜之梦",
+  "sources": [
+    {
+      "label": "Standard Ebooks · A Midsummer Night’s Dream",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/a-midsummer-nights-dream",
+      "detail": "按电子版题名查阅《仲夏夜之梦》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

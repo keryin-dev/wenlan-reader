@@ -1,0 +1,50 @@
+{
+  "id": "ruan-ji-yong-huai",
+  "title": "咏怀诗",
+  "authorId": "ruan-ji",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "曹魏",
+  "country": "中国",
+  "yearLabel": "曹魏",
+  "topics": [
+    "孤独",
+    "历史",
+    "品格"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "长夜的琴声、失群的飞鸟、古人的穷达在八十二首五言诗中反复出现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "咏怀八十二首"
+  ],
+  "idea": "隐而不言的忧虑可以借哪些形象传给读者？",
+  "reason": "先记下首篇的孤鸿，再追踪后来出现的凤凰和玄鹤，辨认独处的几种心情。",
+  "contents": [
+    "夜中不能寐",
+    "嘉树下成蹊",
+    "一日复一夕",
+    "林中有奇鸟"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 咏怀诗",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%A9%A0%E6%87%B7%E8%A9%A9",
+      "detail": "阮籍五言《咏怀诗》八十二首，线索按起句列举。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "阮籍五言《咏怀诗》八十二首，线索按起句列举。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

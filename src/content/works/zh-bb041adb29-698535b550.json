@@ -1,0 +1,43 @@
+{
+  "id": "zh-bb041adb29-698535b550",
+  "title": "南行记",
+  "authorId": "zh-bb041adb29",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": [
+    "行旅",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "挑夫、流浪者与山路上的陌生人轮流进入旅行者的讲述。",
+  "idea": "边地谋生的人怎样建立临时信任？",
+  "reason": "《山峡中》的同行关系让旁观者也承担选择的后果。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山峡",
+    "渡口",
+    "边寨"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 南行记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8D%97%E8%A1%8C%E8%AE%B0%22+au%3A%22%E8%89%BE%E8%8A%9C%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

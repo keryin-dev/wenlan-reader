@@ -1,0 +1,44 @@
+{
+  "id": "janet-frame-an-angel-at-my-table",
+  "title": "An Angel at My Table",
+  "authorId": "janet-frame",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "新西兰",
+  "yearLabel": "1984",
+  "topics": [
+    "创作",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻作者在师范学校、医院与写作之间寻找可以安顿自己的位置。",
+  "idea": "谁有权给一个人的感受命名？",
+  "reason": "病历中的称呼和作家逐渐形成的语言始终在争夺解释权。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "教室",
+    "病房",
+    "获奖消息"
+  ],
+  "chineseTitle": "我桌旁的天使",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · An Angel at My Table",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22An+Angel+at+My+Table%22+au%3A%22Janet+Frame%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

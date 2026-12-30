@@ -1,0 +1,45 @@
+{
+  "id": "xu-zhi-mo-feilengcui",
+  "title": "翡冷翠的一夜",
+  "authorId": "xu-zhi-mo",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "爱情",
+    "城市",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "佛罗伦萨夜色、桥影和远行者的心事交错在一起，异国城市成为告别和回忆的容器。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "旅行中的城市如何被私人爱情重新命名？",
+  "reason": "把地名和夜色意象列成两行，再看诗人何时从眼前风景转回自我。",
+  "contents": [
+    "翡冷翠夜色",
+    "桥与河流",
+    "远行告别",
+    "私人回忆"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 翡冷翠的一夜",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BF%A1%E5%86%B7%E7%BF%A0%E7%9A%84%E4%B8%80%E5%A4%9C%22+au%3A%22%E5%BE%90%E5%BF%97%E6%91%A9%22",
+      "detail": "徐志摩诗集及相关选本所收《翡冷翠的一夜》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

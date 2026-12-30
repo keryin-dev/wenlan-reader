@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-9f684453e7",
+  "title": "中国小说史略",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1923–1924",
+  "topics": [
+    "历史",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从神话、志怪写到清末谴责小说，沿文体与版本辨析小说的来历。",
+  "idea": "小说怎样成为可以独立研究的文学传统。",
+  "reason": "读唐传奇一章对有意为小说的判断，再回看六朝志怪的记事意识。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "志怪",
+    "传奇",
+    "章回小说"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25559 · 中國小說史略",
+      "url": "https://www.gutenberg.org/ebooks/25559",
+      "detail": "按电子版题名查阅《中国小说史略》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

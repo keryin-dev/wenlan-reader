@@ -1,0 +1,45 @@
+{
+  "id": "san-mao-sahara",
+  "title": "撒哈拉的故事",
+  "authorId": "san-mao",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "行旅",
+    "自然",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三毛在撒哈拉的居住、旅行和婚姻生活由细节、幽默与异域观察组成。",
+  "idea": "旅行写作如何在异文化相遇中保持亲密与距离？",
+  "reason": "先从撒哈拉居住入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "撒哈拉居住",
+    "异文化相遇",
+    "荷西",
+    "沙漠日常"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 撒哈拉的故事",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%92%92%E5%93%88%E6%8B%89%E7%9A%84%E6%95%85%E4%BA%8B%22+au%3A%22%E4%B8%89%E6%AF%9B%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

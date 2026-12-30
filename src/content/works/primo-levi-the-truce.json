@@ -1,0 +1,57 @@
+{
+  "id": "primo-levi-the-truce",
+  "title": "休战",
+  "authorId": "primo-levi",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1963",
+  "topics": [
+    "迁徙",
+    "战乱",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "集中营获解放后，莱维与众多离散者经东欧几度改换铁路和同伴，辗转回到都灵。",
+  "idea": "走出营门之后，重获移动与交谈的能力仍需要几次出发，也需要互不熟识的人彼此协助。",
+  "reason": "沿列车的折返画一张图，再观察那些看似绕路的章节保存了多少相逢和暂住。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "离开营地",
+    "远行中的人和语言",
+    "回到都灵"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La tregua",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+tregua%22+au%3A%22Primo+Levi%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Truce",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Truce%22+au%3A%22Primo+Levi%22",
+      "detail": "The Truce / Penguin Modern Classics, 2000，Stuart Woolf 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La tregua",
+  "aliases": [
+    "重返故乡",
+    "The Truce"
+  ],
+  "englishTranslator": "Stuart Woolf",
+  "englishEdition": "The Truce / Penguin Modern Classics, 2000",
+  "catalogReason": "book"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "isabel-allende-paula",
+  "title": "保拉",
+  "authorId": "isabel-allende",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "1994",
+  "topics": [
+    "亲情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "母亲在病床旁给昏迷的女儿讲起家族来历。",
+  "idea": "照料者也要学习向无回应的人说话。",
+  "reason": "第二人称在回忆与守夜之间维持着一种书信般的亲密。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "马德里的医院",
+    "家史",
+    "归家"
+  ],
+  "originalTitle": "Paula",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Paula",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Paula%22+au%3A%22Isabel+Allende%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Paula",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Paula%22+au%3A%22Margaret+Sayers+Peden%22",
+      "detail": "Paula, HarperCollins, 1995",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Margaret Sayers Peden",
+  "englishEdition": "Paula, HarperCollins, 1995"
+}

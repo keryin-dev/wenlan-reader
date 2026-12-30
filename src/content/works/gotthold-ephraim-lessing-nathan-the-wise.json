@@ -1,0 +1,63 @@
+{
+  "id": "gotthold-ephraim-lessing-nathan-the-wise",
+  "title": "智者纳坦",
+  "authorId": "gotthold-ephraim-lessing",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1779",
+  "topics": [
+    "信仰",
+    "伦理",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十字军时期的耶路撒冷，犹太商人纳坦、圣殿骑士与萨拉丁因救下一位女孩而交谈并探查身世。",
+  "idea": "信仰怎样体现在行动里，比在一场突击询问中证明谁有唯一正确的来历更可观察。",
+  "reason": "将戒指寓言同后来辨明亲缘的场景并读，确认理解是如何由听故事转到认识活人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "救人与来访",
+    "三只戒指",
+    "重新认出家人"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #3820 · Nathan the Wise",
+      "url": "https://www.gutenberg.org/ebooks/3820",
+      "detail": "英语版全书。William Taylor 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Nathan der Weise",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nathan+der+Weise%22+au%3A%22Gotthold+Ephraim+Lessing%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Nathan the Wise",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nathan+the+Wise%22+au%3A%22Gotthold+Ephraim+Lessing%22",
+      "detail": "Nathan the Wise / Project Gutenberg #3820，William Taylor 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Nathan der Weise",
+  "aliases": [
+    "Nathan the Wise"
+  ],
+  "englishTranslator": "William Taylor",
+  "englishEdition": "Nathan the Wise / Project Gutenberg #3820",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

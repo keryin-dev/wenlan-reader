@@ -1,0 +1,44 @@
+{
+  "id": "fei-ming-qiao",
+  "title": "桥",
+  "authorId": "zh-304abe3ca4",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "社会",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "桥以江南村镇、男女情感和日常风物以诗化而疏淡的笔调展开为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "小说语言如何在叙事和抒情之间保持悬置？",
+  "reason": "先从读桥、河流和人物对话的间隔入手，再看作品如何把江南村镇、男女情感和日常风物以诗化而疏淡的笔调展开写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "江南村镇、男女情感和日常风物以诗化而疏淡的笔调展开",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 桥",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%A1%A5%22+au%3A%22%E5%BA%9F%E5%90%8D%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

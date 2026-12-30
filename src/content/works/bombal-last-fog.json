@@ -1,0 +1,50 @@
+{
+  "id": "bombal-last-fog",
+  "title": "最后的雾",
+  "authorId": "maria-luisa-bombal",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "country": "智利",
+  "era": "二十世纪",
+  "yearLabel": "1935",
+  "topics": [
+    "女性",
+    "梦境"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "最后的雾以婚姻中的女人在雾、梦和一次难以证实的相遇中寻找自己的欲望为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "记忆与想象能否成为女性抵抗现实的形式？",
+  "reason": "先从分辨雨夜、旅馆和白马的真实程度入手，再看作品如何把婚姻中的女人在雾、梦和一次难以证实的相遇中寻找自己的欲望写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "婚姻中的女人在雾、梦和一次难以证实的相遇中寻找自己的欲望",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · La última niebla",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+%C3%BAltima+niebla%22+au%3A%22Mar%C3%ADa+Luisa+Bombal%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "La última niebla",
+  "aliases": [
+    "La última niebla"
+  ],
+  "englishTranslator": "Edith Grossman",
+  "englishEdition": "Modern Spanish and Latin American Fiction"
+}

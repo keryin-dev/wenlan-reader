@@ -1,0 +1,55 @@
+{
+  "id": "amos-oz-a-tale-of-love-and-darkness",
+  "title": "爱与黑暗的故事",
+  "authorId": "amos-oz",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "he",
+  "era": "二十一世纪",
+  "country": "以色列",
+  "yearLabel": "2002",
+  "topics": [
+    "家庭",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "儿子沿父母的藏书和亲友的故事追溯母亲的一生。",
+  "idea": "有关家人的认识总有迟到之处。",
+  "reason": "同一场家庭变故几经绕行才写到中心。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "地下室",
+    "书架",
+    "母亲"
+  ],
+  "originalTitle": "סיפור על אהבה וחושך",
+  "aliases": [
+    "A Tale of Love and Darkness"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · סיפור על אהבה וחושך",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D7%A1%D7%99%D7%A4%D7%95%D7%A8+%D7%A2%D7%9C+%D7%90%D7%94%D7%91%D7%94+%D7%95%D7%97%D7%95%D7%A9%D7%9A%22+au%3A%22Amos+Oz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · A Tale of Love and Darkness",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Tale+of+Love+and+Darkness%22+au%3A%22Nicholas+de+Lange%22",
+      "detail": "A Tale of Love and Darkness",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Nicholas de Lange",
+  "englishEdition": "A Tale of Love and Darkness",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

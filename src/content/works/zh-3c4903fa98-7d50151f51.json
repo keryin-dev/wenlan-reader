@@ -1,0 +1,42 @@
+{
+  "id": "zh-3c4903fa98-7d50151f51",
+  "title": "富萍",
+  "authorId": "zh-3c4903fa98",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1998",
+  "topics": [
+    "城市",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从苏北到上海的女孩跟着奶奶走进女佣和棚户居民的世界。",
+  "idea": "在城市安顿下来可以有几种办法？",
+  "reason": "沿着做工和坐船的路线能读出另一张上海地图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "帮佣",
+    "水路",
+    "新家"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 富萍",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%8C%E8%90%8D%22+au%3A%22%E7%8E%8B%E5%AE%89%E5%BF%86%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

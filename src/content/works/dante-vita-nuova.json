@@ -1,0 +1,56 @@
+{
+  "id": "dante-vita-nuova",
+  "title": "新生",
+  "authorId": "dante",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "中世纪",
+  "country": "意大利",
+  "yearLabel": "约1294",
+  "topics": [
+    "爱情",
+    "死亡",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "但丁用散文串起献给贝雅特丽齐的诗，时而讲相逢，时而说明一句歌的组成。",
+  "idea": "失去一个所爱之人也改变了诗如何面对未来的读者。",
+  "reason": "交替读相遇的叙述和紧接的诗，留意散文解释到何处会停下，交给韵文继续。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "问候与初见",
+    "诗句中的梦",
+    "哀悼及新的写作计划"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Vita nuova",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Vita+nuova%22+au%3A%22Dante+Alighieri%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Early Italian Poets",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Early+Italian+Poets%22+au%3A%22Dante+Alighieri%22",
+      "detail": "The New Life, in The Early Italian Poets / Smith, Elder and Co., 1861，Dante Gabriel Rossetti 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Vita nuova",
+  "aliases": [
+    "The New Life"
+  ],
+  "englishTranslator": "Dante Gabriel Rossetti",
+  "englishEdition": "The New Life, in The Early Italian Poets / Smith, Elder and Co., 1861",
+  "catalogReason": "book"
+}

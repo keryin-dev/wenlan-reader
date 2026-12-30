@@ -1,0 +1,54 @@
+{
+  "id": "han-kang-the-vegetarian",
+  "title": "素食者",
+  "authorId": "han-kang",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ko",
+  "era": "二十一世纪",
+  "country": "韩国",
+  "yearLabel": "2007",
+  "topics": [
+    "女性",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "英惠突然停止吃肉，家人把她的决定视为对家庭秩序的挑战。",
+  "idea": "被称作个人选择的行为，何时会被周围人当成威胁。",
+  "reason": "三部分依次贴近丈夫、姐夫和姐姐的视角。把他们对英惠的解释与她自己述说的梦并读，会发现亲近未必带来理解。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "餐桌",
+    "摄影",
+    "医院"
+  ],
+  "originalTitle": "채식주의자",
+  "aliases": [
+    "The Vegetarian"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 채식주의자",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%EC%B1%84%EC%8B%9D%EC%A3%BC%EC%9D%98%EC%9E%90%22+au%3A%22Han+Kang%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Vegetarian",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Vegetarian%22+au%3A%22Deborah+Smith%22",
+      "detail": "The Vegetarian, Portobello Books, 2015",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Deborah Smith",
+  "englishEdition": "The Vegetarian, Portobello Books, 2015",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

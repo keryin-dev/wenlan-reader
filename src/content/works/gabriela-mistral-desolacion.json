@@ -1,0 +1,55 @@
+{
+  "id": "gabriela-mistral-desolacion",
+  "title": "绝望",
+  "authorId": "gabriela-mistral",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "1922",
+  "topics": [
+    "哀悼",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "哀悼、学校与自然书写在诗集中彼此穿插。",
+  "idea": "私人创痛怎样进入照料他人的声音？",
+  "reason": "把死亡十四行诗与教师祈祷并读，能听见相同呼告的不同对象。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "十四行诗",
+    "教师",
+    "树木"
+  ],
+  "originalTitle": "Desolación",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Desolación",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Desolaci%C3%B3n%22+au%3A%22Gabriela+Mistral%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Desolation",
+      "url": "https://catalogue.nla.gov.au/catalog/1140591",
+      "detail": "Selected Poems of Gabriela Mistral, Johns Hopkins Press, 1971（选译）",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Doris Dana",
+  "englishEdition": "Selected Poems of Gabriela Mistral, Johns Hopkins Press, 1971（选译）",
+  "aliases": [
+    "Desolation"
+  ]
+}

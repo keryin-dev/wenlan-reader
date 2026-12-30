@@ -1,0 +1,43 @@
+{
+  "id": "wang-meng-huodong",
+  "title": "活动变人形",
+  "authorId": "wang-meng",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1980年代",
+  "topics": [
+    "家庭",
+    "回忆",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "留学归来的倪吾诚把新式生活带进家中，儿子倪藻长大后再看父母间漫长的争吵。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一个人的启蒙理想为什么会成为家人的负担？",
+  "reason": "把会变换头身的玩具书同家中反复换位的父子关系对照，题目的讽刺便有了实物。",
+  "contents": [
+    "玩具书",
+    "家庭实验",
+    "倪藻回望"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 活动变人形",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B4%BB%E5%8A%A8%E5%8F%98%E4%BA%BA%E5%BD%A2%22+au%3A%22%E7%8E%8B%E8%92%99%22",
+      "detail": "王蒙长篇小说，可查人民文学出版社版本。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

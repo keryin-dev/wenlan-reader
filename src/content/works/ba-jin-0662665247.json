@@ -1,0 +1,42 @@
+{
+  "id": "ba-jin-0662665247",
+  "title": "寒夜",
+  "authorId": "ba-jin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1947",
+  "topics": [
+    "婚姻",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "抗战末年的重庆，汪文宣与母亲和妻子挤在拮据的生活里。",
+  "idea": "贫病会使爱意变成彼此的压力。",
+  "reason": "把两位女性各自的委屈读完全，婆媳冲突才显出制度背景。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "校对员",
+    "出走",
+    "归来"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 寒夜",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%92%E5%A4%9C%22+au%3A%22%E5%B7%B4%E9%87%91%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

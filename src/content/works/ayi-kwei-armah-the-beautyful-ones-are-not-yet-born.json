@@ -1,0 +1,43 @@
+{
+  "id": "ayi-kwei-armah-the-beautyful-ones-are-not-yet-born",
+  "title": "The Beautyful Ones Are Not Yet Born",
+  "authorId": "ayi-kwei-armah",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "加纳",
+  "yearLabel": "1968",
+  "topics": [
+    "社会",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "铁路职员拒绝一笔贿赂，回到埋怨他清贫的家中。",
+  "idea": "守住清白也会牵动家人。",
+  "reason": "车站木扶手的触感给腐败带来物质形态。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "班车",
+    "办公室",
+    "晚餐"
+  ],
+  "chineseTitle": "美人尚未诞生",
+  "sources": [
+    {
+      "label": "WorldCat · The Beautyful Ones Are Not Yet Born",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Beautyful+Ones+Are+Not+Yet+Born%22+au%3A%22Ayi+Kwei+Armah%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

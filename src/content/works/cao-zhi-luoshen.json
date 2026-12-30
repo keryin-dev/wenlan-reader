@@ -1,0 +1,45 @@
+{
+  "id": "cao-zhi-luoshen",
+  "title": "洛神赋",
+  "authorId": "cao-zhi",
+  "form": "essay",
+  "subform": "辞赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "曹魏",
+  "yearLabel": "曹魏",
+  "topics": [
+    "爱情",
+    "想象",
+    "山水"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "渡洛川时遇见宓妃，神人相悦又因礼法与道路不同而终归两隔。",
+  "idea": "神女的美与不可相守的距离，怎样由铺陈、对话和送别共同写出？",
+  "reason": "从“翩若惊鸿”一路读到神车离去，留意视觉描写何时转成无法挽回的时间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "洛川初见",
+    "神女形貌",
+    "人神道殊",
+    "怅望归路"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 洛神赋",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B4%9B%E7%A5%9E%E8%B5%8B%22+au%3A%22%E6%9B%B9%E6%A4%8D%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

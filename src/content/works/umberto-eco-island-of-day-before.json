@@ -1,0 +1,55 @@
+{
+  "id": "umberto-eco-island-of-day-before",
+  "title": "昨日之岛",
+  "authorId": "umberto-eco",
+  "form": "novel",
+  "subform": "历史小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十至二十一世纪",
+  "country": "意大利",
+  "yearLabel": "1994",
+  "topics": [
+    "航海",
+    "科学",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十七世纪落水贵族爬上一艘空船，望着可见而难及的小岛，试图说明自己为何到了这处海面。",
+  "idea": "找到一处地点还须决定用哪一种计时和经度，一步不动的人也可能被不同地图安置在不同的一天。",
+  "reason": "在绵密的物件清单里先挑钟表及天文仪器跟读，器物变化能让叙述不停回到何为当下。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "失事与空船",
+    "经度的争夺",
+    "小岛上的昨日"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · L’isola del giorno prima",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%E2%80%99isola+del+giorno+prima%22+au%3A%22Umberto+Eco%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Island of the Day Before",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Island+of+the+Day+Before%22+au%3A%22Umberto+Eco%22",
+      "detail": "The Island of the Day Before / Harcourt Brace, 1995，William Weaver 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "L’isola del giorno prima",
+  "aliases": [
+    "The Island of the Day Before"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "The Island of the Day Before / Harcourt Brace, 1995"
+}

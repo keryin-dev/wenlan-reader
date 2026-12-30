@@ -1,0 +1,50 @@
+{
+  "id": "takiji-kanikosen",
+  "title": "蟹工船",
+  "authorId": "takiji-kobayashi",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "country": "日本",
+  "era": "二十世纪",
+  "yearLabel": "1929",
+  "topics": [
+    "劳动",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "蟹工船以远洋加工船上的工人面对恶劣劳动和集体压迫为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "共同劳动如何转化为集体行动？",
+  "reason": "先从从船舱、工资和罢工的空间变化读入手，再看作品如何把远洋加工船上的工人面对恶劣劳动和集体压迫写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "远洋加工船上的工人面对恶劣劳动和集体压迫",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 蟹工船",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%9F%B9%E5%B7%A5%E8%88%B9%22+au%3A%22Takiji+Kobayashi%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "蟹工船",
+  "aliases": [
+    "蟹工船"
+  ],
+  "englishTranslator": "Edward Seidensticker",
+  "englishEdition": "Selected Japanese Fiction"
+}

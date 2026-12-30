@@ -1,0 +1,44 @@
+{
+  "id": "jia-pingwa-qinqiang",
+  "title": "秦腔",
+  "authorId": "jia-pingwa",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2005",
+  "topics": [
+    "土地",
+    "家族",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "清风街的引生痴迷秦腔演员白雪，在他的叙述里，夏家和街坊的日子同戏台一起变迁。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "人离开土地时，一门地方艺术失去的还有怎样的观众？",
+  "reason": "记下看似偏离主线的吵架、红白事和闲谈，正是它们维持着清风街的节奏。",
+  "contents": [
+    "引生的目光",
+    "白雪与戏台",
+    "夏家",
+    "清风街的去留"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 秦腔",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A7%A6%E8%85%94%22+au%3A%22%E8%B4%BE%E5%B9%B3%E5%87%B9%22",
+      "detail": "贾平凹长篇小说，获第七届茅盾文学奖。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

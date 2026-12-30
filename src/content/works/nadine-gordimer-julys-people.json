@@ -1,0 +1,43 @@
+{
+  "id": "nadine-gordimer-julys-people",
+  "title": "July’s People",
+  "authorId": "nadine-gordimer",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1981",
+  "topics": [
+    "族群",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "城市动乱迫使白人家庭到雇工七月的村子避难。",
+  "idea": "照料关系逆转后，旧有特权仍寄存在习惯里。",
+  "reason": "一把汽车钥匙不断易手，浓缩了家中权力的转移。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "出逃",
+    "钥匙",
+    "直升机"
+  ],
+  "chineseTitle": "七月的人民",
+  "sources": [
+    {
+      "label": "WorldCat · July’s People",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22July%E2%80%99s+People%22+au%3A%22Nadine+Gordimer%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

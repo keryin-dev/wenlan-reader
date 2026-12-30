@@ -1,0 +1,64 @@
+{
+  "id": "johann-wolfgang-von-goethe-faust-part-one",
+  "title": "浮士德·第一部",
+  "authorId": "johann-wolfgang-von-goethe",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1808",
+  "topics": [
+    "信仰",
+    "欲望",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "厌倦闭门求知的浮士德与梅菲斯特订约，在离开书斋后遇见格蕾琴，把对体验的渴求带进他人的生活。",
+  "idea": "要超出知识的局限，便需面对渴望一再扩张所造成的代价。",
+  "reason": "把浮士德书斋里的求知独白与格蕾琴纺车边的歌并读，两种追逐的节奏很不一样。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "书斋与契约",
+    "格蕾琴的日常",
+    "狱中夜谈"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #14591 · Faust [part 1]. Translated Into English in the Original Metres",
+      "url": "https://www.gutenberg.org/ebooks/14591",
+      "detail": "英语版全书。Bayard Taylor 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Faust. Eine Tragödie",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Faust.+Eine+Trag%C3%B6die%22+au%3A%22Johann+Wolfgang+von+Goethe%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Faust [part 1]. Translated Into English in the Original Metres",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Faust+%5Bpart+1%5D.+Translated+Into+English+in+the+Original+Metres%22+au%3A%22Johann+Wolfgang+von+Goethe%22",
+      "detail": "Faust [part 1]. Translated Into English in the Original Metres / Project Gutenberg #14591，Bayard Taylor 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Faust. Eine Tragödie",
+  "aliases": [
+    "浮士德 第一部",
+    "Faust [part 1]. Translated Into English in the Original Metres"
+  ],
+  "englishTranslator": "Bayard Taylor",
+  "englishEdition": "Faust [part 1]. Translated Into English in the Original Metres / Project Gutenberg #14591",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

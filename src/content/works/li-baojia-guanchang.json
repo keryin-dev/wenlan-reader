@@ -1,0 +1,44 @@
+{
+  "id": "li-baojia-guanchang",
+  "title": "官场现形记",
+  "authorId": "zh-99c2c6fb9f",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清",
+  "yearLabel": "清",
+  "topics": [
+    "权力",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "官场现形记以官僚、幕僚和地方势力在一连串官场事件中周旋为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "讽刺小说如何让制度性腐败通过人物口头禅显形？",
+  "reason": "先从留意升迁、宴饮和公文之间的相互转换入手，再看作品如何把官僚、幕僚和地方势力在一连串官场事件中周旋写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "官僚、幕僚和地方势力在一连串官场事件中周旋",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 官场现形记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AE%98%E5%9C%BA%E7%8E%B0%E5%BD%A2%E8%AE%B0%22+au%3A%22%E6%9D%8E%E5%AE%9D%E5%98%89%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

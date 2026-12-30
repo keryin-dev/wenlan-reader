@@ -1,0 +1,44 @@
+{
+  "id": "virginia-woolf-a-room-of-ones-own",
+  "title": "A Room of One’s Own",
+  "authorId": "virginia-woolf",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1929",
+  "topics": [
+    "女性",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "演讲者从一次入校受阻谈到女性写作所需的物质条件。",
+  "idea": "谁能拥有不被打扰的写作时间？",
+  "reason": "把两顿饭与虚构的莎士比亚妹妹并读，统计上的缺席就看得见了。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "草坪",
+    "图书馆",
+    "写作"
+  ],
+  "chineseTitle": "一间自己的房间",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · A Room of One’s Own",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Room+of+One%E2%80%99s+Own%22+au%3A%22Virginia+Woolf%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

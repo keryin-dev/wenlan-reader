@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-f8df194434",
+  "title": "风波",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1920",
+  "topics": [
+    "思乡",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "皇帝复辟的消息传回水乡，剪了辫子的七斤成了议论中心。",
+  "idea": "时局经过传闻进入人的身体。",
+  "reason": "晚饭前后村民的座次和语气比新闻更能解释恐慌。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "乘凉",
+    "长衫",
+    "裹脚"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #27166 · 吶喊",
+      "url": "https://www.gutenberg.org/ebooks/27166",
+      "detail": "按电子版题名查阅《风波》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

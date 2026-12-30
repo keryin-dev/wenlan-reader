@@ -1,0 +1,45 @@
+{
+  "id": "zh-3bfd6bb5d4-15d5e8ef23",
+  "title": "贞观政要",
+  "authorId": "zh-3bfd6bb5d4",
+  "form": "essay",
+  "subform": "历史文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "权力",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从用人、听谏和改过等问题编排唐太宗与臣下的对话。",
+  "idea": "直言需要听者创造什么条件？",
+  "reason": "把同一人物散见各卷的言论连起，能见一个主题选本怎样塑造君臣形象。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "君道",
+    "纳谏",
+    "慎终"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25252 · 貞觀政要",
+      "url": "https://www.gutenberg.org/ebooks/25252",
+      "detail": "按电子版题名查阅《贞观政要》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

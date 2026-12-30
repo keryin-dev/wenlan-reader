@@ -1,0 +1,55 @@
+{
+  "id": "maria-luisa-bombal-the-shrouded-woman",
+  "title": "裹尸衣的女人",
+  "authorId": "maria-luisa-bombal",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "1938",
+  "topics": [
+    "女性",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "死去的女人从灵床上认出前来告别的人，逐一回想旧事。",
+  "idea": "生命的解释权在身后重新回到自己手中。",
+  "reason": "每位访客牵出一段不同速度的往事，守灵变成多重肖像。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "遗体",
+    "访客",
+    "入土"
+  ],
+  "originalTitle": "La amortajada",
+  "aliases": [
+    "The Shrouded Woman"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · La amortajada",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+amortajada%22+au%3A%22Mar%C3%ADa+Luisa+Bombal%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Shrouded Woman",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Shrouded+Woman%22+au%3A%22Mar%C3%ADa+Luisa+Bombal%22",
+      "detail": "The Shrouded Woman",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "María Luisa Bombal",
+  "englishEdition": "The Shrouded Woman",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

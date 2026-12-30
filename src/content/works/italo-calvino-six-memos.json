@@ -1,0 +1,57 @@
+{
+  "id": "italo-calvino-six-memos",
+  "title": "新千年文学备忘录",
+  "authorId": "italo-calvino",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1988",
+  "topics": [
+    "创作",
+    "阅读",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卡尔维诺留下为哈佛预备的五篇讲稿，以轻逸、迅速、确切、可见和繁复谈文学传承。",
+  "idea": "文学价值要在具体句子的运动里认识，决定怎样写往往也意味着决定读者怎样观察。",
+  "reason": "可给每篇摘一例再回到原作核对，作者选择的短段落正好提供练手的读法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "轻逸与迅速",
+    "确切和可见",
+    "繁复及计划未完"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Lezioni americane",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Lezioni+americane%22+au%3A%22Italo+Calvino%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Six Memos for the Next Millennium",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Six+Memos+for+the+Next+Millennium%22+au%3A%22Italo+Calvino%22",
+      "detail": "Six Memos for the Next Millennium / Mariner Books, 2016，Geoffrey Brock 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Lezioni americane",
+  "aliases": [
+    "美国讲稿",
+    "Six Memos for the Next Millennium"
+  ],
+  "englishTranslator": "Geoffrey Brock",
+  "englishEdition": "Six Memos for the Next Millennium / Mariner Books, 2016",
+  "catalogReason": "collection"
+}

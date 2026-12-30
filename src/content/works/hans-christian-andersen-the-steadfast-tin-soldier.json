@@ -1,0 +1,55 @@
+{
+  "id": "hans-christian-andersen-the-steadfast-tin-soldier",
+  "title": "坚定的锡兵",
+  "authorId": "hans-christian-andersen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "da",
+  "era": "十九世纪",
+  "country": "丹麦",
+  "yearLabel": "1838",
+  "topics": [
+    "咏物",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "独腿锡兵掉出窗外，乘纸船经历一场漂流。",
+  "idea": "坚定与无法行动之间相隔多远？",
+  "reason": "把主人公从未说出口的话和结尾残留的形状连起来看。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "窗台",
+    "水沟",
+    "壁炉"
+  ],
+  "originalTitle": "Den standhaftige tinsoldat",
+  "aliases": [
+    "The Steadfast Tin Soldier"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Den standhaftige tinsoldat",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Den+standhaftige+tinsoldat%22+au%3A%22Hans+Christian+Andersen%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Steadfast Tin Soldier",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Steadfast+Tin+Soldier%22+au%3A%22Tiina+Nunnally%22",
+      "detail": "Fairy Tales, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Tiina Nunnally",
+  "englishEdition": "Fairy Tales, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

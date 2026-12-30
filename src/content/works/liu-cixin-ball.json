@@ -1,0 +1,44 @@
+{
+  "id": "liu-cixin-ball",
+  "title": "球状闪电",
+  "authorId": "zh-b585342c3a",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2004",
+  "topics": [
+    "科学",
+    "选择",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少年目睹双亲在生日之夜被球状闪电夺去生命，此后用半生追问那团光的来历。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "私人创伤带来的求知欲，能否替研究后果划出界限？",
+  "reason": "每次解释看似就要成立，另一个观察者便带来新问题。留意最后一次观察怎样改变开头的家庭记忆。",
+  "contents": [
+    "生日之夜",
+    "野外观测",
+    "林云的选择",
+    "最后的花朵"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 球状闪电",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%90%83%E7%8A%B6%E9%97%AA%E7%94%B5%22+au%3A%22%E5%88%98%E6%85%88%E6%AC%A3%22",
+      "detail": "刘慈欣同名长篇，四川科学技术出版社初版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

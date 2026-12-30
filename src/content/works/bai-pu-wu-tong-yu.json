@@ -1,0 +1,49 @@
+{
+  "id": "bai-pu-wu-tong-yu",
+  "title": "梧桐雨",
+  "authorId": "bai-pu",
+  "form": "drama",
+  "subform": "杂剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "爱情",
+    "兴亡",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "唐明皇与杨贵妃在长生殿盟誓，马嵬坡后，独宿的明皇被梧桐雨声惊醒。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "唐明皇秋夜梧桐雨"
+  ],
+  "idea": "一场宫廷悲剧在幸存者的记忆里如何变调？",
+  "reason": "从末折每次听雨读起，追索雨点怎样把一段旧日的欢娱改写成折磨。",
+  "contents": [
+    "盟誓",
+    "兵变",
+    "马嵬坡",
+    "秋夜闻雨"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "维基文库 · 梧桐雨",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%94%90%E6%98%8E%E7%9A%87%E7%A7%8B%E5%A4%9C%E6%A2%A7%E6%A1%90%E9%9B%A8",
+      "detail": "白朴《唐明皇秋夜梧桐雨》，与《长生殿》分列。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "白朴《唐明皇秋夜梧桐雨》，与《长生殿》分列。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "zh-2997e0b20a-718aefa050",
+  "title": "荒潮",
+  "authorId": "zh-2997e0b20a",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2013",
+  "topics": [
+    "技术",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "电子垃圾回收岛上，外来女工经历了一次技术事故。",
+  "idea": "先进消费品的代价在哪里落地？",
+  "reason": "废弃设备、方言和劳作流程让未来技术具有具体地理位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "回收场",
+    "宗族",
+    "米米"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 荒潮",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8D%92%E6%BD%AE%22+au%3A%22%E9%99%88%E6%A5%B8%E5%B8%86%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

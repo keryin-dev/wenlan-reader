@@ -1,0 +1,55 @@
+{
+  "id": "jorge-luis-borges-ficciones",
+  "title": "虚构集",
+  "authorId": "jorge-luis-borges",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1944",
+  "topics": [
+    "想象",
+    "阅读"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "书评、侦探故事和图书馆传说在两组小说间互相印证。",
+  "idea": "虚构也能创造自己的文献证据。",
+  "reason": "留心脚注里的书有几种存在方式，书评会在眼前变成小说。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "赫伯特·奎因的著作",
+    "分岔的时间",
+    "刀疤与证词"
+  ],
+  "originalTitle": "Ficciones",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Ficciones",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ficciones%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Fictions",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Fictions%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "Collected Fictions, Viking, 1998 · Fictions",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Andrew Hurley",
+  "englishEdition": "Collected Fictions, Viking, 1998 · Fictions",
+  "aliases": [
+    "Fictions"
+  ]
+}

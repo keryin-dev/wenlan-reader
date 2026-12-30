@@ -1,0 +1,54 @@
+{
+  "id": "andre-gide-the-counterfeiters",
+  "title": "伪币制造者",
+  "authorId": "andre-gide",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1925",
+  "topics": [
+    "创作",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "离家少年遇见正在构思同名小说的爱德华，伪币在学生间流通。",
+  "idea": "作伪也会出现在感情和叙事里。",
+  "reason": "作家的笔记与正在阅读的小说彼此质问。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家书",
+    "日记",
+    "假币"
+  ],
+  "originalTitle": "Les Faux-monnayeurs",
+  "aliases": [
+    "The Counterfeiters"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Les Faux-monnayeurs",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Les+Faux-monnayeurs%22+au%3A%22Andr%C3%A9+Gide%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Counterfeiters",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Counterfeiters%22+au%3A%22Dorothy+Bussy%22",
+      "detail": "The Counterfeiters",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Dorothy Bussy",
+  "englishEdition": "The Counterfeiters",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

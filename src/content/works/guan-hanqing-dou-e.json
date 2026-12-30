@@ -1,0 +1,44 @@
+{
+  "id": "guan-hanqing-dou-e",
+  "title": "窦娥冤",
+  "authorId": "zh-c986670440",
+  "form": "drama",
+  "subform": "杂剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "元",
+  "yearLabel": "元",
+  "topics": [
+    "正义",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "窦娥冤以窦娥遭诬、受刑和死后显灵为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "一个被冤枉的人如何把私人痛苦变成公共正义？",
+  "reason": "先从留意三桩誓愿怎样改变舞台的时间和空间入手，再看作品如何把窦娥遭诬、受刑和死后显灵写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "窦娥遭诬、受刑和死后显灵",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 窦娥冤",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%AA%A6%E5%A8%A5%E5%86%A4%22+au%3A%22%E5%85%B3%E6%B1%89%E5%8D%BF%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

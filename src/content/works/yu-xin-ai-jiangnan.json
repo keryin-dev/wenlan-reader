@@ -1,0 +1,45 @@
+{
+  "id": "yu-xin-ai-jiangnan",
+  "title": "哀江南赋",
+  "authorId": "yu-xin",
+  "form": "poetry",
+  "subform": "辞赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南北朝",
+  "yearLabel": "南北朝",
+  "topics": [
+    "历史",
+    "家国",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "庾信从梁朝覆亡写到羁留北方，把宫殿、江山、家族和个人身世编织成一篇长赋。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "故国的记忆如何在异地语言中重新获得形状？",
+  "reason": "先画赋中不断移动的地名，再回到开头“哀江南”的时间位置，观察空间怎样承载失国。",
+  "contents": [
+    "梁都旧事",
+    "江南风物",
+    "羁留北方",
+    "家国之哀"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 哀江南赋",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%93%80%E6%B1%9F%E5%8D%97%E8%B5%8B%22+au%3A%22%E5%BA%BE%E4%BF%A1%22",
+      "detail": "《昭明文选》卷三十《哀江南赋并序》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

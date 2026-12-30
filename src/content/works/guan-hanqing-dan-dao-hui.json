@@ -1,0 +1,49 @@
+{
+  "id": "guan-hanqing-dan-dao-hui",
+  "title": "单刀会",
+  "authorId": "zh-c986670440",
+  "form": "drama",
+  "subform": "杂剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "历史",
+    "侠义",
+    "怀古"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "鲁肃设宴索取荆州，关羽渡江赴会。此前两折先由旁人追叙关羽的旧事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "关大王独赴单刀会"
+  ],
+  "idea": "一个人的声名如何先于本人进入宴席？",
+  "reason": "等到关羽登场再回忆前两折的叙述，听江上唱词如何把眼前的交涉引向往日战场。",
+  "contents": [
+    "问计乔公",
+    "司马徽谈旧事",
+    "渡江",
+    "赴宴"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "维基文库 · 单刀会",
+      "url": "https://zh.wikisource.org/zh-hans/%E9%97%9C%E5%A4%A7%E7%8E%8B%E7%8D%A8%E8%B5%B4%E5%96%AE%E5%88%80%E6%9C%83",
+      "detail": "关汉卿《关大王独赴单刀会》，四折本。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "关汉卿《关大王独赴单刀会》，四折本。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

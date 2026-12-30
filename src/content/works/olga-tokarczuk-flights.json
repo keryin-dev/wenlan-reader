@@ -1,0 +1,54 @@
+{
+  "id": "olga-tokarczuk-flights",
+  "title": "云游",
+  "authorId": "olga-tokarczuk",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十一世纪",
+  "country": "波兰",
+  "yearLabel": "2007",
+  "topics": [
+    "行旅",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旅人、解剖学家与收藏者的片段散落在机场和博物馆之间。",
+  "idea": "不停移动和保存遗体都在应对消逝。",
+  "reason": "交替阅读漫游札记与器官保存史，能找到散文与小说的接缝。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "候机",
+    "标本",
+    "渡船"
+  ],
+  "originalTitle": "Bieguni",
+  "aliases": [
+    "Flights"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Bieguni",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bieguni%22+au%3A%22Olga+Tokarczuk%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Flights",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Flights%22+au%3A%22Jennifer+Croft%22",
+      "detail": "Flights",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Jennifer Croft",
+  "englishEdition": "Flights",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

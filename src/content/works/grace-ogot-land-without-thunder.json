@@ -1,0 +1,44 @@
+{
+  "id": "grace-ogot-land-without-thunder",
+  "title": "Land Without Thunder",
+  "authorId": "grace-ogot",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "肯尼亚",
+  "yearLabel": "1968",
+  "topics": [
+    "信仰",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "村庄里的人面对旱灾、病痛和祭祀要求。",
+  "idea": "集体生存的代价容易落到少数人身上。",
+  "reason": "在《雨来了》中听父亲怎样从首领变回家长。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "干旱",
+    "祭礼",
+    "亲属"
+  ],
+  "chineseTitle": "没有雨水的土地",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Land Without Thunder",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Land+Without+Thunder%22+au%3A%22Grace+Ogot%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

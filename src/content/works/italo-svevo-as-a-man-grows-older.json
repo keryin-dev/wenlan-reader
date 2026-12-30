@@ -1,0 +1,56 @@
+{
+  "id": "italo-svevo-as-a-man-grows-older",
+  "title": "老境",
+  "authorId": "italo-svevo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十九至二十世纪",
+  "country": "意大利",
+  "yearLabel": "1898",
+  "topics": [
+    "爱情",
+    "心理",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "职员兼写作者埃米利奥把同安焦利娜的关系看作无害消遣，妹妹与朋友却分别被他拖进想象。",
+  "idea": "对一段关系抱定如何开头如何收场的看法，可能使人忘了听对方已经说出的要求。",
+  "reason": "留心每次埃米利奥开始替别人描摹面容的场景，十九世纪故事里已经在摸索心理叙事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "称为消遣的关系",
+    "妹妹和朋友的生活",
+    "重新构思记忆"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Senilità",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Senilit%C3%A0%22+au%3A%22Italo+Svevo%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · As a Man Grows Older",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22As+a+Man+Grows+Older%22+au%3A%22Italo+Svevo%22",
+      "detail": "As a Man Grows Older / NYRB Classics, 2001，Beryl de Zoete 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Senilità",
+  "aliases": [
+    "衰老",
+    "As a Man Grows Older"
+  ],
+  "englishTranslator": "Beryl de Zoete",
+  "englishEdition": "As a Man Grows Older / NYRB Classics, 2001"
+}

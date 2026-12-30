@@ -1,0 +1,56 @@
+{
+  "id": "carlo-emilio-gadda-awful-mess",
+  "title": "梅鲁拉纳街那桩糊涂案",
+  "authorId": "carlo-emilio-gadda",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1957",
+  "topics": [
+    "悬疑",
+    "城市",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "罗马同一公寓楼先后发生珠宝失窃和谋杀，探员因案走访当事人和各有口音的邻居。",
+  "idea": "追求一个足以结案的说法与容纳城中人各自拥有的局部解释，可能是方向相反的工作。",
+  "reason": "搜寻人物怎样转述听来的消息，案情扩散的速度正是这部小说让词语膨胀的速度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "案件相继发生",
+    "街巷众声",
+    "追索迟迟不终结"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Quer pasticciaccio brutto de via Merulana",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Quer+pasticciaccio+brutto+de+via+Merulana%22+au%3A%22Carlo+Emilio+Gadda%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · That Awful Mess on the Via Merulana",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22That+Awful+Mess+on+the+Via+Merulana%22+au%3A%22Carlo+Emilio+Gadda%22",
+      "detail": "That Awful Mess on the Via Merulana / NYRB Classics, 2007，William Weaver 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Quer pasticciaccio brutto de via Merulana",
+  "aliases": [
+    "梅鲁拉纳街的奇案",
+    "That Awful Mess on the Via Merulana"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "That Awful Mess on the Via Merulana / NYRB Classics, 2007"
+}

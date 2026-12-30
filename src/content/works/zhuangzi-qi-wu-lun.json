@@ -1,0 +1,50 @@
+{
+  "id": "zhuangzi-qi-wu-lun",
+  "title": "齐物论",
+  "authorId": "zhuang-zi",
+  "form": "essay",
+  "subform": "哲理散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "哲思",
+    "语言",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "南郭子綦谈人籁、地籁和天籁，随后的是非之辩一直延伸到庄周与蝴蝶的梦。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "庄子·齐物论"
+  ],
+  "idea": "人用什么尺度判断别人的立场，又怎样检视这把尺度？",
+  "reason": "把开头吹过万窍的风与末尾变换身份的梦相接，再读中段关于指与马的辩难。",
+  "contents": [
+    "三籁",
+    "彼与是",
+    "朝三暮四",
+    "庄周梦蝶"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中国哲学书电子化计划 · 齐物论",
+      "url": "https://ctext.org/zhuangzi/adjustment-of-controversies/zhs",
+      "detail": "《庄子》内篇第二《齐物论》全篇，含篇末物化一段。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《庄子》内篇第二《齐物论》全篇，含篇末物化一段。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

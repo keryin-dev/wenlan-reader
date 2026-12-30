@@ -1,0 +1,73 @@
+{
+  "id": "wang-chang-ling-gui-yuan",
+  "title": "闺怨",
+  "authorId": "wang-chang-ling",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "相思",
+    "春日"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "春日登楼的女子看见路旁新柳，忽然懊悔当初劝丈夫出征。",
+  "reason": "诗只写一次忽然看见柳色，把对封侯的期待转成对眼前春光无人共度的怅惘。",
+  "lines": [
+    "闺中少妇不曾愁，",
+    "春日凝妆上翠楼。",
+    "忽见陌头杨柳色，",
+    "悔教夫壻觅封侯。"
+  ],
+  "translation": [
+    "闺中的年轻女子本没有愁绪，",
+    "春日里细细梳妆，登上翠楼。",
+    "忽然望见路边杨柳新绿，",
+    "便后悔当初劝丈夫去求取封侯。"
+  ],
+  "notes": [
+    {
+      "id": "wang-chang-ling-gui-yuan-note-1",
+      "line": 1,
+      "quote": "凝妆",
+      "text": "用心地梳妆打扮。"
+    },
+    {
+      "id": "wang-chang-ling-gui-yuan-note-2",
+      "line": 2,
+      "quote": "陌头",
+      "text": "路边。陌，田间的小路。",
+      "reading": "mò tóu"
+    },
+    {
+      "id": "wang-chang-ling-gui-yuan-note-3",
+      "line": 3,
+      "quote": "夫壻",
+      "text": "即夫婿。壻，同“婿”。",
+      "reading": "fū xù"
+    },
+    {
+      "id": "wang-chang-ling-gui-yuan-note-4",
+      "line": 3,
+      "quote": "觅封侯",
+      "text": "指从军立功，求得封赏。",
+      "reading": "mì fēng hóu"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "王昌齡 · 閨怨。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

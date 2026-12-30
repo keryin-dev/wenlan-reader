@@ -1,0 +1,43 @@
+{
+  "id": "xiao-hong-3d813ab29a",
+  "title": "生死场",
+  "authorId": "xiao-hong",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": [
+    "土地",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "东北村庄的人和牲畜经历生产、病痛与战火。",
+  "idea": "宏大历史抵达乡村时首先触及身体。",
+  "reason": "农时和生育的并置使日常暴力变得难以忽略。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "田间",
+    "产房",
+    "战事"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 生死场",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%94%9F%E6%AD%BB%E5%9C%BA%22+au%3A%22%E8%90%A7%E7%BA%A2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

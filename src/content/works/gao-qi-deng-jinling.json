@@ -1,0 +1,45 @@
+{
+  "id": "gao-qi-deng-jinling",
+  "title": "登金陵雨花台望大江",
+  "authorId": "gao-qi",
+  "form": "poetry",
+  "subform": "七言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "明初",
+  "yearLabel": "明初",
+  "topics": [
+    "怀古",
+    "登高",
+    "长江"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "登临雨花台俯瞰长江，六朝兴亡和眼前山河在高远视野中重叠。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "登高怀古如何同时写出历史的循环与当下的开阔？",
+  "reason": "先沿江天景物读，再回到六朝旧事，视线的远近变化会改变怀古的重量。",
+  "contents": [
+    "雨花台登临",
+    "大江东去",
+    "六朝旧事",
+    "眼前山河"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 登金陵雨花台望大江",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BB%E9%87%91%E9%99%B5%E9%9B%A8%E8%8A%B1%E5%8F%B0%E6%9C%9B%E5%A4%A7%E6%B1%9F%22+au%3A%22%E9%AB%98%E5%90%AF%22",
+      "detail": "高启《登金陵雨花台望大江》，见《高太史大全集》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

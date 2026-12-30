@@ -1,0 +1,50 @@
+{
+  "id": "mori-ogai-maihime",
+  "title": "舞姬",
+  "authorId": "mori-ogai",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "country": "日本",
+  "era": "十九世纪",
+  "yearLabel": "1889",
+  "topics": [
+    "爱情",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "舞姬以留学生、舞女与归国选择为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "个人感情如何被国家和职业身份重新安排？",
+  "reason": "先从比较柏林生活与归国后的自我辩解入手，再看作品如何把留学生、舞女与归国选择写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "留学生、舞女与归国选择",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 舞姫",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%88%9E%E5%A7%AB%22+au%3A%22Mori+%C5%8Cgai%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "舞姫",
+  "aliases": [
+    "舞姫"
+  ],
+  "englishTranslator": "Edward Seidensticker",
+  "englishEdition": "Selected Japanese Fiction"
+}

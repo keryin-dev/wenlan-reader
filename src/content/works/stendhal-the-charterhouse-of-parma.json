@@ -1,0 +1,54 @@
+{
+  "id": "stendhal-the-charterhouse-of-parma",
+  "title": "帕尔马修道院",
+  "authorId": "stendhal",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1839",
+  "topics": [
+    "战乱",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "法布里斯误闯滑铁卢，回国后卷入小邦宫廷斗争。",
+  "idea": "亲历历史也可能根本认不出历史。",
+  "reason": "战场上的迷路与监狱里的自由感相互颠倒。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "滑铁卢",
+    "宫廷",
+    "塔楼"
+  ],
+  "originalTitle": "La Chartreuse de Parme",
+  "aliases": [
+    "The Charterhouse of Parma"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La Chartreuse de Parme",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Chartreuse+de+Parme%22+au%3A%22Stendhal%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Charterhouse of Parma",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Charterhouse+of+Parma%22+au%3A%22Richard+Howard%22",
+      "detail": "Modern Library, The Charterhouse of Parma",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Richard Howard",
+  "englishEdition": "Modern Library, The Charterhouse of Parma",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

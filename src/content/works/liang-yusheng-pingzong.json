@@ -1,0 +1,45 @@
+{
+  "id": "liang-yusheng-pingzong",
+  "title": "萍踪侠影录",
+  "authorId": "liang-yusheng",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "侠义",
+    "历史",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "张丹枫与云蕾在明代边地和江湖恩怨中相遇，侠义与家国相互牵引。",
+  "idea": "个人恩仇如何被历史动荡重新放大？",
+  "reason": "先从边关相逢入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "边关相逢",
+    "张丹枫",
+    "云蕾",
+    "家国江湖"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 萍踪侠影录",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%90%8D%E8%B8%AA%E4%BE%A0%E5%BD%B1%E5%BD%95%22+au%3A%22%E6%A2%81%E7%BE%BD%E7%94%9F%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

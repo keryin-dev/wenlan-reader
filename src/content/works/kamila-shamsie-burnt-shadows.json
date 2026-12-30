@@ -1,0 +1,43 @@
+{
+  "id": "kamila-shamsie-burnt-shadows",
+  "title": "Burnt Shadows",
+  "authorId": "kamila-shamsie",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "巴基斯坦",
+  "yearLabel": "2009",
+  "topics": [
+    "战乱",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "长崎幸存者辗转德里和卡拉奇，见证两个家庭的聚散。",
+  "idea": "灾难会经身体和家庭记忆跨越国界。",
+  "reason": "衣服上的鸟影在几十年后仍是身份线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "长崎",
+    "德里",
+    "卡拉奇"
+  ],
+  "chineseTitle": "烧焦的影子",
+  "sources": [
+    {
+      "label": "WorldCat · Burnt Shadows",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Burnt+Shadows%22+au%3A%22Kamila+Shamsie%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

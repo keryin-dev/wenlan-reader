@@ -1,0 +1,55 @@
+{
+  "id": "orhan-pamuk-istanbul-memories-and-the-city",
+  "title": "伊斯坦布尔：一座城市的记忆",
+  "authorId": "orhan-pamuk",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "tr",
+  "era": "二十一世纪",
+  "country": "土耳其",
+  "yearLabel": "2003",
+  "topics": [
+    "城市",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家沿童年街道回看家族旧照和旅行者的图画。",
+  "idea": "私人忧愁如何成为一座城市的共同感觉。",
+  "reason": "对比外来者的版画与家中窗景，观看也有历史。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "公寓",
+    "海峡",
+    "废墟"
+  ],
+  "originalTitle": "İstanbul: Hatıralar ve Şehir",
+  "aliases": [
+    "Istanbul: Memories and the City"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · İstanbul: Hatıralar ve Şehir",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%C4%B0stanbul%3A+Hat%C4%B1ralar+ve+%C5%9Eehir%22+au%3A%22Orhan+Pamuk%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Istanbul: Memories and the City",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Istanbul%3A+Memories+and+the+City%22+au%3A%22Maureen+Freely%22",
+      "detail": "Istanbul: Memories and the City",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Maureen Freely",
+  "englishEdition": "Istanbul: Memories and the City",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

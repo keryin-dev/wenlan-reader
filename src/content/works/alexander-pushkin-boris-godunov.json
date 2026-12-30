@@ -1,0 +1,48 @@
+{
+  "id": "alexander-pushkin-boris-godunov",
+  "title": "Boris Godunov",
+  "authorId": "alexander-pushkin",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1831",
+  "topics": [
+    "王权",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "沙皇立足未稳，冒名继承人的传闻从修道院传来。",
+  "idea": "王权需要怎样的公众承认。",
+  "reason": "广场上几次群众反应一直改写宫廷里的胜负。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "修道院",
+    "宫廷",
+    "广场"
+  ],
+  "originalTitle": "Борис Годунов",
+  "englishTranslator": "Alfred Hayes",
+  "englishEdition": "Project Gutenberg #5089 · Boris Godunov: a drama in verse",
+  "chineseTitle": "鲍里斯·戈东诺夫",
+  "sources": [
+    {
+      "label": "Project Gutenberg #5089 · Boris Godunov: a drama in verse",
+      "url": "https://www.gutenberg.org/ebooks/5089",
+      "detail": "按电子版题名查阅《鲍里斯·戈东诺夫》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

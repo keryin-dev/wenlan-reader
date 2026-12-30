@@ -1,0 +1,43 @@
+{
+  "id": "amitav-ghosh-sea-of-poppies",
+  "title": "Sea of Poppies",
+  "authorId": "amitav-ghosh",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "印度",
+  "yearLabel": "2008",
+  "topics": [
+    "贸易",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "不同身份的人登上运送契约劳工的船只。",
+  "idea": "贸易会重塑人的名字与亲属关系。",
+  "reason": "船员行话让甲板成为一部活词典。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "河谷",
+    "招募",
+    "海船"
+  ],
+  "chineseTitle": "罂粟海",
+  "sources": [
+    {
+      "label": "WorldCat · Sea of Poppies",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sea+of+Poppies%22+au%3A%22Amitav+Ghosh%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

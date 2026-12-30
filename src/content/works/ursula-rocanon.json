@@ -1,0 +1,45 @@
+{
+  "id": "ursula-rocanon",
+  "title": "Rocannon’s World",
+  "authorId": "ursula-k-le-guin",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1966",
+  "topics": [
+    "远行",
+    "权力",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "星际旅行者卷入地方盟约、传说和战争，逐渐由观察者变成行动者。",
+  "idea": "知识和远行是否也带来对地方共同体的责任？",
+  "reason": "先从journey入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "journey",
+    "allied peoples",
+    "war",
+    "responsibility"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Rocannon’s World",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Rocannon%E2%80%99s+World%22+au%3A%22Ursula+K.+Le+Guin%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

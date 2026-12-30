@@ -1,0 +1,43 @@
+{
+  "id": "ngugi-wa-thiongo-a-grain-of-wheat",
+  "title": "A Grain of Wheat",
+  "authorId": "ngugi-wa-thiongo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "肯尼亚",
+  "yearLabel": "1967",
+  "topics": [
+    "罪疚",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "独立庆典前夕，村人希望独居的穆戈出面讲话。",
+  "idea": "集体需要的英雄形象会压住个人记忆。",
+  "reason": "几次倒叙让同一场告密的意义改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庆典筹备",
+    "拘禁营",
+    "坦白"
+  ],
+  "chineseTitle": "一粒麦种",
+  "sources": [
+    {
+      "label": "WorldCat · A Grain of Wheat",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Grain+of+Wheat%22+au%3A%22Ng%C5%A9g%C4%A9+wa+Thiong%E2%80%99o%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

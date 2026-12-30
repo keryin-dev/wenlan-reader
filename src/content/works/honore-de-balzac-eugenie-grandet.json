@@ -1,0 +1,48 @@
+{
+  "id": "honore-de-balzac-eugenie-grandet",
+  "title": "Eugénie Grandet",
+  "authorId": "honore-de-balzac",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1833",
+  "topics": [
+    "亲情",
+    "财富"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "索缪尔富商的独女把金币交给破产的堂弟。",
+  "idea": "同一笔钱可以传递爱也可以维系控制。",
+  "reason": "留意父女对钥匙和金子的不同触感。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "生日",
+    "赠金",
+    "继承"
+  ],
+  "originalTitle": "Eugénie Grandet",
+  "englishTranslator": "Clara Bell",
+  "englishEdition": "Standard Ebooks · Eugénie Grandet",
+  "chineseTitle": "欧也妮·葛朗台",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Eugénie Grandet",
+      "url": "https://standardebooks.org/ebooks/honore-de-balzac/eugenie-grandet/clara-bell",
+      "detail": "按电子版题名查阅《欧也妮·葛朗台》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "robert-musil-man-without-qualities",
+  "title": "没有个性的人",
+  "authorId": "robert-musil",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1930–1943",
+  "topics": [
+    "社会",
+    "权力",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "维也纳的乌尔里希加入筹备国家庆典的委员会，同时尝试和妹妹重新说明怎样生活。作品未完成。",
+  "idea": "有能力想到某事原可不同，既让人看见社会的虚构成分，也延长了迈出行动一步的犹疑。",
+  "reason": "对照筹办庆典的段落与只有兄妹两人谈话之处，每一种推论会顺着参会者人数发展出不同的语言。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庆典筹备",
+    "帝国各方聚谈",
+    "妹妹与另一种生活设想"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Der Mann ohne Eigenschaften",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+Mann+ohne+Eigenschaften%22+au%3A%22Robert+Musil%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Man Without Qualities",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Man+Without+Qualities%22+au%3A%22Robert+Musil%22",
+      "detail": "The Man Without Qualities / Knopf, 1995，Sophie Wilkins、Burton Pike 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Der Mann ohne Eigenschaften",
+  "aliases": [
+    "没有特性的人",
+    "The Man Without Qualities"
+  ],
+  "englishTranslator": "Sophie Wilkins、Burton Pike",
+  "englishEdition": "The Man Without Qualities / Knopf, 1995"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "arthur-schnitzler-dream-story",
+  "title": "梦的故事",
+  "authorId": "arthur-schnitzler",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九至二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1926",
+  "topics": [
+    "婚姻",
+    "梦境",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "医生夫妇交换曾经隐瞒的欲望，丈夫深夜出诊并闯入陌生人的蒙面聚会，妻子醒后告诉他一场长梦。",
+  "idea": "在亲密关系里，坦诚并不保证两种经历可以被对方的眼光准确解释。",
+  "reason": "先读几个近乎梦境的夜游场景，再读结构清晰的梦的复述，叙事把两者的可信度悄悄对调。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "夫妻互告隐情",
+    "戴面具的聚会",
+    "天明讲梦"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Traumnovelle",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Traumnovelle%22+au%3A%22Arthur+Schnitzler%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Dream Story",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Dream+Story%22+au%3A%22Arthur+Schnitzler%22",
+      "detail": "Dream Story / Penguin Classics, 1999，J. M. Q. Davies 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Traumnovelle",
+  "aliases": [
+    "梦小说",
+    "Dream Story"
+  ],
+  "englishTranslator": "J. M. Q. Davies",
+  "englishEdition": "Dream Story / Penguin Classics, 1999",
+  "catalogReason": "novella"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gao-qi-mei-hua",
+  "title": "梅花九首",
+  "authorId": "gao-qi",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "明初",
+  "country": "中国",
+  "yearLabel": "明初",
+  "topics": [
+    "咏物",
+    "审美",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "九首七律将梅花移到雪山、月林、溪桥与故园之间，赏花的人也随景而变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "同一种花怎样在不同的观看距离里拥有不同身世？",
+  "reason": "从首篇的雪与月出发，记下每次出现的人物和器物，看典故如何改变画面中的冷暖。",
+  "contents": [
+    "雪中高士",
+    "月下美人",
+    "溪桥与故园"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 梅花九首",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%A2%85%E8%8A%B1%E4%B9%9D%E9%A6%96",
+      "detail": "高启《梅花九首》，见《高太史大全集》。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "高启《梅花九首》，见《高太史大全集》。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

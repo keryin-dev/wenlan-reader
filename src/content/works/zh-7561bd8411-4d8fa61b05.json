@@ -1,0 +1,43 @@
+{
+  "id": "zh-7561bd8411-4d8fa61b05",
+  "title": "世纪末的华丽",
+  "authorId": "zh-7561bd8411",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1990",
+  "topics": [
+    "城市",
+    "感官"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "模特、电影工作者和都市青年在消费与亲密关系间穿行。",
+  "idea": "感官的精细能否留住变动的生活？",
+  "reason": "先看同名篇怎样罗列颜色，再留意颜色何时取代了人物的语言。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "时装",
+    "色谱",
+    "失去"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 世纪末的华丽",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%96%E7%BA%AA%E6%9C%AB%E7%9A%84%E5%8D%8E%E4%B8%BD%22+au%3A%22%E6%9C%B1%E5%A4%A9%E6%96%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

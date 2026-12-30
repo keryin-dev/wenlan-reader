@@ -1,0 +1,43 @@
+{
+  "id": "olaf-stapledon-star-maker",
+  "title": "Star Maker",
+  "authorId": "olaf-stapledon",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1937",
+  "topics": [
+    "哲思",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个望星的普通人踏上精神远游，意识不断与异星生命连接。",
+  "idea": "共同意识能理解创造者的目的多少？",
+  "reason": "单数的我何时变成我们，恰好标示宇宙结构的变化。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山坡",
+    "群体心灵",
+    "创造者"
+  ],
+  "chineseTitle": "造星主",
+  "sources": [
+    {
+      "label": "WorldCat · Star Maker",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Star+Maker%22+au%3A%22Olaf+Stapledon%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

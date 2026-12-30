@@ -1,0 +1,46 @@
+{
+  "id": "charlotte-perkins-gilman-the-yellow-wallpaper",
+  "title": "The Yellow Wallpaper",
+  "authorId": "charlotte-perkins-gilman",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1892",
+  "topics": [
+    "疾病",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "接受静养的女人偷写日记，越来越在意墙纸背后的图形。",
+  "idea": "被禁止工作的头脑怎样另造一份工作？",
+  "reason": "日记越来越短，图案反而越来越复杂。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "房间",
+    "日记",
+    "墙面"
+  ],
+  "chineseTitle": "黄色墙纸",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #1952 · The Yellow Wallpaper",
+      "url": "https://www.gutenberg.org/ebooks/1952",
+      "detail": "按电子版题名查阅《黄色墙纸》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

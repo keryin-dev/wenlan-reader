@@ -1,0 +1,44 @@
+{
+  "id": "zheng-xie-nande-hutu",
+  "title": "难得糊涂",
+  "authorId": "zheng-xie",
+  "form": "essay",
+  "subform": "题跋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清",
+  "yearLabel": "清",
+  "topics": [
+    "人生",
+    "修身",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "这句题壁语在清代士人文化中流传甚广，把看透世事与保留余地并置在一句格言里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "“糊涂”是逃避判断，还是在复杂处境中保留行动空间？",
+  "reason": "把题字当作书法、格言和自我保护三种文本分别读。",
+  "contents": [
+    "题壁语境",
+    "聪明与糊涂",
+    "难得与可贵"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 难得糊涂",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%9A%BE%E5%BE%97%E7%B3%8A%E6%B6%82%22+au%3A%22%E9%83%91%E7%87%AE%22",
+      "detail": "郑燮题字及相关题跋的汇编题名，具体版本需按馆藏核对。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

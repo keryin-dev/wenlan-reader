@@ -1,0 +1,51 @@
+{
+  "id": "tanizaki-key",
+  "title": "The Key",
+  "authorId": "junichiro-tanizaki",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "country": "日本",
+  "era": "二十世纪",
+  "yearLabel": "1956",
+  "topics": [
+    "婚姻",
+    "欲望",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "夫妻通过未必会被读到的日记安排欲望和嫉妒，私人书写变成表演。",
+  "idea": "亲密关系如何通过被设计的书写互相操纵？",
+  "reason": "先从diaries入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "diaries",
+    "marriage",
+    "desire",
+    "performance"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Kagi",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kagi%22+au%3A%22Jun%E2%80%99ichir%C5%8D+Tanizaki%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Kagi",
+  "aliases": [
+    "Kagi"
+  ],
+  "englishTranslator": "Howard Hibbett",
+  "englishEdition": "The Key, 1960"
+}

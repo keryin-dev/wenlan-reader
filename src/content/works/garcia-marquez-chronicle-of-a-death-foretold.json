@@ -1,0 +1,55 @@
+{
+  "id": "garcia-marquez-chronicle-of-a-death-foretold",
+  "title": "一桩事先张扬的凶杀案",
+  "authorId": "garcia-marquez",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "哥伦比亚",
+  "yearLabel": "1981",
+  "topics": [
+    "罪疚",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "多年后，叙述人重访一桩全镇几乎都预先知情的谋杀。",
+  "idea": "分散的知情者怎样逃开责任。",
+  "reason": "开篇已知结局，每份新证词却令时间线更难缝合。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "码头",
+    "警告的传递",
+    "关上的门"
+  ],
+  "originalTitle": "Crónica de una muerte anunciada",
+  "aliases": [
+    "Chronicle of a Death Foretold"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Crónica de una muerte anunciada",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cr%C3%B3nica+de+una+muerte+anunciada%22+au%3A%22Gabriel+Garc%C3%ADa+M%C3%A1rquez%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Chronicle of a Death Foretold",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Chronicle+of+a+Death+Foretold%22+au%3A%22Gregory+Rabassa%22",
+      "detail": "Chronicle of a Death Foretold",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Gregory Rabassa",
+  "englishEdition": "Chronicle of a Death Foretold",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

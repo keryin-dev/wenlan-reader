@@ -1,0 +1,54 @@
+{
+  "id": "stanisaw-lem-the-invincible",
+  "title": "无敌号",
+  "authorId": "stanisaw-lem",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1964",
+  "topics": [
+    "科学",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "飞船在陌生行星寻找失事同伴。",
+  "idea": "演化未必以智慧为终点。",
+  "reason": "先前无害的环境描写在结尾值得重新检验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "废船",
+    "黑云",
+    "独行"
+  ],
+  "originalTitle": "Niezwyciężony",
+  "aliases": [
+    "The Invincible"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Niezwyciężony",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Niezwyci%C4%99%C5%BCony%22+au%3A%22Stanis%C5%82aw+Lem%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Invincible",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Invincible%22+au%3A%22Antonia+Lloyd-Jones%22",
+      "detail": "MIT Press, The Invincible",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Antonia Lloyd-Jones",
+  "englishEdition": "MIT Press, The Invincible",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "zhang-ai-ling-1e499c9c23",
+  "title": "沉香屑·第一炉香",
+  "authorId": "zhang-ai-ling",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1943",
+  "topics": [
+    "贫困",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "葛薇龙住进香港姑母家，希望得到继续上学的资助。",
+  "idea": "欲望能够被一个环境慢慢教会。",
+  "reason": "衣柜里准备好的新衣服比任何警告更早透露交易条件。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山宅",
+    "衣柜",
+    "舞会"
+  ],
+  "aliases": [
+    "第一炉香"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 沉香屑·第一炉香",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B2%89%E9%A6%99%E5%B1%91%C2%B7%E7%AC%AC%E4%B8%80%E7%82%89%E9%A6%99%22+au%3A%22%E5%BC%A0%E7%88%B1%E7%8E%B2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

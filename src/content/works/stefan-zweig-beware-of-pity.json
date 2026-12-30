@@ -1,0 +1,56 @@
+{
+  "id": "stefan-zweig-beware-of-pity",
+  "title": "心灵的焦灼",
+  "authorId": "stefan-zweig",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1939",
+  "topics": [
+    "伦理",
+    "欲望",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻骑兵军官无意冒犯一位不能行走的富家女，因心怀愧疚持续来访，逐渐答应超出本意的事。",
+  "idea": "不能忍受看到别人的痛苦，有时会促使帮助者尽快作出承诺，从而忽视对方的真实处境。",
+  "reason": "辨别医生谈慢慢建立信任的地方与青年当场急于答应的反差，节奏差异会推动情节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "宴会错误邀舞",
+    "探访和医治传闻",
+    "离别行动的后果"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Ungeduld des Herzens",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ungeduld+des+Herzens%22+au%3A%22Stefan+Zweig%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Beware of Pity",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Beware+of+Pity%22+au%3A%22Stefan+Zweig%22",
+      "detail": "Beware of Pity / Pushkin Press, 2011，Anthea Bell 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Ungeduld des Herzens",
+  "aliases": [
+    "当心怜悯",
+    "Beware of Pity"
+  ],
+  "englishTranslator": "Anthea Bell",
+  "englishEdition": "Beware of Pity / Pushkin Press, 2011"
+}

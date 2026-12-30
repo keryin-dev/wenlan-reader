@@ -1,0 +1,45 @@
+{
+  "id": "shakespeare-othello",
+  "title": "Othello",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十七世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1604",
+  "topics": [
+    "罪疚",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伊阿古用目击转述和一方手帕扭转将军对妻子的信任。",
+  "idea": "能够看见一件物证不等于能够解释它。",
+  "reason": "逐次核对谁亲眼见过手帕，便会发现确信来自几处空白。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "威尼斯",
+    "手帕",
+    "卧室"
+  ],
+  "chineseTitle": "奥赛罗",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Othello",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/othello",
+      "detail": "按电子版题名查阅《奥赛罗》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

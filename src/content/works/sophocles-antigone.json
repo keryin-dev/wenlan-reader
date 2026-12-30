@@ -1,0 +1,48 @@
+{
+  "id": "sophocles-antigone",
+  "title": "Antigone",
+  "authorId": "sophocles",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "约前441",
+  "topics": [
+    "亲情",
+    "正义"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少女冒犯禁令，决心埋葬自己的哥哥。",
+  "idea": "家族责任与城邦法令各自要求完整的忠诚。",
+  "reason": "比较姐妹开场的商量与君臣对话，反对和犹疑都有理由。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "葬礼",
+    "君令",
+    "海蒙"
+  ],
+  "originalTitle": "Ἀντιγόνη",
+  "englishTranslator": "Lewis Campbell",
+  "englishEdition": "Project Gutenberg #14484 · The Seven Plays in English Verse",
+  "chineseTitle": "安提戈涅",
+  "sources": [
+    {
+      "label": "Project Gutenberg #14484 · The Seven Plays in English Verse",
+      "url": "https://www.gutenberg.org/ebooks/14484",
+      "detail": "按电子版题名查阅《安提戈涅》，英文篇名为 Antigone。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "lu-xun-6cfbe5b46a",
+  "title": "奔月",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "信仰",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "羿猎物渐少，家中只好反复吃同一道菜。",
+  "idea": "英雄退场后仍得应付柴米与名声。",
+  "reason": "乌鸦肉炸酱面让远古神话忽然有了现代家庭的口气。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "出猎",
+    "旧徒",
+    "月亮"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 故事新编",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%95%85%E4%BA%8B%E6%96%B0%E7%BC%96%22+au%3A%22%E9%B2%81%E8%BF%85%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

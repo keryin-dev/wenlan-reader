@@ -1,0 +1,45 @@
+{
+  "id": "zh-c0e03a0d3c-3dab5d7dea",
+  "title": "阅微草堂笔记",
+  "authorId": "zh-c0e03a0d3c",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "想象",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "狐鬼故事、旅途传说与作者的考辨并置。",
+  "idea": "相信奇闻和怀疑传闻能否并存？",
+  "reason": "留心每则故事交代的消息来源，常能找到结尾议论的反面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "滦阳消夏录",
+    "如是我闻",
+    "姑妄听之"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #23817 · 閱微草堂筆記",
+      "url": "https://www.gutenberg.org/ebooks/23817",
+      "detail": "按电子版题名查阅《阅微草堂笔记》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

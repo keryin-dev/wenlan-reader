@@ -1,0 +1,45 @@
+{
+  "id": "zhang-heng-guitian",
+  "title": "归田赋",
+  "authorId": "zhang-heng",
+  "form": "essay",
+  "subform": "辞赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "东汉",
+  "yearLabel": "东汉",
+  "topics": [
+    "归隐",
+    "田园",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "张衡由仕途未遇写到仲春游赏、弹琴读书与归返蓬庐的愿望。",
+  "idea": "辞去功名的决定怎样在自然景物和日常技艺中获得形状？",
+  "reason": "从“徒临川以羡鱼”读到“纵心于物外”，追踪水、鸟、琴和书的次序。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "仕途未遇",
+    "仲春物候",
+    "游猎与自警",
+    "蓬庐读书"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 归田赋",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%BD%92%E7%94%B0%E8%B5%8B%22+au%3A%22%E5%BC%A0%E8%A1%A1%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

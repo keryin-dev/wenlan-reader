@@ -1,0 +1,45 @@
+{
+  "id": "cai-yan-bei-fen",
+  "title": "悲愤诗",
+  "authorId": "cai-yan",
+  "form": "poetry",
+  "subform": "五言古诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "东汉末",
+  "yearLabel": "东汉末",
+  "topics": [
+    "战乱",
+    "女性",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗中从乱离、掳掠和异乡婚姻写到归汉与亲子分离，个人声音穿过汉末战争的废墟。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "战争如何同时改变一个人的身份、语言和母子关系？",
+  "reason": "把被掳后的生活细节与归汉后的离别并读，避免只把它当作苦难的概述。",
+  "contents": [
+    "乱离与被掳",
+    "异乡婚姻",
+    "归汉",
+    "母子分离"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 悲愤诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%82%B2%E6%84%A4%E8%AF%97%22+au%3A%22%E8%94%A1%E6%96%87%E5%A7%AC%22",
+      "detail": "《后汉书》载蔡琰事，《悲愤诗》篇章与署名仍有学术讨论。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

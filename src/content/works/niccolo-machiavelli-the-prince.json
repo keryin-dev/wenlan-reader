@@ -1,0 +1,64 @@
+{
+  "id": "niccolo-machiavelli-the-prince",
+  "title": "君主论",
+  "authorId": "niccolo-machiavelli",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十五至十六世纪",
+  "country": "意大利",
+  "yearLabel": "1532",
+  "topics": [
+    "王权",
+    "历史",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "以古今统治者为例，逐项分析取得政权、维持统治和应对偶然局势的方法。",
+  "idea": "不能把统治成败全归于品德或运气，策略往往要求了解人在什么条件下切换立场。",
+  "reason": "将书中狐狸和狮子的比喻放回讨论承诺的段落，再看这些意象怎样从劝告变成对读者的检验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "新君主取得权力",
+    "军队与大臣",
+    "承诺及运势"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1232 · The Prince",
+      "url": "https://www.gutenberg.org/ebooks/1232",
+      "detail": "英语版全书。W. K. Marriott 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Il Principe",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+Principe%22+au%3A%22Niccol%C3%B2+Machiavelli%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Prince",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Prince%22+au%3A%22Niccol%C3%B2+Machiavelli%22",
+      "detail": "The Prince / Project Gutenberg #1232，W. K. Marriott 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Il Principe",
+  "aliases": [
+    "The Prince"
+  ],
+  "englishTranslator": "W. K. Marriott",
+  "englishEdition": "The Prince / Project Gutenberg #1232",
+  "catalogReason": "book",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

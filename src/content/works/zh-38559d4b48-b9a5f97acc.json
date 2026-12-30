@@ -1,0 +1,43 @@
+{
+  "id": "zh-38559d4b48-b9a5f97acc",
+  "title": "冬泳",
+  "authorId": "zh-38559d4b48",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2018",
+  "topics": [
+    "城市",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "球场、河道和旧厂区里的人各自寻找重新生活的办法。",
+  "idea": "失去工作之后，什么还能让人保持自尊？",
+  "reason": "平淡对白常在临近结尾处被一次出人意料的动作打断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "冬泳",
+    "逍遥游",
+    "盘锦豹子"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 冬泳",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%86%AC%E6%B3%B3%22+au%3A%22%E7%8F%AD%E5%AE%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

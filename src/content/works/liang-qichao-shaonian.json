@@ -1,0 +1,45 @@
+{
+  "id": "liang-qichao-shaonian",
+  "title": "少年中国说",
+  "authorId": "liang-qichao",
+  "form": "essay",
+  "subform": "政论文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清末民初",
+  "yearLabel": "清末民初",
+  "topics": [
+    "家国",
+    "修辞",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "文章以少年中国和老大帝国的对照激发青年想象，排比与节奏把政治论说写成演说。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "公共语言如何把一代人的自我理解塑造成共同的未来？",
+  "reason": "标出“少年”反复出现的位置，看比喻、排比和历史判断怎样互相推进。",
+  "contents": [
+    "老大帝国",
+    "少年中国",
+    "乳虎与鹰隼",
+    "责任与未来"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 少年中国说",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B0%91%E5%B9%B4%E4%B8%AD%E5%9B%BD%E8%AF%B4%22+au%3A%22%E6%A2%81%E5%90%AF%E8%B6%85%22",
+      "detail": "梁启超《少年中国说》，初刊于《清议报》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

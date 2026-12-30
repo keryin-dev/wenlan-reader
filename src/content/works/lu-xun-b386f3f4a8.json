@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-b386f3f4a8",
+  "title": "秋夜",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "散文诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1924",
+  "topics": [
+    "夜",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "院里的枣树与夜空相对，小飞虫撞向灯火。",
+  "idea": "孤独中仍可能发生微弱的抵抗。",
+  "reason": "开头两次点数枣树，结尾又把目光交给更小的生命。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #25242 · 野草",
+      "url": "https://www.gutenberg.org/ebooks/25242",
+      "detail": "按电子版题名查阅《秋夜》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "catalogReason": "edition",
+  "edition": {
+    "type": "partial",
+    "scope": "可在《野草》电子版中按篇名阅读。"
+  },
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "枣树",
+    "小粉红花",
+    "灯罩"
+  ]
+}

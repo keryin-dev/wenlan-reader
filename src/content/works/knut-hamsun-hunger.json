@@ -1,0 +1,48 @@
+{
+  "id": "knut-hamsun-hunger",
+  "title": "Hunger",
+  "authorId": "knut-hamsun",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1890",
+  "topics": [
+    "贫困",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "无名写作者在克里斯蒂安尼亚街头找钱买饭。",
+  "idea": "自尊怎样妨碍人接受帮助。",
+  "reason": "从发明一个词到无法完成一篇稿子，饥饿改变了句子的速度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "典当",
+    "编辑部",
+    "港口"
+  ],
+  "originalTitle": "Sult",
+  "englishTranslator": "George Egerton",
+  "englishEdition": "Standard Ebooks · Hunger",
+  "chineseTitle": "饥饿",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Hunger",
+      "url": "https://standardebooks.org/ebooks/knut-hamsun/hunger/george-egerton",
+      "detail": "按电子版题名查阅《饥饿》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

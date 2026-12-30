@@ -1,0 +1,50 @@
+{
+  "id": "nguyen-du-kim-vankieu",
+  "title": "金云翘传",
+  "authorId": "nguyen-du",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "zh",
+  "originalLanguage": "vi",
+  "country": "越南",
+  "era": "十九世纪",
+  "yearLabel": "1820",
+  "topics": [
+    "爱情",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "金云翘传以翠翘在家庭、买卖、婚姻和流离中反复失去与重获命运为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "才情和女性身体为何成为家族债务的抵押？",
+  "reason": "先从沿卖身、漂泊和重逢的曲折读入手，再看作品如何把翠翘在家庭、买卖、婚姻和流离中反复失去与重获命运写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "翠翘在家庭、买卖、婚姻和流离中反复失去与重获命运",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Truyện Kiều",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Truy%E1%BB%87n+Ki%E1%BB%81u%22+au%3A%22Nguy%E1%BB%85n+Du%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为vi，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Truyện Kiều",
+  "aliases": [
+    "Truyện Kiều"
+  ],
+  "englishTranslator": "Various translators",
+  "englishEdition": "Collected English translation"
+}

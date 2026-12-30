@@ -1,0 +1,45 @@
+{
+  "id": "su-shi-19a14ccefc",
+  "title": "东坡志林",
+  "authorId": "su-shi",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "北宋",
+  "country": "中国",
+  "yearLabel": "北宋",
+  "topics": [
+    "行旅",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "记旅途、梦境、饮食、朋友和随时生出的议论。",
+  "idea": "片刻兴会如何留下完整的个人声音？",
+  "reason": "将熟悉的承天寺夜游放回一组记游小品，短句的收束各有不同。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "记游",
+    "梦寐",
+    "人物"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24114 · 東坡志林",
+      "url": "https://www.gutenberg.org/ebooks/24114",
+      "detail": "按电子版题名查阅《东坡志林》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

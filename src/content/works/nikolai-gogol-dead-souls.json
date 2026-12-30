@@ -1,0 +1,48 @@
+{
+  "id": "nikolai-gogol-dead-souls",
+  "title": "Dead Souls",
+  "authorId": "nikolai-gogol",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1842",
+  "topics": [
+    "讽刺",
+    "财富"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乞乞科夫四处收购户籍上仍然在世的亡故农奴。",
+  "idea": "把人登记成数字就能凭空生出财富。",
+  "reason": "地主对同一桩交易的反应拼出各自的精神肖像。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "县城",
+    "买卖",
+    "谣言"
+  ],
+  "originalTitle": "Мёртвые души",
+  "englishTranslator": "D. J. Hogarth",
+  "englishEdition": "Project Gutenberg #1081 · Dead Souls",
+  "chineseTitle": "死魂灵",
+  "sources": [
+    {
+      "label": "Project Gutenberg #1081 · Dead Souls",
+      "url": "https://www.gutenberg.org/ebooks/1081",
+      "detail": "按电子版题名查阅《死魂灵》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

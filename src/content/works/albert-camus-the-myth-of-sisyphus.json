@@ -1,0 +1,55 @@
+{
+  "id": "albert-camus-the-myth-of-sisyphus",
+  "title": "西西弗神话",
+  "authorId": "albert-camus",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1942",
+  "topics": [
+    "哲思",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者从生活是否值得继续的疑问谈到演员、创作者和推石者。",
+  "idea": "在缺乏终极答案时人怎样选择行动。",
+  "reason": "末篇将注意力放在下山的一刻，神话因停顿而改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "荒诞推理",
+    "创作",
+    "下山"
+  ],
+  "originalTitle": "Le Mythe de Sisyphe",
+  "aliases": [
+    "The Myth of Sisyphus"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Le Mythe de Sisyphe",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Le+Mythe+de+Sisyphe%22+au%3A%22Albert+Camus%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Myth of Sisyphus",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Myth+of+Sisyphus%22+au%3A%22Justin+O%E2%80%99Brien%22",
+      "detail": "The Myth of Sisyphus and Other Essays",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Justin O’Brien",
+  "englishEdition": "The Myth of Sisyphus and Other Essays",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

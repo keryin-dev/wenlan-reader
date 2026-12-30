@@ -1,0 +1,43 @@
+{
+  "id": "zh-c16227ba20-ec98e43d20",
+  "title": "游园惊梦",
+  "authorId": "zh-c16227ba20",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1966",
+  "topics": [
+    "音乐",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "钱夫人在一场宴会上听曲，眼前的人与旧日人物逐渐重叠。",
+  "idea": "往事可以在熟悉的曲牌里重新占据现在。",
+  "reason": "按座次认清人物，再听几次称呼的滑动，便能跟上意识转换。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "赴宴",
+    "点曲",
+    "失声"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 台北人",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8F%B0%E5%8C%97%E4%BA%BA%22+au%3A%22%E7%99%BD%E5%85%88%E5%8B%87%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

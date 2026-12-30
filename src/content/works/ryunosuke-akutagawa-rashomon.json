@@ -1,0 +1,55 @@
+{
+  "id": "ryunosuke-akutagawa-rashomon",
+  "title": "罗生门",
+  "authorId": "ryunosuke-akutagawa",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1915",
+  "topics": [
+    "伦理",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "被解雇的仆役在破门楼里看到老妇拔死人头发。",
+  "idea": "苦境中的自辩也会成为伤害他人的理由。",
+  "reason": "老妇的说辞刚落便被仆役挪用，转折就在两句对白之间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雨中的门",
+    "楼上",
+    "去向"
+  ],
+  "originalTitle": "羅生門",
+  "aliases": [
+    "Rashōmon"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 羅生門",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BE%85%E7%94%9F%E9%96%80%22+au%3A%22Ry%C5%ABnosuke+Akutagawa%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Rashōmon",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Rash%C5%8Dmon%22+au%3A%22Takashi+Kojima%22",
+      "detail": "Rashomon and Other Stories, Tuttle",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Takashi Kojima",
+  "englishEdition": "Rashomon and Other Stories, Tuttle",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

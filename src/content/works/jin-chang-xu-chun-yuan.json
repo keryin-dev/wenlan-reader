@@ -1,0 +1,65 @@
+{
+  "id": "jin-chang-xu-chun-yuan",
+  "title": "春怨",
+  "authorId": "jin-chang-xu",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "相思",
+    "春日"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一个女子要赶走枝头黄莺，好让自己在梦里去辽西相会。",
+  "reason": "从一声赶鸟写到辽西，诗句每转一次，读者才知道上一句何以发生。",
+  "lines": [
+    "打起黄莺儿，",
+    "莫教枝上啼。",
+    "啼时惊妾梦，",
+    "不得到辽西。"
+  ],
+  "translation": [
+    "快把黄莺儿赶开，",
+    "别让它在枝头啼叫。",
+    "它一叫就会惊醒我的好梦，",
+    "我便到不了梦中的辽西。"
+  ],
+  "notes": [
+    {
+      "id": "jin-chang-xu-chun-yuan-note-1",
+      "line": 0,
+      "quote": "打起",
+      "text": "把鸟赶得飞起来。"
+    },
+    {
+      "id": "jin-chang-xu-chun-yuan-note-2",
+      "line": 1,
+      "quote": "莫教",
+      "text": "别让。",
+      "reading": "mò jiào"
+    },
+    {
+      "id": "jin-chang-xu-chun-yuan-note-3",
+      "line": 3,
+      "quote": "辽西",
+      "text": "今辽宁西部一带，唐诗中常用作征人戍守的边地。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "金昌緒 · 春怨。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

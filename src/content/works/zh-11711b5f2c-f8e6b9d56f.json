@@ -1,0 +1,43 @@
+{
+  "id": "zh-11711b5f2c-f8e6b9d56f",
+  "title": "寄小读者",
+  "authorId": "zh-11711b5f2c",
+  "form": "essay",
+  "subform": "书信集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "行旅",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "写给孩子的通信从启程、海上生活延伸到异乡养病。",
+  "idea": "书信怎样把远行变成共同体验？",
+  "reason": "结尾的问候让一群想象中的读者在每次旅行里都有位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "出发",
+    "海上",
+    "病榻"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 寄小读者",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%84%E5%B0%8F%E8%AF%BB%E8%80%85%22+au%3A%22%E5%86%B0%E5%BF%83%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

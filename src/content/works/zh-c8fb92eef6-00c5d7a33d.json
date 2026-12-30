@@ -1,0 +1,49 @@
+{
+  "id": "zh-c8fb92eef6-00c5d7a33d",
+  "title": "没有纽扣的红衬衫",
+  "authorId": "zh-c8fb92eef6",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1983",
+  "topics": [
+    "女性",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "安静给妹妹安然带回一件红衬衫。面对十六岁的妹妹在学校里的种种选择，做姐姐的渐渐开始反省自己。",
+  "idea": "成人出于好意教给孩子的处世经验，会不会教会她掩饰？",
+  "reason": "从穿衣到评选三好学生，安然一次次追问姐姐的理由。原先负责评判的成年人，也成了被观察的人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "衬衫",
+    "评选",
+    "姐妹"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "中国作家网 · 《没有纽扣的红衬衫》的传播与影响",
+      "url": "https://www.chinawriter.com.cn/n1/2019/0920/c427894-31363220.html",
+      "detail": "首刊于《十月》1983 年第 2 期。",
+      "type": "reference"
+    },
+    {
+      "label": "WorldCat · 没有纽扣的红衬衫",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B2%A1%E6%9C%89%E7%BA%BD%E6%89%A3%E7%9A%84%E7%BA%A2%E8%A1%AC%E8%A1%AB%22+au%3A%22%E9%93%81%E5%87%9D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

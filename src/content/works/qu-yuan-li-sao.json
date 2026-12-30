@@ -1,0 +1,47 @@
+{
+  "id": "qu-yuan-li-sao",
+  "title": "离骚",
+  "authorId": "qu-yuan",
+  "form": "poetry",
+  "subform": "抒情长诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "品格",
+    "家国",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗人从出生、命名与自我修养写起，失意后问卜求女，驾车遨游而回望故乡。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "离开故国以求知遇，与留守所珍视的价值，能否两全？",
+  "reason": "读到远游尽头再回头看开篇的命名，留意香草、衣饰和马匹怎样替诗人表达取舍。",
+  "contents": [
+    "自叙世系",
+    "香草与谗言",
+    "上下求索",
+    "临睨旧乡"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "epic",
+  "sources": [
+    {
+      "label": "维基文库 · 离骚",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=9685531",
+      "detail": "《楚辞·离骚》全篇，参看所列修订中的异文与注记。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《楚辞·离骚》全篇，参看所列修订中的异文与注记。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

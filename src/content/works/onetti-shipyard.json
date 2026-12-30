@@ -1,0 +1,50 @@
+{
+  "id": "onetti-shipyard",
+  "title": "造船厂",
+  "authorId": "juan-carlos-onetti",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "country": "乌拉圭",
+  "era": "二十世纪",
+  "yearLabel": "1961",
+  "topics": [
+    "荒诞",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "造船厂以破败造船厂里的重返者靠一套虚假的经营计划维持希望为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "工作和制度的空壳为何仍能支配人的生活？",
+  "reason": "先从比较账本、废墟和人物自我说服入手，再看作品如何把破败造船厂里的重返者靠一套虚假的经营计划维持希望写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "破败造船厂里的重返者靠一套虚假的经营计划维持希望",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · El astillero",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+astillero%22+au%3A%22Juan+Carlos+Onetti%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "El astillero",
+  "aliases": [
+    "El astillero"
+  ],
+  "englishTranslator": "Edith Grossman",
+  "englishEdition": "Modern Spanish and Latin American Fiction"
+}

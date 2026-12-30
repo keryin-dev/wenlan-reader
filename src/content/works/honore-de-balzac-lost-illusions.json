@@ -1,0 +1,48 @@
+{
+  "id": "honore-de-balzac-lost-illusions",
+  "title": "Lost Illusions",
+  "authorId": "honore-de-balzac",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1837–1843",
+  "topics": [
+    "创作",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "外省诗人吕西安来到巴黎，在出版与报界谋出路。",
+  "idea": "作品的声望也有生产成本。",
+  "reason": "从纸张的制造到书评的买卖，小说追出文字的整条交易链。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "印刷所",
+    "报馆",
+    "返乡"
+  ],
+  "originalTitle": "Illusions perdues",
+  "englishTranslator": "Ellen Marriage",
+  "englishEdition": "Standard Ebooks · Lost Illusions",
+  "chineseTitle": "幻灭",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Lost Illusions",
+      "url": "https://standardebooks.org/ebooks/honore-de-balzac/lost-illusions/ellen-marriage",
+      "detail": "按电子版题名查阅《幻灭》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

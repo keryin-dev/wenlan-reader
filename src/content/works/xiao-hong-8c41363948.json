@@ -1,0 +1,43 @@
+{
+  "id": "xiao-hong-8c41363948",
+  "title": "回忆鲁迅先生",
+  "authorId": "xiao-hong",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1939",
+  "topics": [
+    "友情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从走路、吃饭、待客等琐事写鲁迅晚年的日常。",
+  "idea": "一个人的风度可以从最细小的待人动作中复原。",
+  "reason": "不按功业编年的片段留下了鲁迅的声音和步子。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "笑声",
+    "饭桌",
+    "深夜"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 回忆鲁迅先生",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%9B%9E%E5%BF%86%E9%B2%81%E8%BF%85%E5%85%88%E7%94%9F%22+au%3A%22%E8%90%A7%E7%BA%A2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

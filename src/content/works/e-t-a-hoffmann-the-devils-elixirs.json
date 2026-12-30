@@ -1,0 +1,55 @@
+{
+  "id": "e-t-a-hoffmann-the-devils-elixirs",
+  "title": "魔鬼的灵药",
+  "authorId": "e-t-a-hoffmann",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1815–1816",
+  "topics": [
+    "悬疑",
+    "身份",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "修士梅达杜斯离开修道院后被当成另一个人，旅途中的面孔、罪行和手稿使家世难以判定。",
+  "idea": "把欲望说成外物引发的诱惑，并不会使人在混乱中做下的选择消失。",
+  "reason": "为看似重复的出场者分别记下服装与叙事来源，哥特式惊异背后有一套可以核查的家族线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "灵药与出走",
+    "替身身份",
+    "辨认家史与罪责"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die Elixiere des Teufels",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Elixiere+des+Teufels%22+au%3A%22E.+T.+A.+Hoffmann%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Devil’s Elixirs",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Devil%E2%80%99s+Elixirs%22+au%3A%22E.+T.+A.+Hoffmann%22",
+      "detail": "The Devil’s Elixirs / Calder, 1963，Ronald Taylor 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Die Elixiere des Teufels",
+  "aliases": [
+    "The Devil’s Elixirs"
+  ],
+  "englishTranslator": "Ronald Taylor",
+  "englishEdition": "The Devil’s Elixirs / Calder, 1963"
+}

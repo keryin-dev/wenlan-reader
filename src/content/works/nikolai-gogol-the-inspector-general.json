@@ -1,0 +1,48 @@
+{
+  "id": "nikolai-gogol-the-inspector-general",
+  "title": "The Inspector-General",
+  "authorId": "nikolai-gogol",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1836",
+  "topics": [
+    "讽刺",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "县城官员把潦倒的旅客错当成秘密巡察使。",
+  "idea": "集体自保把猜测变成事实。",
+  "reason": "看谣言一路添上细节，再看终场全体静止的反差。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "误认",
+    "馈赠",
+    "来信"
+  ],
+  "originalTitle": "Ревизор",
+  "englishTranslator": "Thomas Seltzer",
+  "englishEdition": "Project Gutenberg #3735 · The Inspector-General",
+  "chineseTitle": "钦差大臣",
+  "sources": [
+    {
+      "label": "Project Gutenberg #3735 · The Inspector-General",
+      "url": "https://www.gutenberg.org/ebooks/3735",
+      "detail": "按电子版题名查阅《钦差大臣》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

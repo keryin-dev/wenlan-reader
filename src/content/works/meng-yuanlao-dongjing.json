@@ -1,0 +1,44 @@
+{
+  "id": "meng-yuanlao-dongjing",
+  "title": "东京梦华录",
+  "authorId": "zh-44dfab8e65",
+  "form": "essay",
+  "subform": "城市笔记",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南宋",
+  "yearLabel": "北宋",
+  "topics": [
+    "城市",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "东京梦华录以汴京街市、节令、饮食和宫廷仪式为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "城市记忆如何通过声音、食物和人流保存下来？",
+  "reason": "先从按春日游观、夜市和节庆重建城市节奏入手，再看作品如何把汴京街市、节令、饮食和宫廷仪式写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "汴京街市、节令、饮食和宫廷仪式",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 东京梦华录",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%9C%E4%BA%AC%E6%A2%A6%E5%8D%8E%E5%BD%95%22+au%3A%22%E5%AD%9F%E5%85%83%E8%80%81%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "hugo-ninety-three",
+  "title": "九三年",
+  "authorId": "hugo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1874",
+  "topics": [
+    "战乱",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旺代战事中，三位敌友难分的人面对被困的孩子。",
+  "idea": "忠于原则是否容得下宽恕。",
+  "reason": "古堡图书室把儿童的游戏和成人的决断放在同处。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海上",
+    "古堡",
+    "审判"
+  ],
+  "originalTitle": "Quatrevingt-treize",
+  "aliases": [
+    "Ninety-Three"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Quatrevingt-treize",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Quatrevingt-treize%22+au%3A%22Victor+Hugo%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Ninety-Three",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ninety-Three%22+au%3A%22Frank+Lee+Benedict%22",
+      "detail": "Ninety-Three",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Frank Lee Benedict",
+  "englishEdition": "Ninety-Three",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

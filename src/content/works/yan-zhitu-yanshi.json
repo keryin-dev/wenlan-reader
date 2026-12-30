@@ -1,0 +1,44 @@
+{
+  "id": "yan-zhitu-yanshi",
+  "title": "颜氏家训",
+  "authorId": "zh-866919f1de",
+  "form": "essay",
+  "subform": "家训",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南北朝至隋",
+  "yearLabel": "北齐至隋",
+  "topics": [
+    "家庭",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "颜氏家训以治家、读书、交游和处世的经验为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "私人训诫如何保存乱世中的生活知识？",
+  "reason": "先从对读教子、勉学和涉务几篇的语气入手，再看作品如何把治家、读书、交游和处世的经验写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "治家、读书、交游和处世的经验",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 颜氏家训",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A2%9C%E6%B0%8F%E5%AE%B6%E8%AE%AD%22+au%3A%22%E9%A2%9C%E4%B9%8B%E6%8E%A8%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

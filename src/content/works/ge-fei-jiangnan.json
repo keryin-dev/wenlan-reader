@@ -1,0 +1,43 @@
+{
+  "id": "ge-fei-jiangnan",
+  "title": "江南三部曲",
+  "authorId": "zh-f6e8fee58f",
+  "form": "novel",
+  "subform": "小说系列",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2004–2011",
+  "topics": [
+    "理想社会",
+    "历史",
+    "家族"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三部长篇沿着陆秀米及其后人的经历，追踪江南几代人对理想生活的不同设想。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "乌托邦的愿望怎样从公共事业退回个人记忆？",
+  "reason": "按三部书的顺序重访花家舍，地名、风景和旧纸片会在下一代的故事中改变意义。",
+  "contents": [
+    "人面桃花",
+    "山河入梦",
+    "春尽江南"
+  ],
+  "tocLabel": "篇目",
+  "sources": [
+    {
+      "label": "WorldCat · 江南三部曲",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B1%9F%E5%8D%97%E4%B8%89%E9%83%A8%E6%9B%B2%22+au%3A%22%E6%A0%BC%E9%9D%9E%22",
+      "detail": "三卷合读，获第九届茅盾文学奖。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

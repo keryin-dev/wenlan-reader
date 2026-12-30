@@ -1,0 +1,55 @@
+{
+  "id": "jose-saramago-all-the-names",
+  "title": "所有的名字",
+  "authorId": "jose-saramago",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1997",
+  "topics": [
+    "身份",
+    "孤独",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "档案馆小职员若泽意外得到一个陌生人的登记卡，此后从文书柜一路查到学校和墓地。",
+  "idea": "登记给每个人分派一个可查的位置，错取的薄卡却可能使人认真探寻记录之外的一生。",
+  "reason": "跟着若泽的夜间走动找出档案世界的空间结构，看窄小工作间怎样通向越来越远的外部。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "登记处的细卡",
+    "查寻旧学校",
+    "出入墓地"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Todos os Nomes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Todos+os+Nomes%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · All the Names",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22All+the+Names%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "All the Names / Harcourt, 1999，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Todos os Nomes",
+  "aliases": [
+    "All the Names"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "All the Names / Harcourt, 1999"
+}

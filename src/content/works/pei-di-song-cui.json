@@ -1,0 +1,59 @@
+{
+  "id": "pei-di-song-cui",
+  "title": "送崔九",
+  "authorId": "pei-di",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "山林",
+    "归隐"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "送朋友归山时，诗人叮嘱他看遍山谷，也盼他能在那里长住。",
+  "reason": "诗人请友人把山中丘壑看尽，再用桃源典故分开长久的归隐与偶然的游观。",
+  "lines": [
+    "归山深浅去，",
+    "须尽丘壑美。",
+    "莫学武陵人，",
+    "暂游桃源里。"
+  ],
+  "translation": [
+    "回山去吧，无论走得深还是浅，",
+    "要把山谷峰峦的美景尽情看遍。",
+    "别学那个武陵人，",
+    "只在桃源里短短住一阵。"
+  ],
+  "notes": [
+    {
+      "id": "pei-di-song-cui-note-1",
+      "line": 1,
+      "quote": "丘壑",
+      "text": "山丘与沟谷，泛指山林的景致。",
+      "reading": "qiū hè"
+    },
+    {
+      "id": "pei-di-song-cui-note-2",
+      "line": 2,
+      "quote": "武陵人",
+      "text": "指陶渊明《桃花源记》中误入桃源、住了几日便离开的渔人。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "裴迪 · 崔九欲往南山馬上口號與別。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

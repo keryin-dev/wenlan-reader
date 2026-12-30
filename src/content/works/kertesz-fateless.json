@@ -1,0 +1,51 @@
+{
+  "id": "kertesz-fateless",
+  "title": "Fatelessness",
+  "authorId": "imre-kertesz",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "hu",
+  "country": "匈牙利",
+  "era": "二十世纪",
+  "yearLabel": "1975",
+  "topics": [
+    "战乱",
+    "回忆",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少年在集中营经历被叙述为一连串日常变化，挑战读者理解灾难的方式。",
+  "idea": "灾难怎样通过日常、平静的语言变得可怕？",
+  "reason": "先从deportation入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "deportation",
+    "camp",
+    "boyhood",
+    "return"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Sorstalanság",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sorstalans%C3%A1g%22+au%3A%22Imre+Kert%C3%A9sz%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Sorstalanság",
+  "aliases": [
+    "Sorstalanság"
+  ],
+  "englishTranslator": "Tim Wilkinson",
+  "englishEdition": "Fatelessness, 2004"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ray-bradbury-the-martian-chronicles",
+  "title": "The Martian Chronicles",
+  "authorId": "ray-bradbury",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1950",
+  "topics": [
+    "殖民",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "几批地球移民先后登陆火星，带去故乡的街道、习惯和冲突。",
+  "idea": "重建家园会抹掉谁的过去？",
+  "reason": "各篇之间跳跃的年份让殖民过程藏在故事的空隙里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "探险队",
+    "新镇",
+    "家庭旅行"
+  ],
+  "chineseTitle": "火星编年史",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · The Martian Chronicles",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Martian+Chronicles%22+au%3A%22Ray+Bradbury%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

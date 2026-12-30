@@ -1,0 +1,55 @@
+{
+  "id": "annie-ernaux-a-womans-story",
+  "title": "一个女人的故事",
+  "authorId": "annie-ernaux",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1987",
+  "topics": [
+    "亲情",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "母亲去世后，作者追寻她做女工、经营小店和晚年失智的岁月。",
+  "idea": "女儿怎样把母亲还给她自己生活过的社会。",
+  "reason": "与写父亲的《位置》对读，两个小店主的劳动分工格外清晰。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "女工",
+    "店面",
+    "医院"
+  ],
+  "originalTitle": "Une femme",
+  "aliases": [
+    "A Woman’s Story"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Une femme",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Une+femme%22+au%3A%22Annie+Ernaux%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · A Woman’s Story",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Woman%E2%80%99s+Story%22+au%3A%22Tanya+Leslie%22",
+      "detail": "A Woman’s Story",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Tanya Leslie",
+  "englishEdition": "A Woman’s Story",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

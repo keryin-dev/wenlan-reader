@@ -1,0 +1,44 @@
+{
+  "id": "yu-qiuyu-shanju",
+  "title": "山居笔记",
+  "authorId": "yu-qiuyu",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1990年代",
+  "topics": [
+    "历史",
+    "文学批评",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "文章从古都、书院和流放地入手，追踪士人从庙堂到边地的经历。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一座城市会怎样记住失意的过客？",
+  "reason": "把《苏东坡突围》与苏轼两篇赤壁赋对读，比较后人的传记判断和当事人的自述。",
+  "contents": [
+    "一个王朝的背影",
+    "苏东坡突围",
+    "千年庭院"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 山居笔记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B1%B1%E5%B1%85%E7%AC%94%E8%AE%B0%22+au%3A%22%E4%BD%99%E7%A7%8B%E9%9B%A8%22",
+      "detail": "余秋雨散文集，列举代表篇目。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

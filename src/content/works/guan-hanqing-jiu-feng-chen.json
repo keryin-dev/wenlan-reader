@@ -1,0 +1,49 @@
+{
+  "id": "guan-hanqing-jiu-feng-chen",
+  "title": "救风尘",
+  "authorId": "zh-c986670440",
+  "form": "drama",
+  "subform": "杂剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "女性",
+    "友情",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "宋引章婚后受虐，赵盼儿佯装愿嫁周舍，设法让他写下休书。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "赵盼儿风月救风尘"
+  ],
+  "idea": "一纸婚书让谁获得支配他人的权力？",
+  "reason": "看赵盼儿怎样一面迎合周舍的想象，一面把口头许诺变成能带上公堂的凭据。",
+  "contents": [
+    "劝婚",
+    "求救",
+    "赚休书",
+    "公堂辨认"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "维基文库 · 救风尘",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%B6%99%E7%9B%BC%E5%85%92%E9%A2%A8%E6%9C%88%E6%95%91%E9%A2%A8%E5%A1%B5",
+      "detail": "关汉卿《赵盼儿风月救风尘》，按四折读。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "关汉卿《赵盼儿风月救风尘》，按四折读。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

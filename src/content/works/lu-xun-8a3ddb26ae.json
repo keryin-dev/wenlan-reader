@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-8a3ddb26ae",
+  "title": "明天",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1920",
+  "topics": [
+    "亲情",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "单四嫂子整夜照顾发热的宝儿，等待天亮。",
+  "idea": "孤身者的希望有时只余时间的推移。",
+  "reason": "邻家的喧闹和纺车停转后的安静不断换位。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "夜守",
+    "求医",
+    "空房"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #27166 · 吶喊",
+      "url": "https://www.gutenberg.org/ebooks/27166",
+      "detail": "按电子版题名查阅《明天》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

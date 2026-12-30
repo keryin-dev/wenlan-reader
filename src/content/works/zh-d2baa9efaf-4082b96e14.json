@@ -1,0 +1,42 @@
+{
+  "id": "zh-d2baa9efaf-4082b96e14",
+  "title": "群象",
+  "authorId": "zh-d2baa9efaf",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "马来西亚",
+  "yearLabel": "1998",
+  "topics": [
+    "家族",
+    "自然"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少年深入雨林寻找舅舅，沿途听到家族与象群的传说。",
+  "idea": "人在丛林中带着怎样的历史眼光？",
+  "reason": "叠加的动植物名称逐渐使人的行动退到景物背后。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "出走",
+    "象群",
+    "旧营地"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 群象",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BE%A4%E8%B1%A1%22+au%3A%22%E5%BC%A0%E8%B4%B5%E5%85%B4%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

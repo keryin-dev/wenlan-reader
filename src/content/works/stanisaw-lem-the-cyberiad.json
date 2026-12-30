@@ -1,0 +1,55 @@
+{
+  "id": "stanisaw-lem-the-cyberiad",
+  "title": "机器人大师",
+  "authorId": "stanisaw-lem",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1965",
+  "topics": [
+    "技术",
+    "寓言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两名构造师周游各国替君王解决难题。",
+  "idea": "愿望的措辞也决定技术后果。",
+  "reason": "会写诗的机器把逻辑游戏推进韵律里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "造物",
+    "电子诗人",
+    "王国"
+  ],
+  "originalTitle": "Cyberiada",
+  "aliases": [
+    "The Cyberiad"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Cyberiada",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cyberiada%22+au%3A%22Stanis%C5%82aw+Lem%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Cyberiad",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Cyberiad%22+au%3A%22Michael+Kandel%22",
+      "detail": "The Cyberiad",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Kandel",
+  "englishEdition": "The Cyberiad",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

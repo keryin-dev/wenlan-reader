@@ -1,0 +1,43 @@
+{
+  "id": "zh-ec5a8d41b0-a50e4a85b0",
+  "title": "我与地坛",
+  "authorId": "zh-ec5a8d41b0",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1991",
+  "topics": [
+    "亲情",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "坐轮椅的青年反复进入荒园，多年后才读懂母亲寻找他的脚步。",
+  "idea": "独处如何使人逐渐认识别人的等待。",
+  "reason": "把园中各式各样的声音与母亲的沉默并读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "古园",
+    "车辙",
+    "寻找"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 我与地坛",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%88%91%E4%B8%8E%E5%9C%B0%E5%9D%9B%22+au%3A%22%E5%8F%B2%E9%93%81%E7%94%9F%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

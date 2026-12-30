@@ -1,0 +1,46 @@
+{
+  "id": "jia-yi-guo-qin-lun",
+  "title": "过秦论",
+  "authorId": "jia-yi",
+  "form": "essay",
+  "subform": "政论文组篇",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "西汉",
+  "topics": [
+    "历史",
+    "兴亡",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三篇分别追问秦何以得天下、何以失去天下，以及险固的地势为何再也守不住政权。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "取得天下的办法为什么在守成时失灵？",
+  "reason": "辨认三篇各自的发问对象，特别留意上篇铺张的兵力对比怎样让位于中篇的制度讨论。",
+  "contents": [
+    "过秦论上",
+    "过秦论中",
+    "过秦论下"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 过秦论",
+      "url": "https://zh.wikisource.org/zh-hans/%E9%81%8E%E7%A7%A6%E8%AB%96",
+      "detail": "《过秦论》上中下三篇合读，参看贾谊《新书》卷一。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《过秦论》上中下三篇合读，参看贾谊《新书》卷一。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

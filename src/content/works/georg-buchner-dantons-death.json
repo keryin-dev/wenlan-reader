@@ -1,0 +1,55 @@
+{
+  "id": "georg-buchner-dantons-death",
+  "title": "丹东之死",
+  "authorId": "georg-buchner",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1835",
+  "topics": [
+    "历史",
+    "权力",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "法国革命中丹东、罗伯斯庇尔和各派街头人物争论革命还应向哪里去，审判逐步取代辩论。",
+  "idea": "完成过共同事业的人无法共享如何结束紧急状态的判断，旧同盟因此成为彼此的敌人。",
+  "reason": "把街头的饥苦、演说词和丹东同妻子独处分别读出声，政治语调遮盖或放大了哪些处境。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "革命阵营分立",
+    "公开审判",
+    "牢中告别"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Dantons Tod",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Dantons+Tod%22+au%3A%22Georg+B%C3%BCchner%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Danton’s Death, Leonce and Lena, Woyzeck",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Danton%E2%80%99s+Death%2C+Leonce+and+Lena%2C+Woyzeck%22+au%3A%22Georg+B%C3%BCchner%22",
+      "detail": "Danton’s Death, in Danton’s Death, Leonce and Lena, Woyzeck / Oxford World’s Classics, 1993，Victor Price 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Dantons Tod",
+  "aliases": [
+    "Danton’s Death"
+  ],
+  "englishTranslator": "Victor Price",
+  "englishEdition": "Danton’s Death, in Danton’s Death, Leonce and Lena, Woyzeck / Oxford World’s Classics, 1993"
+}

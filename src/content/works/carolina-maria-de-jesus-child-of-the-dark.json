@@ -1,0 +1,55 @@
+{
+  "id": "carolina-maria-de-jesus-child-of-the-dark",
+  "title": "垃圾房",
+  "authorId": "carolina-maria-de-jesus",
+  "form": "essay",
+  "subform": "日记",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1960",
+  "topics": [
+    "贫困",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "靠拾纸谋生的母亲记下水价、饥饿、邻里和写作时间。",
+  "idea": "记录者也有权决定城市怎样被看见。",
+  "reason": "同一笔食品开支反复出现，日期让物价具有身体的尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "水龙头",
+    "废纸",
+    "孩子的饭"
+  ],
+  "originalTitle": "Quarto de despejo",
+  "aliases": [
+    "Child of the Dark"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Quarto de despejo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Quarto+de+despejo%22+au%3A%22Carolina+Maria+de+Jesus%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Child of the Dark",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Child+of+the+Dark%22+au%3A%22David+St.+Clair%22",
+      "detail": "Child of the Dark",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "David St. Clair",
+  "englishEdition": "Child of the Dark",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

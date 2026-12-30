@@ -1,0 +1,53 @@
+{
+  "id": "chekhov-dog",
+  "title": "The Lady with the Dog",
+  "authorId": "anton-chekhov",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1899",
+  "topics": [
+    "爱情",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "度假的古罗夫在雅尔塔结识一位牵着小狗的女子，回家后仍忘不了她。",
+  "idea": "对自身情感的认识，落在娴熟的自我辩护之后。",
+  "reason": "读到莫斯科的雪景时回看雅尔塔的海，场景的变换让这段关系摆脱了艳遇故事的惯例。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #13415 · The Lady with the Dog and Other Stories · The Lady with the Dog",
+      "url": "https://www.gutenberg.org/ebooks/13415",
+      "detail": "所列版本中的篇目为《带小狗的女人》。"
+    }
+  ],
+  "chineseTitle": "带小狗的女人",
+  "originalTitle": "Дама с собачкой",
+  "aliases": [
+    "带小狗的女士"
+  ],
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Project Gutenberg #13415 · The Lady with the Dog and Other Stories · The Lady with the Dog",
+  "catalogReason": "length",
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海滨初识",
+    "莫斯科日常",
+    "再会"
+  ],
+  "extentSource": "Project Gutenberg #13415 · The Lady with the Dog and Other Stories · The Lady with the Dog",
+  "rights": {
+    "text": "本站提供自行撰写的导读。外部底本的权利信息见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开外部版本阅读。"
+  }
+}

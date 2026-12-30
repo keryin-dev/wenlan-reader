@@ -1,0 +1,56 @@
+{
+  "id": "jose-saramago-blindness",
+  "title": "失明症漫记",
+  "authorId": "jose-saramago",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1995",
+  "topics": [
+    "社会",
+    "伦理",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一座城市出现带来白色视野的传染性失明，幸存者在隔离所和随后的街道里重新组织基本生活。",
+  "idea": "分配食物、路途和照护既能生长出相依规则，也可能迅速变成支配别人的杠杆。",
+  "reason": "数数使用本名的次数，再看谁会在长段对话里让出发言位置，小说用语法参与了对共同生活的观察。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "白色视野的第一天",
+    "隔离所中的求生秩序",
+    "回到城中"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Ensaio sobre a cegueira",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ensaio+sobre+a+cegueira%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Blindness",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Blindness%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "Blindness / Harcourt, 1997，Giovanni Pontiero 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Ensaio sobre a cegueira",
+  "aliases": [
+    "白色失明",
+    "Blindness"
+  ],
+  "englishTranslator": "Giovanni Pontiero",
+  "englishEdition": "Blindness / Harcourt, 1997"
+}

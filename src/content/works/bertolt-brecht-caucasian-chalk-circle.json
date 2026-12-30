@@ -1,0 +1,55 @@
+{
+  "id": "bertolt-brecht-caucasian-chalk-circle",
+  "title": "高加索灰阑记",
+  "authorId": "bertolt-brecht",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1948",
+  "topics": [
+    "亲情",
+    "正义",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "战乱中使女格鲁莎带走被舍下的孩子。几年后出身显赫的生母归来索要，由法官提出用粉笔画圈评判。",
+  "idea": "在最困难的时期持续照料一个人，比以姓名和证件确认母子关系需要更长的时间和不同的证据。",
+  "reason": "将故事外层争地与内层争子放在一起，问每一场判决依据的是谁先拥有还是谁能照料。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山谷的争议",
+    "使女带孩子远行",
+    "粉笔圈试判"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Der kaukasische Kreidekreis",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+kaukasische+Kreidekreis%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Caucasian Chalk Circle",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Caucasian+Chalk+Circle%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "The Caucasian Chalk Circle / Grove Press, 1999，James Stern、Tania Stern、W. H. Auden 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Der kaukasische Kreidekreis",
+  "aliases": [
+    "The Caucasian Chalk Circle"
+  ],
+  "englishTranslator": "James Stern、Tania Stern、W. H. Auden",
+  "englishEdition": "The Caucasian Chalk Circle / Grove Press, 1999"
+}

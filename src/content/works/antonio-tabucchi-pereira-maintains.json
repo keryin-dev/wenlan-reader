@@ -1,0 +1,56 @@
+{
+  "id": "antonio-tabucchi-pereira-maintains",
+  "title": "佩雷拉的证词",
+  "authorId": "antonio-tabucchi",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十至二十一世纪",
+  "country": "意大利",
+  "yearLabel": "1994",
+  "topics": [
+    "文学批评",
+    "权力",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "里斯本报馆的文化编辑佩雷拉只打算译文学作品，雇来一名青年撰写讣文后，稿子的政治重量开始改变。",
+  "idea": "掌握一页版面的人即使只是做份差事，仍有机会决定一个事件以后能否被人读到。",
+  "reason": "追踪每次出现佩雷拉据称如何的措辞，既是他说服自己的声音，也像有人在记录他的证词。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "安排讣文专栏",
+    "与青年作者来往",
+    "最后一版文章"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Sostiene Pereira",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sostiene+Pereira%22+au%3A%22Antonio+Tabucchi%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Pereira Maintains",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Pereira+Maintains%22+au%3A%22Antonio+Tabucchi%22",
+      "detail": "Pereira Maintains / Canongate, 2010，Patrick Creagh 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Sostiene Pereira",
+  "aliases": [
+    "佩雷拉宣称",
+    "Pereira Maintains"
+  ],
+  "englishTranslator": "Patrick Creagh",
+  "englishEdition": "Pereira Maintains / Canongate, 2010"
+}

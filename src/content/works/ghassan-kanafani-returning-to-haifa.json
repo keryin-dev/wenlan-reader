@@ -1,0 +1,55 @@
+{
+  "id": "ghassan-kanafani-returning-to-haifa",
+  "title": "重返海法",
+  "authorId": "ghassan-kanafani",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十世纪",
+  "country": "巴勒斯坦",
+  "yearLabel": "1969",
+  "topics": [
+    "家庭",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "流亡夫妇回到旧屋，遇见住在里面的另一户人家。",
+  "idea": "血缘、养育和家园的意义在同一间客厅相遇。",
+  "reason": "一件件旧家具先被辨认，最亲的人却最难辨认。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "门牌",
+    "客厅",
+    "儿子"
+  ],
+  "originalTitle": "عائد إلى حيفا",
+  "aliases": [
+    "Returning to Haifa"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · عائد إلى حيفا",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%B9%D8%A7%D8%A6%D8%AF+%D8%A5%D9%84%D9%89+%D8%AD%D9%8A%D9%81%D8%A7%22+au%3A%22Ghassan+Kanafani%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Returning to Haifa",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Returning+to+Haifa%22+au%3A%22Ghassan+Kanafani%22",
+      "detail": "Palestine’s Children",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Barbara Harlow、Karen E. Riley",
+  "englishEdition": "Palestine’s Children",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

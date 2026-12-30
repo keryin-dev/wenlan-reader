@@ -1,0 +1,44 @@
+{
+  "id": "shen-kuo-mengxi",
+  "title": "梦溪笔谈",
+  "authorId": "zh-779f763865",
+  "form": "essay",
+  "subform": "笔记",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "北宋",
+  "yearLabel": "北宋",
+  "topics": [
+    "科学",
+    "技术"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "梦溪笔谈以天文、地理、工艺和声音的观察为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "经验记录如何在文学笔记中保存科学思维？",
+  "reason": "先从比较器物条目与自然观察的叙述方式入手，再看作品如何把天文、地理、工艺和声音的观察写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "天文、地理、工艺和声音的观察",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 梦溪笔谈",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%A2%A6%E6%BA%AA%E7%AC%94%E8%B0%88%22+au%3A%22%E6%B2%88%E6%8B%AC%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "pablo-neruda-odas-elementales",
+  "title": "元素颂",
+  "authorId": "pablo-neruda",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "1954",
+  "topics": [
+    "咏物",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "洋葱、番茄和面包先后成为颂歌的对象。",
+  "idea": "寻常物件藏有集体劳动的履历。",
+  "reason": "极窄的诗行使切开果实这样的小动作也有了停顿。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "番茄",
+    "洋葱",
+    "面包"
+  ],
+  "originalTitle": "Odas elementales",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Odas elementales",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Odas+elementales%22+au%3A%22Pablo+Neruda%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Elemental Odes",
+      "url": "https://www.nypl.org/research/research-catalog/bib/b11648055/marc",
+      "detail": "Elemental Odes, Libris, 1991（三部颂歌集选译）",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Margaret Sayers Peden",
+  "englishEdition": "Elemental Odes, Libris, 1991（三部颂歌集选译）",
+  "aliases": [
+    "Elemental Odes"
+  ]
+}

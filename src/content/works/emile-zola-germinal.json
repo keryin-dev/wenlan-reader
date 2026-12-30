@@ -1,0 +1,48 @@
+{
+  "id": "emile-zola-germinal",
+  "title": "Germinal",
+  "authorId": "emile-zola",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1885",
+  "topics": [
+    "劳动",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "失业的艾蒂安进入煤矿，和工人一起经历罢工与饥饿。",
+  "idea": "集体行动的代价落在一户户人家。",
+  "reason": "矿井被写成一头吞食工人的巨兽，四季变化又赋予它另一种节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "下井",
+    "罢工",
+    "春天"
+  ],
+  "originalTitle": "Germinal",
+  "englishTranslator": "Havelock Ellis",
+  "englishEdition": "Standard Ebooks · Germinal",
+  "chineseTitle": "萌芽",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Germinal",
+      "url": "https://standardebooks.org/ebooks/emile-zola/germinal/havelock-ellis",
+      "detail": "按电子版题名查阅《萌芽》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

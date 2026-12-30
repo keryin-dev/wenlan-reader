@@ -1,0 +1,45 @@
+{
+  "id": "jiang-kui-an-xiang",
+  "title": "暗香",
+  "authorId": "jiang-kui",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南宋",
+  "yearLabel": "南宋",
+  "topics": [
+    "咏物",
+    "回忆",
+    "音乐"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旧时月色、疏影横斜和江国香气把梅花写成一段被追忆的旧游。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "咏梅如何同时写花、写人和写一段已经失去的生活？",
+  "reason": "读“何逊而今渐老”时回看词前的寻梅旧事，典故和自我形象会互相照见。",
+  "contents": [
+    "旧时月色",
+    "寻梅旧游",
+    "何逊渐老",
+    "玉人吹笛"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 暗香",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9A%97%E9%A6%99%22+au%3A%22%E5%A7%9C%E5%A4%94%22",
+      "detail": "姜夔《暗香·旧时月色》，词前小序与正文并读。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

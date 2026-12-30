@@ -1,0 +1,43 @@
+{
+  "id": "peter-carey-oscar-and-lucinda",
+  "title": "Oscar and Lucinda",
+  "authorId": "peter-carey",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "澳大利亚",
+  "yearLabel": "1988",
+  "topics": [
+    "信仰",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻牧师与玻璃厂继承人因赌局结识，押上一座玻璃教堂的命运。",
+  "idea": "信念和赌博为什么都要求跨过证据的一步？",
+  "reason": "玻璃既透明又易碎，运输教堂的困难让比喻成为真实重量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "赌桌",
+    "玻璃厂",
+    "河流"
+  ],
+  "chineseTitle": "奥斯卡与露辛达",
+  "sources": [
+    {
+      "label": "WorldCat · Oscar and Lucinda",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Oscar+and+Lucinda%22+au%3A%22Peter+Carey%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

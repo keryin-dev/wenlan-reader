@@ -1,0 +1,43 @@
+{
+  "id": "zh-36c6e7a59e-70d48ee865",
+  "title": "平原上的摩西",
+  "authorId": "zh-36c6e7a59e",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2015",
+  "topics": [
+    "城市",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "出租车旧案把警察和儿时邻居重新连在一起。",
+  "idea": "一桩悬案能保存怎样的街区记忆？",
+  "reason": "不同人物的自述各自省去一截，读者要在年代之间接线。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "艳粉街",
+    "雪夜",
+    "湖面"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 平原上的摩西",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B9%B3%E5%8E%9F%E4%B8%8A%E7%9A%84%E6%91%A9%E8%A5%BF%22+au%3A%22%E5%8F%8C%E9%9B%AA%E6%B6%9B%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

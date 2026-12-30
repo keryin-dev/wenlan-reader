@@ -1,0 +1,43 @@
+{
+  "id": "zh-8248984cac-19a50d7820",
+  "title": "像我这样的一个女子",
+  "authorId": "zh-8248984cac",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1982",
+  "topics": [
+    "爱情",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "遗体化妆师在约会前盘算要怎样说明自己的职业。",
+  "idea": "别人对死亡的恐惧会怎样进入一场恋爱？",
+  "reason": "标题里没有说出的职业到后来才补足，读者也被迫察看自己的先入之见。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "赴约",
+    "职业",
+    "姑母"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 像我这样的一个女子",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%83%8F%E6%88%91%E8%BF%99%E6%A0%B7%E7%9A%84%E4%B8%80%E4%B8%AA%E5%A5%B3%E5%AD%90%22+au%3A%22%E8%A5%BF%E8%A5%BF%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

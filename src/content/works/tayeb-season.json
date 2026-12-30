@@ -1,0 +1,50 @@
+{
+  "id": "tayeb-season",
+  "title": "北迁季节",
+  "authorId": "tayeb-salih",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "country": "苏丹",
+  "era": "二十世纪",
+  "yearLabel": "1966",
+  "topics": [
+    "迁徙",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北迁季节以苏丹村庄的叙述者回到家乡，面对一个在英国生活过的神秘邻人为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "跨文化旅行如何留下难以调和的自我分裂？",
+  "reason": "先从比较河流、村庄和伦敦的叙述视角入手，再看作品如何把苏丹村庄的叙述者回到家乡，面对一个在英国生活过的神秘邻人写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "苏丹村庄的叙述者回到家乡，面对一个在英国生活过的神秘邻人",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Season of Migration to the North",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Season+of+Migration+to+the+North%22+au%3A%22Tayeb+Salih%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为ar，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Season of Migration to the North",
+  "aliases": [
+    "Season of Migration to the North"
+  ],
+  "englishTranslator": "Denys Johnson-Davies",
+  "englishEdition": "Modern Arabic Short Stories"
+}

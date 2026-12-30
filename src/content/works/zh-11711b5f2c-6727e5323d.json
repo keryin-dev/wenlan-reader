@@ -1,0 +1,43 @@
+{
+  "id": "zh-11711b5f2c-6727e5323d",
+  "title": "繁星",
+  "authorId": "zh-11711b5f2c",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1923",
+  "topics": [
+    "童真",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "编号小诗记下母亲、童心、星夜与海的片刻印象。",
+  "idea": "短暂的感受怎样保存成长久的思想？",
+  "reason": "相邻的断章经常换了说话对象，句间留白给读者以回应的位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "星空",
+    "母亲",
+    "童心"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 繁星",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%B9%81%E6%98%9F%22+au%3A%22%E5%86%B0%E5%BF%83%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

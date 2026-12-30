@@ -1,0 +1,50 @@
+{
+  "id": "amitav-glass-palace",
+  "title": "玻璃宫",
+  "authorId": "amitav-ghosh",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "en",
+  "country": "印度",
+  "era": "二十世纪",
+  "yearLabel": "2000",
+  "topics": [
+    "殖民",
+    "家族"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "玻璃宫以缅甸、印度和马来半岛几代人的家族史跨越殖民战争为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "家族记忆如何承受帝国边界和流亡？",
+  "reason": "先从沿木材、军队和家庭照片的移动读入手，再看作品如何把缅甸、印度和马来半岛几代人的家族史跨越殖民战争写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "缅甸、印度和马来半岛几代人的家族史跨越殖民战争",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · The Glass Palace",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Glass+Palace%22+au%3A%22Amitav+Ghosh%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为en，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  },
+  "originalTitle": "The Glass Palace",
+  "aliases": [
+    "The Glass Palace"
+  ],
+  "englishTranslator": "Various translators",
+  "englishEdition": "Collected English translation"
+}

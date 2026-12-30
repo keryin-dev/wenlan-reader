@@ -1,0 +1,54 @@
+{
+  "id": "jorge-luis-borges-pierre-menard-autor-del-quijote",
+  "title": "皮埃尔·梅纳尔，堂吉诃德的作者",
+  "authorId": "jorge-luis-borges",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1939",
+  "topics": [
+    "阅读",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一位法国作家尝试重新写出塞万提斯的原句。",
+  "idea": "写作年代也在参与构成意义。",
+  "reason": "逐字相同的两段引文得到不同评语，讽刺同时指向批评家和读者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "书目清单",
+    "两次写下的同一句话"
+  ],
+  "originalTitle": "Pierre Menard, autor del Quijote",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Ficciones",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ficciones%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Pierre Menard, Author of the Quixote",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Fictions%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "Collected Fictions, Viking, 1998 · Pierre Menard, Author of the Quixote",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Andrew Hurley",
+  "englishEdition": "Collected Fictions, Viking, 1998 · Pierre Menard, Author of the Quixote",
+  "aliases": [
+    "Pierre Menard, Author of the Quixote"
+  ]
+}

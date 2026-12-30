@@ -1,0 +1,55 @@
+{
+  "id": "eka-kurniawan-man-tiger",
+  "title": "人虎",
+  "authorId": "eka-kurniawan",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "id",
+  "era": "二十一世纪",
+  "country": "印度尼西亚",
+  "yearLabel": "2004",
+  "topics": [
+    "家族",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "青年承认自己体内住着老虎，村民追问一场命案的起因。",
+  "idea": "家庭暴力如何取得神话的形状。",
+  "reason": "先写结果再逐层后退，最后一段才补足开篇的情绪。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "供词",
+    "父子",
+    "白虎"
+  ],
+  "originalTitle": "Lelaki Harimau",
+  "aliases": [
+    "Man Tiger"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Lelaki Harimau",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Lelaki+Harimau%22+au%3A%22Eka+Kurniawan%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Man Tiger",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Man+Tiger%22+au%3A%22Labodalih+Sembiring%22",
+      "detail": "Man Tiger, Verso",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Labodalih Sembiring",
+  "englishEdition": "Man Tiger, Verso",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

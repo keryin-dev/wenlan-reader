@@ -1,0 +1,43 @@
+{
+  "id": "xiao-hong-95f47c16ea",
+  "title": "牛车上",
+  "authorId": "xiao-hong",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "贫困",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "赶车途中，王婆讲起一家人的死别与艰辛。",
+  "idea": "讲述者的平淡会迫使听众重新衡量苦难。",
+  "reason": "车轮的速度与断续的问答给记忆定下节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "路遇",
+    "家人",
+    "归途"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 牛车上",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%89%9B%E8%BD%A6%E4%B8%8A%22+au%3A%22%E8%90%A7%E7%BA%A2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

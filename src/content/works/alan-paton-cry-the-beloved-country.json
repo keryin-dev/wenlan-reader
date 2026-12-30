@@ -1,0 +1,43 @@
+{
+  "id": "alan-paton-cry-the-beloved-country",
+  "title": "Cry, the Beloved Country",
+  "authorId": "alan-paton",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1948",
+  "topics": [
+    "亲情",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡村牧师前往约翰内斯堡寻找失联的儿子。",
+  "idea": "两位父亲的哀痛牵连城乡与土地的裂痕。",
+  "reason": "反复描写同一山谷的段落带有应答诗的节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山谷",
+    "寻子",
+    "返乡"
+  ],
+  "chineseTitle": "哭泣吧，亲爱的祖国",
+  "sources": [
+    {
+      "label": "WorldCat · Cry, the Beloved Country",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cry%2C+the+Beloved+Country%22+au%3A%22Alan+Paton%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

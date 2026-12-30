@@ -1,0 +1,54 @@
+{
+  "id": "bibhutibhushan-bandyopadhyay-pather-panchali",
+  "title": "大路之歌",
+  "authorId": "bibhutibhushan-bandyopadhyay",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "bn",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1929",
+  "topics": [
+    "童真",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "贫寒姐弟在村中探路，第一次望见铁路。",
+  "idea": "匮乏中也有丰盛的感官世界。",
+  "reason": "跟着孩子辨认果树和小径，再看离乡意味着什么。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "果园",
+    "火车",
+    "远行"
+  ],
+  "originalTitle": "পথের পাঁচালী",
+  "aliases": [
+    "Pather Panchali"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · পথের পাঁচালী",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E0%A6%AA%E0%A6%A5%E0%A7%87%E0%A6%B0+%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%80%22+au%3A%22Bibhutibhushan+Bandyopadhyay%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Pather Panchali",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Pather+Panchali%22+au%3A%22Bibhutibhushan+Bandyopadhyay%22",
+      "detail": "Pather Panchali, Song of the Road",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "T. W. Clark、Tarapada Mukherji",
+  "englishEdition": "Pather Panchali, Song of the Road",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

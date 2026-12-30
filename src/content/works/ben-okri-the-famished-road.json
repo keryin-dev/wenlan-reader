@@ -1,0 +1,43 @@
+{
+  "id": "ben-okri-the-famished-road",
+  "title": "The Famished Road",
+  "authorId": "ben-okri",
+  "form": "novel",
+  "subform": "魔幻现实主义",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1991",
+  "topics": [
+    "童真",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "灵童阿扎罗留在人间，陪父母穿行于贫民区与精灵世界。",
+  "idea": "降生是一场持续的选择。",
+  "reason": "同一条路反复变形，饥饿既属于身体也属于城市。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "灵童",
+    "酒馆",
+    "父亲的拳赛"
+  ],
+  "chineseTitle": "饥饿的路",
+  "sources": [
+    {
+      "label": "WorldCat · The Famished Road",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Famished+Road%22+au%3A%22Ben+Okri%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

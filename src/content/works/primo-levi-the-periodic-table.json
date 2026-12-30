@@ -1,0 +1,57 @@
+{
+  "id": "primo-levi-the-periodic-table",
+  "title": "周期表",
+  "authorId": "primo-levi",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1975",
+  "topics": [
+    "科学",
+    "劳动",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "全书以二十一种元素为各篇题名，由祖辈和化学教育写到实验失误、战时经验及一颗碳原子的行程。",
+  "idea": "在实验台学习的耐心能够迁移到见证和写作，仍须为无法由一种材料解释的事情留余地。",
+  "reason": "对比同一元素同时进入行话和故事之后的两种用途，理工方法在书里具有真实的叙事节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "元素与家族来处",
+    "实验室和求生",
+    "最后一章追踪碳"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il sistema periodico",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+sistema+periodico%22+au%3A%22Primo+Levi%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Periodic Table",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Periodic+Table%22+au%3A%22Primo+Levi%22",
+      "detail": "The Periodic Table / Schocken Books, 1984，Raymond Rosenthal 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il sistema periodico",
+  "aliases": [
+    "元素周期表",
+    "The Periodic Table"
+  ],
+  "englishTranslator": "Raymond Rosenthal",
+  "englishEdition": "The Periodic Table / Schocken Books, 1984",
+  "catalogReason": "collection"
+}

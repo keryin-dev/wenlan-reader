@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-c276ada356",
+  "title": "兔和猫",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1922",
+  "topics": [
+    "自然",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "院中一对白兔有了幼崽，黑猫的出现引起猜疑。",
+  "idea": "怜悯与报复冲动有时靠得很近。",
+  "reason": "叙述从孩子的观察转到成人对自身念头的追问。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "兔窝",
+    "失踪",
+    "黑猫"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #27166 · 吶喊",
+      "url": "https://www.gutenberg.org/ebooks/27166",
+      "detail": "按电子版题名查阅《兔和猫》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

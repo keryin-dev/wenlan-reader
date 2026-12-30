@@ -1,0 +1,51 @@
+{
+  "id": "robert-walser-jakob-von-gunten",
+  "title": "雅各布·冯·贡腾",
+  "authorId": "robert-walser",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "瑞士",
+  "yearLabel": "1909",
+  "topics": [
+    "教育",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "富家少年进入教授服从的仆人学校，记下同学与校长的举动。",
+  "idea": "自愿成为无名小卒也可能藏着自负。",
+  "reason": "日记反复称颂渺小，语气却时刻在抢占中心。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "入学",
+    "课堂",
+    "校长室"
+  ],
+  "originalTitle": "Jakob von Gunten",
+  "sources": [
+    {
+      "label": "WorldCat · Jakob von Gunten",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Jakob+von+Gunten%22+au%3A%22Robert+Walser%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Jakob von Gunten",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Jakob+von+Gunten%22+au%3A%22Christopher+Middleton%22",
+      "detail": "Jakob von Gunten",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Christopher Middleton",
+  "englishEdition": "Jakob von Gunten",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

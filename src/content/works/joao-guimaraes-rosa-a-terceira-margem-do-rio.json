@@ -1,0 +1,55 @@
+{
+  "id": "joao-guimaraes-rosa-a-terceira-margem-do-rio",
+  "title": "河的第三条岸",
+  "authorId": "joao-guimaraes-rosa",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1962",
+  "topics": [
+    "亲情",
+    "山水"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "父亲划船停在河中，儿子数十年在岸边为他送食物。",
+  "idea": "亲人的缺席也能支配一生。",
+  "reason": "反复出现的岸边动作把无法说出的承诺越拖越长。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "独木舟",
+    "食物",
+    "换位的请求"
+  ],
+  "originalTitle": "A terceira margem do rio",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Primeiras estórias",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Primeiras+est%C3%B3rias%22+au%3A%22Jo%C3%A3o+Guimar%C3%A3es+Rosa%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Third Bank of the River",
+      "url": "https://www.redalyc.org/journal/7319/731976434006/731976434006.pdf",
+      "detail": "The Third Bank of the River and Other Stories, Knopf, 1968",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Barbara Shelby",
+  "englishEdition": "The Third Bank of the River and Other Stories, Knopf, 1968",
+  "aliases": [
+    "The Third Bank of the River"
+  ]
+}

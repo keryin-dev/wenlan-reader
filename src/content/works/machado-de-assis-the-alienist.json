@@ -1,0 +1,55 @@
+{
+  "id": "machado-de-assis-the-alienist",
+  "title": "精神病医生",
+  "authorId": "machado-de-assis",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十九世纪",
+  "country": "巴西",
+  "yearLabel": "1882",
+  "topics": [
+    "荒诞",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "医生在小镇开办收容院，一再修订精神正常的标准。",
+  "idea": "分类权能改变全镇生活。",
+  "reason": "每次理论修正都伴随人口的大规模移动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "绿屋",
+    "反抗",
+    "标准逆转"
+  ],
+  "originalTitle": "O Alienista",
+  "aliases": [
+    "The Alienist"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · O Alienista",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Alienista%22+au%3A%22Machado+de+Assis%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Alienist",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Alienist%22+au%3A%22Machado+de+Assis%22",
+      "detail": "The Collected Stories of Machado de Assis",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Margaret Jull Costa、Robin Patterson",
+  "englishEdition": "The Collected Stories of Machado de Assis",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

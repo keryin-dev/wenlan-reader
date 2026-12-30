@@ -1,0 +1,56 @@
+{
+  "id": "jorge-luis-borges-funes-el-memorioso",
+  "title": "博闻强记的富内斯",
+  "authorId": "jorge-luis-borges",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1942",
+  "topics": [
+    "回忆",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "坠马后的青年能记住每一片叶子在每一刻的样子。",
+  "idea": "思考也需要遗忘差异的能力。",
+  "reason": "狗的命名难题让抽象能力变得可见。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雨后相识",
+    "数字与名字",
+    "夜谈"
+  ],
+  "originalTitle": "Funes el memorioso",
+  "aliases": [
+    "记忆超群的富内斯",
+    "Funes, His Memory"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Ficciones",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ficciones%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Funes, His Memory",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Fictions%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "Collected Fictions, Viking, 1998 · Funes, His Memory",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Andrew Hurley",
+  "englishEdition": "Collected Fictions, Viking, 1998 · Funes, His Memory"
+}

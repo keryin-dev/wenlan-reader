@@ -1,0 +1,55 @@
+{
+  "id": "chekhov-gooseberries",
+  "title": "Gooseberries",
+  "authorId": "anton-chekhov",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1898",
+  "topics": [
+    "社会",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "雨天留宿，伊凡讲起弟弟攒钱买下庄园，终于吃到自家种的醋栗。",
+  "idea": "一个人的安适可能以旁人的沉默为条件。",
+  "reason": "弟弟与哥哥对同一把醋栗的评价相抵触，幸福落在具体的味觉上。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #1883 · The Wife and Other Stories · Gooseberries",
+      "url": "https://www.gutenberg.org/ebooks/1883",
+      "detail": "康斯坦丝·加内特英译，见 The Wife, and Other Stories 中的 “Gooseberries”。"
+    },
+    {
+      "label": "WorldCat · Крыжовник",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D0%9A%D1%80%D1%8B%D0%B6%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%22+au%3A%22Anton+Chekhov%22",
+      "detail": "原作题名与作者馆藏检索。",
+      "type": "reference"
+    }
+  ],
+  "originalTitle": "Крыжовник",
+  "catalogReason": "edition",
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雨中来客",
+    "庄园与醋栗",
+    "听众的反应"
+  ],
+  "rights": {
+    "text": "本站提供自编导读，英文底本使用条件见所列版本。"
+  },
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "The Wife, and Other Stories · “Gooseberries”",
+  "edition": {
+    "type": "partial",
+    "scope": "可在所列 Project Gutenberg 英译集中按篇名阅读。"
+  },
+  "chineseTitle": "醋栗"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "yuan-mei-7455c3fa14",
+  "title": "随园诗话",
+  "authorId": "yuan-mei",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "创作",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "袁枚谈诗人的性情、交游与改句，也记录无名者的好诗。",
+  "idea": "谁有资格进入诗歌的评价体系？",
+  "reason": "把摘句和作者讲的来历分开读，可看出诗话怎样塑造名声。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "性灵",
+    "改诗",
+    "闺秀诗作"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #52206 · 隨園詩話",
+      "url": "https://www.gutenberg.org/ebooks/52206",
+      "detail": "按电子版题名查阅《随园诗话》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "thomas-mann-the-magic-mountain",
+  "title": "The Magic Mountain",
+  "authorId": "thomas-mann",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1924",
+  "topics": [
+    "伦理",
+    "疾病"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "汉斯·卡斯托普原计划在疗养院探望表兄，却因患病在山上停留多年。",
+  "idea": "封闭的疗养生活怎样把时代冲突缩小成日常辩论。",
+  "reason": "比较到达山上的头几天和此后几年各占多少篇幅，再看卡斯托普怎样在两位辩论者之间形成自己的判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "上山",
+    "疗养院",
+    "战争"
+  ],
+  "originalTitle": "Der Zauberberg",
+  "englishTranslator": "H. T. Lowe-Porter",
+  "englishEdition": "Standard Ebooks · The Magic Mountain",
+  "chineseTitle": "魔山",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Magic Mountain",
+      "url": "https://standardebooks.org/ebooks/thomas-mann/the-magic-mountain/h-t-lowe-porter",
+      "detail": "按电子版题名查阅《魔山》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

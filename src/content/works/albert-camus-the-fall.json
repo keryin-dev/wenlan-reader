@@ -1,0 +1,55 @@
+{
+  "id": "albert-camus-the-fall",
+  "title": "堕落",
+  "authorId": "albert-camus",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1956",
+  "topics": [
+    "罪疚",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "律师在阿姆斯特丹酒吧向陌生人自述昔日的善行和一次沉默。",
+  "idea": "自我揭发也会成为审判听众的手段。",
+  "reason": "听者始终无声，却不断被说话者规定反应。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "酒吧",
+    "桥上",
+    "镜子"
+  ],
+  "originalTitle": "La Chute",
+  "aliases": [
+    "The Fall"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · La Chute",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Chute%22+au%3A%22Albert+Camus%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Fall",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Fall%22+au%3A%22Justin+O%E2%80%99Brien%22",
+      "detail": "The Fall",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Justin O’Brien",
+  "englishEdition": "The Fall",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

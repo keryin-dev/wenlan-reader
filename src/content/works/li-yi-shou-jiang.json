@@ -1,0 +1,66 @@
+{
+  "id": "li-yi-shou-jiang",
+  "title": "夜上受降城闻笛",
+  "authorId": "li-yi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "思乡",
+    "月夜"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "月下沙地上忽然传来芦管声，守城的人一齐朝故乡望去。",
+  "reason": "积沙与霜月把颜色减到近乎全白，芦管不知从哪里传来，却让全城一同想家。",
+  "lines": [
+    "回乐峰前沙似雪，",
+    "受降城下月如霜。",
+    "不知何处吹芦管，",
+    "一夜征人尽望乡。"
+  ],
+  "translation": [
+    "回乐峰前的沙白得像雪，",
+    "受降城下的月光冷得像霜。",
+    "不知哪里吹起了芦管，",
+    "这一夜，守边的人全都望向故乡。"
+  ],
+  "notes": [
+    {
+      "id": "li-yi-shou-jiang-note-1",
+      "line": 0,
+      "quote": "回乐峰",
+      "text": "地名，另有版本作“回乐烽”。",
+      "reading": "huí lè fēng"
+    },
+    {
+      "id": "li-yi-shou-jiang-note-2",
+      "line": 1,
+      "quote": "受降城",
+      "text": "唐代边城的名称，具体所指有不同说法。",
+      "reading": "shòu xiáng chéng"
+    },
+    {
+      "id": "li-yi-shou-jiang-note-3",
+      "line": 2,
+      "quote": "芦管",
+      "text": "用芦苇做成的管乐器，声音凄清。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "李益 · 夜上受降城聞笛。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

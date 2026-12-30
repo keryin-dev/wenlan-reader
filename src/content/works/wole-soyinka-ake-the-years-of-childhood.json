@@ -1,0 +1,44 @@
+{
+  "id": "wole-soyinka-ake-the-years-of-childhood",
+  "title": "Aké: The Years of Childhood",
+  "authorId": "wole-soyinka",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1981",
+  "topics": [
+    "童真",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "男孩在教会学校和市集间长大。",
+  "idea": "儿童从日常细节认出政治。",
+  "reason": "母亲的绰号保留了孩子眼中的活力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "校舍",
+    "游行",
+    "妇女集会"
+  ],
+  "chineseTitle": "阿凯：童年岁月",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Aké: The Years of Childhood",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ak%C3%A9%3A+The+Years+of+Childhood%22+au%3A%22Wole+Soyinka%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

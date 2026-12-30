@@ -1,0 +1,50 @@
+{
+  "id": "liu-xiang-zhan-guo-ce",
+  "title": "战国策",
+  "authorId": "zh-88827d7376",
+  "form": "essay",
+  "subform": "国别史",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "西汉编定",
+  "topics": [
+    "历史",
+    "修辞",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "来自不同国家的策士出入宫廷，用寓言、譬喻和利害推演争取君主采纳自己的主张。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "国策"
+  ],
+  "idea": "说客怎样根据听者的欲望重新安排同一组事实？",
+  "reason": "把邹忌劝谏与触龙说赵太后并读，标出说者第一次触及正题的位置。",
+  "contents": [
+    "秦策",
+    "齐策",
+    "赵策",
+    "燕策"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "中国哲学书电子化计划 · 战国策",
+      "url": "https://ctext.org/zhan-guo-ce/zhs",
+      "detail": "刘向校订编次的《战国策》，据国别分卷查读，篇章出于多位记述者。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "刘向校订编次的《战国策》，据国别分卷查读，篇章出于多位记述者。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

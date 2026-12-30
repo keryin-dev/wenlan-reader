@@ -1,0 +1,44 @@
+{
+  "id": "gu-long-jue-dai",
+  "title": "绝代双骄",
+  "authorId": "gu-long",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1960年代",
+  "topics": [
+    "成长",
+    "家庭",
+    "复仇"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一对孪生兄弟被分开抚养。小鱼儿在恶人谷学会应变，花无缺负着移花宫交给他的使命。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "养育者精心安排的仇恨，能否决定孩子怎样看待彼此？",
+  "reason": "两位少年解决同一困局的方式总不相同，喜剧感从这里长出来，悲剧也从这里逼近。",
+  "contents": [
+    "恶人谷",
+    "移花宫",
+    "江湖相遇",
+    "身世揭晓"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 绝代双骄",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BB%9D%E4%BB%A3%E5%8F%8C%E9%AA%84%22+au%3A%22%E5%8F%A4%E9%BE%99%22",
+      "detail": "按古龙原著《绝代双骄》检索。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

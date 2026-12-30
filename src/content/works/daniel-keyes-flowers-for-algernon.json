@@ -1,0 +1,43 @@
+{
+  "id": "daniel-keyes-flowers-for-algernon",
+  "title": "Flowers for Algernon",
+  "authorId": "daniel-keyes",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1966",
+  "topics": [
+    "语言",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "查理接受智力实验，按要求写下每一天的进展。",
+  "idea": "衡量智力的工具能否衡量一个人的价值？",
+  "reason": "拼写、标点和段落的变化比实验报告更先显露命运。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "迷宫",
+    "进展报告",
+    "花束"
+  ],
+  "chineseTitle": "献给阿尔吉侬的花束",
+  "sources": [
+    {
+      "label": "WorldCat · Flowers for Algernon",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Flowers+for+Algernon%22+au%3A%22Daniel+Keyes%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

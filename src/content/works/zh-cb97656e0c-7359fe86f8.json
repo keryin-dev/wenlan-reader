@@ -1,0 +1,45 @@
+{
+  "id": "zh-cb97656e0c-7359fe86f8",
+  "title": "淮南子",
+  "authorId": "zh-cb97656e0c",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "约前139",
+  "topics": [
+    "自然",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从宇宙运行谈到人世祸福，夹叙神话与俗谚。",
+  "idea": "怎样从变化的关系理解利与害？",
+  "reason": "女娲补天与塞翁失马各用不同的叙事尺度处理秩序和意外。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "天文训",
+    "览冥训",
+    "人间训"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24059 · 淮南子",
+      "url": "https://www.gutenberg.org/ebooks/24059",
+      "detail": "按电子版题名查阅《淮南子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

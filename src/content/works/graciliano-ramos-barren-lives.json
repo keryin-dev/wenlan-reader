@@ -1,0 +1,54 @@
+{
+  "id": "graciliano-ramos-barren-lives",
+  "title": "枯竭的生命",
+  "authorId": "graciliano-ramos",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1938",
+  "topics": [
+    "土地",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "牧人一家带着狗在干旱的荒原寻找工作与水源。",
+  "idea": "缺少表达手段也意味着失去议价能力。",
+  "reason": "把写狗的章节和写孩子的章节连起来读，感官比词语先抵达。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "迁徙",
+    "工资账",
+    "巴莱亚"
+  ],
+  "originalTitle": "Vidas secas",
+  "aliases": [
+    "Barren Lives"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Vidas secas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Vidas+secas%22+au%3A%22Graciliano+Ramos%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Barren Lives",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Barren+Lives%22+au%3A%22Ralph+Edward+Dimmick%22",
+      "detail": "Barren Lives",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Ralph Edward Dimmick",
+  "englishEdition": "Barren Lives",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

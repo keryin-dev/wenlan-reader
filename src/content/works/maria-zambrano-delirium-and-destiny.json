@@ -1,0 +1,56 @@
+{
+  "id": "maria-zambrano-delirium-and-destiny",
+  "title": "谵妄与命运",
+  "authorId": "maria-zambrano",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1989",
+  "topics": [
+    "回忆",
+    "历史",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "桑布拉诺在流亡中回想青年在西班牙求学、社会聚集和经历共和国诞生的时刻。",
+  "idea": "历史事件从日常等待中积累，又因进入回忆而同现代人面对命运的经验连在一起。",
+  "reason": "书里第三人称时常出现在私人经验中，可注意这种距离在公共场景转换时如何发生作用。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "求学时的疾病与苏醒",
+    "青年团体",
+    "共和国与后来"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Delirio y destino",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Delirio+y+destino%22+au%3A%22Mar%C3%ADa+Zambrano%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Delirium and Destiny: A Spaniard in Her Twenties",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Delirium+and+Destiny%3A+A+Spaniard+in+Her+Twenties%22+au%3A%22Mar%C3%ADa+Zambrano%22",
+      "detail": "Delirium and Destiny: A Spaniard in Her Twenties / SUNY Press, 1999，Carol Maier 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Delirio y destino",
+  "aliases": [
+    "Delirium and Destiny: A Spaniard in Her Twenties"
+  ],
+  "englishTranslator": "Carol Maier",
+  "englishEdition": "Delirium and Destiny: A Spaniard in Her Twenties / SUNY Press, 1999",
+  "catalogReason": "book"
+}

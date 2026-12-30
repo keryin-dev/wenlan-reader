@@ -1,0 +1,50 @@
+{
+  "id": "xunzi-tian-lun",
+  "title": "天论",
+  "authorId": "zh-e4bd598fb0",
+  "form": "essay",
+  "subform": "论说文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "哲思",
+    "自然",
+    "行动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从星坠木鸣、日食祈雨到四时耕作，荀子逐项辨别自然的常态与人事的得失。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "荀子·天论"
+  ],
+  "idea": "自然运行与社会治理各有分际，灾异如何转化为人的责任？",
+  "reason": "对读文中对日食和人祅的两种态度，观察作者怎样把令人惊惧的现象重新排序。",
+  "contents": [
+    "天行有常",
+    "天人之分",
+    "灾异与人事",
+    "制天命而用之"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中国哲学书电子化计划 · 天论",
+      "url": "https://ctext.org/xunzi/tian-lun/zhs",
+      "detail": "《荀子》天论篇全文，按篇名可对读《荀子集解》第十七篇。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《荀子》天论篇全文，按篇名可对读《荀子集解》第十七篇。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

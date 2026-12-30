@@ -1,0 +1,55 @@
+{
+  "id": "leopoldo-alas-clarin-la-regenta",
+  "title": "女会长",
+  "authorId": "leopoldo-alas-clarin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十九世纪",
+  "country": "西班牙",
+  "yearLabel": "1884–1885",
+  "topics": [
+    "欲望",
+    "女性",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "安娜嫁给退休官员，在维图斯塔寻求精神依托，告解神父和当地的猎艳者都试图影响她。",
+  "idea": "严密的闲谈和公共礼仪会给私人感情施加形状，也制造出供城市观看的丑闻。",
+  "reason": "从第一章登上教堂高处的视线出发，追踪这座城怎样多次把安娜拢进别人的观察范围。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "高处俯瞰全城",
+    "告解里的心事",
+    "城市如何传述"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La Regenta",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Regenta%22+au%3A%22Leopoldo+Alas+%C2%ABClar%C3%ADn%C2%BB%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · La Regenta",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Regenta%22+au%3A%22Leopoldo+Alas+%C2%ABClar%C3%ADn%C2%BB%22",
+      "detail": "La Regenta / Penguin Classics, 2005，John Rutherford 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La Regenta",
+  "aliases": [
+    "摄政夫人"
+  ],
+  "englishTranslator": "John Rutherford",
+  "englishEdition": "La Regenta / Penguin Classics, 2005"
+}

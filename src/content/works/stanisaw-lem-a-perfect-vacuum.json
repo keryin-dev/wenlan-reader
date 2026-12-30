@@ -1,0 +1,55 @@
+{
+  "id": "stanisaw-lem-a-perfect-vacuum",
+  "title": "完美的真空",
+  "authorId": "stanisaw-lem",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1971",
+  "topics": [
+    "阅读",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "评论者评说一批并不存在的书。",
+  "idea": "评论也能反过来生成作品。",
+  "reason": "开头那篇书评连整本书自己都没有放过。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "自评",
+    "假书",
+    "宇宙论"
+  ],
+  "originalTitle": "Doskonała próżnia",
+  "aliases": [
+    "A Perfect Vacuum"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Doskonała próżnia",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Doskona%C5%82a+pr%C3%B3%C5%BCnia%22+au%3A%22Stanis%C5%82aw+Lem%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · A Perfect Vacuum",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Perfect+Vacuum%22+au%3A%22Michael+Kandel%22",
+      "detail": "A Perfect Vacuum",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Kandel",
+  "englishEdition": "A Perfect Vacuum",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

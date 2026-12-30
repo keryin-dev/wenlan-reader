@@ -1,0 +1,50 @@
+{
+  "id": "sima-xiangru-shang-lin",
+  "title": "上林赋",
+  "authorId": "sima-xiangru",
+  "form": "essay",
+  "subform": "汉赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "西汉",
+  "topics": [
+    "修辞",
+    "自然",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "亡是公接过诸侯游猎的话头，描述天子苑囿的水陆、宫观、驰逐与宴饮，末尾转入劝谏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "天子游猎赋"
+  ],
+  "idea": "赞美铺写得愈尽，结尾的节制之言会产生什么效果？",
+  "reason": "沿水势、地形和车驾移动视线，读到天子忽然自省时估量笔墨的轻重。",
+  "contents": [
+    "亡是公发言",
+    "上林景物",
+    "车驾游猎",
+    "罢猎自省"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "维基文库 · 上林赋",
+      "url": "https://zh.wikisource.org/zh-hans/%E4%B8%8A%E6%9E%97%E8%B3%A6",
+      "detail": "司马相如《上林赋》，接《子虚赋》读，参看《汉书·司马相如传》。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "司马相如《上林赋》，接《子虚赋》读，参看《汉书·司马相如传》。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

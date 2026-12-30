@@ -1,0 +1,48 @@
+{
+  "id": "august-strindberg-the-red-room",
+  "title": "The Red Room",
+  "authorId": "august-strindberg",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "sv",
+  "era": "十九世纪",
+  "country": "瑞典",
+  "yearLabel": "1879",
+  "topics": [
+    "讽刺",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "青年辞去公职投身报业，在斯德哥尔摩出入艺术家聚会。",
+  "idea": "理想要怎样在职业市场中谋生。",
+  "reason": "机构换了一个又一个，公文腔始终跟着主人公。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "衙门",
+    "报馆",
+    "餐厅"
+  ],
+  "originalTitle": "Röda rummet",
+  "englishTranslator": "Ellie Schleussner",
+  "englishEdition": "Standard Ebooks · The Red Room",
+  "chineseTitle": "红房间",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Red Room",
+      "url": "https://standardebooks.org/ebooks/august-strindberg/the-red-room/ellie-schleussner",
+      "detail": "按电子版题名查阅《红房间》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

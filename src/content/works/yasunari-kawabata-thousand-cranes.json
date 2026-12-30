@@ -1,0 +1,54 @@
+{
+  "id": "yasunari-kawabata-thousand-cranes",
+  "title": "千只鹤",
+  "authorId": "yasunari-kawabata",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1949–1951",
+  "topics": [
+    "咏物",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "青年在茶会上遇见与父亲旧事相关的几位女子。",
+  "idea": "继承旧器也可能是继承人情债。",
+  "reason": "茶碗先后落入谁手中，能帮读者追踪不肯过去的往事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "茶会",
+    "志野陶",
+    "传手"
+  ],
+  "originalTitle": "千羽鶴",
+  "aliases": [
+    "Thousand Cranes"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 千羽鶴",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8D%83%E7%BE%BD%E9%B6%B4%22+au%3A%22Yasunari+Kawabata%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Thousand Cranes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Thousand+Cranes%22+au%3A%22Edward+G.+Seidensticker%22",
+      "detail": "Thousand Cranes, Knopf",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Edward G. Seidensticker",
+  "englishEdition": "Thousand Cranes, Knopf",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

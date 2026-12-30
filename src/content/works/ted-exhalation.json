@@ -1,0 +1,45 @@
+{
+  "id": "ted-exhalation",
+  "title": "Exhalation: Stories",
+  "authorId": "ted-chiang",
+  "form": "story",
+  "subform": "科幻小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十一世纪",
+  "yearLabel": "2019",
+  "topics": [
+    "科学",
+    "时间",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "故事以记忆、机械身体、技术和时间分岔追问人的定义。",
+  "idea": "技术和时间如何改变选择、记忆与责任的边界？",
+  "reason": "先从Exhalation入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Exhalation",
+    "software",
+    "time",
+    "memory"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Exhalation: Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Exhalation%3A+Stories%22+au%3A%22Ted+Chiang%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

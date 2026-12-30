@@ -1,0 +1,43 @@
+{
+  "id": "xiao-hong-c969080d7c",
+  "title": "商市街",
+  "authorId": "xiao-hong",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "贫困",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "萧红记下与萧军寄居哈尔滨时的饥饿与写作。",
+  "idea": "匮乏也不能概括生活的全部。",
+  "reason": "读当铺、面包和暖气这些小物件怎样轮流占领注意力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "迁居",
+    "当铺",
+    "稿费"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 商市街",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%95%86%E5%B8%82%E8%A1%97%22+au%3A%22%E8%90%A7%E7%BA%A2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

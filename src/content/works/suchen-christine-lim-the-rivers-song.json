@@ -1,0 +1,52 @@
+{
+  "id": "suchen-christine-lim-the-rivers-song",
+  "title": "The River’s Song",
+  "authorId": "suchen-christine-lim",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "新加坡",
+  "yearLabel": "2013",
+  "topics": [
+    "迁徙",
+    "音乐"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女音乐家重返新加坡，沿河追忆母亲与儿时伙伴。",
+  "idea": "城市整治怎样改变普通人的归属。",
+  "reason": "琵琶和竹笛留下了街区消失以前的声音。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "河岸",
+    "旧曲",
+    "重访"
+  ],
+  "chineseTitle": "河之歌",
+  "sources": [
+    {
+      "label": "香港公共图书馆 · The River’s Song",
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3427807",
+      "detail": "Aurora Metro Books，2013。",
+      "type": "reference"
+    },
+    {
+      "label": "WorldCat · The River’s Song",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+River%E2%80%99s+Song%22+au%3A%22Suchen+Christine+Lim%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "aliases": [
+    "河流之歌"
+  ]
+}

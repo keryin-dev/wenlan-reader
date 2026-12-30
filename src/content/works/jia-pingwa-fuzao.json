@@ -1,0 +1,43 @@
+{
+  "id": "jia-pingwa-fuzao",
+  "title": "浮躁",
+  "authorId": "jia-pingwa",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1987",
+  "topics": [
+    "社会",
+    "选择",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "州河上的金狗从船工走向报社，在地方势力和个人情感之间几度进退。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "新的上升机会打开时，旧有的人情网如何重新分配这些机会？",
+  "reason": "顺着州河的航线看金狗每次进城、返乡带回什么，空间的往返也在改变他衡量得失的方式。",
+  "contents": [
+    "州河",
+    "进城当记者",
+    "重返河上"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 浮躁",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B5%AE%E8%BA%81%22+au%3A%22%E8%B4%BE%E5%B9%B3%E5%87%B9%22",
+      "detail": "商州题材长篇《浮躁》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

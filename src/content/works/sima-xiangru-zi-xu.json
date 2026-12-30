@@ -1,0 +1,47 @@
+{
+  "id": "sima-xiangru-zi-xu",
+  "title": "子虚赋",
+  "authorId": "sima-xiangru",
+  "form": "essay",
+  "subform": "汉赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "西汉",
+  "topics": [
+    "修辞",
+    "自然",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "出使齐国的子虚与乌有先生谈游猎，云梦泽的草木、珍禽、车马在夸示中层层铺开。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "游说者如何用词语的密度丈量一国的声势？",
+  "reason": "读一段名物铺陈后回到两人的对话，看看这些见闻如何成为外交较量的筹码。",
+  "contents": [
+    "齐王出猎",
+    "云梦泽",
+    "楚王之猎",
+    "乌有先生反诘"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "维基文库 · 子虚赋",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%AD%90%E8%99%9B%E8%B3%A6",
+      "detail": "司马相如《子虚赋》，与《上林赋》承接，参看《史记·司马相如列传》。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "司马相如《子虚赋》，与《上林赋》承接，参看《史记·司马相如列传》。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "zh-79352757ad-ccffad7b61",
+  "title": "搜神后记",
+  "authorId": "zh-79352757ad",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "六朝",
+  "country": "中国",
+  "yearLabel": "六朝",
+  "topics": [
+    "想象",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "江南村居、山中异境与神怪相遇汇成短小记事。",
+  "idea": "秩序之外的世界常从家门旁边开始。",
+  "reason": "比较卷首桃源故事与独立流传的《桃花源记》，看文体如何改变阅读预期。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "桃源",
+    "山中异境",
+    "村落见闻"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #7266 · 搜神後記",
+      "url": "https://www.gutenberg.org/ebooks/7266",
+      "detail": "按电子版题名查阅《搜神后记》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

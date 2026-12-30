@@ -1,0 +1,45 @@
+{
+  "id": "twain-the-prince-and-the-pauper",
+  "title": "The Prince and the Pauper",
+  "authorId": "twain",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1881",
+  "topics": [
+    "阶层",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两个相貌一样的男孩交换衣服，被迫在对方的位置生活。",
+  "idea": "身份靠哪些人和物来维持？",
+  "reason": "同一套礼仪在孩子换位后变成了难解的谜题。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "换装",
+    "流浪",
+    "加冕"
+  ],
+  "chineseTitle": "王子与贫儿",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Prince and the Pauper",
+      "url": "https://standardebooks.org/ebooks/mark-twain/the-prince-and-the-pauper",
+      "detail": "按电子版题名查阅《王子与贫儿》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

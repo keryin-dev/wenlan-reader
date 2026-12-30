@@ -1,0 +1,43 @@
+{
+  "id": "qian-zhong-shu-d67f22cc85",
+  "title": "谈艺录",
+  "authorId": "qian-zhong-shu",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1948",
+  "topics": [
+    "文学批评",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "由中国诗话出发，引入西方诗学，讨论诗人用语和风格。",
+  "idea": "比较可以揭开不同传统共有的创作难题。",
+  "reason": "沿一个比喻追踪跨语言的举证，再读作者的补订。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "诗分唐宋",
+    "用典",
+    "补订"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 谈艺录",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%B0%88%E8%89%BA%E5%BD%95%22+au%3A%22%E9%92%B1%E9%94%BA%E4%B9%A6%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

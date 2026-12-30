@@ -1,0 +1,48 @@
+{
+  "id": "johann-wolfgang-von-goethe-the-sorrows-of-young-werther",
+  "title": "The Sorrows of Young Werther",
+  "authorId": "johann-wolfgang-von-goethe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1774",
+  "topics": [
+    "欲望",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "维特在往返信札中写下对自然、爱情和自我价值的感受，情感强烈却不断失去调节空间。",
+  "idea": "个人感受被当作绝对真理时会发生什么。",
+  "reason": "将书信语气的变化和维特对他人的期待并读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "书信",
+    "相遇",
+    "决裂"
+  ],
+  "originalTitle": "Die Leiden des jungen Werthers",
+  "englishTranslator": "R. D. Boylan",
+  "englishEdition": "Standard Ebooks · The Sorrows of Young Werther",
+  "chineseTitle": "少年维特的烦恼",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Sorrows of Young Werther",
+      "url": "https://standardebooks.org/ebooks/j-w-von-goethe/the-sorrows-of-young-werther/r-d-boylan",
+      "detail": "按电子版题名查阅《少年维特的烦恼》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

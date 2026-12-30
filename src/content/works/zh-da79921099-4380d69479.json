@@ -1,0 +1,45 @@
+{
+  "id": "zh-da79921099-4380d69479",
+  "title": "人物志",
+  "authorId": "zh-da79921099",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "曹魏",
+  "country": "中国",
+  "yearLabel": "曹魏",
+  "topics": [
+    "判断",
+    "学习"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从神态和言辞考察人的禀赋，罗列识人容易犯的错。",
+  "idea": "评价者自身的长处也会制造偏见。",
+  "reason": "先读《七缪》再回看人物分类，可以反过来检验分类者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "九征",
+    "材能",
+    "七缪"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #7217 · 人物志",
+      "url": "https://www.gutenberg.org/ebooks/7217",
+      "detail": "按电子版题名查阅《人物志》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

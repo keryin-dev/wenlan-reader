@@ -1,0 +1,54 @@
+{
+  "id": "garcia-marquez-love-in-the-time-of-cholera",
+  "title": "霍乱时期的爱情",
+  "authorId": "garcia-marquez",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "哥伦比亚",
+  "yearLabel": "1985",
+  "topics": [
+    "爱情",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一场葬礼让弗洛伦蒂诺重新向费尔明娜表白。",
+  "idea": "漫长等待也可能藏有自欺。",
+  "reason": "对照情书的修辞与衰老身体的细节，忠贞有了几种读法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "葬礼",
+    "旧信",
+    "河轮"
+  ],
+  "originalTitle": "El amor en los tiempos del cólera",
+  "aliases": [
+    "Love in the Time of Cholera"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · El amor en los tiempos del cólera",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+amor+en+los+tiempos+del+c%C3%B3lera%22+au%3A%22Gabriel+Garc%C3%ADa+M%C3%A1rquez%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Love in the Time of Cholera",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Love+in+the+Time+of+Cholera%22+au%3A%22Edith+Grossman%22",
+      "detail": "Love in the Time of Cholera",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Edith Grossman",
+  "englishEdition": "Love in the Time of Cholera",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

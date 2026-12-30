@@ -1,0 +1,54 @@
+{
+  "id": "andrey-kurkov-death-and-the-penguin",
+  "title": "企鹅的忧郁",
+  "authorId": "andrey-kurkov",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ru",
+  "era": "二十世纪",
+  "country": "乌克兰",
+  "yearLabel": "1996",
+  "topics": [
+    "荒诞",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "讣告写手与企鹅同住，笔下仍健在的人接连死亡。",
+  "idea": "写作能在不知情时卷入他人的计划。",
+  "reason": "企鹅的食欲和工作进度交替出现，危险始终保持家常语气。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "企鹅",
+    "讣告",
+    "葬礼"
+  ],
+  "originalTitle": "Смерть постороннего",
+  "aliases": [
+    "Death and the Penguin"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Смерть постороннего",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C+%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%BD%D0%B5%D0%B3%D0%BE%22+au%3A%22Andrey+Kurkov%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Death and the Penguin",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Death+and+the+Penguin%22+au%3A%22George+Bird%22",
+      "detail": "Death and the Penguin",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "George Bird",
+  "englishEdition": "Death and the Penguin",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

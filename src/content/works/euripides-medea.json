@@ -1,0 +1,48 @@
+{
+  "id": "euripides-medea",
+  "title": "Medea",
+  "authorId": "euripides",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前431",
+  "topics": [
+    "女性",
+    "复仇"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "被丈夫抛弃的异乡女子面对即将到来的放逐。",
+  "idea": "受辱与报复如何在同一人心中相互激化。",
+  "reason": "几次独白让决意反复动摇，观众得同时听见母亲与复仇者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "驱逐令",
+    "辩论",
+    "赠礼"
+  ],
+  "originalTitle": "Μήδεια",
+  "englishTranslator": "Gilbert Murray",
+  "englishEdition": "Project Gutenberg #35451 · Medea of Euripides",
+  "chineseTitle": "美狄亚",
+  "sources": [
+    {
+      "label": "Project Gutenberg #35451 · Medea of Euripides",
+      "url": "https://www.gutenberg.org/ebooks/35451",
+      "detail": "按电子版题名查阅《美狄亚》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

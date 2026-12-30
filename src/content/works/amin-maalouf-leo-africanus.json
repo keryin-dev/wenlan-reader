@@ -1,0 +1,54 @@
+{
+  "id": "amin-maalouf-leo-africanus",
+  "title": "非洲人莱昂",
+  "authorId": "amin-maalouf",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "黎巴嫩",
+  "yearLabel": "1986",
+  "topics": [
+    "行旅",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "格拉纳达的孩子在迁徙中成为旅行者与译者。",
+  "idea": "同一个人可以拥有多少种故乡？",
+  "reason": "每座城都给主人公留下一个新名字。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "非斯",
+    "开罗",
+    "罗马"
+  ],
+  "originalTitle": "Léon l’Africain",
+  "aliases": [
+    "Leo Africanus"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Léon l’Africain",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%C3%A9on+l%E2%80%99Africain%22+au%3A%22Amin+Maalouf%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Leo Africanus",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Leo+Africanus%22+au%3A%22Peter+Sluglett%22",
+      "detail": "Leo Africanus",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Peter Sluglett",
+  "englishEdition": "Leo Africanus",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

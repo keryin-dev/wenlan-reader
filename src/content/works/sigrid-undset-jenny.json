@@ -1,0 +1,54 @@
+{
+  "id": "sigrid-undset-jenny",
+  "title": "Jenny",
+  "authorId": "sigrid-undset",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "二十世纪",
+  "country": "挪威",
+  "yearLabel": "1911",
+  "topics": [
+    "女性",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻画家在罗马结识同乡，回国后卷进一家人的不幸。",
+  "idea": "女性艺术家如何保有独立生活。",
+  "reason": "画室的开阔和家庭空间的窒息交替出现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "罗马",
+    "归乡",
+    "画室"
+  ],
+  "originalTitle": "Jenny",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Jenny",
+      "url": "https://standardebooks.org/ebooks/sigrid-undset/jenny/w-emme",
+      "detail": "英文底本，按题名查阅。"
+    },
+    {
+      "label": "WorldCat · Jenny",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Jenny%22+au%3A%22Sigrid+Undset%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读，英文底本使用条件见所列版本。"
+  },
+  "englishTranslator": "W. Emme",
+  "englishEdition": "Standard Ebooks · Jenny",
+  "edition": {
+    "type": "partial",
+    "scope": "可在所列英文版中按篇名阅读。"
+  },
+  "chineseTitle": "珍妮"
+}

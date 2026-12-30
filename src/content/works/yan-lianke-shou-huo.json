@@ -1,0 +1,44 @@
+{
+  "id": "yan-lianke-shou-huo",
+  "title": "受活",
+  "authorId": "yan-lianke",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2004",
+  "topics": [
+    "荒诞",
+    "财富",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一场夏雪打乱受活庄的日子。县长要靠绝术团巡演筹钱兴建纪念堂，茅枝婆也有一个想用演出换来的愿望。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "当村民的身体被当成地方资源，谁有权分配表演的收入，决定村庄的去向？",
+  "reason": "试把正文中的巡演与穿插其间的絮言分两遍读，比较县里的时间表和村民记得的年月。",
+  "contents": [
+    "夏雪",
+    "绝术团",
+    "纪念堂计划",
+    "茅枝婆的打算"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 受活",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8F%97%E6%B4%BB%22+au%3A%22%E9%98%8E%E8%BF%9E%E7%A7%91%22",
+      "detail": "春风文艺出版社 2004 年版，ISBN 7-5313-2695-7，按小说题名和作者核对。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

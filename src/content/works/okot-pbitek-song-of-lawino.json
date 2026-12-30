@@ -1,0 +1,44 @@
+{
+  "id": "okot-pbitek-song-of-lawino",
+  "title": "Song of Lawino",
+  "authorId": "okot-pbitek",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "乌干达",
+  "yearLabel": "1966",
+  "topics": [
+    "婚姻",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "拉维诺以长篇申诉回应丈夫对家乡习俗的贬低。",
+  "idea": "文化自卑会经由亲密关系伤人。",
+  "reason": "食物、舞步和钟表依次进入辩辞，听觉节奏胜过抽象论争。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "舞蹈",
+    "时钟",
+    "南瓜藤"
+  ],
+  "chineseTitle": "拉维诺之歌",
+  "catalogReason": "epic",
+  "sources": [
+    {
+      "label": "WorldCat · Song of Lawino",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Song+of+Lawino%22+au%3A%22Okot+p%E2%80%99Bitek%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

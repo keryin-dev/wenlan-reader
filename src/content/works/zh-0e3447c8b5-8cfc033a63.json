@@ -1,0 +1,43 @@
+{
+  "id": "zh-0e3447c8b5-8cfc033a63",
+  "title": "百合花",
+  "authorId": "zh-0e3447c8b5",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1958",
+  "topics": [
+    "战乱",
+    "咏物"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "通讯员陪文工团女兵向新媳妇借被子，几个人在包扎所重逢。",
+  "idea": "羞涩与体贴怎样成为记住他人的方式。",
+  "reason": "破洞和花被两件物品在结尾重新出现，各有不同的情感分量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "赶路",
+    "借被",
+    "包扎所"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 百合花",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BE%E5%90%88%E8%8A%B1%22+au%3A%22%E8%8C%B9%E5%BF%97%E9%B9%83%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

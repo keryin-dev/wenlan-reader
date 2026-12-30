@@ -1,0 +1,44 @@
+{
+  "id": "zhong-rong-shipin",
+  "title": "诗品",
+  "authorId": "zh-1bc08d8f8e",
+  "form": "essay",
+  "subform": "诗论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南朝梁",
+  "yearLabel": "南朝梁",
+  "topics": [
+    "文学批评",
+    "审美"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗品以五言诗的品第、风格和源流为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "诗歌史如何通过品评建立一套审美谱系？",
+  "reason": "先从观察品第、评语和诗人世系之间的关系入手，再看作品如何把五言诗的品第、风格和源流写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "五言诗的品第、风格和源流",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 诗品",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%AF%97%E5%93%81%22+au%3A%22%E9%92%9F%E5%B5%98%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

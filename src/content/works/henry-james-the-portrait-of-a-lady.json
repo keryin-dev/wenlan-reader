@@ -1,0 +1,45 @@
+{
+  "id": "henry-james-the-portrait-of-a-lady",
+  "title": "The Portrait of a Lady",
+  "authorId": "henry-james",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1881",
+  "topics": [
+    "女性",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伊莎贝尔获得遗产，在欧洲选择自己的婚姻。",
+  "idea": "选择的自由并不保证看清选择对象。",
+  "reason": "守在炉火旁回想往事的一章，把漫长婚姻收进一晚。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "遗产",
+    "求婚",
+    "炉边"
+  ],
+  "chineseTitle": "贵妇画像",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Portrait of a Lady",
+      "url": "https://standardebooks.org/ebooks/henry-james/the-portrait-of-a-lady",
+      "detail": "按电子版题名查阅《贵妇画像》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

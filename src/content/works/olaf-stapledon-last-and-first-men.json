@@ -1,0 +1,45 @@
+{
+  "id": "olaf-stapledon-last-and-first-men",
+  "title": "Last and First Men",
+  "authorId": "olaf-stapledon",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1930",
+  "topics": [
+    "时间",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "遥远的后人向今天的人讲述未来诸多人种的兴替。",
+  "idea": "人的尺度怎样放进漫长的物种史？",
+  "reason": "每次文明重起都要改变身体，进步的方向因此不断分叉。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "第一人类",
+    "迁居",
+    "海王星"
+  ],
+  "chineseTitle": "最后与最初的人",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Last and First Men",
+      "url": "https://standardebooks.org/ebooks/olaf-stapledon/last-and-first-men",
+      "detail": "按电子版题名查阅《最后与最初的人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "agatha-christie-five-little-pigs",
+  "title": "Five Little Pigs",
+  "authorId": "agatha-christie",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1942",
+  "topics": [
+    "回忆",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女儿请波洛重查母亲多年前的案子，五位证人分别写下回忆。",
+  "idea": "同一幅画在不同记忆中会怎样变化？",
+  "reason": "口述和书面复述的落差替代了传统的现场勘察。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "画架",
+    "五份手记",
+    "复原"
+  ],
+  "chineseTitle": "五只小猪",
+  "sources": [
+    {
+      "label": "WorldCat · Five Little Pigs",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Five+Little+Pigs%22+au%3A%22Agatha+Christie%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

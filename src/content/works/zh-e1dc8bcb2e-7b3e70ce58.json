@@ -1,0 +1,42 @@
+{
+  "id": "zh-e1dc8bcb2e-7b3e70ce58",
+  "title": "八月的乡村",
+  "authorId": "zh-e1dc8bcb2e",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": [
+    "战乱",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一支抗日队伍在东北村庄间转移，队员不断遭遇亲人和故土的牵引。",
+  "idea": "集体行动如何容纳个人的恐惧与哀痛？",
+  "reason": "多人物轮流进入中心，队伍行进也成了视点移动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山路",
+    "村庄",
+    "夜行"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 八月的乡村",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%AB%E6%9C%88%E7%9A%84%E4%B9%A1%E6%9D%91%22+au%3A%22%E8%90%A7%E5%86%9B%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

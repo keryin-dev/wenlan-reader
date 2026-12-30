@@ -1,0 +1,42 @@
+{
+  "id": "lao-she-2e505a38ef",
+  "title": "离婚",
+  "authorId": "lao-she",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1933",
+  "topics": [
+    "婚姻",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北平小职员老李苦于婚姻，热心的张大哥处处调停。",
+  "idea": "替人维持生活的热心也能维持困局。",
+  "reason": "张大哥介绍婚事时的口头禅串起整座衙门。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "同事",
+    "调解",
+    "风波"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 离婚",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A6%BB%E5%A9%9A%22+au%3A%22%E8%80%81%E8%88%8D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

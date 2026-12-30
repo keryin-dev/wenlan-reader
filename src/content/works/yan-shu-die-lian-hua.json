@@ -1,0 +1,62 @@
+{
+  "id": "yan-shu-die-lian-hua",
+  "title": "蝶恋花·槛菊愁烟兰泣露",
+  "authorId": "yan-shu",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "北宋",
+  "country": "中国",
+  "yearLabel": "北宋",
+  "topics": [
+    "相思",
+    "离别",
+    "秋日"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "从清晨栏边的菊兰倒回昨夜，登楼的人想寄一封无处投递的信。",
+  "lines": [
+    "槛菊愁烟兰泣露，罗幕轻寒，燕子双飞去。",
+    "明月不谙离恨苦，斜光到晓穿朱户。",
+    "",
+    "昨夜西风凋碧树，独上高楼，望尽天涯路。",
+    "欲寄彩笺兼尺素，山长水阔知何处？"
+  ],
+  "translation": [
+    "栏边的菊花笼着愁烟，兰花泣着露珠。罗幕间微寒，一双燕子飞走了。",
+    "明月不懂离别的苦，斜斜的光穿进红门，一直照到天明。",
+    "",
+    "昨夜西风吹落绿叶。我独自登上高楼，望到天边的路尽头。",
+    "想寄去诗笺和书信，山水辽阔，哪知道你在何处？"
+  ],
+  "notes": [
+    {
+      "id": "yan-shu-die-lian-hua-note-1",
+      "line": 0,
+      "quote": "槛",
+      "text": "栏杆。",
+      "reading": "jiàn"
+    },
+    {
+      "id": "yan-shu-die-lian-hua-note-2",
+      "line": 4,
+      "quote": "尺素",
+      "text": "写信用的素绢，代指书信。"
+    }
+  ],
+  "reason": "一面说望尽了天涯，一面又问人在何处。两句之间隔着怎样的距离？",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 蝶恋花·槛菊愁烟兰泣露",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%9D%B6%E6%88%80%E8%8A%B1_(%E6%AA%BB%E8%8F%8A%E6%84%81%E7%85%99%E8%98%AD%E6%B3%A3%E9%9C%B2)",
+      "detail": "《珠玉词》晏殊《蝶恋花》，依首句区分同调。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

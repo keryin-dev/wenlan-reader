@@ -1,0 +1,46 @@
+{
+  "id": "joyce-dubliners",
+  "title": "Dubliners",
+  "authorId": "joyce",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1914",
+  "topics": [
+    "城市",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从童年见闻到晚宴，人物在都柏林的亲友、教会与工作间进退。",
+  "idea": "一个城市怎样让日常行动习惯性地停在原处？",
+  "reason": "按人物年龄重读开篇几则与末篇，能察觉相同的尴尬如何累积。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "姐妹",
+    "伊芙琳",
+    "死者"
+  ],
+  "chineseTitle": "都柏林人",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Dubliners",
+      "url": "https://standardebooks.org/ebooks/james-joyce/dubliners",
+      "detail": "按电子版题名查阅《都柏林人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

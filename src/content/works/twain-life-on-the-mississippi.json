@@ -1,0 +1,46 @@
+{
+  "id": "twain-life-on-the-mississippi",
+  "title": "Life on the Mississippi",
+  "authorId": "twain",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1883",
+  "topics": [
+    "山水",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者重走轮船航线，回忆学做领航员的经历。",
+  "idea": "职业知识怎样改变人的观看？",
+  "reason": "同一片晚霞在游客与领航员眼里分别意味着美景和航行条件。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "学徒",
+    "水文",
+    "重游"
+  ],
+  "chineseTitle": "密西西比河上",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #245 · Life on the Mississippi",
+      "url": "https://www.gutenberg.org/ebooks/245",
+      "detail": "按电子版题名查阅《密西西比河上》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

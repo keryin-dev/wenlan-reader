@@ -1,0 +1,44 @@
+{
+  "id": "zhao-shuli-xiaoerhei",
+  "title": "小二黑结婚",
+  "authorId": "zhao-shuli",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1943",
+  "topics": [
+    "婚姻",
+    "礼俗",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小二黑和小芹想自己决定婚事，两家的长辈各有打算，村中干部又借机干涉。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "谁在村庄里取得了替年轻人决定婚姻的权力？",
+  "reason": "先听二诸葛和三仙姑各自的口头禅，等到区公所的场面，再看这些话还管不管用。",
+  "contents": [
+    "绰号的来历",
+    "说亲",
+    "区公所"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 小二黑结婚",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B0%8F%E4%BA%8C%E9%BB%91%E7%BB%93%E5%A9%9A%22+au%3A%22%E8%B5%B5%E6%A0%91%E7%90%86%22",
+      "detail": "赵树理同名小说，亦见《赵树理小说选》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

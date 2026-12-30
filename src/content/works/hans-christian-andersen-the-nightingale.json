@@ -1,0 +1,55 @@
+{
+  "id": "hans-christian-andersen-the-nightingale",
+  "title": "夜莺",
+  "authorId": "hans-christian-andersen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "da",
+  "era": "十九世纪",
+  "country": "丹麦",
+  "yearLabel": "1843",
+  "topics": [
+    "自然",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "皇帝以机械鸟代替真正会唱歌的夜莺。",
+  "idea": "可重复的表演能否回应此时的需要？",
+  "reason": "两种鸟唱错拍子的瞬间把自由同精密分开。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "宫廷",
+    "机械鸟",
+    "病榻"
+  ],
+  "originalTitle": "Nattergalen",
+  "aliases": [
+    "The Nightingale"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Nattergalen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nattergalen%22+au%3A%22Hans+Christian+Andersen%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Nightingale",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Nightingale%22+au%3A%22Tiina+Nunnally%22",
+      "detail": "Fairy Tales, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Tiina Nunnally",
+  "englishEdition": "Fairy Tales, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

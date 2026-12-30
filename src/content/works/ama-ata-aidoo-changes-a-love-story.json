@@ -1,0 +1,43 @@
+{
+  "id": "ama-ata-aidoo-changes-a-love-story",
+  "title": "Changes: A Love Story",
+  "authorId": "ama-ata-aidoo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "加纳",
+  "yearLabel": "1991",
+  "topics": [
+    "婚姻",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "在阿克拉工作的埃西离婚后选择加入另一段多妻婚姻。",
+  "idea": "自主支配时间与亲密相伴会发生冲突。",
+  "reason": "祖母的长谈为都市职业女性的选择补上历史尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "离婚",
+    "祖母",
+    "等待"
+  ],
+  "chineseTitle": "变化：一个爱情故事",
+  "sources": [
+    {
+      "label": "WorldCat · Changes: A Love Story",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Changes%3A+A+Love+Story%22+au%3A%22Ama+Ata+Aidoo%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

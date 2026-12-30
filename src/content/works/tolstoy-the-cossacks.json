@@ -1,0 +1,49 @@
+{
+  "id": "tolstoy-the-cossacks",
+  "title": "The Cossacks",
+  "authorId": "tolstoy",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1863",
+  "topics": [
+    "行旅",
+    "自然"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "奥列宁离开莫斯科来到高加索村庄，向往猎人的生活。",
+  "idea": "异乡会拒绝旅人用想象代言。",
+  "reason": "对比奥列宁与老猎人看猎物的眼光，风景就不再只是浪漫投影。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "离城",
+    "狩猎",
+    "村庄"
+  ],
+  "originalTitle": "Казаки",
+  "catalogReason": "novella",
+  "englishTranslator": "Aylmer Maude、Louise Maude",
+  "englishEdition": "Project Gutenberg #4761 · The Cossacks: A Tale of 1852",
+  "chineseTitle": "哥萨克",
+  "sources": [
+    {
+      "label": "Project Gutenberg #4761 · The Cossacks: A Tale of 1852",
+      "url": "https://www.gutenberg.org/ebooks/4761",
+      "detail": "按电子版题名查阅《哥萨克》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

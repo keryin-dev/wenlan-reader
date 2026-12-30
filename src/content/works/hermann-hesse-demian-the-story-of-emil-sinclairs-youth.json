@@ -1,0 +1,48 @@
+{
+  "id": "hermann-hesse-demian-the-story-of-emil-sinclairs-youth",
+  "title": "Demian: The Story of Emil Sinclair’s Youth",
+  "authorId": "hermann-hesse",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1919",
+  "topics": [
+    "选择",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少年辛克莱从循规蹈矩的家庭世界，走向不受现成善恶二分约束的自我认识。",
+  "idea": "成年常用的善恶分界可能遮蔽自身的选择。",
+  "reason": "比较皮斯托留斯与德米安如何以不同方式引导辛克莱，再观察他怎样逐步放弃借来的解释。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家庭",
+    "同学",
+    "梦境"
+  ],
+  "originalTitle": "Demian",
+  "englishTranslator": "N. H. Priday",
+  "englishEdition": "Standard Ebooks · Demian: The Story of Emil Sinclair’s Youth",
+  "chineseTitle": "德米安",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Demian: The Story of Emil Sinclair’s Youth",
+      "url": "https://standardebooks.org/ebooks/hermann-hesse/demian/n-h-priday",
+      "detail": "按电子版题名查阅《德米安》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

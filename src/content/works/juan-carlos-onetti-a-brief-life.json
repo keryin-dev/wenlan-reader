@@ -1,0 +1,54 @@
+{
+  "id": "juan-carlos-onetti-a-brief-life",
+  "title": "短暂的生命",
+  "authorId": "juan-carlos-onetti",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "乌拉圭",
+  "yearLabel": "1950",
+  "topics": [
+    "创作",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "广告人布劳森受托编剧本，开始想象一座城市和一名医生。",
+  "idea": "虚构为现实困境提供另一种身份。",
+  "reason": "分清哪一次换了人称，哪一次跨过世界的边界。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "隔墙声音",
+    "医生",
+    "圣玛利亚"
+  ],
+  "originalTitle": "La vida breve",
+  "aliases": [
+    "A Brief Life"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La vida breve",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+vida+breve%22+au%3A%22Juan+Carlos+Onetti%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · A Brief Life",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Brief+Life%22+au%3A%22Hortense+Carpentier%22",
+      "detail": "A Brief Life",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Hortense Carpentier",
+  "englishEdition": "A Brief Life",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

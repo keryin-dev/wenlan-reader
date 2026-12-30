@@ -1,0 +1,44 @@
+{
+  "id": "jin-yong-yi-tian",
+  "title": "倚天屠龙记",
+  "authorId": "jin-yong",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1961–1963",
+  "topics": [
+    "侠义",
+    "选择",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "张无忌的父母分属两派。他长大后又在光明顶上被推到各派争斗的中心。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "背负多重恩情的人，如何在众人逼迫下决定归属？",
+  "reason": "留心开篇郭襄和张三丰的故事，前一代人未曾解开的心结变成了后一代的门派历史。",
+  "contents": [
+    "郭襄寻人",
+    "冰火岛",
+    "光明顶",
+    "去留"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 倚天屠龙记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%80%9A%E5%A4%A9%E5%B1%A0%E9%BE%99%E8%AE%B0%22+au%3A%22%E9%87%91%E5%BA%B8%22",
+      "detail": "射雕三部曲第三部，检索金庸作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

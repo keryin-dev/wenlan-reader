@@ -1,0 +1,54 @@
+{
+  "id": "samuel-beckett-waiting-for-godot",
+  "title": "等待戈多",
+  "authorId": "samuel-beckett",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1952",
+  "topics": [
+    "荒诞",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两人在乡间树下等候来历含混的人，几次决定离开。",
+  "idea": "仍在等候的人怎样度过没有结果的一天？",
+  "reason": "第二幕既重复动作也改换细节，足以辨认人物如何忘记昨天。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "树",
+    "过路人",
+    "次日"
+  ],
+  "originalTitle": "En attendant Godot",
+  "aliases": [
+    "Waiting for Godot"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · En attendant Godot",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22En+attendant+Godot%22+au%3A%22Samuel+Beckett%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Waiting for Godot",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Waiting+for+Godot%22+au%3A%22Samuel+Beckett%22",
+      "detail": "Waiting for Godot, Grove Press（作者自译）",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Samuel Beckett",
+  "englishEdition": "Waiting for Godot, Grove Press（作者自译）",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

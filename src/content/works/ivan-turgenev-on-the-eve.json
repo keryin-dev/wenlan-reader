@@ -1,0 +1,48 @@
+{
+  "id": "ivan-turgenev-on-the-eve",
+  "title": "On the Eve",
+  "authorId": "ivan-turgenev",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1860",
+  "topics": [
+    "爱情",
+    "家国"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "叶莲娜结识谋求祖国独立的保加利亚青年英沙罗夫。",
+  "idea": "公共理想最终要落实到两个人的生活。",
+  "reason": "拿几位青年的抱负与叶莲娜的日记对照，她的决断便显出分量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "来客",
+    "日记",
+    "远行"
+  ],
+  "originalTitle": "Накануне",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Standard Ebooks · On the Eve",
+  "chineseTitle": "前夜",
+  "sources": [
+    {
+      "label": "Standard Ebooks · On the Eve",
+      "url": "https://standardebooks.org/ebooks/ivan-turgenev/on-the-eve/constance-garnett",
+      "detail": "按电子版题名查阅《前夜》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

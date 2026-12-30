@@ -1,0 +1,54 @@
+{
+  "id": "friedrich-durrenmatt-the-pledge",
+  "title": "承诺",
+  "authorId": "friedrich-durrenmatt",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "瑞士",
+  "yearLabel": "1958",
+  "topics": [
+    "悬疑",
+    "正义"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "警探向受害者的母亲许诺破案，此后无法退出自己的假设。",
+  "idea": "现实中的偶然会怎样对待完美推理？",
+  "reason": "退休警官给犯罪小说家的讲述动摇了侦探故事的结局惯例。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "许诺",
+    "画像",
+    "等待"
+  ],
+  "originalTitle": "Das Versprechen",
+  "aliases": [
+    "The Pledge"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Das Versprechen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Das+Versprechen%22+au%3A%22Friedrich+D%C3%BCrrenmatt%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Pledge",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Pledge%22+au%3A%22Joel+Agee%22",
+      "detail": "The Pledge",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Joel Agee",
+  "englishEdition": "The Pledge",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

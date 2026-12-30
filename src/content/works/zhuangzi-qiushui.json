@@ -1,0 +1,45 @@
+{
+  "id": "zhuangzi-qiushui",
+  "title": "秋水",
+  "authorId": "zhuang-zi",
+  "form": "essay",
+  "subform": "哲理散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "战国",
+  "yearLabel": "战国",
+  "topics": [
+    "哲思",
+    "自然",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "河伯见秋水暴涨而自大，望见北海后转为自省，文章借寓言讨论尺度、知识与判断。",
+  "idea": "看见更大的世界为何会改变一个人的自我评价？",
+  "reason": "先从秋水时至入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "秋水时至",
+    "河伯自大",
+    "北海若论大小",
+    "庄子与惠子"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 秋水",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A7%8B%E6%B0%B4%22+au%3A%22%E5%BA%84%E5%91%A8%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

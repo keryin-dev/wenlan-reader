@@ -1,0 +1,55 @@
+{
+  "id": "jorge-luis-borges-el-jardin-de-senderos-que-se-bifurcan",
+  "title": "小径分岔的花园",
+  "authorId": "jorge-luis-borges",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1941",
+  "topics": [
+    "时间",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一名谍报员逃避追捕，却意外遇到研究祖先遗书的汉学家。",
+  "idea": "选择可能开启多条并存的时间。",
+  "reason": "重看开头史书的缺页，能发现整篇供词在替哪一种历史作证。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "逃亡的倒计时",
+    "祖先的遗稿",
+    "报上的消息"
+  ],
+  "originalTitle": "El jardín de senderos que se bifurcan",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Ficciones",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ficciones%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Garden of Forking Paths",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Fictions%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "Collected Fictions, Viking, 1998 · The Garden of Forking Paths",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Andrew Hurley",
+  "englishEdition": "Collected Fictions, Viking, 1998 · The Garden of Forking Paths",
+  "aliases": [
+    "The Garden of Forking Paths"
+  ]
+}

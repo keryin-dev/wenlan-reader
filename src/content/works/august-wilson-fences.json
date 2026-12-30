@@ -1,0 +1,43 @@
+{
+  "id": "august-wilson-fences",
+  "title": "Fences",
+  "authorId": "august-wilson",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1985",
+  "topics": [
+    "亲情",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "收垃圾的特洛伊一边修围栏，一边干预儿子的未来。",
+  "idea": "父辈的生存经验能被下一代照用吗？",
+  "reason": "看他在哪些时刻借棒球解释一切，熟练的比喻也会漏掉亲人的处境。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庭院",
+    "球棒",
+    "围栏"
+  ],
+  "chineseTitle": "藩篱",
+  "sources": [
+    {
+      "label": "WorldCat · Fences",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fences%22+au%3A%22August+Wilson%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

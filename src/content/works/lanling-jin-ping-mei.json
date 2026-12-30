@@ -1,0 +1,45 @@
+{
+  "id": "lanling-jin-ping-mei",
+  "title": "金瓶梅",
+  "authorId": "lanling-xiaoxiaosheng",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "明",
+  "yearLabel": "明",
+  "topics": [
+    "家庭",
+    "欲望",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "西门庆家庭、邻里和商业往来组成一幅晚明市民社会的复杂图景，欲望和金钱不断改写亲疏秩序。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一个家庭如何成为观察商业社会、性别制度和日常权力的窗口？",
+  "reason": "从人物的买卖、馈赠和宴饮入手，不把作品只缩减成艳情叙事。",
+  "contents": [
+    "家庭与婚姻",
+    "市民商业",
+    "宴饮往来",
+    "人物群像"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 金瓶梅",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%87%91%E7%93%B6%E6%A2%85%22+au%3A%22%E5%85%B0%E9%99%B5%E7%AC%91%E7%AC%91%E7%94%9F%22",
+      "detail": "明代长篇小说，作者署名及版本、删节情况需按具体书目核对。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

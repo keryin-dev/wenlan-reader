@@ -1,0 +1,56 @@
+{
+  "id": "gunter-grass-dog-years",
+  "title": "狗年月",
+  "authorId": "gunter-grass",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1963",
+  "topics": [
+    "历史",
+    "回忆",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三个叙述声部从但泽地区的少年友谊写到战后，一只狼犬、会跳舞的稻草人和旧事层层相连。",
+  "idea": "历史暴力消退之后，仍有物件和记忆带着原使用者留下的动作，被当事人重新安置。",
+  "reason": "分别辨认每一部是谁在讲和讲给谁听，层层改变的现场给历史解释重新划界。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "少年与稻草人",
+    "一只狗的行程",
+    "战后承接旧事"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Hundejahre",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Hundejahre%22+au%3A%22G%C3%BCnter+Grass%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Dog Years",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Dog+Years%22+au%3A%22G%C3%BCnter+Grass%22",
+      "detail": "Dog Years / Harcourt Brace & World, 1965，Ralph Manheim 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Hundejahre",
+  "aliases": [
+    "狗年",
+    "Dog Years"
+  ],
+  "englishTranslator": "Ralph Manheim",
+  "englishEdition": "Dog Years / Harcourt Brace & World, 1965"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "agatha-christie-murder-on-the-orient-express",
+  "title": "Murder on the Orient Express",
+  "authorId": "agatha-christie",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1934",
+  "topics": [
+    "正义",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "列车困在大雪中，波洛发现一车证词彼此矛盾。",
+  "idea": "事实查明以后，什么才算公正的结案？",
+  "reason": "时间表的精确与乘客们的道德选择形成张力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "积雪",
+    "问话",
+    "两种解答"
+  ],
+  "chineseTitle": "东方快车谋杀案",
+  "sources": [
+    {
+      "label": "WorldCat · Murder on the Orient Express",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Murder+on+the+Orient+Express%22+au%3A%22Agatha+Christie%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

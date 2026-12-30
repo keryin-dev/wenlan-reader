@@ -1,0 +1,43 @@
+{
+  "id": "tim-winton-cloudstreet",
+  "title": "Cloudstreet",
+  "authorId": "tim-winton",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "澳大利亚",
+  "yearLabel": "1991",
+  "topics": [
+    "家庭",
+    "居所"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两户家庭分住珀斯的一所大房子，分别经营小店和自己的秘密。",
+  "idea": "共居怎样把两套家庭记忆变成一段地方史？",
+  "reason": "注意中间那间屋子和河面上的声音，房子也在保存人们无法讲明的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "迁入",
+    "店铺",
+    "河岸"
+  ],
+  "chineseTitle": "云街",
+  "sources": [
+    {
+      "label": "WorldCat · Cloudstreet",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cloudstreet%22+au%3A%22Tim+Winton%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

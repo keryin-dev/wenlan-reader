@@ -1,0 +1,77 @@
+{
+  "id": "shijing-you-hu",
+  "title": "有狐",
+  "aliases": [
+    "卫风·有狐"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "相思",
+    "忧乐"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "在淇水边看见一只独行的狐狸，想起远处那个人的衣裳。",
+  "reason": "想念没有远大的说辞，只落在下裳、衣带和外衣这几件小事上。",
+  "lines": [
+    "有狐绥绥，在彼淇梁。",
+    "心之忧矣，之子无裳。",
+    "",
+    "有狐绥绥，在彼淇厉。",
+    "心之忧矣，之子无带。",
+    "",
+    "有狐绥绥，在彼淇侧。",
+    "心之忧矣，之子无服。"
+  ],
+  "translation": [
+    "有只狐狸慢慢走，走在淇水石梁上。",
+    "我心里发愁啊，那人没件下裳。",
+    "",
+    "有只狐狸慢慢走，走在淇水渡口。",
+    "我心里发愁啊，那人没有衣带。",
+    "",
+    "有只狐狸慢慢走，走在淇水岸边。",
+    "我心里发愁啊，那人没有衣穿。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-you-hu-note-1",
+      "line": 0,
+      "quote": "绥绥",
+      "text": "缓缓独行的样子。",
+      "reading": "suí suí"
+    },
+    {
+      "id": "shijing-you-hu-note-2",
+      "line": 1,
+      "quote": "裳",
+      "text": "古时下身穿的衣物。",
+      "reading": "cháng"
+    },
+    {
+      "id": "shijing-you-hu-note-3",
+      "line": 3,
+      "quote": "厉",
+      "text": "水深及腰而可涉过的地方。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 卫风·有狐",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·卫风·有狐》全文，共3章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

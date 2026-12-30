@@ -1,0 +1,45 @@
+{
+  "id": "lim-fistful-colours",
+  "title": "Fistful of Colours",
+  "authorId": "suchen-christine-lim",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "en",
+  "country": "新加坡",
+  "era": "二十世纪",
+  "yearLabel": "1993",
+  "topics": [
+    "城市",
+    "族群",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "新加坡女艺术家的家庭记忆把多种族城市、殖民历史和个人创作连在一起。",
+  "idea": "一座多语城市如何在家庭记忆和艺术创作中被重新描绘？",
+  "reason": "先从artist入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "artist",
+    "family history",
+    "Singapore",
+    "multilingual city"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Fistful of Colours",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fistful+of+Colours%22+au%3A%22Suchen+Christine+Lim%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

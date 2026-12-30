@@ -1,0 +1,54 @@
+{
+  "id": "georges-perec-a-void",
+  "title": "消失",
+  "authorId": "georges-perec",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1969",
+  "topics": [
+    "语言",
+    "失落"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一人失踪，朋友们在追查中又陆续消失。",
+  "idea": "语言自身的空缺会制造故事。",
+  "reason": "法文避用字母e，英译也要让同一规则产生线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "失踪",
+    "字母",
+    "追索"
+  ],
+  "originalTitle": "La Disparition",
+  "aliases": [
+    "A Void"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La Disparition",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Disparition%22+au%3A%22Georges+Perec%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · A Void",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Void%22+au%3A%22Gilbert+Adair%22",
+      "detail": "A Void",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Gilbert Adair",
+  "englishEdition": "A Void",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

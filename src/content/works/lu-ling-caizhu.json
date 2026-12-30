@@ -1,0 +1,45 @@
+{
+  "id": "lu-ling-caizhu",
+  "title": "财主底儿女们",
+  "authorId": "lu-ling",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "家庭",
+    "历史",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个大家庭在战争和社会转型中分裂，子女各自寻找个人道路。",
+  "idea": "家族财富如何在时代变化中变成责任、束缚或逃亡？",
+  "reason": "先从财主家庭入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "财主家庭",
+    "战争迁徙",
+    "子女分化",
+    "时代选择"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 财主底儿女们",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%B4%A2%E4%B8%BB%E5%BA%95%E5%84%BF%E5%A5%B3%E4%BB%AC%22+au%3A%22%E8%B7%AF%E7%BF%8E%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

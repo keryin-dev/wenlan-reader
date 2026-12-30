@@ -1,0 +1,45 @@
+{
+  "id": "virginia-woolf-to-the-lighthouse",
+  "title": "To the Lighthouse",
+  "authorId": "virginia-woolf",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1927",
+  "topics": [
+    "家庭",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "拉姆齐一家邀请友人到海边度夏，孩子一直盼着去灯塔。",
+  "idea": "亲密关系的意义随观看的位置而变。",
+  "reason": "中段空屋接过了人的时间，两次度假之间的几年反而写得极短。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "度假",
+    "岁月流逝",
+    "航程"
+  ],
+  "chineseTitle": "到灯塔去",
+  "sources": [
+    {
+      "label": "Standard Ebooks · To the Lighthouse",
+      "url": "https://standardebooks.org/ebooks/virginia-woolf/to-the-lighthouse",
+      "detail": "按电子版题名查阅《到灯塔去》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

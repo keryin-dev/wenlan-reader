@@ -1,0 +1,55 @@
+{
+  "id": "javier-marias-a-heart-so-white",
+  "title": "如此苍白的心",
+  "authorId": "javier-marias",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十至二十一世纪",
+  "country": "西班牙",
+  "yearLabel": "1992",
+  "topics": [
+    "婚姻",
+    "回忆",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "口译员胡安新婚，蜜月中一次隔墙听来的谈话使他回头查问父亲不同寻常的婚姻史。",
+  "idea": "隐瞒与旁听都可能改变夫妻共享的世界，说出一个事实也会把听者拖进它的后果。",
+  "reason": "从饭席上的第一声枪响往后听，许多句子换了说话人后再次出现，承载的责任随之变了。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家族故事开端",
+    "隔墙的声音",
+    "父亲的往昔"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Corazón tan blanco",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Coraz%C3%B3n+tan+blanco%22+au%3A%22Javier+Mar%C3%ADas%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · A Heart So White",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Heart+So+White%22+au%3A%22Javier+Mar%C3%ADas%22",
+      "detail": "A Heart So White / New Directions, 2000，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Corazón tan blanco",
+  "aliases": [
+    "A Heart So White"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "A Heart So White / New Directions, 2000"
+}

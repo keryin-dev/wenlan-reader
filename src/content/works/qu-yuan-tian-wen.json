@@ -1,0 +1,47 @@
+{
+  "id": "qu-yuan-tian-wen",
+  "title": "天问",
+  "authorId": "qu-yuan",
+  "form": "poetry",
+  "subform": "长诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "哲思",
+    "历史",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "发问者从天地未分之前问到日月、洪水、神话与列国的兴亡，疑问相接，少有停顿。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "当传说彼此龃龉，发问本身就能动摇看来确定的知识。",
+  "reason": "先找哪些问题关乎形状和数目，再看它们何时变成对赏罚与天命的质疑。",
+  "contents": [
+    "天地开辟",
+    "日月运行",
+    "鲧禹治水",
+    "王朝兴亡"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "epic",
+  "sources": [
+    {
+      "label": "维基文库 · 天问",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%A5%9A%E8%BE%AD/%E5%A4%A9%E5%95%8F",
+      "detail": "《楚辞·天问》全篇，按传本次序读连续问句。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《楚辞·天问》全篇，按传本次序读连续问句。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

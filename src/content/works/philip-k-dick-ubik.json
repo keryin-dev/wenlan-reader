@@ -1,0 +1,43 @@
+{
+  "id": "philip-k-dick-ubik",
+  "title": "Ubik",
+  "authorId": "philip-k-dick",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1969",
+  "topics": [
+    "时间",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "事故后的同伴发现物件逐渐退回过去的形态，广告里却总有一种商品出现。",
+  "idea": "最平凡的消费经验能否证明世界真实？",
+  "reason": "章首广告每次都改变商品用途，也暗中修改叙事规则。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "月球",
+    "旧钱币",
+    "广告"
+  ],
+  "chineseTitle": "尤比克",
+  "sources": [
+    {
+      "label": "WorldCat · Ubik",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ubik%22+au%3A%22Philip+K.+Dick%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

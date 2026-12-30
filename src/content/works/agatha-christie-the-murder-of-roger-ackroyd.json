@@ -1,0 +1,45 @@
+{
+  "id": "agatha-christie-the-murder-of-roger-ackroyd",
+  "title": "The Murder of Roger Ackroyd",
+  "authorId": "agatha-christie",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1926",
+  "topics": [
+    "悬疑",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡村医生记录退休的波洛怎样调查一桩书房命案。",
+  "idea": "相信讲述者和相信句子本身是否一样？",
+  "reason": "重读每一处时间跳跃，公平叙事的争议就有了具体落点。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "来信",
+    "书房",
+    "手稿"
+  ],
+  "chineseTitle": "罗杰疑案",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Murder of Roger Ackroyd",
+      "url": "https://standardebooks.org/ebooks/agatha-christie/the-murder-of-roger-ackroyd",
+      "detail": "按电子版题名查阅《罗杰疑案》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

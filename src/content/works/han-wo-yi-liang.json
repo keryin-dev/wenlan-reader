@@ -1,0 +1,59 @@
+{
+  "id": "han-wo-yi-liang",
+  "title": "已凉",
+  "authorId": "han-wo",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "居所",
+    "深秋"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "绣帘低垂，竹席上已添锦褥，深秋的凉意悄悄进了屋。",
+  "reason": "四句只写帘幕、屏风与床褥，让物件和季节的触感替未出场的人说话。",
+  "lines": [
+    "碧阑干外绣帘垂，",
+    "猩血屏风画折枝。",
+    "八尺龙须方锦褥，",
+    "已凉天气未寒时。"
+  ],
+  "translation": [
+    "碧色栏杆外垂着绣帘，",
+    "猩红的屏风上画着折枝花。",
+    "八尺龙须席铺上了方整的锦褥，",
+    "天气已经转凉，还没到真正寒冷的时候。"
+  ],
+  "notes": [
+    {
+      "id": "han-wo-yi-liang-note-1",
+      "line": 1,
+      "quote": "折枝",
+      "text": "花鸟画的一种构图，只画从枝头折取的一段花叶。",
+      "reading": "zhé zhī"
+    },
+    {
+      "id": "han-wo-yi-liang-note-2",
+      "line": 2,
+      "quote": "龙须",
+      "text": "龙须草，茎可编席，这里借指用它织成的席子。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "韓偓 · 已涼。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

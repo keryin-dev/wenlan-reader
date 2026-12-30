@@ -1,0 +1,51 @@
+{
+  "id": "siburapha-behind-painting",
+  "title": "Behind the Painting",
+  "authorId": "siburapha",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "th",
+  "country": "泰国",
+  "era": "二十世纪",
+  "yearLabel": "1937",
+  "topics": [
+    "爱情",
+    "身份",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "泰国贵族女性与年轻学生在日本相遇，爱情被婚姻礼俗、阶层和时间压住。",
+  "idea": "个人情感怎样被阶层和婚姻制度安排？",
+  "reason": "先从Tokyo入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Tokyo",
+    "painting",
+    "marriage",
+    "memory"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · ข้างหลังภาพ",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A0%E0%B8%B2%E0%B8%9E%22+au%3A%22Siburapha%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "ข้างหลังภาพ",
+  "aliases": [
+    "ข้างหลังภาพ"
+  ],
+  "englishTranslator": "David Smyth",
+  "englishEdition": "Behind the Painting and Other Stories, 1994"
+}

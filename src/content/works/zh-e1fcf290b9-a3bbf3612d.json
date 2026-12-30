@@ -1,0 +1,43 @@
+{
+  "id": "zh-e1fcf290b9-a3bbf3612d",
+  "title": "空山灵雨",
+  "authorId": "zh-e1fcf290b9",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1925",
+  "topics": [
+    "寓言",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "短章借落花生、小动物和宗教故事辨析处世道理。",
+  "idea": "判断事物的价值能否越过外观？",
+  "reason": "把对话体和寓言体放在一起看，能听见道理怎样从声音里生长。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "物候",
+    "家庭对话",
+    "寓言"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 空山灵雨",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A9%BA%E5%B1%B1%E7%81%B5%E9%9B%A8%22+au%3A%22%E8%AE%B8%E5%9C%B0%E5%B1%B1%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

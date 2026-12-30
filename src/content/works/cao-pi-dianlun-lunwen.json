@@ -1,0 +1,45 @@
+{
+  "id": "cao-pi-dianlun-lunwen",
+  "title": "典论·论文",
+  "authorId": "cao-pi",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "曹魏",
+  "yearLabel": "曹魏",
+  "topics": [
+    "文学批评",
+    "修辞",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "曹丕讨论文人相轻、文体差异、文章之气与文章不朽，把建安文人的创作经验写成早期文论。",
+  "idea": "文章的价值来自才性、体裁、气质还是时间留下的声名？",
+  "reason": "把“文非一体”与“文章经国之大业”连读，辨认分类和判断之间的张力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "建安七子",
+    "文体四科",
+    "文以气为主",
+    "文章不朽"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 典论·论文",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%B8%E8%AE%BA%C2%B7%E8%AE%BA%E6%96%87%22+au%3A%22%E6%9B%B9%E4%B8%95%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

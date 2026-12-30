@@ -1,0 +1,44 @@
+{
+  "id": "j-m-coetzee-boyhood-scenes-from-provincial-life",
+  "title": "Boyhood: Scenes from Provincial Life",
+  "authorId": "j-m-coetzee",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1997",
+  "topics": [
+    "童真",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "男孩在南非小镇和农庄之间辨认自己的家庭位置。",
+  "idea": "回忆也可以拒绝自我美化。",
+  "reason": "第三人称现在时把童年的羞惭保留在现场。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "学校",
+    "母亲",
+    "农场"
+  ],
+  "chineseTitle": "男孩",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Boyhood: Scenes from Provincial Life",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Boyhood%3A+Scenes+from+Provincial+Life%22+au%3A%22J.+M.+Coetzee%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

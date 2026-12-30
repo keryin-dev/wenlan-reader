@@ -1,0 +1,44 @@
+{
+  "id": "ursula-k-le-guin-the-ones-who-walk-away-from-omelas",
+  "title": "The Ones Who Walk Away from Omelas",
+  "authorId": "ursula-k-le-guin",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1973",
+  "topics": [
+    "寓言",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "欢乐城邦邀请读者补足庆典细节，随后公开幸福的条件。",
+  "idea": "看见代价以后，离开意味着怎样的责任？",
+  "reason": "叙述人让读者亲自设计城邦，才交出地窖的钥匙。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庆典",
+    "孩子",
+    "城外"
+  ],
+  "chineseTitle": "离开奥梅拉斯的人",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Wind’s Twelve Quarters",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Wind%E2%80%99s+Twelve+Quarters%22+au%3A%22Ursula+K.+Le+Guin%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

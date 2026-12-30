@@ -1,0 +1,54 @@
+{
+  "id": "karel-capek-war-with-the-newts",
+  "title": "鲵鱼之乱",
+  "authorId": "karel-capek",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "zh",
+  "originalLanguage": "cs",
+  "era": "二十世纪",
+  "country": "捷克",
+  "yearLabel": "1936",
+  "topics": [
+    "寓言",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "被发现善于劳动的鲵鱼很快进入全球交易。",
+  "idea": "逐利者会分工促成共同灾难。",
+  "reason": "报章和广告让每个机构都亲口为自己辩护。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海湾",
+    "剪报",
+    "谈判"
+  ],
+  "originalTitle": "Válka s mloky",
+  "aliases": [
+    "War with the Newts"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Válka s mloky",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22V%C3%A1lka+s+mloky%22+au%3A%22Karel+%C4%8Capek%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · War with the Newts",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22War+with+the+Newts%22+au%3A%22Ewald+Osers%22",
+      "detail": "War with the Newts",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Ewald Osers",
+  "englishEdition": "War with the Newts",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

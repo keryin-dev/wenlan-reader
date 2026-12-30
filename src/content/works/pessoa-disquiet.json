@@ -1,0 +1,50 @@
+{
+  "id": "pessoa-disquiet",
+  "title": "惶然录",
+  "authorId": "fernando-pessoa",
+  "form": "essay",
+  "subform": "散文诗集",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "country": "葡萄牙",
+  "era": "二十世纪",
+  "yearLabel": "1982",
+  "topics": [
+    "孤独",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "惶然录以不安的叙述者在办公室、街道和梦中记录不断分裂的自我为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "碎片化写作怎样成为一种生活形式？",
+  "reason": "先从按片段中的城市、天气和职业重复阅读入手，再看作品如何把不安的叙述者在办公室、街道和梦中记录不断分裂的自我写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "不安的叙述者在办公室、街道和梦中记录不断分裂的自我",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Livro do Desassossego",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Livro+do+Desassossego%22+au%3A%22Fernando+Pessoa%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为pt，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Livro do Desassossego",
+  "aliases": [
+    "Livro do Desassossego"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "Modern Portuguese Fiction"
+}

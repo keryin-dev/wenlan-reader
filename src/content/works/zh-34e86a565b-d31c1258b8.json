@@ -1,0 +1,45 @@
+{
+  "id": "zh-34e86a565b-d31c1258b8",
+  "title": "抱朴子",
+  "authorId": "zh-34e86a565b",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东晋",
+  "country": "中国",
+  "yearLabel": "东晋",
+  "topics": [
+    "信仰",
+    "修身"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "内篇讨论神仙信仰，外篇转入人物、文章和处世。",
+  "idea": "个人修持与入世责任怎样并置？",
+  "reason": "将内篇的设问与外篇自叙合读，作者也成为被考察的人物。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "内篇",
+    "外篇",
+    "自叙"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25696 · 抱朴子",
+      "url": "https://www.gutenberg.org/ebooks/25696",
+      "detail": "按电子版题名查阅《抱朴子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

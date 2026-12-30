@@ -1,0 +1,45 @@
+{
+  "id": "sima-xiangru-changmen",
+  "title": "长门赋",
+  "authorId": "sima-xiangru",
+  "form": "poetry",
+  "subform": "辞赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "西汉",
+  "yearLabel": "西汉",
+  "topics": [
+    "女性",
+    "哀悼",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "失宠宫人独居长门宫，以秋风、夜雨和长夜写无法抵达的君王。",
+  "idea": "宫廷中的孤独怎样通过空间、声音和时间被放大？",
+  "reason": "先从长门独居入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "长门独居",
+    "秋风夜雨",
+    "玉阶徘徊",
+    "君王不至"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 长门赋",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%95%BF%E9%97%A8%E8%B5%8B%22+au%3A%22%E5%8F%B8%E9%A9%AC%E7%9B%B8%E5%A6%82%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

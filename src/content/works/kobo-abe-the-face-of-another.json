@@ -1,0 +1,54 @@
+{
+  "id": "kobo-abe-the-face-of-another",
+  "title": "他人的脸",
+  "authorId": "kobo-abe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1964",
+  "topics": [
+    "身份",
+    "技术"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "实验事故毁掉脸部，男子制成面具来试探自己的妻子。",
+  "idea": "社会承认靠面容给予，也能靠面容收回。",
+  "reason": "几份不同颜色的笔记本把实验记录变成伦理自述。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "事故",
+    "面具",
+    "相认"
+  ],
+  "originalTitle": "他人の顔",
+  "aliases": [
+    "The Face of Another"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 他人の顔",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BB%96%E4%BA%BA%E3%81%AE%E9%A1%94%22+au%3A%22K%C5%8Db%C5%8D+Abe%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Face of Another",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Face+of+Another%22+au%3A%22E.+Dale+Saunders%22",
+      "detail": "The Face of Another, Knopf",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "E. Dale Saunders",
+  "englishEdition": "The Face of Another, Knopf",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

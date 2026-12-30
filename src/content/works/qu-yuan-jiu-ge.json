@@ -1,0 +1,54 @@
+{
+  "id": "qu-yuan-jiu-ge",
+  "title": "九歌",
+  "authorId": "qu-yuan",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "信仰",
+    "音乐",
+    "相思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "祭歌从迎神、献乐到送神，山川神灵与人相约、相待，战死的将士也在歌中受祭。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "祭礼借人间的感情赋予神灵面目，也给共同体留下哀悼的方式。",
+  "reason": "试着辨出每篇是谁在唱、谁在听，尤其比较两首湘水之歌中互相错过的行程。",
+  "contents": [
+    "东皇太一",
+    "云中君",
+    "湘君",
+    "湘夫人",
+    "大司命",
+    "少司命",
+    "东君",
+    "河伯",
+    "山鬼",
+    "国殇",
+    "礼魂"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 九歌",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%A5%9A%E8%BE%AD/%E4%B9%9D%E6%AD%8C",
+      "detail": "《楚辞》九歌十一篇合读，传统归于屈原，祭歌的形成与加工历来有不同看法。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《楚辞》九歌十一篇合读，传统归于屈原，祭歌的形成与加工历来有不同看法。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

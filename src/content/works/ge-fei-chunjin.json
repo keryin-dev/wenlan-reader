@@ -1,0 +1,46 @@
+{
+  "id": "ge-fei-chunjin",
+  "title": "春尽江南",
+  "authorId": "zh-f6e8fee58f",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2011",
+  "topics": [
+    "家庭",
+    "城市",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗人端午与律师家玉的婚姻出现裂痕，早年的诗歌、朋友和理想在当下生活中重现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "江南三部曲·春尽江南"
+  ],
+  "idea": "一代人的理想怎样被住房、工作和家庭琐事一点点改写？",
+  "reason": "对照夫妻对同一笔开销的不同反应，再看旧诗里的词还能指向什么。",
+  "contents": [
+    "端午的诗",
+    "家玉的工作",
+    "旧友与旧事"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 春尽江南",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%98%A5%E5%B0%BD%E6%B1%9F%E5%8D%97%22+au%3A%22%E6%A0%BC%E9%9D%9E%22",
+      "detail": "江南三部曲第三部。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

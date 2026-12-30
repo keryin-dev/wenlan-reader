@@ -1,0 +1,45 @@
+{
+  "id": "zh-e4bd598fb0-e4bd598fb0",
+  "title": "荀子",
+  "authorId": "zh-e4bd598fb0",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "学习",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从学习、礼乐谈到判断和自然秩序。",
+  "idea": "人的习惯与公共规范怎样相互形成？",
+  "reason": "从劝学的工艺比喻读到礼论，能看出塑造一词的两种尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "劝学",
+    "天论",
+    "礼论"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25314 · 荀子集解",
+      "url": "https://www.gutenberg.org/ebooks/25314",
+      "detail": "按电子版题名查阅《荀子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

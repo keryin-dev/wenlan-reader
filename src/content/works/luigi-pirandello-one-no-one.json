@@ -1,0 +1,56 @@
+{
+  "id": "luigi-pirandello-one-no-one",
+  "title": "一个、没有人和十万人",
+  "authorId": "luigi-pirandello",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1926",
+  "topics": [
+    "身份",
+    "心理",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "妻子随口说莫斯卡尔达的鼻子有点歪，他开始破坏朋友和家人眼中早已固定的自己。",
+  "idea": "明白别人各自看见一个版本的自己，并不能让一个人直接恢复对身份的所有权。",
+  "reason": "观察主人公不断与假想的听者发生对话，一次小纠正怎样演化成对叙事人称的实验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "鼻子的发现",
+    "向旧形象反击",
+    "怎样放下姓名"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Uno, nessuno e centomila",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Uno%2C+nessuno+e+centomila%22+au%3A%22Luigi+Pirandello%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · One, No One and One Hundred Thousand",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22One%2C+No+One+and+One+Hundred+Thousand%22+au%3A%22Luigi+Pirandello%22",
+      "detail": "One, No One and One Hundred Thousand / Eridanos Press, 1990，William Weaver 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Uno, nessuno e centomila",
+  "aliases": [
+    "一无所有和十万人",
+    "One, No One and One Hundred Thousand"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "One, No One and One Hundred Thousand / Eridanos Press, 1990"
+}

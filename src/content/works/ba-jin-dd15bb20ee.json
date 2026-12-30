@@ -1,0 +1,43 @@
+{
+  "id": "ba-jin-dd15bb20ee",
+  "title": "憩园",
+  "authorId": "ba-jin",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1944",
+  "topics": [
+    "家庭",
+    "失落"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家回到成都住进旧宅，遇见前后两户主人的家事。",
+  "idea": "一座园子可以见证两代人怎样溺爱子女。",
+  "reason": "前任主人与现任家庭的命运通过孩子的目光相接。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "租园",
+    "旧主",
+    "新家"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 憩园",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%86%A9%E5%9B%AD%22+au%3A%22%E5%B7%B4%E9%87%91%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

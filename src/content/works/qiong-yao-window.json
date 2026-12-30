@@ -1,0 +1,43 @@
+{
+  "id": "qiong-yao-window",
+  "title": "窗外",
+  "authorId": "qiong-yao",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1963",
+  "topics": [
+    "成长",
+    "家庭",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "中学生江雁容在成绩与家庭期待之间感到孤独，渐渐依赖一位给予她肯定的老师。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "当理解与权威来自同一个人，少女还拥有多少选择的余地？",
+  "reason": "把人物的日记与家人的评语相互参照，能看出他们为何会给同一种沉默以相反解释。",
+  "contents": [
+    "家庭的期待",
+    "学校里的倾诉",
+    "多年以后"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 窗外",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%AA%97%E5%A4%96%22+au%3A%22%E7%90%BC%E7%91%B6%22",
+      "detail": "琼瑶首部长篇小说，按作者与篇名查找。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

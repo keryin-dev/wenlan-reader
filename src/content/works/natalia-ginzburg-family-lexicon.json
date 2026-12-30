@@ -1,0 +1,56 @@
+{
+  "id": "natalia-ginzburg-family-lexicon",
+  "title": "家庭词汇",
+  "authorId": "natalia-ginzburg",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1963",
+  "topics": [
+    "语言",
+    "家庭",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "叙述者从都灵家中的绰号和口头禅讲起，家庭成员及友人的命运在政治斗争与战争中渐次改变。",
+  "idea": "惯用语可把早年共处保存下来，也可能因一位说者已不在而带上此前没有的分量。",
+  "reason": "把贯穿全书的几条家常话单列一页，重现时标记说话者与听者便能读出时代的断层。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家里常说的话",
+    "流亡、监禁与战争",
+    "多年后再说同一句"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Lessico famigliare",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Lessico+famigliare%22+au%3A%22Natalia+Ginzburg%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Family Lexicon",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Family+Lexicon%22+au%3A%22Natalia+Ginzburg%22",
+      "detail": "Family Lexicon / NYRB Classics, 2017，Jenny McPhee 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Lessico famigliare",
+  "aliases": [
+    "一家人的话",
+    "Family Lexicon"
+  ],
+  "englishTranslator": "Jenny McPhee",
+  "englishEdition": "Family Lexicon / NYRB Classics, 2017"
+}

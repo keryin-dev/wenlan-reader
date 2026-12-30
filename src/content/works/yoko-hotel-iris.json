@@ -1,0 +1,51 @@
+{
+  "id": "yoko-hotel-iris",
+  "title": "Hotel Iris",
+  "authorId": "yoko-ogawa",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "country": "日本",
+  "era": "二十世纪",
+  "yearLabel": "1996",
+  "topics": [
+    "欲望",
+    "权力",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海边旅馆少女与年长翻译者之间的关系在依赖、控制和语言中摇摆。",
+  "idea": "语言和年龄差如何掩盖亲密关系中的权力差距？",
+  "reason": "先从hotel入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "hotel",
+    "translator",
+    "desire",
+    "control"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · ホテル・アイリス",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E3%83%9B%E3%83%86%E3%83%AB%E3%83%BB%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%22+au%3A%22Y%C5%8Dko+Ogawa%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "ホテル・アイリス",
+  "aliases": [
+    "ホテル・アイリス"
+  ],
+  "englishTranslator": "Stephen Snyder",
+  "englishEdition": "Hotel Iris, 2010"
+}

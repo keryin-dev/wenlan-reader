@@ -1,0 +1,55 @@
+{
+  "id": "samanta-schweblin-distancia-de-rescate",
+  "title": "救生距离",
+  "authorId": "samanta-schweblin",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十一世纪",
+  "country": "阿根廷",
+  "yearLabel": "2014",
+  "topics": [
+    "亲情",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "病床上的女人与男孩回溯一次乡间度假，试图找出危险何时降临。",
+  "idea": "母亲心算的安全距离难以抵挡无形的污染。",
+  "reason": "男孩不断打断追述，读者只好和病人一起筛选细节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "泳池边的心算",
+    "小马与河水",
+    "病床上的提问"
+  ],
+  "originalTitle": "Distancia de rescate",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Distancia de rescate",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Distancia+de+rescate%22+au%3A%22Samanta+Schweblin%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Fever Dream",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fever+Dream%22+au%3A%22Samanta+Schweblin%22",
+      "detail": "Fever Dream, Riverhead Books, 2017",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Megan McDowell",
+  "englishEdition": "Fever Dream, Riverhead Books, 2017",
+  "aliases": [
+    "Fever Dream"
+  ]
+}

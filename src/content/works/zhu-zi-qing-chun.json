@@ -1,0 +1,45 @@
+{
+  "id": "zhu-zi-qing-chun",
+  "title": "春",
+  "authorId": "zhu-zi-qing",
+  "form": "essay",
+  "subform": "写景散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "春日",
+    "自然",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "草木、春风、春雨和人们的劳作组成一幅有节奏的早春图景，语言在短句和排比中舒展。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "写景散文怎样把季节变化转成一种可共享的生活感？",
+  "reason": "标出“盼望”“描绘”“赞美”三层结构，看儿童、农人和城市行人如何共同出现。",
+  "contents": [
+    "盼春",
+    "绘春",
+    "春雨与春风",
+    "赞春"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 春",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%98%A5%22+au%3A%22%E6%9C%B1%E8%87%AA%E6%B8%85%22",
+      "detail": "朱自清散文《春》，收入《踪迹》等早期文集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

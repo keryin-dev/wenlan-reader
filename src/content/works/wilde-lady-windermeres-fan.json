@@ -1,0 +1,45 @@
+{
+  "id": "wilde-lady-windermeres-fan",
+  "title": "Lady Windermere’s Fan",
+  "authorId": "wilde",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1892",
+  "topics": [
+    "家庭",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻妻子为丈夫的一笔暗账生疑，生日宴上有位不速之客。",
+  "idea": "道德评价是否容得下只知道一半的真相？",
+  "reason": "扇子被落在房间里以后，几个人的沉默开始保护不同的人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "账本",
+    "生日宴",
+    "扇子"
+  ],
+  "chineseTitle": "温德米尔夫人的扇子",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Lady Windermere’s Fan",
+      "url": "https://standardebooks.org/ebooks/oscar-wilde/lady-windermeres-fan",
+      "detail": "按电子版题名查阅《温德米尔夫人的扇子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

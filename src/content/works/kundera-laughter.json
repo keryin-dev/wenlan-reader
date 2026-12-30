@@ -1,0 +1,51 @@
+{
+  "id": "kundera-laughter",
+  "title": "笑忘录",
+  "authorId": "milan-kundera",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "cs",
+  "country": "捷克",
+  "era": "二十世纪",
+  "yearLabel": "1979",
+  "topics": [
+    "回忆",
+    "历史",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "个人爱情、流亡和政治记忆在几组互相折射的故事中展开。",
+  "idea": "遗忘是权力施加的结果，还是个人求生的方式？",
+  "reason": "先从政治记忆入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "政治记忆",
+    "爱情故事",
+    "流亡",
+    "遗忘与笑"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Kniha smíchu a zapomnění",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kniha+sm%C3%ADchu+a+zapomn%C4%9Bn%C3%AD%22+au%3A%22Milan+Kundera%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Kniha smíchu a zapomnění",
+  "aliases": [
+    "Kniha smíchu a zapomnění"
+  ],
+  "englishTranslator": "Aaron Asher",
+  "englishEdition": "The Book of Laughter and Forgetting"
+}

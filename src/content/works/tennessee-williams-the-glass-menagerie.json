@@ -1,0 +1,43 @@
+{
+  "id": "tennessee-williams-the-glass-menagerie",
+  "title": "The Glass Menagerie",
+  "authorId": "tennessee-williams",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1944",
+  "topics": [
+    "家庭",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "汤姆追记想离开的家以及母亲为姐姐安排的来访者。",
+  "idea": "离开的人也可能终身与过去相伴。",
+  "reason": "旁白告诉我们这是记忆剧，玻璃碎裂时仍能察觉它怎样抵抗回忆的修饰。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "餐桌",
+    "来客",
+    "烛光"
+  ],
+  "chineseTitle": "玻璃动物园",
+  "sources": [
+    {
+      "label": "WorldCat · The Glass Menagerie",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Glass+Menagerie%22+au%3A%22Tennessee+Williams%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

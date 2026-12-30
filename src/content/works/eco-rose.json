@@ -1,0 +1,51 @@
+{
+  "id": "eco-rose",
+  "title": "玫瑰之名",
+  "authorId": "umberto-eco",
+  "form": "novel",
+  "subform": "历史小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "country": "意大利",
+  "era": "二十至二十一世纪",
+  "yearLabel": "1980",
+  "topics": [
+    "历史",
+    "语言",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "修道院里的谋杀案牵出经书、异端、笑和知识权力的争论。",
+  "idea": "谁控制文本和解释，谁就能控制共同体的记忆？",
+  "reason": "先从修道院谋杀入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "修道院谋杀",
+    "图书馆迷宫",
+    "笑的争论",
+    "异端审判"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Il nome della rosa",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+nome+della+rosa%22+au%3A%22Umberto+Eco%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Il nome della rosa",
+  "aliases": [
+    "Il nome della rosa"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "The Name of the Rose, 1983"
+}

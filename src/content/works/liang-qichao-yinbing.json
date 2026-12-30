@@ -1,0 +1,45 @@
+{
+  "id": "liang-qichao-yinbing",
+  "title": "饮冰室合集",
+  "authorId": "liang-qichao",
+  "form": "essay",
+  "subform": "文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清末民初",
+  "yearLabel": "清末民初",
+  "topics": [
+    "历史",
+    "国家",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "《饮冰室合集》汇集政论、史论、学术和书信，展示梁启超从变法到民初的思想转折。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一套文集如何让读者看见公共思想在不同年代中的自我修正？",
+  "reason": "先按年代读《变法通议》《新史学》《少年中国说》，再比较论证语气和读者想象。",
+  "contents": [
+    "变法论说",
+    "新史学",
+    "政治与教育",
+    "文学与群治"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 饮冰室合集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A5%AE%E5%86%B0%E5%AE%A4%E5%90%88%E9%9B%86%22+au%3A%22%E6%A2%81%E5%90%AF%E8%B6%85%22",
+      "detail": "梁启超文集汇编，目录和卷次依林志钧编《饮冰室合集》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

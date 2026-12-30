@@ -1,0 +1,54 @@
+{
+  "id": "milan-kundera-the-unbearable-lightness-of-being",
+  "title": "不能承受的生命之轻",
+  "authorId": "milan-kundera",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "cs",
+  "era": "二十世纪",
+  "country": "捷克",
+  "yearLabel": "1984",
+  "topics": [
+    "爱情",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "医生、摄影师、画家和学者在移居与返回之间错身。",
+  "idea": "只活一次的人怎样衡量决定？",
+  "reason": "同一场相遇多次改换视角，叙事像主题变奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "偶然",
+    "词典",
+    "卡列宁"
+  ],
+  "originalTitle": "Nesnesitelná lehkost bytí",
+  "aliases": [
+    "The Unbearable Lightness of Being"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Nesnesitelná lehkost bytí",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nesnesiteln%C3%A1+lehkost+byt%C3%AD%22+au%3A%22Milan+Kundera%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Unbearable Lightness of Being",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Unbearable+Lightness+of+Being%22+au%3A%22Michael+Henry+Heim%22",
+      "detail": "The Unbearable Lightness of Being",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Henry Heim",
+  "englishEdition": "The Unbearable Lightness of Being",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

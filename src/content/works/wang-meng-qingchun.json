@@ -1,0 +1,45 @@
+{
+  "id": "wang-meng-qingchun",
+  "title": "青春万岁",
+  "authorId": "wang-meng",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "成长",
+    "友情",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北京青年在学校、友谊与理想中迎来青春的集体时刻。",
+  "idea": "集体青春如何容纳个人差异与未来的不确定？",
+  "reason": "先从校园生活入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "校园生活",
+    "同学友谊",
+    "青春理想",
+    "成长选择"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 青春万岁",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%9D%92%E6%98%A5%E4%B8%87%E5%B2%81%22+au%3A%22%E7%8E%8B%E8%92%99%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

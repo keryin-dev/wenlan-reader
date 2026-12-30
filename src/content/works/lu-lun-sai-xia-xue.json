@@ -1,0 +1,67 @@
+{
+  "id": "lu-lun-sai-xia-xue",
+  "title": "和张仆射塞下曲六首·其三",
+  "authorId": "lu-lun",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "雪",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "暗夜雁群惊起，大雪落在正要出发追敌的骑兵身上。",
+  "reason": "四句止在追骑未发，满弓刀的雪让急迫动作忽然定格。",
+  "lines": [
+    "月黑鴈飞高，",
+    "单于夜遁逃。",
+    "欲将轻骑逐，",
+    "大雪满弓刀。"
+  ],
+  "translation": [
+    "月黑，雁群高高飞起，",
+    "单于趁夜逃遁。",
+    "正要率轻骑追去，",
+    "大雪已落满了弓和刀。"
+  ],
+  "notes": [
+    {
+      "id": "lu-lun-sai-xia-xue-note-1",
+      "line": 0,
+      "quote": "鴈",
+      "text": "同“雁”。",
+      "reading": "yàn"
+    },
+    {
+      "id": "lu-lun-sai-xia-xue-note-2",
+      "line": 1,
+      "quote": "单于",
+      "text": "匈奴首领的称号，诗中泛指敌军首领。",
+      "reading": "chán yú"
+    },
+    {
+      "id": "lu-lun-sai-xia-xue-note-3",
+      "line": 2,
+      "quote": "将轻骑",
+      "text": "率领轻装骑兵。将，率领。",
+      "reading": "jiàng qīng qí"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "盧綸 · 和張僕射塞下曲 三。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

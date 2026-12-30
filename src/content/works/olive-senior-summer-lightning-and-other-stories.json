@@ -1,0 +1,44 @@
+{
+  "id": "olive-senior-summer-lightning-and-other-stories",
+  "title": "Summer Lightning and Other Stories",
+  "authorId": "olive-senior",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "牙买加",
+  "yearLabel": "1986",
+  "topics": [
+    "童真",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "寄养儿童、来往亲戚和乡村长者共同讲出岛上家庭的秘密。",
+  "idea": "长大也意味着听懂成人省去的部分。",
+  "reason": "故事里谁能听见谁的谈话，往往预先决定了孩子能知道什么。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "寄养",
+    "来客",
+    "传言"
+  ],
+  "chineseTitle": "夏日闪电",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Summer Lightning and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Summer+Lightning+and+Other+Stories%22+au%3A%22Olive+Senior%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

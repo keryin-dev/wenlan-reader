@@ -1,0 +1,54 @@
+{
+  "id": "astrid-lindgren-the-brothers-lionheart",
+  "title": "狮心兄弟",
+  "authorId": "astrid-lindgren",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "二十世纪",
+  "country": "瑞典",
+  "yearLabel": "1973",
+  "topics": [
+    "亲情",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "相爱的兄弟在传说之地相会，又面对需要挺身而出的时刻。",
+  "idea": "勇敢可以从承认恐惧开始。",
+  "reason": "由胆小的弟弟讲哥哥的英雄事迹，视角一直贴着依恋。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "故事",
+    "山谷",
+    "抉择"
+  ],
+  "originalTitle": "Bröderna Lejonhjärta",
+  "aliases": [
+    "The Brothers Lionheart"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Bröderna Lejonhjärta",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Br%C3%B6derna+Lejonhj%C3%A4rta%22+au%3A%22Astrid+Lindgren%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Brothers Lionheart",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Brothers+Lionheart%22+au%3A%22Joan+Tate%22",
+      "detail": "The Brothers Lionheart",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Joan Tate",
+  "englishEdition": "The Brothers Lionheart",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

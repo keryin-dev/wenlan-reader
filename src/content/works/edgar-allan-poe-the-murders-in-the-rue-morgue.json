@@ -1,0 +1,46 @@
+{
+  "id": "edgar-allan-poe-the-murders-in-the-rue-morgue",
+  "title": "The Murders in the Rue Morgue",
+  "authorId": "edgar-allan-poe",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1841",
+  "topics": [
+    "悬疑",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "杜宾从多份互相矛盾的目击证词重建密室案件。",
+  "idea": "分析从承认观察者的能力边界开始。",
+  "reason": "所有人都听出陌生口音，却无人能真正辨认语言。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "报纸",
+    "窗户",
+    "证言"
+  ],
+  "chineseTitle": "莫格街凶杀案",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Murders in the Rue Morgue",
+      "url": "https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction",
+      "detail": "按电子版题名查阅《莫格街凶杀案》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

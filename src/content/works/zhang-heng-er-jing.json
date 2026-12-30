@@ -1,0 +1,45 @@
+{
+  "id": "zhang-heng-er-jing",
+  "title": "二京赋",
+  "authorId": "zhang-heng",
+  "form": "essay",
+  "subform": "京都赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东汉",
+  "country": "中国",
+  "yearLabel": "东汉",
+  "topics": [
+    "城市",
+    "讽刺",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "凭虚公子从长安的地势说到百戏与游侠，安处先生转述洛阳的仪制与风俗。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "繁华的城市如何同时显出秩序和过度消费？",
+  "reason": "把西京百戏的动作逐个读出，再看东京都有哪些人能走到叙事中心。",
+  "contents": [
+    "西京赋",
+    "东京赋"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 二京赋",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%98%AD%E6%98%8E%E6%96%87%E9%81%B8/%E5%8D%B72",
+      "detail": "《文选》卷二《西京赋》，下接卷三《东京赋》，合为《二京赋》。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《文选》卷二《西京赋》，下接卷三《东京赋》，合为《二京赋》。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

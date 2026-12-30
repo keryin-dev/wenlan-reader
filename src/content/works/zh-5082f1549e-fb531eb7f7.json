@@ -1,0 +1,43 @@
+{
+  "id": "zh-5082f1549e-fb531eb7f7",
+  "title": "唐宋词十七讲",
+  "authorId": "zh-5082f1549e",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "当代",
+  "topics": [
+    "创作",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "依词人及词体演进讲述晚唐五代至南宋作品。",
+  "idea": "词人的生命经验如何进入细微的语气变化？",
+  "reason": "顺着讲课时的吟诵提示反复读同一字句，能理解声音对解释的作用。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "温庭筠",
+    "苏轼",
+    "辛弃疾"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 唐宋词十七讲",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%94%90%E5%AE%8B%E8%AF%8D%E5%8D%81%E4%B8%83%E8%AE%B2%22+au%3A%22%E5%8F%B6%E5%98%89%E8%8E%B9%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

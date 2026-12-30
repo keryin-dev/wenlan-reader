@@ -1,0 +1,54 @@
+{
+  "id": "georgi-gospodinov-time-shelter",
+  "title": "时间庇护所",
+  "authorId": "georgi-gospodinov",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "bg",
+  "era": "二十一世纪",
+  "country": "保加利亚",
+  "yearLabel": "2020",
+  "topics": [
+    "回忆",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "重建往日房间的诊所开始吸引健康顾客。",
+  "idea": "私人怀旧变成公共政策会怎样？",
+  "reason": "从一个房间到整个国家，复原往昔的尺度逐级扩大。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "诊所",
+    "家具",
+    "投票"
+  ],
+  "originalTitle": "Времеубежище",
+  "aliases": [
+    "Time Shelter"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Времеубежище",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D1%83%D0%B1%D0%B5%D0%B6%D0%B8%D1%89%D0%B5%22+au%3A%22Georgi+Gospodinov%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Time Shelter",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Time+Shelter%22+au%3A%22Angela+Rodel%22",
+      "detail": "Time Shelter",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Angela Rodel",
+  "englishEdition": "Time Shelter",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

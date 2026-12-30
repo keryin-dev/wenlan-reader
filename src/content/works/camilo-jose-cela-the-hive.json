@@ -1,0 +1,55 @@
+{
+  "id": "camilo-jose-cela-the-hive",
+  "title": "蜂巢",
+  "authorId": "camilo-jose-cela",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1951",
+  "topics": [
+    "城市",
+    "贫困",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小说在内战后马德里的一间咖啡馆及其周边追踪大量过客，片段总在一个对答未完时转入另一处。",
+  "idea": "物资匮乏和警觉进入平常的寒暄，同一群人靠微小的借贷和打探维持城市生活。",
+  "reason": "按咖啡桌上出场的人给片段做线索，人物重现时留意叙述调子怎样随着钱包和街区改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "咖啡馆众人",
+    "分散的夜晚",
+    "互相错过与相认"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La colmena",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+colmena%22+au%3A%22Camilo+Jos%C3%A9+Cela%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Hive",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Hive%22+au%3A%22Camilo+Jos%C3%A9+Cela%22",
+      "detail": "The Hive / NYRB Classics, 2023，James Womack 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La colmena",
+  "aliases": [
+    "The Hive"
+  ],
+  "englishTranslator": "James Womack",
+  "englishEdition": "The Hive / NYRB Classics, 2023"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ursula-k-le-guin-the-left-hand-of-darkness",
+  "title": "The Left Hand of Darkness",
+  "authorId": "ursula-k-le-guin",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1969",
+  "topics": [
+    "身份",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "使者在冬星游说各国加入星际联盟，逐渐依靠一位遭放逐的向导。",
+  "idea": "理解异文化要先察觉自己带去的分类。",
+  "reason": "神话、田野报告和两份旅行记录把信任的建立写得可追踪。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "王宫",
+    "档案",
+    "冰原"
+  ],
+  "chineseTitle": "黑暗的左手",
+  "sources": [
+    {
+      "label": "WorldCat · The Left Hand of Darkness",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Left+Hand+of+Darkness%22+au%3A%22Ursula+K.+Le+Guin%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

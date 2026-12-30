@@ -1,0 +1,55 @@
+{
+  "id": "camilo-jose-cela-pascual-duarte",
+  "title": "帕斯夸尔·杜阿尔特一家",
+  "authorId": "camilo-jose-cela",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1942",
+  "topics": [
+    "家庭",
+    "罪疚",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "等候处决的帕斯夸尔回忆乡野家庭及自己犯下的罪行，记录者在供词前后加上旁证。",
+  "idea": "一个人能回想出施暴前的无助，却也可能拿这份回忆来推卸责任。",
+  "reason": "辨别供词的自我开脱与框外他人的简短陈述，对比两种叙事怎样限定可信度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "遗稿外框",
+    "乡野成长与娶妻",
+    "监狱及旁证"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La familia de Pascual Duarte",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+familia+de+Pascual+Duarte%22+au%3A%22Camilo+Jos%C3%A9+Cela%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Family of Pascual Duarte",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Family+of+Pascual+Duarte%22+au%3A%22Camilo+Jos%C3%A9+Cela%22",
+      "detail": "The Family of Pascual Duarte / Dalkey Archive Press，Anthony Kerrigan 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La familia de Pascual Duarte",
+  "aliases": [
+    "The Family of Pascual Duarte"
+  ],
+  "englishTranslator": "Anthony Kerrigan",
+  "englishEdition": "The Family of Pascual Duarte / Dalkey Archive Press"
+}

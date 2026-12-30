@@ -1,0 +1,56 @@
+{
+  "id": "thomas-bernhard-old-masters",
+  "title": "历代大师",
+  "authorId": "thomas-bernhard",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1985",
+  "topics": [
+    "审美",
+    "回忆",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乐评人雷格定期来维也纳的美术馆坐在同一幅老画前，一天同友人回顾他多年来怎么观看作品。",
+  "idea": "从找出杰作所含缺点入手，可以在敬仰之外保存一道仍对日常人事开放的缝。",
+  "reason": "把向导、守卫与座位在叙述中的全部出现连起来读，艺术的陪伴有一套常被忽略的小小设施。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "美术馆的同一座位",
+    "一幅肖像前的长谈",
+    "看完后还有约"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Alte Meister",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Alte+Meister%22+au%3A%22Thomas+Bernhard%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Old Masters: A Comedy",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Old+Masters%3A+A+Comedy%22+au%3A%22Thomas+Bernhard%22",
+      "detail": "Old Masters: A Comedy / University of Chicago Press, 1992，Ewald Osers 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Alte Meister",
+  "aliases": [
+    "老大师",
+    "Old Masters: A Comedy"
+  ],
+  "englishTranslator": "Ewald Osers",
+  "englishEdition": "Old Masters: A Comedy / University of Chicago Press, 1992"
+}

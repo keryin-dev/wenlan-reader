@@ -1,0 +1,57 @@
+{
+  "id": "ingeborg-bachmann-three-paths",
+  "title": "通向湖边的三条路",
+  "authorId": "ingeborg-bachmann",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1972",
+  "topics": [
+    "女性",
+    "迁徙",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "五篇故事中的女性从翻译工作、战后旅程和返乡等经验出发，回看说过和未说过的关系。",
+  "idea": "熟练掌握不同语言仍未必有条件说出重要的话，亲友的生活时间常彼此错开。",
+  "reason": "选同名长篇与卷首口译员的故事并读，比较中间人穿越的两套地理和言语边界。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "同声传译",
+    "旧地与照片",
+    "通往湖边的路"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Simultan",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Simultan%22+au%3A%22Ingeborg+Bachmann%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Three Paths to the Lake",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Three+Paths+to+the+Lake%22+au%3A%22Ingeborg+Bachmann%22",
+      "detail": "Three Paths to the Lake / Holmes & Meier, 1989，Mary Fran Gilbert 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Simultan",
+  "aliases": [
+    "三条通向湖边的路",
+    "Three Paths to the Lake"
+  ],
+  "englishTranslator": "Mary Fran Gilbert",
+  "englishEdition": "Three Paths to the Lake / Holmes & Meier, 1989",
+  "catalogReason": "collection"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "edgar-allan-poe-the-masque-of-the-red-death",
+  "title": "The Masque of the Red Death",
+  "authorId": "edgar-allan-poe",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1842",
+  "topics": [
+    "疾病",
+    "寓言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "贵族躲进封闭城堡举行化装舞会。",
+  "idea": "财富能把死亡隔绝在门外吗？",
+  "reason": "七间屋子的色彩和时钟的停顿共同规定阅读方向。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "彩窗",
+    "钟声",
+    "来客"
+  ],
+  "chineseTitle": "红死魔的面具",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Masque of the Red Death",
+      "url": "https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction",
+      "detail": "按电子版题名查阅《红死魔的面具》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

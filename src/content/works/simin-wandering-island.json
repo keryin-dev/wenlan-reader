@@ -1,0 +1,51 @@
+{
+  "id": "simin-wandering-island",
+  "title": "The Wandering Island",
+  "authorId": "simin-daneshvar",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fa",
+  "country": "伊朗",
+  "era": "二十世纪",
+  "yearLabel": "1992",
+  "topics": [
+    "历史",
+    "女性",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "革命前后德黑兰女性知识者在爱情、家庭和政治理想之间作出选择。",
+  "idea": "政治变动如何改变知识女性对亲密关系和公共生活的想象？",
+  "reason": "先从Tehran入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Tehran",
+    "women intellectuals",
+    "revolution",
+    "choice"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · جزیره سرگردانی",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%AC%D8%B2%DB%8C%D8%B1%D9%87+%D8%B3%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%DB%8C%22+au%3A%22Simin+Daneshvar%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "جزیره سرگردانی",
+  "aliases": [
+    "جزیره سرگردانی"
+  ],
+  "englishTranslator": "M. R. Ghanoonparvar",
+  "englishEdition": "Wandering Island, 1993"
+}

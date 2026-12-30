@@ -1,0 +1,45 @@
+{
+  "id": "octavia-parable-talents",
+  "title": "Parable of the Talents",
+  "authorId": "octavia-e-butler",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1998",
+  "topics": [
+    "信仰",
+    "家庭",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "劳伦的共同体在宗教政治和制度崩解中遭到摧毁，日记又被女儿编注。",
+  "idea": "谁有权解释幸存者的记忆和未来共同体？",
+  "reason": "先从Acorn入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Acorn",
+    "Earthseed",
+    "family",
+    "authoritarianism"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Parable of the Talents",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Parable+of+the+Talents%22+au%3A%22Octavia+E.+Butler%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

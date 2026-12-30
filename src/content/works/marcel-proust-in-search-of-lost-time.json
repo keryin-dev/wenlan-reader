@@ -1,0 +1,55 @@
+{
+  "id": "marcel-proust-in-search-of-lost-time",
+  "title": "追忆似水年华",
+  "authorId": "marcel-proust",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1913–1927",
+  "topics": [
+    "回忆",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "叙述者回想童年、爱情和社交生活，逐渐找到将其写成书的方法。",
+  "idea": "感官偶遇能恢复意志无法调取的往昔。",
+  "reason": "对读小蛋糕与不平整石板两处，记忆的发现也有结构。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "贡布雷",
+    "沙龙",
+    "重现的时光"
+  ],
+  "originalTitle": "À la recherche du temps perdu",
+  "aliases": [
+    "追寻逝去的时光",
+    "In Search of Lost Time"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · À la recherche du temps perdu",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%C3%80+la+recherche+du+temps+perdu%22+au%3A%22Marcel+Proust%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · In Search of Lost Time",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22In+Search+of+Lost+Time%22+au%3A%22Marcel+Proust%22",
+      "detail": "Modern Library, In Search of Lost Time",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "C. K. Scott Moncrieff、Terence Kilmartin、D. J. Enright",
+  "englishEdition": "Modern Library, In Search of Lost Time",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

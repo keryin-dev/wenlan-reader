@@ -1,0 +1,55 @@
+{
+  "id": "jose-saramago-stone-raft",
+  "title": "石筏",
+  "authorId": "jose-saramago",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1986",
+  "topics": [
+    "国家",
+    "行旅",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伊比利亚半岛从欧洲大陆断开漂上海面，旅途中几位陌生人与一条狗因各自见过的小异象走到一起。",
+  "idea": "地理边界一旦可以移动，人会突然看到旧地图里认定不变的邻里关系。",
+  "reason": "把各国新闻的宏观猜测和同行者核对微小征兆的几段交叉阅读，两种尺度对漂移的解释迥异。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "比利牛斯山开裂",
+    "异象的同行者",
+    "海上漂游"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · A Jangada de Pedra",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Jangada+de+Pedra%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Stone Raft",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Stone+Raft%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "The Stone Raft / Harcourt, 1995，Giovanni Pontiero 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "A Jangada de Pedra",
+  "aliases": [
+    "The Stone Raft"
+  ],
+  "englishTranslator": "Giovanni Pontiero",
+  "englishEdition": "The Stone Raft / Harcourt, 1995"
+}

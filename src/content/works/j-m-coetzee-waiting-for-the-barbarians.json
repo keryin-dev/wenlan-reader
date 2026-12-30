@@ -1,0 +1,43 @@
+{
+  "id": "j-m-coetzee-waiting-for-the-barbarians",
+  "title": "Waiting for the Barbarians",
+  "authorId": "j-m-coetzee",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1980",
+  "topics": [
+    "殖民",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "边镇行政官接待前来审讯的军官，开始怀疑自己服务的帝国。",
+  "idea": "施予善意的人能否放弃替他人解释的权力？",
+  "reason": "出土木简与伤痕都拒绝被轻易读懂。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "遗址",
+    "边境之行",
+    "冬天"
+  ],
+  "chineseTitle": "等待野蛮人",
+  "sources": [
+    {
+      "label": "WorldCat · Waiting for the Barbarians",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Waiting+for+the+Barbarians%22+au%3A%22J.+M.+Coetzee%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

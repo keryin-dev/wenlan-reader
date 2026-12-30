@@ -1,0 +1,43 @@
+{
+  "id": "qian-zhong-shu-f60b001244",
+  "title": "管锥编",
+  "authorId": "qian-zhong-shu",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1979",
+  "topics": [
+    "阅读",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从中国古籍章句出发，旁征各语文学和思想材料。",
+  "idea": "相似的表达是否一定来自相同的思考？",
+  "reason": "选一个譬喻沿引文回读，能看见评点怎样变成跨文化论证。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "周易正义",
+    "毛诗正义",
+    "史记会注考证"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 管锥编",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%AE%A1%E9%94%A5%E7%BC%96%22+au%3A%22%E9%92%B1%E9%94%BA%E4%B9%A6%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

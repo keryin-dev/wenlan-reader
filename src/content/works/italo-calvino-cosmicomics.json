@@ -1,0 +1,57 @@
+{
+  "id": "italo-calvino-cosmicomics",
+  "title": "宇宙奇趣全集",
+  "authorId": "italo-calvino",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1965",
+  "topics": [
+    "科学",
+    "想象",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "故事以科学假说开场，由口吻亲切的旧见证者讲宇宙早期如何发生争风吃醋、命名或亲友聚会。",
+  "idea": "使尺度难以想象的自然过程暂时转为人能互相讲述的经验，也会改变我们日常判断的尺度。",
+  "reason": "选月亮离地球很近的一篇和在虚空做记号的一篇，比较抽象设定转入故事的具体办法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "月亮来到近处",
+    "给虚空做记号",
+    "宇宙也曾有旧友"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Le cosmicomiche",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Le+cosmicomiche%22+au%3A%22Italo+Calvino%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Cosmicomics",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cosmicomics%22+au%3A%22Italo+Calvino%22",
+      "detail": "Cosmicomics / Harcourt, Brace & World, 1968，William Weaver 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Le cosmicomiche",
+  "aliases": [
+    "宇宙奇趣",
+    "Cosmicomics"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "Cosmicomics / Harcourt, Brace & World, 1968",
+  "catalogReason": "collection"
+}

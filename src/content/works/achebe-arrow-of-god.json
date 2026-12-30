@@ -1,0 +1,43 @@
+{
+  "id": "achebe-arrow-of-god",
+  "title": "Arrow of God",
+  "authorId": "achebe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1964",
+  "topics": [
+    "信仰",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "祭司和殖民官员争夺村落的决定权。",
+  "idea": "仪式的效力取决于众人的生计。",
+  "reason": "数清祭司吃过几枚圣薯，就能理解时间为何会成为权力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "月相",
+    "拘禁",
+    "收成"
+  ],
+  "chineseTitle": "神箭",
+  "sources": [
+    {
+      "label": "WorldCat · Arrow of God",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Arrow+of+God%22+au%3A%22Chinua+Achebe%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

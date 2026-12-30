@@ -1,0 +1,43 @@
+{
+  "id": "mao-dun-7abe5c676f",
+  "title": "林家铺子",
+  "authorId": "mao-dun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1932",
+  "topics": [
+    "贸易",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小镇店主忙于打折、赊账和周转，危机仍从各处逼近。",
+  "idea": "小商户也会把损失转嫁给更弱的人。",
+  "reason": "沿几张欠条追查钱的流向，小镇的社会结构便显出来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "货架",
+    "催债",
+    "关门"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 林家铺子",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9E%97%E5%AE%B6%E9%93%BA%E5%AD%90%22+au%3A%22%E8%8C%85%E7%9B%BE%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

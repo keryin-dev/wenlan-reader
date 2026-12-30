@@ -1,0 +1,55 @@
+{
+  "id": "carlo-goldoni-servant-of-two-masters",
+  "title": "一仆二主",
+  "authorId": "carlo-goldoni",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十八世纪",
+  "country": "意大利",
+  "yearLabel": "1745",
+  "topics": [
+    "劳动",
+    "幽默",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "仆人特鲁法尔迪诺为了多一份饭和工钱，答应同时侍奉两位寻找彼此的主人。",
+  "idea": "为求生作出的灵活安排，能暂时打乱原本看起来十分固定的身份和礼仪。",
+  "reason": "留意两桌食物、两份行李如何同场移动，先读动作再辨人物懂得多少。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "答应第二位主人",
+    "行李与上菜",
+    "爱情身份揭开"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il servitore di due padroni",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+servitore+di+due+padroni%22+au%3A%22Carlo+Goldoni%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Servant of Two Masters",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Servant+of+Two+Masters%22+au%3A%22Carlo+Goldoni%22",
+      "detail": "The Servant of Two Masters / Cambridge University Press, 1966，Edward J. Dent 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il servitore di due padroni",
+  "aliases": [
+    "The Servant of Two Masters"
+  ],
+  "englishTranslator": "Edward J. Dent",
+  "englishEdition": "The Servant of Two Masters / Cambridge University Press, 1966"
+}

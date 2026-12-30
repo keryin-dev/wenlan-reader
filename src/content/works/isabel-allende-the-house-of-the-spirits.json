@@ -1,0 +1,54 @@
+{
+  "id": "isabel-allende-the-house-of-the-spirits",
+  "title": "幽灵之家",
+  "authorId": "isabel-allende",
+  "form": "novel",
+  "subform": "魔幻现实主义",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "1982",
+  "topics": [
+    "家族",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "克拉拉的笔记和庄园主的自述交错，记录一家人的数代冲突。",
+  "idea": "家族记忆也能抵抗权势者对过去的独占。",
+  "reason": "辨认第一人称插入家族编年史的时刻，能听出互不服气的证人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "笔记本",
+    "庄园",
+    "外孙女"
+  ],
+  "originalTitle": "La casa de los espíritus",
+  "aliases": [
+    "The House of the Spirits"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La casa de los espíritus",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+casa+de+los+esp%C3%ADritus%22+au%3A%22Isabel+Allende%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The House of the Spirits",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+House+of+the+Spirits%22+au%3A%22Magda+Bogin%22",
+      "detail": "The House of the Spirits",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Magda Bogin",
+  "englishEdition": "The House of the Spirits",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

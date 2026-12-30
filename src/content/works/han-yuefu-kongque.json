@@ -1,0 +1,45 @@
+{
+  "id": "han-yuefu-kongque",
+  "title": "孔雀东南飞",
+  "authorId": "han-yuefu",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "汉",
+  "yearLabel": "汉",
+  "topics": [
+    "爱情",
+    "家庭",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "焦仲卿与刘兰芝在家族压力和婚姻安排中被迫分离，最后以双双殉情留下长篇叙事。",
+  "idea": "爱情如何在家族制度与个人誓言之间承担代价？",
+  "reason": "先从孔雀东南飞入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "孔雀东南飞",
+    "焦仲卿与刘兰芝",
+    "家族压力",
+    "双双殉情"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 孔雀东南飞",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AD%94%E9%9B%80%E4%B8%9C%E5%8D%97%E9%A3%9E%22+au%3A%22%E4%B9%90%E5%BA%9C%E6%B0%91%E6%AD%8C%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

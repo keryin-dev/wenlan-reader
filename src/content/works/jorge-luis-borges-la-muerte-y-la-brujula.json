@@ -1,0 +1,54 @@
+{
+  "id": "jorge-luis-borges-la-muerte-y-la-brujula",
+  "title": "死亡与罗盘",
+  "authorId": "jorge-luis-borges",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1942",
+  "topics": [
+    "悬疑",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "侦探从几场凶案中读出神学与几何的联系。",
+  "idea": "解释越优美，错误有时越难察觉。",
+  "reason": "把地图当成两个对手共同书写的文本重读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "几起案件的方位",
+    "未完成的对称图形"
+  ],
+  "originalTitle": "La muerte y la brújula",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Ficciones",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ficciones%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Death and the Compass",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Fictions%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "Collected Fictions, Viking, 1998 · Death and the Compass",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Andrew Hurley",
+  "englishEdition": "Collected Fictions, Viking, 1998 · Death and the Compass",
+  "aliases": [
+    "Death and the Compass"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "bohumil-hrabal-too-loud-a-solitude",
+  "title": "过于喧嚣的孤独",
+  "authorId": "bohumil-hrabal",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "cs",
+  "era": "二十世纪",
+  "country": "捷克",
+  "yearLabel": "1976",
+  "topics": [
+    "阅读",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "汉嘉从废纸里挑出书带回住处。",
+  "idea": "毁书的工作也培养了读者。",
+  "reason": "机械动作与哲学引句在同一句话里相遇。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "地窖",
+    "书堆",
+    "新厂"
+  ],
+  "originalTitle": "Příliš hlučná samota",
+  "aliases": [
+    "Too Loud a Solitude"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Příliš hlučná samota",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22P%C5%99%C3%ADli%C5%A1+hlu%C4%8Dn%C3%A1+samota%22+au%3A%22Bohumil+Hrabal%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Too Loud a Solitude",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Too+Loud+a+Solitude%22+au%3A%22Michael+Henry+Heim%22",
+      "detail": "Too Loud a Solitude",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Henry Heim",
+  "englishEdition": "Too Loud a Solitude",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

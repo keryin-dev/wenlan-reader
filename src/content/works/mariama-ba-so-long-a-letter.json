@@ -1,0 +1,55 @@
+{
+  "id": "mariama-ba-so-long-a-letter",
+  "title": "如此长的一封信",
+  "authorId": "mariama-ba",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "塞内加尔",
+  "yearLabel": "1979",
+  "topics": [
+    "女性",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "守丧的教师写信给远方旧友，回看两人对婚变的不同回应。",
+  "idea": "友情使留下与离开都能得到理解。",
+  "reason": "收信人虽不答话，却以另一种生活不断介入论辩。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "守丧",
+    "旧友",
+    "求婚"
+  ],
+  "originalTitle": "Une si longue lettre",
+  "aliases": [
+    "So Long a Letter"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Une si longue lettre",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Une+si+longue+lettre%22+au%3A%22Mariama+B%C3%A2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · So Long a Letter",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22So+Long+a+Letter%22+au%3A%22Modup%C3%A9+Bod%C3%A9-Thomas%22",
+      "detail": "So Long a Letter",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Modupé Bodé-Thomas",
+  "englishEdition": "So Long a Letter",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "juan-rulfo-pedro-paramo",
+  "title": "佩德罗·巴拉莫",
+  "authorId": "juan-rulfo",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "墨西哥",
+  "yearLabel": "1955",
+  "topics": [
+    "家族",
+    "死亡",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "青年遵母命去科马拉寻父，迎接他的是满镇低语。",
+  "idea": "土地所有者死后仍能支配活人的记忆。",
+  "reason": "听清每次说话的是谁，便能从声音拼出一座小镇的兴亡。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "母亲的嘱托",
+    "通往科马拉的路",
+    "苏珊娜的独白"
+  ],
+  "originalTitle": "Pedro Páramo",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Pedro Páramo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Pedro+P%C3%A1ramo%22+au%3A%22Juan+Rulfo%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Pedro Páramo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Pedro+P%C3%A1ramo%22+au%3A%22Margaret+Sayers+Peden%22",
+      "detail": "Pedro Páramo, Grove Press, 1994",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Margaret Sayers Peden",
+  "englishEdition": "Pedro Páramo, Grove Press, 1994"
+}

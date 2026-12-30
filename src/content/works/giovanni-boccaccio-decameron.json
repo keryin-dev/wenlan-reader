@@ -1,0 +1,64 @@
+{
+  "id": "giovanni-boccaccio-decameron",
+  "title": "十日谈",
+  "authorId": "giovanni-boccaccio",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十四世纪",
+  "country": "意大利",
+  "yearLabel": "约1353",
+  "topics": [
+    "疾病",
+    "社会",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "瘟疫中的十位青年移住城郊，每日换一人出题，讲满十日共一百篇。",
+  "idea": "讲故事的人靠轮流交出主持权维持小团体，故事却可以一次次试探这些礼貌约定。",
+  "reason": "比较各日主持人如何限定主题，再看哪些说书者当众争取了打破规则的余地。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "佛罗伦萨的瘟疫",
+    "郊居与每日的命题",
+    "百篇故事的收束"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #23700 · The Decameron of Giovanni Boccaccio",
+      "url": "https://www.gutenberg.org/ebooks/23700",
+      "detail": "英语版全书。John Payne 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Decameron",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Decameron%22+au%3A%22Giovanni+Boccaccio%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Decameron of Giovanni Boccaccio",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Decameron+of+Giovanni+Boccaccio%22+au%3A%22Giovanni+Boccaccio%22",
+      "detail": "The Decameron of Giovanni Boccaccio / Project Gutenberg #23700，John Payne 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Decameron",
+  "aliases": [
+    "The Decameron of Giovanni Boccaccio"
+  ],
+  "englishTranslator": "John Payne",
+  "englishEdition": "The Decameron of Giovanni Boccaccio / Project Gutenberg #23700",
+  "catalogReason": "collection",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

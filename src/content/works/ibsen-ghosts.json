@@ -1,0 +1,48 @@
+{
+  "id": "ibsen-ghosts",
+  "title": "Ghosts",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1881",
+  "topics": [
+    "家庭",
+    "疾病"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "寡妇筹建孤儿院纪念亡夫，儿子归来揭开家庭秘密。",
+  "idea": "体面会让伤害传给下一代。",
+  "reason": "花园和窗外的天气同室内谈话相互逼近。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "孤儿院",
+    "旧情",
+    "晨光"
+  ],
+  "originalTitle": "Gengangere",
+  "englishTranslator": "William Archer",
+  "englishEdition": "Standard Ebooks · Ghosts",
+  "chineseTitle": "群鬼",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Ghosts",
+      "url": "https://standardebooks.org/ebooks/henrik-ibsen/ghosts/william-archer",
+      "detail": "按电子版题名查阅《群鬼》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

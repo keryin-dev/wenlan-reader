@@ -1,0 +1,57 @@
+{
+  "id": "primo-levi-the-drowned-and-the-saved",
+  "title": "被淹没的和被拯救的",
+  "authorId": "primo-levi",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1986",
+  "topics": [
+    "历史",
+    "伦理",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "莱维在多年后重访集中营证词，拆分受创的记忆、羞耻及被迫承担管理职务的人所处的灰色地带。",
+  "idea": "判断责任时必须记住强迫制度造成的不等处境，同时具体追问谁能下命令。",
+  "reason": "对照论记忆的一章与论灰色地带的一章，注意作者一面分析见证局限，一面持续扩大见证范围。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "受伤的记忆",
+    "灰色地带与羞耻",
+    "幸存之后的回信"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · I sommersi e i salvati",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22I+sommersi+e+i+salvati%22+au%3A%22Primo+Levi%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Drowned and the Saved",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Drowned+and+the+Saved%22+au%3A%22Primo+Levi%22",
+      "detail": "The Drowned and the Saved / Vintage International, 1989，Raymond Rosenthal 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "I sommersi e i salvati",
+  "aliases": [
+    "沉没者与得救者",
+    "The Drowned and the Saved"
+  ],
+  "englishTranslator": "Raymond Rosenthal",
+  "englishEdition": "The Drowned and the Saved / Vintage International, 1989",
+  "catalogReason": "book"
+}

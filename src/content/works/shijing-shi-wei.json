@@ -1,0 +1,63 @@
+{
+  "id": "shijing-shi-wei",
+  "title": "式微",
+  "aliases": [
+    "邶风·式微"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "劳动",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "服役者在露水和泥泞中反复发问，天黑了，为什么还不回家？",
+  "reason": "前后两个“微”含义不同，由暮色转入处境的诘问只在数语之间。",
+  "lines": [
+    "式微，式微，胡不归？",
+    "微君之故，胡为乎中露！",
+    "",
+    "式微，式微，胡不归？",
+    "微君之躬，胡为乎泥中！"
+  ],
+  "translation": [
+    "天黑了，天黑了，怎么还不回去？",
+    "要不是为着君上的事，何至于身在露水中！",
+    "",
+    "天黑了，天黑了，怎么还不回去？",
+    "要不是为着君上本人，何至于身在泥浆里！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-shi-wei-note-1",
+      "line": 0,
+      "quote": "式微",
+      "text": "这里按天色昏暗解。"
+    },
+    {
+      "id": "shijing-shi-wei-note-2",
+      "line": 1,
+      "quote": "微君",
+      "text": "若非为了君上。微，若非。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 邶风·式微",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·邶风·式微》全文，共2章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "zh-3c4903fa98-86b672b172",
+  "title": "长恨歌",
+  "authorId": "zh-3c4903fa98",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1995",
+  "topics": [
+    "城市",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "王琦瑶从上海小姐选美走入弄堂生活，数度经历时代变迁。",
+  "idea": "城市的审美与记忆如何留在一个人身上。",
+  "reason": "先写弄堂和鸽子再让人物出场，读者先学会了这座城的观看方式。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "选美",
+    "平安里",
+    "旧照片"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 长恨歌",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%95%BF%E6%81%A8%E6%AD%8C%22+au%3A%22%E7%8E%8B%E5%AE%89%E5%BF%86%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

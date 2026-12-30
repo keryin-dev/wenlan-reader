@@ -1,0 +1,43 @@
+{
+  "id": "zhang-ai-ling-29d427ae87",
+  "title": "封锁",
+  "authorId": "zhang-ai-ling",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1943",
+  "topics": [
+    "城市",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "电车在封锁中停驶，两个陌生人忽然谈起共同生活的可能。",
+  "idea": "例外的时间会暂时卸下日常身份。",
+  "reason": "铃声两次响起，谈话便被夹在一段城市的空白里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "电车",
+    "对话",
+    "复驶"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 封锁",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B0%81%E9%94%81%22+au%3A%22%E5%BC%A0%E7%88%B1%E7%8E%B2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

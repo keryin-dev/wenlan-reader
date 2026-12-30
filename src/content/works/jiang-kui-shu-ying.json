@@ -1,0 +1,45 @@
+{
+  "id": "jiang-kui-shu-ying",
+  "title": "疏影",
+  "authorId": "jiang-kui",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南宋",
+  "yearLabel": "南宋",
+  "topics": [
+    "咏物",
+    "女性",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "梅枝、苔石、昭君与寿阳妆痕交叠在一起，花影因此带出历史和女性形象。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一枝梅花如何容纳宫怨、传说和当下的审美凝视？",
+  "reason": "追踪“苔枝”“玉人”“昭君”三个意象，看花影怎样不断换成不同人的面容。",
+  "contents": [
+    "苔枝缀玉",
+    "寿阳妆痕",
+    "昭君故国",
+    "玉笛黄昏"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 疏影",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%96%8F%E5%BD%B1%22+au%3A%22%E5%A7%9C%E5%A4%94%22",
+      "detail": "姜夔《疏影·苔枝缀玉》，与《暗香》为姊妹词。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

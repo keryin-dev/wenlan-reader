@@ -1,0 +1,43 @@
+{
+  "id": "zhou-libo-shanxiang",
+  "title": "山乡巨变",
+  "authorId": "zhou-libo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1958–1960",
+  "topics": [
+    "土地",
+    "家庭",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "邓秀梅进了湖南清溪乡，盛佑亭一家和乡亲们为入社、牲口和田地打起各自的算盘。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "家庭生活怎样消化新的生产关系？",
+  "reason": "把亭面糊的俏皮话放回饭桌和田埂，能听出同一句赞成里藏着几层顾虑。",
+  "contents": [
+    "清溪乡",
+    "入社的商议",
+    "农家的收支"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 山乡巨变",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B1%B1%E4%B9%A1%E5%B7%A8%E5%8F%98%22+au%3A%22%E5%91%A8%E7%AB%8B%E6%B3%A2%22",
+      "detail": "周立波《山乡巨变》正篇及续篇。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

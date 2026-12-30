@@ -1,0 +1,43 @@
+{
+  "id": "august-wilson-the-piano-lesson",
+  "title": "The Piano Lesson",
+  "authorId": "august-wilson",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1990",
+  "topics": [
+    "家族",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "兄妹争论要不要卖掉刻着祖辈肖像的钢琴。",
+  "idea": "继承一件东西也能有两种责任。",
+  "reason": "屋内的琴声同刻出来的家谱配合，家史由看得见走向听得见。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "琴身",
+    "土地",
+    "琴声"
+  ],
+  "chineseTitle": "钢琴课",
+  "sources": [
+    {
+      "label": "WorldCat · The Piano Lesson",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Piano+Lesson%22+au%3A%22August+Wilson%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

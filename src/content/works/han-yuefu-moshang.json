@@ -1,0 +1,45 @@
+{
+  "id": "han-yuefu-moshang",
+  "title": "陌上桑",
+  "authorId": "han-yuefu",
+  "form": "poetry",
+  "subform": "乐府诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "汉",
+  "yearLabel": "汉",
+  "topics": [
+    "女性",
+    "劳动",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "采桑女子罗敷以机智和仪态拒绝使君，劳动场景变成一场对权力凝视的反击。",
+  "idea": "女性如何用语言、劳动和自我描绘拒绝权势？",
+  "reason": "先从采桑入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "采桑",
+    "罗敷自述",
+    "使君搭讪",
+    "拒绝权势"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 陌上桑",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%99%8C%E4%B8%8A%E6%A1%91%22+au%3A%22%E4%B9%90%E5%BA%9C%E6%B0%91%E6%AD%8C%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

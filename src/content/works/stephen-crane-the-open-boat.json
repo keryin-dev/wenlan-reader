@@ -1,0 +1,44 @@
+{
+  "id": "stephen-crane-the-open-boat",
+  "title": "The Open Boat",
+  "authorId": "stephen-crane",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1897",
+  "topics": [
+    "航海",
+    "自然"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "四名海难幸存者轮流划桨，眼看陆地越来越近。",
+  "idea": "合作的价值是否依赖自然给予回报？",
+  "reason": "海岸旁一个人挥动衣物，船上的人却读出几种不同信号。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海浪",
+    "灯塔",
+    "上岸"
+  ],
+  "chineseTitle": "海上扁舟",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Open Boat and Other Tales of Adventure",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Open+Boat+and+Other+Tales+of+Adventure%22+au%3A%22Stephen+Crane%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

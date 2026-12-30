@@ -1,0 +1,45 @@
+{
+  "id": "patricia-deep-water",
+  "title": "Deep Water",
+  "authorId": "patricia-highsmith",
+  "form": "novel",
+  "subform": "心理犯罪小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1957",
+  "topics": [
+    "婚姻",
+    "心理",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "婚姻表面的宽容掩护嫉妒、控制和谋杀，旁观者却将危险解释成社交趣味。",
+  "idea": "社交礼貌如何替婚姻中的控制和暴力掩护？",
+  "reason": "先从marriage入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "marriage",
+    "jealousy",
+    "performance",
+    "violence"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Deep Water",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Deep+Water%22+au%3A%22Patricia+Highsmith%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "han-shaogong-bababa",
+  "title": "爸爸爸",
+  "authorId": "zh-f7f9111c45",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "社会",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "爸爸爸以山地村落、口语和神话式叙事共同构成一个难以翻译的世界为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "方言和传说如何改变小说的时间感与因果关系？",
+  "reason": "先从听重复称谓和口头叙事的节奏入手，再看作品如何把山地村落、口语和神话式叙事共同构成一个难以翻译的世界写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "山地村落、口语和神话式叙事共同构成一个难以翻译的世界",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 爸爸爸",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%88%B8%E7%88%B8%E7%88%B8%22+au%3A%22%E9%9F%A9%E5%B0%91%E5%8A%9F%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

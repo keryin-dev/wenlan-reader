@@ -1,0 +1,45 @@
+{
+  "id": "octavia-bloodchild",
+  "title": "Bloodchild and Other Stories",
+  "authorId": "octavia-e-butler",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1995",
+  "topics": [
+    "心理",
+    "伦理",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "多篇科幻故事在异种关系、照料、控制和生存协议间追问人的边界。",
+  "idea": "身体、互惠和依赖如何复杂化人类与异种之间的关系？",
+  "reason": "先从Bloodchild入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Bloodchild",
+    "Amnesty",
+    "kinship",
+    "consent"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Bloodchild and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bloodchild+and+Other+Stories%22+au%3A%22Octavia+E.+Butler%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

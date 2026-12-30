@@ -1,0 +1,43 @@
+{
+  "id": "ngugi-wa-thiongo-decolonising-the-mind",
+  "title": "Decolonising the Mind",
+  "authorId": "ngugi-wa-thiongo",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "肯尼亚",
+  "yearLabel": "1986",
+  "topics": [
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家回忆母语如何在课堂受到压制，又回到戏剧和小说的实践。",
+  "idea": "写作用哪种语言也决定向谁说话。",
+  "reason": "学校的奖惩与村民参与排戏提供两种语言教育。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "课堂",
+    "社区剧场",
+    "小说"
+  ],
+  "chineseTitle": "精神解殖",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Decolonising the Mind",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Decolonising+the+Mind%22+au%3A%22Ng%C5%A9g%C4%A9+wa+Thiong%E2%80%99o%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

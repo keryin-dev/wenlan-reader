@@ -1,0 +1,43 @@
+{
+  "id": "arthur-c-clarke-rendezvous-with-rama",
+  "title": "Rendezvous with Rama",
+  "authorId": "arthur-c-clarke",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1973",
+  "topics": [
+    "科学",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "人类在一个闯入太阳系的圆柱体上短暂停留。",
+  "idea": "探索也需要接受事物并非为我们而来。",
+  "reason": "光线亮起与海水融化代替了常规的角色登场。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "圆柱",
+    "内海",
+    "离去"
+  ],
+  "chineseTitle": "与拉玛相会",
+  "sources": [
+    {
+      "label": "WorldCat · Rendezvous with Rama",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Rendezvous+with+Rama%22+au%3A%22Arthur+C.+Clarke%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

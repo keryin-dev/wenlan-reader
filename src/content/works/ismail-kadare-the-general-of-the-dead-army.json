@@ -1,0 +1,54 @@
+{
+  "id": "ismail-kadare-the-general-of-the-dead-army",
+  "title": "亡军的将领",
+  "authorId": "ismail-kadare",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "sq",
+  "era": "二十世纪",
+  "country": "阿尔巴尼亚",
+  "yearLabel": "1963",
+  "topics": [
+    "战乱",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "将军和神父重回异国战场寻找阵亡者遗骨。",
+  "idea": "胜负消散后还能怎样理解军人的职责。",
+  "reason": "名单上的数字在村民的讲述里重新成了人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "名单",
+    "挖掘",
+    "婚宴"
+  ],
+  "originalTitle": "Gjenerali i ushtrisë së vdekur",
+  "aliases": [
+    "The General of the Dead Army"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Gjenerali i ushtrisë së vdekur",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Gjenerali+i+ushtris%C3%AB+s%C3%AB+vdekur%22+au%3A%22Ismail+Kadare%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The General of the Dead Army",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+General+of+the+Dead+Army%22+au%3A%22Derek+Coltman%22",
+      "detail": "The General of the Dead Army，据法译本转译",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Derek Coltman",
+  "englishEdition": "The General of the Dead Army，据法译本转译",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

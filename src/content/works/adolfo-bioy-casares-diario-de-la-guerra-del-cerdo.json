@@ -1,0 +1,54 @@
+{
+  "id": "adolfo-bioy-casares-diario-de-la-guerra-del-cerdo",
+  "title": "猪猡的战争",
+  "authorId": "adolfo-bioy-casares",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1969",
+  "topics": [
+    "时间",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "布宜诺斯艾利斯的老人接连遭到袭击，朋友们开始害怕上街。",
+  "idea": "恐惧使年龄变成敌我界线。",
+  "reason": "读几位老友在咖啡馆互相打趣的段落，笑声中藏着彼此的戒备。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街头的追逐",
+    "老朋友的聚会",
+    "父子间的沉默"
+  ],
+  "originalTitle": "Diario de la guerra del cerdo",
+  "sources": [
+    {
+      "label": "WorldCat · Diario de la guerra del cerdo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Diario+de+la+guerra+del+cerdo%22+au%3A%22Adolfo+Bioy+Casares%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Diary of the War of the Pig",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Diary+of+the+War+of+the+Pig%22+au%3A%22Adolfo+Bioy+Casares%22",
+      "detail": "Diary of the War of the Pig, Dutton",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Gregory Rabassa",
+  "englishEdition": "Diary of the War of the Pig, Dutton",
+  "aliases": [
+    "Diary of the War of the Pig"
+  ]
+}

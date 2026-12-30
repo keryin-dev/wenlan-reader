@@ -1,0 +1,54 @@
+{
+  "id": "emile-zola-the-ladies-paradise",
+  "title": "妇女乐园",
+  "authorId": "emile-zola",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1883",
+  "topics": [
+    "劳动",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "外省姑娘进百货公司做店员，小店在街对面逐渐衰落。",
+  "idea": "消费的诱惑与劳动纪律一起生长。",
+  "reason": "跟着橱窗、楼梯和退货制度读一座新商场。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "入职",
+    "促销",
+    "扩建"
+  ],
+  "originalTitle": "Au Bonheur des Dames",
+  "aliases": [
+    "The Ladies’ Paradise"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Au Bonheur des Dames",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Au+Bonheur+des+Dames%22+au%3A%22%C3%89mile+Zola%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Ladies’ Paradise",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Ladies%E2%80%99+Paradise%22+au%3A%22Brian+Nelson%22",
+      "detail": "Oxford World’s Classics, The Ladies’ Paradise",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Brian Nelson",
+  "englishEdition": "Oxford World’s Classics, The Ladies’ Paradise",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

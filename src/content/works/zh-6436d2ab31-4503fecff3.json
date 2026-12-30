@@ -1,0 +1,42 @@
+{
+  "id": "zh-6436d2ab31-4503fecff3",
+  "title": "推拿",
+  "authorId": "zh-6436d2ab31",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2008",
+  "topics": [
+    "劳动",
+    "感官"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一群盲人按摩师在南京的店里工作、恋爱和筹划未来。",
+  "idea": "视力之外的知觉如何参与判断人与关系？",
+  "reason": "群像在手势、脚步和语调间轮换，店内空间随人物改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "上钟",
+    "合伙",
+    "相识"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 推拿",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%8E%A8%E6%8B%BF%22+au%3A%22%E6%AF%95%E9%A3%9E%E5%AE%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

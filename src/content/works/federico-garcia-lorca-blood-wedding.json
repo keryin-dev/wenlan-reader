@@ -1,0 +1,55 @@
+{
+  "id": "federico-garcia-lorca-blood-wedding",
+  "title": "血婚",
+  "authorId": "federico-garcia-lorca",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1933",
+  "topics": [
+    "婚姻",
+    "死亡",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "婚礼正盛时，新娘和已经另娶的莱昂纳多一同逃走，新郎及家人循着旧怨追进树林。",
+  "idea": "婚礼联结家族也延续家族已有的敌意，个人欲望在公开仪式下越过两重界限。",
+  "reason": "从前半的问答读到月亮登场，舞台可以让人对角色作出的判决忽然有了非人的声部。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "刀与旧事",
+    "改道的婚礼",
+    "树林里的月亮"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Bodas de sangre",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bodas+de+sangre%22+au%3A%22Federico+Garc%C3%ADa+Lorca%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Blood Wedding, in Three Plays",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Blood+Wedding%2C+in+Three+Plays%22+au%3A%22Federico+Garc%C3%ADa+Lorca%22",
+      "detail": "Blood Wedding, in Three Plays / Penguin, 1992，Michael Dewell、Carmen Zapata 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Bodas de sangre",
+  "aliases": [
+    "Blood Wedding, in Three Plays"
+  ],
+  "englishTranslator": "Michael Dewell、Carmen Zapata",
+  "englishEdition": "Blood Wedding, in Three Plays / Penguin, 1992"
+}

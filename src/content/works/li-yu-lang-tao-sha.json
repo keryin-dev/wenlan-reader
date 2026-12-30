@@ -1,0 +1,70 @@
+{
+  "id": "li-yu-lang-tao-sha",
+  "title": "浪淘沙令·帘外雨潺潺",
+  "authorId": "li-yu",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南唐",
+  "country": "中国",
+  "yearLabel": "五代末宋初",
+  "topics": [
+    "春雨",
+    "梦境",
+    "家国"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "五更寒意透过被褥，梦里短暂的欢乐和醒后的江山遥相对照。",
+  "lines": [
+    "帘外雨潺潺，春意阑珊。",
+    "罗衾不耐五更寒。",
+    "梦里不知身是客，一晌贪欢。",
+    "",
+    "独自莫凭栏，无限江山。",
+    "别时容易见时难。",
+    "流水落花春去也，天上人间。"
+  ],
+  "translation": [
+    "帘外雨声潺潺，春意已经衰残。",
+    "薄薄的罗被挡不住五更的寒意。",
+    "梦里忘了自己寄身异地，贪得片刻欢娱。",
+    "",
+    "独自一人时，别去凭栏远眺，那无边的江山啊！",
+    "辞别容易，再见却难。",
+    "水流花落，春天去了，今昔已隔着天上人间。"
+  ],
+  "notes": [
+    {
+      "id": "li-yu-lang-tao-sha-note-1",
+      "line": 1,
+      "quote": "罗衾",
+      "text": "丝绸被子。",
+      "reading": "luó qīn"
+    },
+    {
+      "id": "li-yu-lang-tao-sha-note-2",
+      "line": 2,
+      "quote": "一晌",
+      "text": "短短一阵。",
+      "reading": "yī shǎng"
+    }
+  ],
+  "aliases": [
+    "浪淘沙·帘外雨潺潺"
+  ],
+  "reason": "留意由帘内到栏外的距离，怎样一下子扩成了天上人间。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 浪淘沙令·帘外雨潺潺",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%B5%AA%E6%B7%98%E6%B2%99_(%E7%B0%BE%E5%A4%96%E9%9B%A8%E6%BD%BA%E6%BD%BA)",
+      "detail": "《南唐二主词》李煜《浪淘沙》，从“一晌”本。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

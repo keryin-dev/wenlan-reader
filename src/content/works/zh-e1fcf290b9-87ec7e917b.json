@@ -1,0 +1,43 @@
+{
+  "id": "zh-e1fcf290b9-87ec7e917b",
+  "title": "命命鸟",
+  "authorId": "zh-e1fcf290b9",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1921",
+  "topics": [
+    "女性",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "缅甸青年男女在宗教信仰与家人阻拦之间守护爱情。",
+  "idea": "恋人如何想象另一种相守？",
+  "reason": "鸟的意象在传说与选择之间折返，给结尾留下歧义。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "寺院",
+    "阻隔",
+    "幻境"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 命命鸟",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%91%BD%E5%91%BD%E9%B8%9F%22+au%3A%22%E8%AE%B8%E5%9C%B0%E5%B1%B1%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

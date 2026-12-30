@@ -1,0 +1,44 @@
+{
+  "id": "karen-blixen-babettes-feast",
+  "title": "Babette’s Feast",
+  "authorId": "karen-blixen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "丹麦",
+  "yearLabel": "1950",
+  "topics": [
+    "饮食",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "法国女厨师在清苦的教派社区筹备一桌晚餐。",
+  "idea": "创作可以借赠予完成自我表达。",
+  "reason": "席间有人识得每一道菜，另一些人只觉关系悄然融化。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "彩票",
+    "菜单",
+    "致辞"
+  ],
+  "chineseTitle": "芭贝特之宴",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Anecdotes of Destiny",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Anecdotes+of+Destiny%22+au%3A%22Karen+Blixen%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

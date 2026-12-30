@@ -1,0 +1,43 @@
+{
+  "id": "zh-a4668b1146-882382d8b4",
+  "title": "蝶道",
+  "authorId": "zh-a4668b1146",
+  "form": "essay",
+  "subform": "自然文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2003",
+  "topics": [
+    "自然",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "记录寻蝶、辨种与沿途结识的捕蝶人。",
+  "idea": "观察者怎样认识自己对栖地的影响？",
+  "reason": "把标本柜和仍在迁飞的蝴蝶对照，收藏的冲动也受到了审视。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "捕蝶",
+    "标本",
+    "迁飞"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 蝶道",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%9D%B6%E9%81%93%22+au%3A%22%E5%90%B4%E6%98%8E%E7%9B%8A%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

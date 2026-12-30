@@ -1,0 +1,43 @@
+{
+  "id": "shen-cong-wen-baa9ee4b84",
+  "title": "三三",
+  "authorId": "shen-cong-wen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1931",
+  "topics": [
+    "山水",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "磨坊女孩遇见从城里来养病的少年，第一次想象山外生活。",
+  "idea": "好奇和羞怯可以同时萌发。",
+  "reason": "水碾、竹篁和饭桌把尚未说破的感情安置在日常里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "磨坊",
+    "看病",
+    "等待"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 三三",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%89%E4%B8%89%22+au%3A%22%E6%B2%88%E4%BB%8E%E6%96%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-1f76d7b60a-a5b086a5eb",
+  "title": "给我的孩子们",
+  "authorId": "zh-1f76d7b60a",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "童真",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "父亲逐个回想孩子的游戏，担忧长大后的变化。",
+  "idea": "成人是否还保有认真游戏的能力？",
+  "reason": "第一人称在父亲和羡慕孩子的人之间摆动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "称呼",
+    "游戏",
+    "成人世界"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 缘缘堂随笔",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BC%98%E7%BC%98%E5%A0%82%E9%9A%8F%E7%AC%94%22+au%3A%22%E4%B8%B0%E5%AD%90%E6%81%BA%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

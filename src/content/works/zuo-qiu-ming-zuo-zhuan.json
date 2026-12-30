@@ -1,0 +1,50 @@
+{
+  "id": "zuo-qiu-ming-zuo-zhuan",
+  "title": "左传",
+  "authorId": "zuo-qiu-ming",
+  "form": "essay",
+  "subform": "编年史",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "春秋",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "历史",
+    "权力",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "以鲁国纪年为线索，列国会盟、战事与家族纠葛在同一年份下交错出现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "春秋左氏传"
+  ],
+  "idea": "一句谏言何时能改变局势，又要经过多久才会被事实印证？",
+  "reason": "先沿郑庄公一家的故事读，再追随重耳在诸侯间移动，感受编年体怎样反复打断人物的一生。",
+  "contents": [
+    "隐公元年",
+    "曹刿论战",
+    "重耳出亡",
+    "城濮之战"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24136 · 左传",
+      "url": "https://www.gutenberg.org/ebooks/24136",
+      "detail": "《春秋左传》传文电子本，旧题左丘明，作者及成书年代有争议。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《春秋左传》传文电子本，旧题左丘明，作者及成书年代有争议。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

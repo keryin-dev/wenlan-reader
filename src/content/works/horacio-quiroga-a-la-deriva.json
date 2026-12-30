@@ -1,0 +1,55 @@
+{
+  "id": "horacio-quiroga-a-la-deriva",
+  "title": "漂流",
+  "authorId": "horacio-quiroga",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "乌拉圭",
+  "yearLabel": "1912",
+  "topics": [
+    "山水",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "遭蛇咬的男子划独木舟顺流求救。",
+  "idea": "对好转的感受未必来自康复。",
+  "reason": "河岸的景色越写越宁静，人的时间却越来越少。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "伤口",
+    "水流",
+    "回忆"
+  ],
+  "originalTitle": "A la deriva",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Cuentos de amor de locura y de muerte",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cuentos+de+amor+de+locura+y+de+muerte%22+au%3A%22Horacio+Quiroga%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Drifting",
+      "url": "https://isfdb.org/cgi-bin/pl.cgi?327189+c",
+      "detail": "The Decapitated Chicken and Other Stories, University of Texas Press, 1976 · Drifting",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Margaret Sayers Peden",
+  "englishEdition": "The Decapitated Chicken and Other Stories, University of Texas Press, 1976 · Drifting",
+  "aliases": [
+    "Drifting"
+  ]
+}

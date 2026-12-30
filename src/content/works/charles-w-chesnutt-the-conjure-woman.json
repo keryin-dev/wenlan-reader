@@ -1,0 +1,46 @@
+{
+  "id": "charles-w-chesnutt-the-conjure-woman",
+  "title": "The Conjure Woman",
+  "authorId": "charles-w-chesnutt",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1899",
+  "topics": [
+    "家族",
+    "寓言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北方夫妇在南方听老朱利叶斯讲种植园魔法故事。",
+  "idea": "谁来规定过去的故事有无用处？",
+  "reason": "每当一个怪谈结束，都值得再看听者原先准备怎样处理土地。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "葡萄园",
+    "口述",
+    "交易"
+  ],
+  "chineseTitle": "巫术女人",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Conjure Woman",
+      "url": "https://standardebooks.org/ebooks/charles-w-chesnutt/the-conjure-woman",
+      "detail": "按电子版题名查阅《巫术女人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

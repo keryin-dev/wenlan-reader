@@ -1,0 +1,44 @@
+{
+  "id": "samrat-upadhyay-arresting-god-in-kathmandu",
+  "title": "Arresting God in Kathmandu",
+  "authorId": "samrat-upadhyay",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "尼泊尔",
+  "yearLabel": "2001",
+  "topics": [
+    "城市",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "会计、教师与年轻夫妇在城市变动中重排生活。",
+  "idea": "职业和家庭的角色都可能突然松动。",
+  "reason": "首篇失业者的散步把社会地位转成城市地理。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "失业",
+    "街道",
+    "婚约"
+  ],
+  "chineseTitle": "在加德满都逮捕上帝",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Arresting God in Kathmandu",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Arresting+God+in+Kathmandu%22+au%3A%22Samrat+Upadhyay%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

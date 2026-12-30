@@ -1,0 +1,57 @@
+{
+  "id": "primo-levi-if-this-is-a-man",
+  "title": "如果这是一个人",
+  "authorId": "primo-levi",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1947",
+  "topics": [
+    "历史",
+    "伦理",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "莱维记录被送到奥斯维辛、在厂区劳动及最后等待解放的日子，解释营中语言、食物和规则。",
+  "idea": "见证必须说清日常处境怎样被逐层改变，读者才能理解鲜明罪恶如何借无数普通程序被延续。",
+  "reason": "在关于被夺走日常物件的段落之后读《尤利西斯之歌》，两章写的是记忆保留人的不同办法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "抵达和登记",
+    "劳动与面包",
+    "冬日十天"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Se questo è un uomo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Se+questo+%C3%A8+un+uomo%22+au%3A%22Primo+Levi%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Survival in Auschwitz",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Survival+in+Auschwitz%22+au%3A%22Primo+Levi%22",
+      "detail": "Survival in Auschwitz / Simon & Schuster, 1996，Stuart Woolf 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Se questo è un uomo",
+  "aliases": [
+    "奥斯维辛幸存",
+    "Survival in Auschwitz"
+  ],
+  "englishTranslator": "Stuart Woolf",
+  "englishEdition": "Survival in Auschwitz / Simon & Schuster, 1996",
+  "catalogReason": "book"
+}

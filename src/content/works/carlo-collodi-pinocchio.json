@@ -1,0 +1,64 @@
+{
+  "id": "carlo-collodi-pinocchio",
+  "title": "木偶奇遇记",
+  "authorId": "carlo-collodi",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十九世纪",
+  "country": "意大利",
+  "yearLabel": "1883",
+  "topics": [
+    "成长",
+    "寓言",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "木匠杰佩托雕出调皮的木偶，后者一次次离开平凡生活又在卖艺、受骗和冒险中想起家。",
+  "idea": "小说一边给木偶规定做人的办法，一边让活泼的木偶不断试出规则里被省略的情形。",
+  "reason": "留意某几章结尾留待下回的突转，连载形式使劝诫与好奇始终互相牵制。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "木偶的脚与鼻子",
+    "离家后的几种引诱",
+    "海中重逢"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #500 · The Adventures of Pinocchio",
+      "url": "https://www.gutenberg.org/ebooks/500",
+      "detail": "英语版全书。Carol Della Chiesa 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Le avventure di Pinocchio",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Le+avventure+di+Pinocchio%22+au%3A%22Carlo+Collodi%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Adventures of Pinocchio",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Adventures+of+Pinocchio%22+au%3A%22Carlo+Collodi%22",
+      "detail": "The Adventures of Pinocchio / Project Gutenberg #500，Carol Della Chiesa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Le avventure di Pinocchio",
+  "aliases": [
+    "匹诺曹",
+    "The Adventures of Pinocchio"
+  ],
+  "englishTranslator": "Carol Della Chiesa",
+  "englishEdition": "The Adventures of Pinocchio / Project Gutenberg #500",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

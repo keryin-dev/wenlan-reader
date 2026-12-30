@@ -1,0 +1,63 @@
+{
+  "id": "benito-perez-galdos-dona-perfecta",
+  "title": "完美的多尼娅",
+  "authorId": "benito-perez-galdos",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十九世纪",
+  "country": "西班牙",
+  "yearLabel": "1876",
+  "topics": [
+    "家庭",
+    "信仰",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "工程师佩佩到省城投亲，本想与表妹结婚，却在对话和误会中成为整个城镇的敌人。",
+  "idea": "把不同意见变成对家族和信仰的冒犯，就能使亲人不再聆听彼此。",
+  "reason": "对照佩佩的调侃与人们转述的同一番话，追踪外来者如何被共同描画出来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "抵达奥尔瓦霍萨",
+    "家常谈话变成审判",
+    "传闻与悲剧"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #2462 · Doña Perfecta",
+      "url": "https://www.gutenberg.org/ebooks/2462",
+      "detail": "英语版全书。Mary Jane Serrano 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Doña Perfecta",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Do%C3%B1a+Perfecta%22+au%3A%22Benito+P%C3%A9rez+Gald%C3%B3s%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Doña Perfecta",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Do%C3%B1a+Perfecta%22+au%3A%22Benito+P%C3%A9rez+Gald%C3%B3s%22",
+      "detail": "Doña Perfecta / Project Gutenberg #2462，Mary Jane Serrano 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Doña Perfecta",
+  "aliases": [
+    "堂娜佩尔费克塔"
+  ],
+  "englishTranslator": "Mary Jane Serrano",
+  "englishEdition": "Doña Perfecta / Project Gutenberg #2462",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "jose-ortega-y-gasset-meditations-on-quixote",
+  "title": "堂吉诃德沉思录",
+  "authorId": "jose-ortega-y-gasset",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1914",
+  "topics": [
+    "文学批评",
+    "人生",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "随笔从西班牙风景和塞万提斯出发，追问读者怎样从眼前的事物理解小说与生活。",
+  "idea": "观察者的位置参与构成所见的形状，阅读本身是一种变化视角的练习。",
+  "reason": "把关于树林的思考同后文的体裁分析并读，两处都在从有限的视野进入较广大的整体。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "环绕读者的事物",
+    "小说中的现实",
+    "塞万提斯的审美"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Meditaciones del Quijote",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Meditaciones+del+Quijote%22+au%3A%22Jos%C3%A9+Ortega+y+Gasset%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Meditations on Quixote",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Meditations+on+Quixote%22+au%3A%22Jos%C3%A9+Ortega+y+Gasset%22",
+      "detail": "Meditations on Quixote / University of Illinois Press, 1998，Evelyn Rugg、Diego Marín 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Meditaciones del Quijote",
+  "aliases": [
+    "Meditations on Quixote"
+  ],
+  "englishTranslator": "Evelyn Rugg、Diego Marín",
+  "englishEdition": "Meditations on Quixote / University of Illinois Press, 1998",
+  "catalogReason": "book"
+}

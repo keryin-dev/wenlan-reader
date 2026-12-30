@@ -1,0 +1,45 @@
+{
+  "id": "lu-you-b2c8fca596",
+  "title": "老学庵笔记",
+  "authorId": "lu-you",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南宋",
+  "country": "中国",
+  "yearLabel": "南宋",
+  "topics": [
+    "回忆",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "退居山阴后追记文章、典章、乡音与两宋之际的逸闻。",
+  "idea": "考证常从一句日常说法开始。",
+  "reason": "先看作者标出亲见与转闻的地方，再读他修正旧说的依据。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "方言",
+    "诗文考辨",
+    "故老见闻"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #27122 · 老學庵筆記",
+      "url": "https://www.gutenberg.org/ebooks/27122",
+      "detail": "按电子版题名查阅《老学庵笔记》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

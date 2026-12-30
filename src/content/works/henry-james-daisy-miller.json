@@ -1,0 +1,44 @@
+{
+  "id": "henry-james-daisy-miller",
+  "title": "Daisy Miller",
+  "authorId": "henry-james",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1878",
+  "topics": [
+    "阶层",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "美国姑娘在欧洲旅行，率直举止引来同乡的审判。",
+  "idea": "礼仪也会妨碍真正的认识。",
+  "reason": "区分黛西的行动和温特伯恩对行动的解释，误读便有了过程。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "瑞士",
+    "罗马",
+    "斗兽场"
+  ],
+  "chineseTitle": "黛西·米勒",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Daisy Miller",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Daisy+Miller%22+au%3A%22Henry+James%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

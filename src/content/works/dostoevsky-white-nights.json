@@ -1,0 +1,49 @@
+{
+  "id": "dostoevsky-white-nights",
+  "title": "White Nights",
+  "authorId": "dostoevsky",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1848",
+  "topics": [
+    "爱情",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "彼得堡的幻想家陪娜丝坚卡等候恋人。",
+  "idea": "共度的时光也会使人错估彼此的愿望。",
+  "reason": "夜色逐幕变化，最后的来信第一次给二人相遇划清边界。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "运河",
+    "等候",
+    "早晨"
+  ],
+  "originalTitle": "Белые ночи",
+  "catalogReason": "novella",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Project Gutenberg #36034 · White nights, and other stories",
+  "chineseTitle": "白夜",
+  "sources": [
+    {
+      "label": "Project Gutenberg #36034 · White nights, and other stories",
+      "url": "https://www.gutenberg.org/ebooks/36034",
+      "detail": "按电子版题名查阅《白夜》，英文篇名为 White Nights。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

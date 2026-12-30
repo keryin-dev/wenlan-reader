@@ -1,0 +1,51 @@
+{
+  "id": "gunter-grass-tindrum",
+  "title": "铁皮鼓",
+  "authorId": "gunter-grass",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "country": "德国",
+  "era": "二十世纪",
+  "yearLabel": "1959",
+  "topics": [
+    "哲思",
+    "历史",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "铁皮鼓里的奥斯卡以拒绝长大和不可靠的叙述回望但泽的战争与德国历史。",
+  "idea": "荒诞叙述如何面对历史罪责与集体记忆？",
+  "reason": "先从奥斯卡叙述入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "奥斯卡叙述",
+    "但泽城市",
+    "战争记忆",
+    "荒诞身体"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Die Blechtrommel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Blechtrommel%22+au%3A%22G%C3%BCnter+Grass%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Die Blechtrommel",
+  "aliases": [
+    "Die Blechtrommel"
+  ],
+  "englishTranslator": "John R. Williams",
+  "englishEdition": "The Tin Drum, 1959"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "zh-6a3195b5af-4b39755c81",
+  "title": "香港文化空间与文学",
+  "authorId": "zh-6a3195b5af",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1996",
+  "topics": [
+    "城市",
+    "饮食"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从香港的文化环境与写作实践观察城市如何被表述。",
+  "idea": "地方经验由哪些媒介和视角塑成？",
+  "reason": "把城市形象同实际街道对读，能发现外来描述和在地感受的差异。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "空间",
+    "媒介",
+    "写作"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "版本资料 · 香港文化空间与文学",
+      "url": "https://vufind.library.sh.cn/Record/dec8993e-1555-4077-9937-2f3d6ed2f8b1/Holdings",
+      "detail": "香港青文书屋，1996 年，ISBN 9627258512。",
+      "type": "reference"
+    },
+    {
+      "label": "WorldCat · 香港文化空间与文学",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E7%A9%BA%E9%97%B4%E4%B8%8E%E6%96%87%E5%AD%A6%22+au%3A%22%E4%B9%9F%E6%96%AF%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

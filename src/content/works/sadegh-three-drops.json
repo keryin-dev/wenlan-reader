@@ -1,0 +1,51 @@
+{
+  "id": "sadegh-three-drops",
+  "title": "Three Drops of Blood",
+  "authorId": "sadegh-hedayat",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "fa",
+  "country": "伊朗",
+  "era": "二十世纪",
+  "yearLabel": "1932",
+  "topics": [
+    "心理",
+    "梦境",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海达雅特早期短篇以失眠、幻觉、孤独和荒诞日常描写现代人的精神裂隙。",
+  "idea": "何时叙述者的观察已经变成自身幻觉的一部分？",
+  "reason": "先从asylum入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "asylum",
+    "urban loneliness",
+    "hallucination",
+    "unreliable voice"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · سه قطره خون",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%B3%D9%87+%D9%82%D8%B7%D8%B1%D9%87+%D8%AE%D9%88%D9%86%22+au%3A%22Sadegh+Hedayat%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "سه قطره خون",
+  "aliases": [
+    "سه قطره خون"
+  ],
+  "englishTranslator": "Hasan Kamshad",
+  "englishEdition": "Three Drops of Blood and Other Persian Stories, 1979"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "zh-63e4e5ee35-696c81ae2f",
+  "title": "琵琶记",
+  "authorId": "zh-63e4e5ee35",
+  "form": "drama",
+  "subform": "戏曲",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元末明初",
+  "country": "中国",
+  "yearLabel": "元末",
+  "topics": [
+    "亲情",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "蔡伯喈赴京应试，赵五娘独留家中奉养公婆。",
+  "idea": "功名与孝道在两地承担了不同代价。",
+  "reason": "把京城宴饮和家乡吃糠的场面连着看，双线叙事自有裁断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "辞亲",
+    "吃糠",
+    "寻夫"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #25246 · 琵琶記",
+      "url": "https://www.gutenberg.org/ebooks/25246",
+      "detail": "按电子版题名查阅《琵琶记》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

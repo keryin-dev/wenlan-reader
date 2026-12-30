@@ -1,0 +1,55 @@
+{
+  "id": "danilo-kis-the-encyclopedia-of-the-dead",
+  "title": "死亡百科全书",
+  "authorId": "danilo-kis",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "sr",
+  "era": "二十世纪",
+  "country": "塞尔维亚",
+  "yearLabel": "1983",
+  "topics": [
+    "死亡",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一位女儿在图书馆发现记录普通人全部生平的卷册，另有八则故事与之并列。",
+  "idea": "何种生命有资格进入历史？",
+  "reason": "同名篇用近乎无限的细节描画一位平凡父亲。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "图书馆",
+    "父亲",
+    "花纹"
+  ],
+  "originalTitle": "Enciklopedija mrtvih",
+  "aliases": [
+    "The Encyclopedia of the Dead"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Enciklopedija mrtvih",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Enciklopedija+mrtvih%22+au%3A%22Danilo+Ki%C5%A1%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Encyclopedia of the Dead",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Encyclopedia+of+the+Dead%22+au%3A%22Michael+Henry+Heim%22",
+      "detail": "The Encyclopedia of the Dead",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Henry Heim",
+  "englishEdition": "The Encyclopedia of the Dead",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

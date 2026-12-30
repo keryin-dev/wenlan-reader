@@ -1,0 +1,47 @@
+{
+  "id": "ted-chiang-liking-what-you-see-a-documentary",
+  "title": "Liking What You See: A Documentary",
+  "authorId": "ted-chiang",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "United States",
+  "yearLabel": "2002",
+  "topics": [
+    "技术",
+    "审美"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "大学就一项屏蔽面貌美感的技术展开辩论。",
+  "idea": "纠正偏见和操纵知觉的界线在哪里？",
+  "reason": "访谈剪辑让同一名发言者有机会推翻自己的前言。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "校园",
+    "广告",
+    "投票"
+  ],
+  "chineseTitle": "赏心悦目：审美干扰镜诉讼案",
+  "aliases": [
+    "除以美貌"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Stories of Your Life and Others",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Stories+of+Your+Life+and+Others%22+au%3A%22Ted+Chiang%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

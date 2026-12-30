@@ -1,0 +1,56 @@
+{
+  "id": "bertolt-brecht-mother-courage",
+  "title": "大胆妈妈和她的孩子们",
+  "authorId": "bertolt-brecht",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1941",
+  "topics": [
+    "战乱",
+    "劳动",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三十年战争中一位随军小贩拖着车与子女辗转卖货，市场起落和征兵把她同孩子逐次分开。",
+  "idea": "向战事谋生的人也会受到战事反噬，日常生计和伦理判断在同一个行程里发生。",
+  "reason": "将她议价时的停顿与女儿敲鼓的段落对读，比较不同的人怎样使用战争里的有限时间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "向军队兜售",
+    "三个孩子的去路",
+    "车子继续前行"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Mutter Courage und ihre Kinder",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mutter+Courage+und+ihre+Kinder%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Collected Plays 5",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Plays+5%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "Mother Courage and Her Children, in Collected Plays 5 / Methuen Drama, 1995，John Willett 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Mutter Courage und ihre Kinder",
+  "aliases": [
+    "大胆妈妈",
+    "Mother Courage and Her Children"
+  ],
+  "englishTranslator": "John Willett",
+  "englishEdition": "Mother Courage and Her Children, in Collected Plays 5 / Methuen Drama, 1995"
+}

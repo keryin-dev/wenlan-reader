@@ -1,0 +1,44 @@
+{
+  "id": "gu-shi-zh-5b5f51ac5bd26c1481f3",
+  "title": "孟冬寒气至",
+  "authorId": "gu-shi",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东汉",
+  "country": "中国",
+  "yearLabel": "东汉",
+  "topics": [
+    "文学",
+    "审美",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "古诗十九首·佚名在《孟冬寒气至》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《孟冬寒气至》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《孟冬寒气至》的叙述视角、结构节奏和具体意象入手，可以看见古诗十九首·佚名写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 孟冬寒气至",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AD%9F%E5%86%AC%E5%AF%92%E6%B0%94%E8%87%B3%22+au%3A%22%E5%8F%A4%E8%AF%97%E5%8D%81%E4%B9%9D%E9%A6%96%C2%B7%E4%BD%9A%E5%90%8D%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

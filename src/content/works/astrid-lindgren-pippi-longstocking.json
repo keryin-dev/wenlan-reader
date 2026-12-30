@@ -1,0 +1,54 @@
+{
+  "id": "astrid-lindgren-pippi-longstocking",
+  "title": "长袜子皮皮",
+  "authorId": "astrid-lindgren",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "二十世纪",
+  "country": "瑞典",
+  "yearLabel": "1945",
+  "topics": [
+    "童真",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "红发女孩住进别墅，带领邻居孩子另订生活规矩。",
+  "idea": "孩子能否自行安排时间和财产？",
+  "reason": "上学和下午茶两场把礼貌的逻辑倒过来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "别墅",
+    "课堂",
+    "茶会"
+  ],
+  "originalTitle": "Pippi Långstrump",
+  "aliases": [
+    "Pippi Longstocking"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Pippi Långstrump",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Pippi+L%C3%A5ngstrump%22+au%3A%22Astrid+Lindgren%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Pippi Longstocking",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Pippi+Longstocking%22+au%3A%22Florence+Lamborn%22",
+      "detail": "Pippi Longstocking",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Florence Lamborn",
+  "englishEdition": "Pippi Longstocking",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kobo-abe-sunaonna",
+  "title": "砂女",
+  "authorId": "kobo-abe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "country": "日本",
+  "era": "二十世纪",
+  "yearLabel": "1962",
+  "topics": [
+    "荒诞",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "砂女以昆虫研究者被困沙穴，被迫与砂和日常劳动相处为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "失去出口之后，人的自由会变成什么？",
+  "reason": "先从把铲砂、取水和观察时间并读入手，再看作品如何把昆虫研究者被困沙穴，被迫与砂和日常劳动相处写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "昆虫研究者被困沙穴，被迫与砂和日常劳动相处",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 砂の女",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A0%82%E3%81%AE%E5%A5%B3%22+au%3A%22K%C5%8Db%C5%8D+Abe%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "砂の女",
+  "aliases": [
+    "砂の女"
+  ],
+  "englishTranslator": "Edward Seidensticker",
+  "englishEdition": "Selected Japanese Fiction"
+}

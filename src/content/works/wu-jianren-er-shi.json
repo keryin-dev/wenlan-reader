@@ -1,0 +1,44 @@
+{
+  "id": "wu-jianren-er-shi",
+  "title": "二十年目睹之怪现状",
+  "authorId": "zh-33b65805f1",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清",
+  "yearLabel": "清",
+  "topics": [
+    "社会",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "二十年目睹之怪现状以主人公回望二十年间官场、商业和家庭的怪现状为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "“目睹”如何把个人经历变成社会观察的镜头？",
+  "reason": "先从按官场、商场和家庭三个空间追踪叙述者入手，再看作品如何把主人公回望二十年间官场、商业和家庭的怪现状写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "主人公回望二十年间官场、商业和家庭的怪现状",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 二十年目睹之怪现状",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BA%8C%E5%8D%81%E5%B9%B4%E7%9B%AE%E7%9D%B9%E4%B9%8B%E6%80%AA%E7%8E%B0%E7%8A%B6%22+au%3A%22%E5%90%B4%E8%B6%BC%E4%BA%BA%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

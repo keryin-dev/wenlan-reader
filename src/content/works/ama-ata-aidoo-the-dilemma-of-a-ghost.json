@@ -1,0 +1,43 @@
+{
+  "id": "ama-ata-aidoo-the-dilemma-of-a-ghost",
+  "title": "The Dilemma of a Ghost",
+  "authorId": "ama-ata-aidoo",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "加纳",
+  "yearLabel": "1965",
+  "topics": [
+    "家族",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "留美学生带非裔美国妻子回到加纳大家庭。",
+  "idea": "共享祖先未必共享家庭语言。",
+  "reason": "孩子合唱的岔路口童谣暗示了全剧的两难。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "返家",
+    "生育期待",
+    "童谣"
+  ],
+  "chineseTitle": "鬼魂的困境",
+  "sources": [
+    {
+      "label": "WorldCat · The Dilemma of a Ghost",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Dilemma+of+a+Ghost%22+au%3A%22Ama+Ata+Aidoo%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "willa-archbishop",
+  "title": "Death Comes for the Archbishop",
+  "authorId": "willa-cather",
+  "form": "novel",
+  "subform": "历史小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1927",
+  "topics": [
+    "信仰",
+    "行旅",
+    "山水"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "新墨西哥的传教生活在语言、地形和文化接触中缓慢形成。",
+  "idea": "信仰实践如何在不同语言和地形中重新获得形式？",
+  "reason": "先从New Mexico入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "New Mexico",
+    "mission",
+    "landscape",
+    "cultural encounter"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Death Comes for the Archbishop",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Death+Comes+for+the+Archbishop%22+au%3A%22Willa+Cather%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

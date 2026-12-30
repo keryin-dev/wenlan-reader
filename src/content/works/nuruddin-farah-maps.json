@@ -1,0 +1,43 @@
+{
+  "id": "nuruddin-farah-maps",
+  "title": "Maps",
+  "authorId": "nuruddin-farah",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "索马里",
+  "yearLabel": "1986",
+  "topics": [
+    "身份",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "孤儿阿斯卡尔由异族女子带大，战争迫使他重新认定归属。",
+  "idea": "地图能否规定母子关系？",
+  "reason": "三个叙述人称轮换使身份的裂隙进入语法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "养母",
+    "边界",
+    "指控"
+  ],
+  "chineseTitle": "地图",
+  "sources": [
+    {
+      "label": "WorldCat · Maps",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Maps%22+au%3A%22Nuruddin+Farah%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

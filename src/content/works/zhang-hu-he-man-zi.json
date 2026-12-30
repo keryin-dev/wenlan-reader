@@ -1,0 +1,58 @@
+{
+  "id": "zhang-hu-he-man-zi",
+  "title": "宫词·故国三千里",
+  "authorId": "zhang-hu",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "思乡",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一名宫女在君王面前歌唱，唱出第一声，离乡二十年的眼泪便落了下来。",
+  "reason": "三千里与二十年连续压入短句，一声曲调成了所有离乡年月的出口。",
+  "lines": [
+    "故国三千里，",
+    "深宫二十年。",
+    "一声河满子，",
+    "双泪落君前。"
+  ],
+  "translation": [
+    "故乡在三千里之外，",
+    "我在深宫住了二十年。",
+    "才唱出一声《河满子》，",
+    "两行泪已落在君王面前。"
+  ],
+  "notes": [
+    {
+      "id": "zhang-hu-he-man-zi-note-1",
+      "line": 0,
+      "quote": "故国",
+      "text": "这里指故乡。"
+    },
+    {
+      "id": "zhang-hu-he-man-zi-note-2",
+      "line": 2,
+      "quote": "河满子",
+      "text": "唐代曲名，也写作“何满子”。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "張祜 · 宮詞二首 一。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

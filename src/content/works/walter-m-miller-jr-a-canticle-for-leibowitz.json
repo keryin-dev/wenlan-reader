@@ -1,0 +1,43 @@
+{
+  "id": "walter-m-miller-jr-a-canticle-for-leibowitz",
+  "title": "A Canticle for Leibowitz",
+  "authorId": "walter-m-miller-jr",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1959",
+  "topics": [
+    "阅读",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "灾后修士保存偶然发现的旧文件，几个世纪后文明重启。",
+  "idea": "文字能保存技术，能否也保存判断力？",
+  "reason": "一张日常购物单受到郑重保管，读者和抄写员对它各有认识。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "遗物",
+    "复兴",
+    "远行"
+  ],
+  "chineseTitle": "莱博维茨的赞歌",
+  "sources": [
+    {
+      "label": "WorldCat · A Canticle for Leibowitz",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Canticle+for+Leibowitz%22+au%3A%22Walter+M.+Miller+Jr.%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "saadat-hasan-manto-toba-tek-singh",
+  "title": "托巴·泰克·辛格",
+  "authorId": "saadat-hasan-manto",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "ur",
+  "era": "二十世纪",
+  "country": "巴基斯坦",
+  "yearLabel": "1955",
+  "topics": [
+    "身份",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "印巴分治后，两国准备交换精神病院患者。",
+  "idea": "籍贯能否替人决定归属。",
+  "reason": "一段听似无意义的口头禅问出了官员答不了的问题。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "名单",
+    "故乡",
+    "界线"
+  ],
+  "originalTitle": "ٹوبہ ٹیک سنگھ",
+  "aliases": [
+    "Toba Tek Singh"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · ٹوبہ ٹیک سنگھ",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D9%B9%D9%88%D8%A8%DB%81+%D9%B9%DB%8C%DA%A9+%D8%B3%D9%86%DA%AF%DA%BE%22+au%3A%22Saadat+Hasan+Manto%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Toba Tek Singh",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Toba+Tek+Singh%22+au%3A%22Khalid+Hasan%22",
+      "detail": "Mottled Dawn, Penguin",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Khalid Hasan",
+  "englishEdition": "Mottled Dawn, Penguin",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

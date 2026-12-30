@@ -1,0 +1,47 @@
+{
+  "id": "nella-larsen-passing",
+  "title": "Passing",
+  "authorId": "nella-larsen",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1929",
+  "topics": [
+    "身份",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旧同学在酒店相认，其中一人已选择跨越肤色划分的社会界线。",
+  "idea": "猜疑如何渗入友谊与自我判断？",
+  "reason": "所有细节经过艾琳的目光，尤其要分清看见与推断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "屋顶",
+    "茶会",
+    "窗边"
+  ],
+  "chineseTitle": "越界",
+  "aliases": [
+    "冒充"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Passing",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Passing%22+au%3A%22Nella+Larsen%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

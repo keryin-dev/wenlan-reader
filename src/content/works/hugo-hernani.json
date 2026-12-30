@@ -1,0 +1,51 @@
+{
+  "id": "hugo-hernani",
+  "title": "欧那尼",
+  "authorId": "hugo",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1830",
+  "topics": [
+    "爱情",
+    "名声"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "流亡者为爱情与荣誉立下听到号角便赴死的誓言。",
+  "idea": "承诺也会夺去重新选择的能力。",
+  "reason": "舞台外的号角把旧债带进婚礼。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "阳台",
+    "誓约",
+    "号角"
+  ],
+  "originalTitle": "Hernani",
+  "sources": [
+    {
+      "label": "WorldCat · Hernani",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Hernani%22+au%3A%22Victor+Hugo%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Hernani",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Hernani%22+au%3A%22Mrs.+Newton+Crosland%22",
+      "detail": "Hernani",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Mrs. Newton Crosland",
+  "englishEdition": "Hernani",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

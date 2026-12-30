@@ -1,0 +1,56 @@
+{
+  "id": "javier-marias-your-face-tomorrow",
+  "title": "明日你的脸",
+  "authorId": "javier-marias",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十至二十一世纪",
+  "country": "西班牙",
+  "yearLabel": "2002–2007",
+  "topics": [
+    "心理",
+    "战乱",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "德萨因擅长看出人的举动倾向受秘密机构招募，在伦敦的工作让他重新想起家中留存的战争旧事。",
+  "idea": "预测别人怎样行动，看似是判断能力，又往往暗藏着希望别人照某种方式行动的愿望。",
+  "reason": "沿三卷中同一动作被重新描述的场景追读，叙述每延长一步，判断就多出一种风险。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "发热与长矛",
+    "舞蹈与梦",
+    "毒药、阴影与告别"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Tu rostro mañana",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Tu+rostro+ma%C3%B1ana%22+au%3A%22Javier+Mar%C3%ADas%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Your Face Tomorrow",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Your+Face+Tomorrow%22+au%3A%22Javier+Mar%C3%ADas%22",
+      "detail": "Your Face Tomorrow / New Directions, 2005–2009, 3 vols.，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Tu rostro mañana",
+  "aliases": [
+    "明日面孔",
+    "Your Face Tomorrow"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "Your Face Tomorrow / New Directions, 2005–2009, 3 vols."
+}

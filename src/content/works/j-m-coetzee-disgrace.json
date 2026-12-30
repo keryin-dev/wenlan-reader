@@ -1,0 +1,43 @@
+{
+  "id": "j-m-coetzee-disgrace",
+  "title": "Disgrace",
+  "authorId": "j-m-coetzee",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1999",
+  "topics": [
+    "罪疚",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "失去教职的卢里来到女儿的农场，父女面对暴力作出不同判断。",
+  "idea": "承认责任与接受惩罚有何距离？",
+  "reason": "歌剧计划和照料流浪狗两条支线改变了人物对声音的理解。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "听证",
+    "农场",
+    "动物诊所"
+  ],
+  "chineseTitle": "耻",
+  "sources": [
+    {
+      "label": "WorldCat · Disgrace",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Disgrace%22+au%3A%22J.+M.+Coetzee%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

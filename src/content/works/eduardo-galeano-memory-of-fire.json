@@ -1,0 +1,55 @@
+{
+  "id": "eduardo-galeano-memory-of-fire",
+  "title": "火的记忆",
+  "authorId": "eduardo-galeano",
+  "form": "essay",
+  "subform": "历史文学",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "乌拉圭",
+  "yearLabel": "1982–1986",
+  "topics": [
+    "历史",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三卷短章从美洲创世神话写到二十世纪。",
+  "idea": "谁讲述过去会改变历史的形状。",
+  "reason": "顺着每段的地点和年份跳读，可以拼出横跨大陆的同时性。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "创世纪",
+    "面孔与面具",
+    "风的世纪"
+  ],
+  "originalTitle": "Memoria del fuego",
+  "aliases": [
+    "Memory of Fire"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Memoria del fuego",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Memoria+del+fuego%22+au%3A%22Eduardo+Galeano%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Memory of Fire",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Memory+of+Fire%22+au%3A%22Cedric+Belfrage%22",
+      "detail": "Memory of Fire trilogy",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Cedric Belfrage",
+  "englishEdition": "Memory of Fire trilogy",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

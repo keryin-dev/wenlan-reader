@@ -1,0 +1,45 @@
+{
+  "id": "h-g-wells-the-island-of-doctor-moreau",
+  "title": "The Island of Doctor Moreau",
+  "authorId": "h-g-wells",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1896",
+  "topics": [
+    "科学",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海难幸存者在孤岛上听到奇怪的呼声，撞见一群背诵律法的居民。",
+  "idea": "人与动物的界线由谁划定？",
+  "reason": "回到城市后的尾声使岛上的问题追上读者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "船舱",
+    "律法",
+    "返城"
+  ],
+  "chineseTitle": "莫罗博士岛",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Island of Doctor Moreau",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-island-of-doctor-moreau",
+      "detail": "按电子版题名查阅《莫罗博士岛》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

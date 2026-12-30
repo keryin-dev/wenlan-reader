@@ -1,0 +1,49 @@
+{
+  "id": "zh-09bf5f87b8-f0a4aed2fc",
+  "title": "鉴赏家",
+  "authorId": "zh-09bf5f87b8",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1982",
+  "topics": [
+    "思乡",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卖果子的叶三常登门看季匋民画画，成为画家最懂行的知己。",
+  "idea": "欣赏一幅画需要哪些日常经验？",
+  "reason": "对花果季节的判断和画家的落笔互相验证，行家身份在谈笑间翻转。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "果担",
+    "看画",
+    "收藏"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "版本资料 · 鉴赏家",
+      "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/61840/29185_Dissertation.pdf",
+      "detail": "初刊《北京文学》1982 年第 5 期。",
+      "type": "reference"
+    },
+    {
+      "label": "WorldCat · 鉴赏家",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%89%B4%E8%B5%8F%E5%AE%B6%22+au%3A%22%E6%B1%AA%E6%9B%BE%E7%A5%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

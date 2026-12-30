@@ -1,0 +1,55 @@
+{
+  "id": "juan-rulfo-no-oyes-ladrar-los-perros",
+  "title": "你听不见狗叫吗",
+  "authorId": "juan-rulfo",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "墨西哥",
+  "yearLabel": "1953",
+  "topics": [
+    "亲情",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "父亲背着受伤的儿子摸黑去找医生。",
+  "idea": "道德谴责和身体的照护同时发生。",
+  "reason": "父亲一次次问起犬吠，耳朵和脚步分别系在两个人身上。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "河床上的影子",
+    "背负的重量",
+    "远处的狗叫"
+  ],
+  "originalTitle": "No oyes ladrar los perros",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · El Llano en llamas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+Llano+en+llamas%22+au%3A%22Juan+Rulfo%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · No Dogs Bark",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Burning+Plain+and+Other+Stories%22+au%3A%22Juan+Rulfo%22",
+      "detail": "The Burning Plain and Other Stories, University of Texas Press, 1967 · No Dogs Bark",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "George D. Schade",
+  "englishEdition": "The Burning Plain and Other Stories, University of Texas Press, 1967 · No Dogs Bark",
+  "aliases": [
+    "No Dogs Bark"
+  ]
+}

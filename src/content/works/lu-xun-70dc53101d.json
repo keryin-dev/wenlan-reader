@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-70dc53101d",
+  "title": "好的故事",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "散文诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1925",
+  "topics": [
+    "梦境",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "昏沉的灯下，水面交织起旧乡的倒影。",
+  "idea": "美的经验能否在醒来后留住。",
+  "reason": "水中景物的拆散和接合正是散文句子的组织方法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #25242 · 野草",
+      "url": "https://www.gutenberg.org/ebooks/25242",
+      "detail": "按电子版题名查阅《好的故事》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "catalogReason": "edition",
+  "edition": {
+    "type": "partial",
+    "scope": "可在《野草》电子版中按篇名阅读。"
+  },
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "灯火",
+    "河面",
+    "抓笔"
+  ]
+}

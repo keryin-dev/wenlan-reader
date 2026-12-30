@@ -1,0 +1,56 @@
+{
+  "id": "gotthold-ephraim-lessing-laocoon",
+  "title": "拉奥孔",
+  "authorId": "gotthold-ephraim-lessing",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1766",
+  "topics": [
+    "审美",
+    "修辞",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从一具雕塑为何没有呈现大声叫喊着手，莱辛比较能被一眼看到的动作与必须逐步读到的动作。",
+  "idea": "艺术的材料给表达划出范围，也让创作者发现哪一瞬最能在看者心里留下前因后果。",
+  "reason": "任选书中同一个故事的画像及诗句对读，判断看到和读到各花多久，何处需要自行补出。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雕像的面容",
+    "绘画与语言如何展开",
+    "可想象的前后动作"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Laokoon oder Über die Grenzen der Malerei und Poesie",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Laokoon+oder+%C3%9Cber+die+Grenzen+der+Malerei+und+Poesie%22+au%3A%22Gotthold+Ephraim+Lessing%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Laocoon: An Essay upon the Limits of Painting and Poetry",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Laocoon%3A+An+Essay+upon+the+Limits+of+Painting+and+Poetry%22+au%3A%22Gotthold+Ephraim+Lessing%22",
+      "detail": "Laocoon: An Essay upon the Limits of Painting and Poetry / Roberts Brothers, 1874，Ellen Frothingham 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Laokoon oder Über die Grenzen der Malerei und Poesie",
+  "aliases": [
+    "Laocoon: An Essay upon the Limits of Painting and Poetry"
+  ],
+  "englishTranslator": "Ellen Frothingham",
+  "englishEdition": "Laocoon: An Essay upon the Limits of Painting and Poetry / Roberts Brothers, 1874",
+  "catalogReason": "book"
+}

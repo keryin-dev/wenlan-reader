@@ -1,0 +1,45 @@
+{
+  "id": "lu-yao-rensheng",
+  "title": "人生",
+  "authorId": "lu-yao",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1982",
+  "topics": [
+    "选择",
+    "爱情",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "高加林失去乡村教师职位，又意外获得进城的机会，和巧珍的感情随之面临考验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "当才能的施展有赖于不公平的机会，一个人如何衡量自己欠下的情分？",
+  "reason": "看两次人事变动怎样首尾相接，再回头读巧珍在田野和街道上的举止。",
+  "contents": [
+    "失去教职",
+    "巧珍",
+    "进城",
+    "回村"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 人生",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BA%BA%E7%94%9F%22+au%3A%22%E8%B7%AF%E9%81%A5%22",
+      "detail": "初刊《收获》1982 年第 3 期。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

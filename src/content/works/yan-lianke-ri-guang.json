@@ -1,0 +1,44 @@
+{
+  "id": "yan-lianke-ri-guang",
+  "title": "日光流年",
+  "authorId": "yan-lianke",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1998",
+  "topics": [
+    "疾病",
+    "时间",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三姓村人很少能活过四十岁。司马蓝带领乡亲寻找延长寿命的出路，叙事从他的死亡一步步退回出生。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "为多活几年而付出的劳苦，究竟占去多少本可享用的生命？",
+  "reason": "先画出引水工程的先后次序，再按小说的逆序回读，看看已知的结局如何改变一次次许愿的分量。",
+  "contents": [
+    "司马蓝之死",
+    "引水",
+    "三姓村的往事",
+    "出生"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 日光流年",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%97%A5%E5%85%89%E6%B5%81%E5%B9%B4%22+au%3A%22%E9%98%8E%E8%BF%9E%E7%A7%91%22",
+      "detail": "阎连科《日光流年》，花城出版社 1998 年初版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

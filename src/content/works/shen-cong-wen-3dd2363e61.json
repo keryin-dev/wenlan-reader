@@ -1,0 +1,43 @@
+{
+  "id": "shen-cong-wen-3dd2363e61",
+  "title": "八骏图",
+  "authorId": "shen-cong-wen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1935",
+  "topics": [
+    "讽刺",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海边大学的教授们议论情欲和道德，一封封信暴露各自的盲点。",
+  "idea": "善于分析别人的人也可能误读自己。",
+  "reason": "末尾改变行期的电报值得拿来反读整组肖像。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "教授们",
+    "书信",
+    "电报"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 八骏图",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%AB%E9%AA%8F%E5%9B%BE%22+au%3A%22%E6%B2%88%E4%BB%8E%E6%96%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

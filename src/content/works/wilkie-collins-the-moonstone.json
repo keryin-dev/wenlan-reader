@@ -1,0 +1,45 @@
+{
+  "id": "wilkie-collins-the-moonstone",
+  "title": "The Moonstone",
+  "authorId": "wilkie-collins",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1868",
+  "topics": [
+    "殖民",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "来自印度的钻石在生日夜失踪，家中人依次提交证词。",
+  "idea": "财产权背后还有一段更早的失窃史。",
+  "reason": "让管家和宗教小册子爱好者各讲一遍，证词也变成人物自画像。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "赠礼",
+    "证词",
+    "返还"
+  ],
+  "chineseTitle": "月亮宝石",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Moonstone",
+      "url": "https://standardebooks.org/ebooks/wilkie-collins/the-moonstone",
+      "detail": "按电子版题名查阅《月亮宝石》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

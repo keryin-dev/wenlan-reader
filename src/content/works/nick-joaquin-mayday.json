@@ -1,0 +1,45 @@
+{
+  "id": "nick-joaquin-mayday",
+  "title": "May Day Eve and Other Stories",
+  "authorId": "nick-joaquin",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "en",
+  "country": "菲律宾",
+  "era": "二十世纪",
+  "yearLabel": "1957",
+  "topics": [
+    "城市",
+    "信仰",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马尼拉城市传说、家庭旧事和天主教节庆在菲律宾短篇中交错。",
+  "idea": "城市如何把民间信仰和殖民记忆留在家庭生活里？",
+  "reason": "先从May Day Eve入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "May Day Eve",
+    "The Summer Solstice",
+    "Manila",
+    "family memory"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · May Day Eve and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22May+Day+Eve+and+Other+Stories%22+au%3A%22Nick+Joaquin%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

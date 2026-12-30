@@ -1,0 +1,45 @@
+{
+  "id": "dashiell-glass-key",
+  "title": "The Glass Key",
+  "authorId": "dashiell-hammett",
+  "form": "novel",
+  "subform": "犯罪小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1931",
+  "topics": [
+    "权力",
+    "友情",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "政治交易中的忠诚在友谊、暴力和选举网络中不断改变。",
+  "idea": "政治机器中的忠诚如何与友谊和暴力交换？",
+  "reason": "先从political machine入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "political machine",
+    "Ned Beaumont",
+    "loyalty",
+    "violence"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · The Glass Key",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Glass+Key%22+au%3A%22Dashiell+Hammett%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

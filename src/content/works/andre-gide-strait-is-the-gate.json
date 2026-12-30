@@ -1,0 +1,55 @@
+{
+  "id": "andre-gide-strait-is-the-gate",
+  "title": "窄门",
+  "authorId": "andre-gide",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1909",
+  "topics": [
+    "爱情",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "表兄妹在宗教感召中相爱，阿莉莎愈发疏远对方。",
+  "idea": "追求完善也会使爱情无法抵达。",
+  "reason": "末尾的日记把讲述权从等待的人手里取走。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "书信",
+    "重访",
+    "日记"
+  ],
+  "originalTitle": "La Porte étroite",
+  "aliases": [
+    "Strait Is the Gate"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · La Porte étroite",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Porte+%C3%A9troite%22+au%3A%22Andr%C3%A9+Gide%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Strait Is the Gate",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Strait+Is+the+Gate%22+au%3A%22Dorothy+Bussy%22",
+      "detail": "Strait Is the Gate",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Dorothy Bussy",
+  "englishEdition": "Strait Is the Gate",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

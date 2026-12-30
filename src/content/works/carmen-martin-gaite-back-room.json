@@ -1,0 +1,56 @@
+{
+  "id": "carmen-martin-gaite-back-room",
+  "title": "后房间",
+  "authorId": "carmen-martin-gaite",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1978",
+  "topics": [
+    "回忆",
+    "女性",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个神秘来客在深夜到访，女作家同他聊天，屋中物件及战后生活的旧事在对话间逐渐浮现。",
+  "idea": "在记忆大多由公共话语整理过后，随意的夜谈可能保留尚未找到位置的细节。",
+  "reason": "比较女作家清醒时写在纸上的东西和谈话快结束时积起的书稿，小说把自己的来历纳入了情节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "夜访",
+    "房间与旧物",
+    "清晨的纸堆"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · El cuarto de atrás",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+cuarto+de+atr%C3%A1s%22+au%3A%22Carmen+Mart%C3%ADn+Gaite%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Back Room",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Back+Room%22+au%3A%22Carmen+Mart%C3%ADn+Gaite%22",
+      "detail": "The Back Room / City Lights Books, 2000，Helen R. Lane 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "El cuarto de atrás",
+  "aliases": [
+    "后屋",
+    "The Back Room"
+  ],
+  "englishTranslator": "Helen R. Lane",
+  "englishEdition": "The Back Room / City Lights Books, 2000"
+}

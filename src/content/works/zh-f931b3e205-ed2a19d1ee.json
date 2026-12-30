@@ -1,0 +1,43 @@
+{
+  "id": "zh-f931b3e205-ed2a19d1ee",
+  "title": "我们仨",
+  "authorId": "zh-f931b3e205",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "2003",
+  "topics": [
+    "亲情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "由一场梦写起，回忆与钱锺书、钱瑗相伴的日子。",
+  "idea": "家庭经验怎样在失去亲人后获得新次序？",
+  "reason": "先读驿道上的梦，再看一家人的寻常对话，平淡的指代逐渐有了重量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "古驿道",
+    "牛津",
+    "归家"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 我们仨",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%88%91%E4%BB%AC%E4%BB%A8%22+au%3A%22%E6%9D%A8%E7%BB%9B%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

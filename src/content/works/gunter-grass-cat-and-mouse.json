@@ -1,0 +1,56 @@
+{
+  "id": "gunter-grass-cat-and-mouse",
+  "title": "猫与鼠",
+  "authorId": "gunter-grass",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1961",
+  "topics": [
+    "成长",
+    "战乱",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "但泽少年皮伦茨回想同学马尔克的突出喉结与潜水技艺，几次恶作剧通往战争期间竭力求荣的生活。",
+  "idea": "别人可以把一段过去当成趣闻讲，受取笑的人却要花更大力气摆脱被命名的位置。",
+  "reason": "先读开头那只猫跳动的一瞬，再查叙述者后来怎样改变对自己在场的交代。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "少年游泳与沉船",
+    "显眼的喉结和勋章",
+    "多年后仍在讲述"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Katz und Maus",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Katz+und+Maus%22+au%3A%22G%C3%BCnter+Grass%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Cat and Mouse",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cat+and+Mouse%22+au%3A%22G%C3%BCnter+Grass%22",
+      "detail": "Cat and Mouse / Mariner Books, 1991，Ralph Manheim 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Katz und Maus",
+  "aliases": [
+    "Cat and Mouse"
+  ],
+  "englishTranslator": "Ralph Manheim",
+  "englishEdition": "Cat and Mouse / Mariner Books, 1991",
+  "catalogReason": "novella"
+}

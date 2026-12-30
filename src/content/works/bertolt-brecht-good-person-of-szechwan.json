@@ -1,0 +1,55 @@
+{
+  "id": "bertolt-brecht-good-person-of-szechwan",
+  "title": "四川好人",
+  "authorId": "bertolt-brecht",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1943",
+  "topics": [
+    "伦理",
+    "贫困",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "好心的沈黛收留落脚的神仙，经营烟铺时为应付亲友与房东，不得不假扮精明严厉的表兄。",
+  "idea": "持续待人友善需要物质条件，在本就脆弱的生计上要求无限让步会耗尽可支配的资源。",
+  "reason": "把两副身份开的承诺和做的账分开记，戏剧对人物的要求就和观众需要作出的判断联系起来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "神仙向谁求宿",
+    "烟铺承受的压力",
+    "表兄的账与公堂追问"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Der gute Mensch von Sezuan",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+gute+Mensch+von+Sezuan%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Collected Plays 6",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Plays+6%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "The Good Person of Szechwan, in Collected Plays 6 / Methuen Drama, 1994，John Willett 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Der gute Mensch von Sezuan",
+  "aliases": [
+    "The Good Person of Szechwan"
+  ],
+  "englishTranslator": "John Willett",
+  "englishEdition": "The Good Person of Szechwan, in Collected Plays 6 / Methuen Drama, 1994"
+}

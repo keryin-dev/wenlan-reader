@@ -1,0 +1,49 @@
+{
+  "id": "tolstoy-hadji-murad",
+  "title": "Hadji Murad",
+  "authorId": "tolstoy",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "二十世纪",
+  "country": "俄国",
+  "yearLabel": "1912",
+  "topics": [
+    "家国",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "高加索战士转投俄军，试图营救受困的家人。",
+  "idea": "夹在两种权威之间的人如何保有忠诚。",
+  "reason": "开头被碾过的蓟草到结尾才显出生命的强韧。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "蓟草",
+    "投奔",
+    "故乡"
+  ],
+  "originalTitle": "Хаджи-Мурат",
+  "catalogReason": "novella",
+  "englishTranslator": "Aylmer Maude",
+  "englishEdition": "Standard Ebooks · Hadji Murad",
+  "chineseTitle": "哈吉·穆拉特",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Hadji Murad",
+      "url": "https://standardebooks.org/ebooks/leo-tolstoy/hadji-murad/aylmer-maude",
+      "detail": "按电子版题名查阅《哈吉·穆拉特》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

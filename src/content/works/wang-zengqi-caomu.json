@@ -1,0 +1,44 @@
+{
+  "id": "wang-zengqi-caomu",
+  "title": "人间草木",
+  "authorId": "zh-09bf5f87b8",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "当代",
+  "topics": [
+    "自然",
+    "饮食",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "花木、吃食和旧日人物在短文中陆续登场，生长的时令常与故人的行迹相遇。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "辨清一种植物的名字，怎样也能保存一方人的生活？",
+  "reason": "留心每段末尾忽然转出的人物和口语。读完再想，哪些味道已经很难同某个人分开。",
+  "contents": [
+    "花木",
+    "地方滋味",
+    "故人"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 人间草木",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BA%BA%E9%97%B4%E8%8D%89%E6%9C%A8%22+au%3A%22%E6%B1%AA%E6%9B%BE%E7%A5%BA%22",
+      "detail": "同名选本篇目不同，按书名与作者检索。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

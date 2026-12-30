@@ -1,0 +1,50 @@
+{
+  "id": "orhan-my-name",
+  "title": "我的名字叫红",
+  "authorId": "orhan-pamuk",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "tr",
+  "country": "土耳其",
+  "era": "二十世纪",
+  "yearLabel": "1998",
+  "topics": [
+    "创作",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "我的名字叫红以奥斯曼细密画师在谋杀、爱情和绘画争论中讲述自己的故事为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "艺术风格的冲突为何会变成身份和权力的冲突？",
+  "reason": "先从按不同叙述者和绘画观念交替阅读入手，再看作品如何把奥斯曼细密画师在谋杀、爱情和绘画争论中讲述自己的故事写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "奥斯曼细密画师在谋杀、爱情和绘画争论中讲述自己的故事",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Benim Adım Kırmızı",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Benim+Ad%C4%B1m+K%C4%B1rm%C4%B1z%C4%B1%22+au%3A%22Orhan+Pamuk%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为tr，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Benim Adım Kırmızı",
+  "aliases": [
+    "Benim Adım Kırmızı"
+  ],
+  "englishTranslator": "Maureen Freely",
+  "englishEdition": "Contemporary Turkish Fiction"
+}

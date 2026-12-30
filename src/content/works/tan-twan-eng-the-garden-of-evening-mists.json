@@ -1,0 +1,43 @@
+{
+  "id": "tan-twan-eng-the-garden-of-evening-mists",
+  "title": "The Garden of Evening Mists",
+  "authorId": "tan-twan-eng",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "马来西亚",
+  "yearLabel": "2012",
+  "topics": [
+    "回忆",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "退休法官回到山地庭园，追忆向日本园艺师学艺的年月。",
+  "idea": "主动遗忘与保存记忆都需要代价。",
+  "reason": "借景的原理同时解释花园和叙述如何取舍。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "茶园",
+    "学徒",
+    "回访"
+  ],
+  "chineseTitle": "夕雾花园",
+  "sources": [
+    {
+      "label": "WorldCat · The Garden of Evening Mists",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Garden+of+Evening+Mists%22+au%3A%22Tan+Twan+Eng%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "friedrich-schiller-on-aesthetic-education",
+  "title": "审美教育书简",
+  "authorId": "friedrich-schiller",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1795",
+  "topics": [
+    "教育",
+    "自由",
+    "审美"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "书信由政治改革受挫谈到感性和理性如何共处，并提出游戏冲动来说明人在美中的自由经验。",
+  "idea": "人可以同时感受和判断，审美教育给练习这两种能力之间的配合留下时间。",
+  "reason": "从现代人被分工切割的诊断读向游戏诸信，留意书写方式本身怎样邀请读者停顿和变换姿态。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "分工与破碎的个人",
+    "感性、形式及游戏",
+    "审美经验中的判断"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Über die ästhetische Erziehung des Menschen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%C3%9Cber+die+%C3%A4sthetische+Erziehung+des+Menschen%22+au%3A%22Friedrich+Schiller%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · On the Aesthetic Education of Man in a Series of Letters",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22On+the+Aesthetic+Education+of+Man+in+a+Series+of+Letters%22+au%3A%22Friedrich+Schiller%22",
+      "detail": "On the Aesthetic Education of Man in a Series of Letters / Oxford University Press, 1967，Elizabeth M. Wilkinson、L. A. Willoughby 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Über die ästhetische Erziehung des Menschen",
+  "aliases": [
+    "美育书简",
+    "On the Aesthetic Education of Man in a Series of Letters"
+  ],
+  "englishTranslator": "Elizabeth M. Wilkinson、L. A. Willoughby",
+  "englishEdition": "On the Aesthetic Education of Man in a Series of Letters / Oxford University Press, 1967",
+  "catalogReason": "book"
+}

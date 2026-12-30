@@ -1,0 +1,50 @@
+{
+  "id": "stefan-chess",
+  "title": "象棋的故事",
+  "authorId": "stefan-zweig",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "country": "奥地利",
+  "era": "二十世纪",
+  "yearLabel": "1942",
+  "topics": [
+    "战乱",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "象棋的故事以船上的棋局让一位流亡者重新面对囚禁时期的心理创伤为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "精神抵抗如何同时救人又留下伤口？",
+  "reason": "先从比较棋局、隔离和记忆碎片入手，再看作品如何把船上的棋局让一位流亡者重新面对囚禁时期的心理创伤写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "船上的棋局让一位流亡者重新面对囚禁时期的心理创伤",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Schachnovelle",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Schachnovelle%22+au%3A%22Stefan+Zweig%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为de，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Schachnovelle",
+  "aliases": [
+    "Schachnovelle"
+  ],
+  "englishTranslator": "John E. Woods",
+  "englishEdition": "Modern German Fiction"
+}

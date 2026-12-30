@@ -1,0 +1,45 @@
+{
+  "id": "zh-89ef1d9a36-978c24d348",
+  "title": "搜神记",
+  "authorId": "zh-89ef1d9a36",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东晋",
+  "country": "中国",
+  "yearLabel": "东晋",
+  "topics": [
+    "想象",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "鬼神、精怪和异人故事常以具体时间地点起笔。",
+  "idea": "人们怎样用记录史事的方式解释异常？",
+  "reason": "注意见证人和地名在短故事里的位置，怪谈也有自己的证据形式。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "干将莫邪",
+    "董永",
+    "韩凭夫妇"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25362 · 搜神記",
+      "url": "https://www.gutenberg.org/ebooks/25362",
+      "detail": "按电子版题名查阅《搜神记》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

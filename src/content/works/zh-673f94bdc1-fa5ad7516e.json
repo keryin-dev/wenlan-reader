@@ -1,0 +1,43 @@
+{
+  "id": "zh-673f94bdc1-fa5ad7516e",
+  "title": "荷花淀",
+  "authorId": "zh-673f94bdc1",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1945",
+  "topics": [
+    "山水",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "水生嫂和伙伴划船探望丈夫，途中意外遇敌。",
+  "idea": "战争怎样改变妇女眼中的日常水乡。",
+  "reason": "开篇编席的手和结尾操舟的手形成呼应。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "编席",
+    "探夫",
+    "荷塘"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 荷花淀",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8D%B7%E8%8A%B1%E6%B7%80%22+au%3A%22%E5%AD%99%E7%8A%81%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

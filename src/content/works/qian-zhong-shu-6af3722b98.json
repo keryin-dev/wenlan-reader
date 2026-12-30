@@ -1,0 +1,43 @@
+{
+  "id": "qian-zhong-shu-6af3722b98",
+  "title": "写在人生边上",
+  "authorId": "qian-zhong-shu",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1941",
+  "topics": [
+    "阅读",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者从吃饭、说笑、读寓言等小事岔开，议论人的惯常判断。",
+  "idea": "现成格言也经得起反面追问。",
+  "reason": "一则比喻常在末尾掉过头来反驳开头的常识。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "论快乐",
+    "吃饭",
+    "说笑"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 写在人生边上",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%86%99%E5%9C%A8%E4%BA%BA%E7%94%9F%E8%BE%B9%E4%B8%8A%22+au%3A%22%E9%92%B1%E9%94%BA%E4%B9%A6%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cao-yu-237247c79a",
+  "title": "原野",
+  "authorId": "cao-yu",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1937",
+  "topics": [
+    "复仇",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "仇虎从狱中归来，发现仇人已死，旧爱成了仇家儿媳。",
+  "idea": "复仇的逻辑会把人困在死者的命令中。",
+  "reason": "黑林子里的声响让舞台从外部冲突进入人的意识。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "焦家",
+    "铁路",
+    "黑林"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 原野",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8E%9F%E9%87%8E%22+au%3A%22%E6%9B%B9%E7%A6%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

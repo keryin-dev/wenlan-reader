@@ -1,0 +1,45 @@
+{
+  "id": "zh-88827d7376-72b93c3c40",
+  "title": "说苑",
+  "authorId": "zh-88827d7376",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "西汉",
+  "topics": [
+    "历史",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "汇集君臣应答和游说故事，按议题分卷。",
+  "idea": "古人怎样通过故事让对方听进逆耳的话？",
+  "reason": "将《正谏》中的劝说按听者排序，能见同一原则如何换一种说法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "君道",
+    "正谏",
+    "善说"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #7332 · 說苑",
+      "url": "https://www.gutenberg.org/ebooks/7332",
+      "detail": "按电子版题名查阅《说苑》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

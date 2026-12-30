@@ -1,0 +1,55 @@
+{
+  "id": "julio-cortazar-bestiario",
+  "title": "动物寓言集",
+  "authorId": "julio-cortazar",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1951",
+  "topics": [
+    "居所",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "寓所、公交车和庄园里出现人们不愿说破的异常。",
+  "idea": "恐惧容易内化为习惯。",
+  "reason": "有些家庭已经替危险排出了作息表，平静的语调尤其值得细读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "被占的宅子",
+    "长途汽车",
+    "庄园里的老虎"
+  ],
+  "originalTitle": "Bestiario",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Bestiario",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bestiario%22+au%3A%22Julio+Cort%C3%A1zar%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Bestiary",
+      "url": "https://elibrary.mel.org/record=b24896983",
+      "detail": "End of the Game and Other Stories, Pantheon, 1967（选译）",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Paul Blackburn",
+  "englishEdition": "End of the Game and Other Stories, Pantheon, 1967（选译）",
+  "aliases": [
+    "Bestiary"
+  ]
+}

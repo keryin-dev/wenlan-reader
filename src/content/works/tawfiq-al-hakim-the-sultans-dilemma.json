@@ -1,0 +1,54 @@
+{
+  "id": "tawfiq-al-hakim-the-sultans-dilemma",
+  "title": "困惑的苏丹",
+  "authorId": "tawfiq-al-hakim",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十世纪",
+  "country": "埃及",
+  "yearLabel": "1960",
+  "topics": [
+    "权力",
+    "正义"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "苏丹忽然发现自己尚未依法获得自由。",
+  "idea": "统治者是否愿受自己的法律约束？",
+  "reason": "拍卖台把一句抽象的法律主张变成公开难题。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "指控",
+    "拍卖",
+    "晨祷"
+  ],
+  "originalTitle": "السلطان الحائر",
+  "aliases": [
+    "The Sultan’s Dilemma"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · السلطان الحائر",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86+%D8%A7%D9%84%D8%AD%D8%A7%D8%A6%D8%B1%22+au%3A%22Tawfiq+al-Hakim%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Sultan’s Dilemma",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Sultan%E2%80%99s+Dilemma%22+au%3A%22Denys+Johnson-Davies%22",
+      "detail": "The Essential Tawfiq al-Hakim",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Denys Johnson-Davies",
+  "englishEdition": "The Essential Tawfiq al-Hakim",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

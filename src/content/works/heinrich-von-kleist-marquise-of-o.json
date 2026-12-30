@@ -1,0 +1,57 @@
+{
+  "id": "heinrich-von-kleist-marquise-of-o",
+  "title": "O侯爵夫人",
+  "authorId": "heinrich-von-kleist",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1808",
+  "topics": [
+    "女性",
+    "家庭",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一位寡居的侯爵夫人察觉怀孕却不懂起因，登报要求可能知情者前来同她说明。",
+  "idea": "能够用自己的话说身体发生过什么，要先穿过家人、军人和社会名誉各自保存的不完整证词。",
+  "reason": "留意叙述中一道著名的破折号如何中断见闻，再看家人的确凿口吻凭借什么。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "战时相遇",
+    "刊出公开启事",
+    "相认及婚姻条件"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die Marquise von O....",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Marquise+von+O....%22+au%3A%22Heinrich+von+Kleist%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Marquise of O— and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Marquise+of+O%E2%80%94+and+Other+Stories%22+au%3A%22Heinrich+von+Kleist%22",
+      "detail": "The Marquise of O—, in The Marquise of O— and Other Stories / Penguin Classics, 1978，David Luke、Nigel Reeves 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Die Marquise von O....",
+  "aliases": [
+    "O女侯爵",
+    "The Marquise of O—"
+  ],
+  "englishTranslator": "David Luke、Nigel Reeves",
+  "englishEdition": "The Marquise of O—, in The Marquise of O— and Other Stories / Penguin Classics, 1978",
+  "catalogReason": "novella"
+}

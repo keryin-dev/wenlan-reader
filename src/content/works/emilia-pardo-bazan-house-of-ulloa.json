@@ -1,0 +1,55 @@
+{
+  "id": "emilia-pardo-bazan-house-of-ulloa",
+  "title": "乌略亚庄园",
+  "authorId": "emilia-pardo-bazan",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十九至二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1886",
+  "topics": [
+    "土地",
+    "权力",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一位年轻神父来到加利西亚庄园，发现名门少爷、管家、女仆与孩子之间早有自己的秩序。",
+  "idea": "地契、姓氏和体面的规则离开城市后，要靠土地上积累的关系才有实际力量。",
+  "reason": "留心庄园来客先后看到的孩子，亲疏关系常在大人的幌子揭开之前已经写进日常。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山路初见",
+    "筹议婚事",
+    "孩子的去处"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Los pazos de Ulloa",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Los+pazos+de+Ulloa%22+au%3A%22Emilia+Pardo+Baz%C3%A1n%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The House of Ulloa",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+House+of+Ulloa%22+au%3A%22Emilia+Pardo+Baz%C3%A1n%22",
+      "detail": "The House of Ulloa / Penguin Classics, 1990，Paul O’Prey、Lucia Graves 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Los pazos de Ulloa",
+  "aliases": [
+    "The House of Ulloa"
+  ],
+  "englishTranslator": "Paul O’Prey、Lucia Graves",
+  "englishEdition": "The House of Ulloa / Penguin Classics, 1990"
+}

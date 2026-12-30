@@ -1,0 +1,55 @@
+{
+  "id": "roberto-bolano-by-night-in-chile",
+  "title": "智利之夜",
+  "authorId": "roberto-bolano",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "2000",
+  "topics": [
+    "罪疚",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "垂死的神父兼评论家替自己的文学生涯申辩。",
+  "idea": "艺术趣味是否能免除见证者的责任？",
+  "reason": "绵延的独白一再绕过地下室，正好暴露叙述者害怕停下的地方。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "文学晚会",
+    "猎鹰",
+    "地下室"
+  ],
+  "originalTitle": "Nocturno de Chile",
+  "aliases": [
+    "By Night in Chile"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Nocturno de Chile",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nocturno+de+Chile%22+au%3A%22Roberto+Bola%C3%B1o%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · By Night in Chile",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22By+Night+in+Chile%22+au%3A%22Chris+Andrews%22",
+      "detail": "By Night in Chile",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Chris Andrews",
+  "englishEdition": "By Night in Chile",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

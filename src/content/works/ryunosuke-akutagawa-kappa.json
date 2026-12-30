@@ -1,0 +1,55 @@
+{
+  "id": "ryunosuke-akutagawa-kappa",
+  "title": "河童",
+  "authorId": "ryunosuke-akutagawa",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1927",
+  "topics": [
+    "荒诞",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "医院里一位病人讲起误入河童国后见到的种种制度。",
+  "idea": "倒着看一项习俗，能看清它原先藏住的假设。",
+  "reason": "把征求胎儿意见和河童的工厂制度并读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "洞穴",
+    "出世",
+    "工厂"
+  ],
+  "aliases": [
+    "Kappa"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 河童",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B2%B3%E7%AB%A5%22+au%3A%22Ry%C5%ABnosuke+Akutagawa%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Kappa",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kappa%22+au%3A%22Geoffrey+Bownas%22",
+      "detail": "Kappa, Peter Owen",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Geoffrey Bownas",
+  "englishEdition": "Kappa, Peter Owen",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "originalTitle": "河童"
+}

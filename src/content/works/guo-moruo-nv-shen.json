@@ -1,0 +1,44 @@
+{
+  "id": "guo-moruo-nv-shen",
+  "title": "女神",
+  "authorId": "guo-moruo",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1921",
+  "topics": [
+    "自由",
+    "创作",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗集里的说话人时而向大海呼喊，时而化身天狗，把自己的身体想象成一座宇宙。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一个正在寻找新语言的时代，如何写出正在诞生的自我？",
+  "reason": "把《天狗》的短促呼喊和《炉中煤》的低声倾诉连着读，体会自由诗用呼吸组织节奏的办法。",
+  "contents": [
+    "天狗",
+    "炉中煤",
+    "立在地球边上放号"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 女神",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%A5%B3%E7%A5%9E%22+au%3A%22%E9%83%AD%E6%B2%AB%E8%8B%A5%22",
+      "detail": "郭沫若第一部新诗集，泰东图书局初版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

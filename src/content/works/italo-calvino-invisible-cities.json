@@ -1,0 +1,54 @@
+{
+  "id": "italo-calvino-invisible-cities",
+  "title": "看不见的城市",
+  "authorId": "italo-calvino",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1972",
+  "topics": [
+    "想象",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马可·波罗向忽必烈讲述一座座城市，细节不断回返，叙述逐渐显出记忆和欲望的形状。",
+  "idea": "讲述一座陌生的城市时，人会把多少故乡的记忆带进去？",
+  "reason": "先顺着目录里“城市与记忆”的各节跳读，再按原序读一遍。看看同一座城夹在不同的故事之间，哪些细节变得醒目。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "城市",
+    "棋盘",
+    "回忆"
+  ],
+  "originalTitle": "Le città invisibili",
+  "aliases": [
+    "Invisible Cities"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Le città invisibili",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Le+citt%C3%A0+invisibili%22+au%3A%22Italo+Calvino%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Invisible Cities",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Invisible+Cities%22+au%3A%22William+Weaver%22",
+      "detail": "Invisible Cities, Harcourt Brace Jovanovich, 1974",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "Invisible Cities, Harcourt Brace Jovanovich, 1974",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

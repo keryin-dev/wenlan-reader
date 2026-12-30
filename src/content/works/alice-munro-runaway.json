@@ -1,0 +1,44 @@
+{
+  "id": "alice-munro-runaway",
+  "title": "Runaway",
+  "authorId": "alice-munro",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "加拿大",
+  "yearLabel": "2004",
+  "topics": [
+    "女性",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡间马场、列车和海边人家里的女性面对各自的离开或留下。",
+  "idea": "作出决定和理解决定之间可能隔着几十年。",
+  "reason": "把朱丽叶的三个故事连读，上一篇的小动作在下一篇成了记忆的缺口。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "逃离",
+    "机缘",
+    "沉寂"
+  ],
+  "chineseTitle": "逃离",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Runaway",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Runaway%22+au%3A%22Alice+Munro%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sophocles-oedipus-rex",
+  "title": "Oedipus Rex",
+  "authorId": "sophocles",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "约前五世纪",
+  "topics": [
+    "王权",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "为解除城邦灾祸，国王追查前王之死。",
+  "idea": "查证真相的人能否接受自己的位置。",
+  "reason": "本要解除疑虑的信使反倒让证言相接，构成戏剧逆转。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "神谕",
+    "十字路口",
+    "牧人"
+  ],
+  "originalTitle": "Οἰδίπους Τύραννος",
+  "englishTranslator": "Lewis Campbell",
+  "englishEdition": "Project Gutenberg #14484 · The Seven Plays in English Verse",
+  "chineseTitle": "俄狄浦斯王",
+  "sources": [
+    {
+      "label": "Project Gutenberg #14484 · The Seven Plays in English Verse",
+      "url": "https://www.gutenberg.org/ebooks/14484",
+      "detail": "按电子版题名查阅《俄狄浦斯王》，英文篇名为 Oedipus Rex。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

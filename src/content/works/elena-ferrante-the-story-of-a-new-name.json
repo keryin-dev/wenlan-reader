@@ -1,0 +1,55 @@
+{
+  "id": "elena-ferrante-the-story-of-a-new-name",
+  "title": "新名字的故事",
+  "authorId": "elena-ferrante",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十至二十一世纪",
+  "country": "意大利",
+  "yearLabel": "2012",
+  "topics": [
+    "女性",
+    "婚姻",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "莉拉婚后得到新姓，却发现婚礼可靠的许诺已起变化。勒农继续念书，两人在海岛假期中重聚。",
+  "idea": "改姓、读书和挣钱都被当地人视为改变地位的办法，实际要付出的代价却截然不同。",
+  "reason": "在鞋子、照片和成绩单几处停下，看物品如何替当事人表达无法向亲近者说出的事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "婚后所见",
+    "暑假的相聚",
+    "大学与新的工作场所"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Storia del nuovo cognome",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Storia+del+nuovo+cognome%22+au%3A%22Elena+Ferrante%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Story of a New Name",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Story+of+a+New+Name%22+au%3A%22Elena+Ferrante%22",
+      "detail": "The Story of a New Name / Europa Editions, 2013，Ann Goldstein 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Storia del nuovo cognome",
+  "aliases": [
+    "The Story of a New Name"
+  ],
+  "englishTranslator": "Ann Goldstein",
+  "englishEdition": "The Story of a New Name / Europa Editions, 2013"
+}

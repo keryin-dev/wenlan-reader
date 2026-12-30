@@ -1,0 +1,55 @@
+{
+  "id": "hans-christian-andersen-the-shadow",
+  "title": "影子",
+  "authorId": "hans-christian-andersen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "da",
+  "era": "十九世纪",
+  "country": "丹麦",
+  "yearLabel": "1847",
+  "topics": [
+    "咏物",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "学者遗失的影子有一天衣着体面地回来做客。",
+  "idea": "表象何以接管主人的身份。",
+  "reason": "称谓几度变化就完成了主仆易位。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "热带",
+    "重逢",
+    "王宫"
+  ],
+  "originalTitle": "Skyggen",
+  "aliases": [
+    "The Shadow"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Skyggen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Skyggen%22+au%3A%22Hans+Christian+Andersen%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Shadow",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Shadow%22+au%3A%22Tiina+Nunnally%22",
+      "detail": "Fairy Tales, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Tiina Nunnally",
+  "englishEdition": "Fairy Tales, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

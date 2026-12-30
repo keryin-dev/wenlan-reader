@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-f90309b9e6",
+  "title": "白光",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1922",
+  "topics": [
+    "贫困",
+    "梦境"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "陈士成又一次落榜，回家寻找传说中的宝藏。",
+  "idea": "落空的功名与想象中的财富彼此喂养。",
+  "reason": "月光从墙面一直移到城外，给幻觉以方向。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "榜单",
+    "挖地",
+    "城外"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #27166 · 吶喊",
+      "url": "https://www.gutenberg.org/ebooks/27166",
+      "detail": "按电子版题名查阅《白光》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

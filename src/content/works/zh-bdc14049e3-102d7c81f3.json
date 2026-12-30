@@ -1,0 +1,45 @@
+{
+  "id": "zh-bdc14049e3-102d7c81f3",
+  "title": "徐霞客游记",
+  "authorId": "zh-bdc14049e3",
+  "form": "essay",
+  "subform": "旅行文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "明",
+  "country": "中国",
+  "yearLabel": "明",
+  "topics": [
+    "山水",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "按日记下登山、探洞、借宿和访路的经过。",
+  "idea": "实际行走怎样改写舆图所传的知识？",
+  "reason": "比照两次黄山行的路线，前次没有去成的地方会成为后次的重点。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "天台",
+    "黄山",
+    "西南纪行"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #23876 · 徐霞客遊記",
+      "url": "https://www.gutenberg.org/ebooks/23876",
+      "detail": "按电子版题名查阅《徐霞客游记》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

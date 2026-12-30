@@ -1,0 +1,52 @@
+{
+  "id": "qu-yuan-jiu-zhang",
+  "title": "九章",
+  "authorId": "qu-yuan",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "行旅",
+    "家国",
+    "品格"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗人在江水、渡口、故都与橘树之间移步，反复叙说流离、被误解和自证的愿望。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "当申辩失去听者，诗还能向谁陈述自己的心迹？",
+  "reason": "把《涉江》的路线和《哀郢》的回望画在一起，再读《橘颂》里扎根不移的树。",
+  "contents": [
+    "惜诵",
+    "涉江",
+    "哀郢",
+    "抽思",
+    "怀沙",
+    "思美人",
+    "惜往日",
+    "橘颂",
+    "悲回风"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 九章",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%A5%9A%E8%BE%AD/%E4%B9%9D%E7%AB%A0",
+      "detail": "《楚辞》九章合读，依传本篇序，具体写作先后及个别篇章归属有争议。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《楚辞》九章合读，依传本篇序，具体写作先后及个别篇章归属有争议。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

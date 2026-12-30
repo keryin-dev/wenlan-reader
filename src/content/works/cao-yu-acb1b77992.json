@@ -1,0 +1,42 @@
+{
+  "id": "cao-yu-acb1b77992",
+  "title": "北京人",
+  "authorId": "cao-yu",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1940",
+  "topics": [
+    "家庭",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北平曾宅里的几代人守着旧日体面，各自寻找生计与去路。",
+  "idea": "衰败的家庭可以把温柔也变成束缚。",
+  "reason": "棺材、鸽子和远处的声响把几代人的时间叠在舞台上。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "曾宅",
+    "债务",
+    "离去"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 北京人",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8C%97%E4%BA%AC%E4%BA%BA%22+au%3A%22%E6%9B%B9%E7%A6%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

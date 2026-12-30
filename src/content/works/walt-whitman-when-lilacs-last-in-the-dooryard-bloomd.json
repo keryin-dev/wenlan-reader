@@ -1,0 +1,44 @@
+{
+  "id": "walt-whitman-when-lilacs-last-in-the-dooryard-bloomd",
+  "title": "When Lilacs Last in the Dooryard Bloom’d（当紫丁香最近在庭园中开放的时候）",
+  "authorId": "walt-whitman",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "19th century",
+  "country": "United States",
+  "yearLabel": "19th century",
+  "topics": [
+    "文学",
+    "审美",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "Walt Whitman在《When Lilacs Last in the Dooryard Bloom’d（当紫丁香最近在庭园中开放的时候）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《When Lilacs Last in the Dooryard Bloom’d（当紫丁香最近在庭园中开放的时候）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《When Lilacs Last in the Dooryard Bloom’d（当紫丁香最近在庭园中开放的时候）》的叙述视角、结构节奏和具体意象入手，可以看见Walt Whitman写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · When Lilacs Last in the Dooryard Bloom’d（当紫丁香最近在庭园中开放的时候）",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22When%20Lilacs%20Last%20in%20the%20Dooryard%20Bloom%E2%80%99d%EF%BC%88%E5%BD%93%E7%B4%AB%E4%B8%81%E9%A6%99%E6%9C%80%E8%BF%91%E5%9C%A8%E5%BA%AD%E5%9B%AD%E4%B8%AD%E5%BC%80%E6%94%BE%E7%9A%84%E6%97%B6%E5%80%99%EF%BC%89%22+au%3A%22Walt%20Whitman%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

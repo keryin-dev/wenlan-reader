@@ -1,0 +1,68 @@
+{
+  "id": "li-he-yan-men",
+  "title": "雁门太守行",
+  "authorId": "li-he",
+  "form": "poetry",
+  "subform": "乐府诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "战乱",
+    "家国",
+    "誓言"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "守城、夜行和赴援被压进几幅颜色浓烈的画面。",
+  "lines": [
+    "黑云压城城欲摧，",
+    "甲光向日金鳞开。",
+    "角声满天秋色里，",
+    "塞上燕脂凝夜紫。",
+    "半卷红旗临易水，",
+    "霜重鼓寒声不起。",
+    "报君黄金台上意，",
+    "提携玉龙为君死！"
+  ],
+  "translation": [
+    "乌云压城，城仿佛要倒塌，",
+    "甲片迎日，金鳞般闪开。",
+    "秋色中号角响彻天空，",
+    "塞上胭红凝成夜里的深紫。",
+    "红旗半卷，军队逼近易水，",
+    "霜重鼓寒，声音也扬不起来。",
+    "为报君王筑台招贤的厚意，",
+    "提起宝剑，愿为君赴死！"
+  ],
+  "notes": [
+    {
+      "id": "li-he-yan-men-note-1",
+      "line": 3,
+      "quote": "燕脂",
+      "text": "即胭脂，形容红色。",
+      "reading": "yān zhī"
+    },
+    {
+      "id": "li-he-yan-men-note-2",
+      "line": 7,
+      "quote": "玉龙",
+      "text": "代指宝剑。"
+    }
+  ],
+  "reason": "数一数诗里出现的颜色，再听鼓声何时变得发闷，辨认临战气氛的变化。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25417 · 雁门太守行",
+      "url": "https://www.gutenberg.org/ebooks/25417",
+      "detail": "《李贺诗选》所收乐府旧题《雁门太守行》，“甲光向日”另本作向月。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

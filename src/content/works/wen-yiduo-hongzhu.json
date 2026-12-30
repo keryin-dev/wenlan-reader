@@ -1,0 +1,45 @@
+{
+  "id": "wen-yiduo-hongzhu",
+  "title": "红烛",
+  "authorId": "wen-yiduo",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "现代",
+  "topics": [
+    "创作",
+    "坚守",
+    "火焰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "红烛被反复追问为何燃烧、为何流泪，诗人把艺术创造和自我牺牲放进同一团火焰。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "诗人的创作如何同时照亮别人并消耗自己？",
+  "reason": "追踪“红烛”在每节中的动作和称谓，最后的自问会重新解释开头的献身。",
+  "contents": [
+    "红烛自问",
+    "蜡泪与灰",
+    "诗人的心",
+    "创造与牺牲"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 红烛",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BA%A2%E7%83%9B%22+au%3A%22%E9%97%BB%E4%B8%80%E5%A4%9A%22",
+      "detail": "闻一多诗集《红烛》同名诗。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

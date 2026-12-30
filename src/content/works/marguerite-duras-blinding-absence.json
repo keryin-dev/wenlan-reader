@@ -1,0 +1,51 @@
+{
+  "id": "marguerite-duras-blinding-absence",
+  "title": "This Blinding Absence of Light",
+  "authorId": "tahar-ben-jelloun",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "country": "摩洛哥",
+  "era": "二十世纪",
+  "yearLabel": "2001",
+  "topics": [
+    "社会",
+    "心理",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "摩洛哥秘密监狱中的囚徒以记忆、祈祷和口述故事抵抗长期隔绝。",
+  "idea": "在极端压迫中，记忆和语言如何维持人的尊严？",
+  "reason": "先从prison入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "prison",
+    "body",
+    "faith",
+    "oral stories"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Cette aveuglante absence de lumière",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cette+aveuglante+absence+de+lumi%C3%A8re%22+au%3A%22Tahar+Ben+Jelloun%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Cette aveuglante absence de lumière",
+  "aliases": [
+    "Cette aveuglante absence de lumière"
+  ],
+  "englishTranslator": "Linda Coverdale",
+  "englishEdition": "This Blinding Absence of Light, 2001"
+}

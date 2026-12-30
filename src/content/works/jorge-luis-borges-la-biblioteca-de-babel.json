@@ -1,0 +1,55 @@
+{
+  "id": "jorge-luis-borges-la-biblioteca-de-babel",
+  "title": "巴别图书馆",
+  "authorId": "jorge-luis-borges",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1941",
+  "topics": [
+    "阅读",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "图书管理员描述一座由六角形房间构成的宇宙。",
+  "idea": "穷尽所有字词组合也会令有用信息难以辨认。",
+  "reason": "房间布局的精确程度与找不到一本书的绝望构成反差。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "六角形书室",
+    "寻书的人",
+    "目录的目录"
+  ],
+  "originalTitle": "La biblioteca de Babel",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Ficciones",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ficciones%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Library of Babel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Fictions%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "Collected Fictions, Viking, 1998 · The Library of Babel",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Andrew Hurley",
+  "englishEdition": "Collected Fictions, Viking, 1998 · The Library of Babel",
+  "aliases": [
+    "The Library of Babel"
+  ]
+}

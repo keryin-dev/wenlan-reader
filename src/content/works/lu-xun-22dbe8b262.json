@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-22dbe8b262",
+  "title": "父亲的病",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "亲情",
+    "疾病"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "家人寻找罕见的药引，父亲的病仍在加重。",
+  "idea": "尽孝中的服从也可能留下悔意。",
+  "reason": "苛细的药引与末尾反复的呼喊把无力感逐层收紧。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "名医",
+    "药引",
+    "临终"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25271 · 朝花夕拾",
+      "url": "https://www.gutenberg.org/ebooks/25271",
+      "detail": "按电子版题名查阅《父亲的病》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

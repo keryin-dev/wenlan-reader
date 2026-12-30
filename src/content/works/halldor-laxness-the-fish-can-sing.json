@@ -1,0 +1,54 @@
+{
+  "id": "halldor-laxness-the-fish-can-sing",
+  "title": "会唱歌的鱼",
+  "authorId": "halldor-laxness",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "is",
+  "era": "二十世纪",
+  "country": "冰岛",
+  "yearLabel": "1957",
+  "topics": [
+    "思乡",
+    "音乐"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "渔村少年向往世界闻名的歌手，等着他回乡献唱。",
+  "idea": "名声与真正的声音如何分开。",
+  "reason": "一次次延期的演出给小屋里的日常歌声让出位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "小屋",
+    "歌手",
+    "返乡"
+  ],
+  "originalTitle": "Brekkukotsannáll",
+  "aliases": [
+    "The Fish Can Sing"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Brekkukotsannáll",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Brekkukotsann%C3%A1ll%22+au%3A%22Halld%C3%B3r+Laxness%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Fish Can Sing",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Fish+Can+Sing%22+au%3A%22Magnus+Magnusson%22",
+      "detail": "The Fish Can Sing",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Magnus Magnusson",
+  "englishEdition": "The Fish Can Sing",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

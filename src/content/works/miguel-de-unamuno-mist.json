@@ -1,0 +1,55 @@
+{
+  "id": "miguel-de-unamuno-mist",
+  "title": "雾",
+  "authorId": "miguel-de-unamuno",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1914",
+  "topics": [
+    "人生",
+    "自由",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "奥古斯托在追求爱情受挫后去见写自己的小说家，试图争取接下来怎样生活的决定权。",
+  "idea": "人想象自己是人生的作者，一旦撞见说话权更高的人，便只能再争取一点可选择的地方。",
+  "reason": "把奥古斯托同作者争辩的段落和临近结尾的独白读在一起，比较作者安排不了哪些声音。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雨天邂逅",
+    "恋爱中的自问",
+    "与作者对话"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Niebla",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Niebla%22+au%3A%22Miguel+de+Unamuno%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Mist: A Tragicomic Novel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mist%3A+A+Tragicomic+Novel%22+au%3A%22Miguel+de+Unamuno%22",
+      "detail": "Mist: A Tragicomic Novel / Alfred A. Knopf, 1928，Warner Fite 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Niebla",
+  "aliases": [
+    "Mist: A Tragicomic Novel"
+  ],
+  "englishTranslator": "Warner Fite",
+  "englishEdition": "Mist: A Tragicomic Novel / Alfred A. Knopf, 1928"
+}

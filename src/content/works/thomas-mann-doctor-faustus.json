@@ -1,0 +1,55 @@
+{
+  "id": "thomas-mann-doctor-faustus",
+  "title": "浮士德博士",
+  "authorId": "thomas-mann",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1947",
+  "topics": [
+    "音乐",
+    "创作",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "朋友在大战时期书写作曲家列维屈恩的一生，试着解说音乐创新背后的一次可怕约定。",
+  "idea": "把作品的美学突破、个人生活和国家罪责摆在一处，写作者须警惕一种解释会吞掉另外两种。",
+  "reason": "比较叙述者解释音乐结构的段落与写作当日的战争插语，听见叙事同时运行的两只钟。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "友人为作曲家立传",
+    "音乐革新及契约",
+    "战时写作与尾声"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Doktor Faustus",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Doktor+Faustus%22+au%3A%22Thomas+Mann%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Doctor Faustus: The Life of the German Composer Adrian Leverkühn as Told by a Friend",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Doctor+Faustus%3A+The+Life+of+the+German+Composer+Adrian+Leverk%C3%BChn+as+Told+by+a+Friend%22+au%3A%22Thomas+Mann%22",
+      "detail": "Doctor Faustus: The Life of the German Composer Adrian Leverkühn as Told by a Friend / Vintage, 1999，John E. Woods 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Doktor Faustus",
+  "aliases": [
+    "Doctor Faustus: The Life of the German Composer Adrian Leverkühn as Told by a Friend"
+  ],
+  "englishTranslator": "John E. Woods",
+  "englishEdition": "Doctor Faustus: The Life of the German Composer Adrian Leverkühn as Told by a Friend / Vintage, 1999"
+}

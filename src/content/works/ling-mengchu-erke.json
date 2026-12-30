@@ -1,0 +1,44 @@
+{
+  "id": "ling-mengchu-erke",
+  "title": "二刻拍案惊奇",
+  "authorId": "zh-fba2218548",
+  "form": "story",
+  "subform": "拟话本小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "明",
+  "yearLabel": "明",
+  "topics": [
+    "欲望",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "二刻拍案惊奇以世情、婚姻、官场与奇闻为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "重复的传奇模式如何产生新的讽刺效果？",
+  "reason": "先从对读同类题材中不同的结局安排入手，再看作品如何把世情、婚姻、官场与奇闻写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "世情、婚姻、官场与奇闻",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 二刻拍案惊奇",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BA%8C%E5%88%BB%E6%8B%8D%E6%A1%88%E6%83%8A%E5%A5%87%22+au%3A%22%E5%87%8C%E6%BF%9B%E5%88%9D%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

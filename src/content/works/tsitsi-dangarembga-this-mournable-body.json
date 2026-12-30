@@ -1,0 +1,43 @@
+{
+  "id": "tsitsi-dangarembga-this-mournable-body",
+  "title": "This Mournable Body",
+  "authorId": "tsitsi-dangarembga",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "津巴布韦",
+  "yearLabel": "2018",
+  "topics": [
+    "城市",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "中年的坦布在哈拉雷求职，又进入旅游行业。",
+  "idea": "发展承诺如何压在个人身体上。",
+  "reason": "第二人称让自我指责和社会评判难以分开。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "青年旅舍",
+    "教室",
+    "观光村"
+  ],
+  "chineseTitle": "这个可悲的身体",
+  "sources": [
+    {
+      "label": "WorldCat · This Mournable Body",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22This+Mournable+Body%22+au%3A%22Tsitsi+Dangarembga%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

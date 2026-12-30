@@ -1,0 +1,50 @@
+{
+  "id": "joao-guimaraes-rosa-sertao",
+  "title": "大荒地",
+  "authorId": "joao-guimaraes-rosa",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "country": "巴西",
+  "era": "二十世纪",
+  "yearLabel": "1956",
+  "topics": [
+    "语言",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "大荒地以巴西内地的骑士、契约和爱情以极具创造性的语言展开为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "语言实验如何改变关于暴力和命运的叙述？",
+  "reason": "先从把河流、枪和魔鬼三个意象贯穿阅读入手，再看作品如何把巴西内地的骑士、契约和爱情以极具创造性的语言展开写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "巴西内地的骑士、契约和爱情以极具创造性的语言展开",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Grande Sertão: Veredas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Grande+Sert%C3%A3o%3A+Veredas%22+au%3A%22Jo%C3%A3o+Guimar%C3%A3es+Rosa%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为pt，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Grande Sertão: Veredas",
+  "aliases": [
+    "Grande Sertão: Veredas"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "Modern Portuguese Fiction"
+}

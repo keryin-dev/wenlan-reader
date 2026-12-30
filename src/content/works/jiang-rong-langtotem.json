@@ -1,0 +1,45 @@
+{
+  "id": "jiang-rong-langtotem",
+  "title": "狼图腾",
+  "authorId": "jiang-rong",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "自然",
+    "田园",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "知青在草原生活中观察狼群、牧民和生态关系，人与自然的冲突逐渐加深。",
+  "idea": "现代生产逻辑如何改变人与草原动物的共同生活？",
+  "reason": "先从草原生活入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "草原生活",
+    "狼群观察",
+    "牧民与生产",
+    "生态冲突"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 狼图腾",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%8B%BC%E5%9B%BE%E8%85%BE%22+au%3A%22%E5%A7%9C%E6%88%8E%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

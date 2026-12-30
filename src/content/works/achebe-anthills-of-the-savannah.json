@@ -1,0 +1,43 @@
+{
+  "id": "achebe-anthills-of-the-savannah",
+  "title": "Anthills of the Savannah",
+  "authorId": "achebe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1987",
+  "topics": [
+    "权力",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "军人执政后和两位老同学渐行渐远。",
+  "idea": "留下故事的人也在分配权力。",
+  "reason": "结尾的命名礼让女性接过讲述的位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "记者",
+    "部长",
+    "命名礼"
+  ],
+  "chineseTitle": "荒原蚁丘",
+  "sources": [
+    {
+      "label": "WorldCat · Anthills of the Savannah",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Anthills+of+the+Savannah%22+au%3A%22Chinua+Achebe%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

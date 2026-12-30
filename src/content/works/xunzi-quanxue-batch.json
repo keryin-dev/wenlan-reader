@@ -1,0 +1,45 @@
+{
+  "id": "xunzi-quanxue-batch",
+  "title": "劝学",
+  "authorId": "zh-e4bd598fb0",
+  "form": "essay",
+  "subform": "论说文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "战国",
+  "yearLabel": "战国",
+  "topics": [
+    "学习",
+    "礼俗",
+    "品格"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从青出于蓝、木受绳、积土成山到君子结于一，文章把学习写成持续的工夫。",
+  "idea": "天资、环境与反复实践各自怎样塑造一个人的能力？",
+  "reason": "把登高借风、骐骥驽马、锲而不舍三组比喻排在一起，听出论证的节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "青出于蓝",
+    "登高借风",
+    "积土成山",
+    "锲而不舍"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 劝学",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8A%9D%E5%AD%A6%22+au%3A%22%E8%8D%80%E5%AD%90%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "nella-larsen-quicksand",
+  "title": "Quicksand",
+  "authorId": "nella-larsen",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1928",
+  "topics": [
+    "城市",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "教师赫尔加从美国南部到纽约和哥本哈根寻找归属。",
+  "idea": "拒绝被规定身份为何仍会陷入新的约束？",
+  "reason": "衣料和颜色在每一座城市里标记了不同的观看方式。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "学校",
+    "舞会",
+    "肖像"
+  ],
+  "chineseTitle": "流沙",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Quicksand",
+      "url": "https://standardebooks.org/ebooks/nella-larsen/quicksand",
+      "detail": "按电子版题名查阅《流沙》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

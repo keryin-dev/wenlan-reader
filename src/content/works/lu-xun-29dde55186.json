@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-29dde55186",
+  "title": "风筝",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "散文诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1925",
+  "topics": [
+    "童真",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北京冬日的风筝引出儿时毁掉弟弟玩具的旧事。",
+  "idea": "受伤者已经忘却，补过的人该怎么办。",
+  "reason": "索求宽恕的愿望和兄弟间不对称的记忆构成结尾的寒意。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #25242 · 野草",
+      "url": "https://www.gutenberg.org/ebooks/25242",
+      "detail": "按电子版题名查阅《风筝》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "catalogReason": "edition",
+  "edition": {
+    "type": "partial",
+    "scope": "可在《野草》电子版中按篇名阅读。"
+  },
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "天空",
+    "杂物间",
+    "重提往事"
+  ]
+}

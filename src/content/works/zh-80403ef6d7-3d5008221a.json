@@ -1,0 +1,45 @@
+{
+  "id": "zh-80403ef6d7-3d5008221a",
+  "title": "论衡",
+  "authorId": "zh-80403ef6d7",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东汉",
+  "country": "中国",
+  "yearLabel": "东汉",
+  "topics": [
+    "真理",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "逐条考察怪谈、古书和日常现象中常被当真的说法。",
+  "idea": "权威记载同样需要经受追问。",
+  "reason": "《问孔》把尊重古人与逐句诘问放在同一张书桌上。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "书虚",
+    "问孔",
+    "订鬼"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25397 · 論衡",
+      "url": "https://www.gutenberg.org/ebooks/25397",
+      "detail": "按电子版题名查阅《论衡》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

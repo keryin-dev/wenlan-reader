@@ -1,0 +1,54 @@
+{
+  "id": "yasar-kemal-memed-my-hawk",
+  "title": "瘦子麦麦德",
+  "authorId": "yasar-kemal",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "tr",
+  "era": "二十世纪",
+  "country": "土耳其",
+  "yearLabel": "1955",
+  "topics": [
+    "土地",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "农家少年逃离地主控制的村落，成为山中传奇。",
+  "idea": "百姓怎样把个人反抗讲成集体希望？",
+  "reason": "荆棘平原的劳作细节使英雄传奇长在真实土地上。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "荆棘",
+    "逃离",
+    "归山"
+  ],
+  "originalTitle": "İnce Memed",
+  "aliases": [
+    "Memed, My Hawk"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · İnce Memed",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%C4%B0nce+Memed%22+au%3A%22Ya%C5%9Far+Kemal%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Memed, My Hawk",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Memed%2C+My+Hawk%22+au%3A%22Edouard+Roditi%22",
+      "detail": "Memed, My Hawk",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Edouard Roditi",
+  "englishEdition": "Memed, My Hawk",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

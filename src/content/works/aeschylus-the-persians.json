@@ -1,0 +1,48 @@
+{
+  "id": "aeschylus-the-persians",
+  "title": "The Persians",
+  "authorId": "aeschylus",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前472",
+  "topics": [
+    "战乱",
+    "哀悼"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "波斯王宫等来萨拉米斯海战的败报。",
+  "idea": "胜者也能从敌人的位置感受损失。",
+  "reason": "由战败一方的母亲和老人承担全剧的观看。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "噩梦",
+    "信使",
+    "哀歌"
+  ],
+  "originalTitle": "Πέρσαι",
+  "englishTranslator": "E. D. A. Morshead",
+  "englishEdition": "Project Gutenberg #8714 · Four Plays of Aeschylus",
+  "chineseTitle": "波斯人",
+  "sources": [
+    {
+      "label": "Project Gutenberg #8714 · Four Plays of Aeschylus",
+      "url": "https://www.gutenberg.org/ebooks/8714",
+      "detail": "按电子版题名查阅《波斯人》，英文篇名为 The Persians。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

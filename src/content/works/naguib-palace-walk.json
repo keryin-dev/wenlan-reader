@@ -1,0 +1,51 @@
+{
+  "id": "naguib-palace-walk",
+  "title": "Palace Walk",
+  "authorId": "naguib-mahfouz",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "country": "埃及",
+  "era": "二十世纪",
+  "yearLabel": "1956",
+  "topics": [
+    "家庭",
+    "城市",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "开罗一户家庭在英国占领、父权规训与现代观念的冲突中经历三代人的变动。",
+  "idea": "家庭秩序如何映照殖民城市和现代国家的变化？",
+  "reason": "先从Cairo入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Cairo",
+    "patriarchy",
+    "women",
+    "political change"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · بين القصرين",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%A8%D9%8A%D9%86+%D8%A7%D9%84%D9%82%D8%B5%D8%B1%D9%8A%D9%86%22+au%3A%22Naguib+Mahfouz%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "بين القصرين",
+  "aliases": [
+    "بين القصرين"
+  ],
+  "englishTranslator": "William M. Hutchins and Olive E. Kenny",
+  "englishEdition": "Palace Walk, 1990"
+}

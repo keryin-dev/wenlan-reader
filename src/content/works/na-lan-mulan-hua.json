@@ -1,0 +1,45 @@
+{
+  "id": "na-lan-mulan-hua",
+  "title": "木兰花令",
+  "authorId": "na-lan",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清",
+  "yearLabel": "清",
+  "topics": [
+    "爱情",
+    "回忆",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "“人生若只如初见”把相逢、变心和旧日承诺压缩成一组近乎格言式的转折。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "为何最初的相见总在回忆中显得比后来更完整？",
+  "reason": "分辨词中“等闲变却故人心”和“骊山语罢”的两种时间感。",
+  "contents": [
+    "若只如初见",
+    "故人心变",
+    "骊山语罢",
+    "夜雨霖铃"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 木兰花令",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9C%A8%E5%85%B0%E8%8A%B1%E4%BB%A4%22+au%3A%22%E7%BA%B3%E5%85%B0%E6%80%A7%E5%BE%B7%22",
+      "detail": "纳兰性德《木兰花令·拟古决绝词柬友》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

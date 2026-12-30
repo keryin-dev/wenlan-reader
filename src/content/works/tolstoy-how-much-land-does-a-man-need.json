@@ -1,0 +1,49 @@
+{
+  "id": "tolstoy-how-much-land-does-a-man-need",
+  "title": "How Much Land Does a Man Need?",
+  "authorId": "tolstoy",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1886",
+  "topics": [
+    "财富",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "农民听说可以按一天走过的地界买地。",
+  "idea": "土地变成衡量欲望的刻度。",
+  "reason": "结尾用一段长度回答题名，回头看每一步都有了新的含义。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "交易",
+    "绕行",
+    "日落"
+  ],
+  "originalTitle": "Много ли человеку земли нужно",
+  "catalogReason": "edition",
+  "englishTranslator": "Aylmer Maude、Louise Maude",
+  "englishEdition": "Project Gutenberg #6157 · What Men Live By, and Other Tales",
+  "chineseTitle": "人需要多少土地",
+  "sources": [
+    {
+      "label": "Project Gutenberg #6157 · What Men Live By, and Other Tales",
+      "url": "https://www.gutenberg.org/ebooks/6157",
+      "detail": "按电子版题名查阅《人需要多少土地》，英文篇名为 How Much Land Does a Man Need?。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

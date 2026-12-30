@@ -1,0 +1,48 @@
+{
+  "id": "euripides-alcestis",
+  "title": "Alcestis",
+  "authorId": "euripides",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前438",
+  "topics": [
+    "婚姻",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "妻子代丈夫赴死，家中又来了不知情的宾客。",
+  "idea": "谁可以接受至亲如此巨大的赠予。",
+  "reason": "欢乐宴饮紧挨着丧仪，礼貌和亏欠互相放大。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "病榻",
+    "待客",
+    "归来"
+  ],
+  "originalTitle": "Ἄλκηστις",
+  "englishTranslator": "Gilbert Murray",
+  "englishEdition": "Project Gutenberg #10523 · Alcestis",
+  "chineseTitle": "阿尔刻提斯",
+  "sources": [
+    {
+      "label": "Project Gutenberg #10523 · Alcestis",
+      "url": "https://www.gutenberg.org/ebooks/10523",
+      "detail": "按电子版题名查阅《阿尔刻提斯》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

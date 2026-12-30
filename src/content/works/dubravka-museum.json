@@ -1,0 +1,50 @@
+{
+  "id": "dubravka-museum",
+  "title": "博物馆无条件投降",
+  "authorId": "dubravka-ugresic",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "hr",
+  "country": "克罗地亚",
+  "era": "二十世纪",
+  "yearLabel": "1997",
+  "topics": [
+    "回忆",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "博物馆无条件投降以流亡者在照片、博物馆和日常碎片中保存失去的城市为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "离开故乡后，记忆如何变成可携带的展览？",
+  "reason": "先从比较照片、物件和梦的叙述入手，再看作品如何把流亡者在照片、博物馆和日常碎片中保存失去的城市写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "流亡者在照片、博物馆和日常碎片中保存失去的城市",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Muzej bezuvjetne predaje",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Muzej+bezuvjetne+predaje%22+au%3A%22Dubravka+Ugre%C5%A1i%C4%87%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为hr，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Muzej bezuvjetne predaje",
+  "aliases": [
+    "Muzej bezuvjetne predaje"
+  ],
+  "englishTranslator": "Various translators",
+  "englishEdition": "Collected English translation"
+}

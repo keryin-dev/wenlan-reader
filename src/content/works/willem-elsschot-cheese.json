@@ -1,0 +1,55 @@
+{
+  "id": "willem-elsschot-cheese",
+  "title": "奶酪",
+  "authorId": "willem-elsschot",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "nl",
+  "era": "二十世纪",
+  "country": "比利时",
+  "yearLabel": "1933",
+  "topics": [
+    "贸易",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小职员接下大宗奶酪生意，忙于布置办公室。",
+  "idea": "职业身份可以把实际工作挤到一边。",
+  "reason": "货物的保质期给每次拖延加上一层喜剧压力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "聘书",
+    "招牌",
+    "仓库"
+  ],
+  "originalTitle": "Kaas",
+  "aliases": [
+    "Cheese"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Kaas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kaas%22+au%3A%22Willem+Elsschot%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Cheese",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cheese%22+au%3A%22Paul+Vincent%22",
+      "detail": "Cheese",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Paul Vincent",
+  "englishEdition": "Cheese",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

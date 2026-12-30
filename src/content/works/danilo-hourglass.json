@@ -1,0 +1,50 @@
+{
+  "id": "danilo-hourglass",
+  "title": "沙漏",
+  "authorId": "danilo-kis",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "sr",
+  "country": "塞尔维亚",
+  "era": "二十世纪",
+  "yearLabel": "1972",
+  "topics": [
+    "回忆",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "沙漏以叙述者在碎片化时间里重构父亲、战争和失踪的家族为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "记忆为什么只能以碎片抵达？",
+  "reason": "先从沿钟表、车站和父亲的信件反复回读入手，再看作品如何把叙述者在碎片化时间里重构父亲、战争和失踪的家族写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "叙述者在碎片化时间里重构父亲、战争和失踪的家族",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Peščanik",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Pe%C5%A1%C4%8Danik%22+au%3A%22Danilo+Ki%C5%A1%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为sr，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Peščanik",
+  "aliases": [
+    "Peščanik"
+  ],
+  "englishTranslator": "David H. Low",
+  "englishEdition": "Modern Serbian Fiction"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "margaret-atwood-oryx-and-crake",
+  "title": "Oryx and Crake",
+  "authorId": "margaret-atwood",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "加拿大",
+  "yearLabel": "2003",
+  "topics": [
+    "科学",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "自称雪人的幸存者回忆少年时代的朋友和实验园区。",
+  "idea": "技术理想如何容纳普通人的欲望？",
+  "reason": "品牌名的戏仿在世界毁坏后变成语言遗迹。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海滩",
+    "园区",
+    "造物"
+  ],
+  "chineseTitle": "羚羊与秧鸡",
+  "sources": [
+    {
+      "label": "WorldCat · Oryx and Crake",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Oryx+and+Crake%22+au%3A%22Margaret+Atwood%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-11711b5f2c-02cfabaefd",
+  "title": "春水",
+  "authorId": "zh-11711b5f2c",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1923",
+  "topics": [
+    "自然",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗人对水、花和青年说话，又转回来向自己发问。",
+  "idea": "自然景物怎样承接自我劝诫？",
+  "reason": "反复读水的流动，能分辨格言式收束与开放意象的差别。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "流水",
+    "春花",
+    "青年"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 春水",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%98%A5%E6%B0%B4%22+au%3A%22%E5%86%B0%E5%BF%83%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

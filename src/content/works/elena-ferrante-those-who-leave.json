@@ -1,0 +1,55 @@
+{
+  "id": "elena-ferrante-those-who-leave",
+  "title": "离开的，留下的",
+  "authorId": "elena-ferrante",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十至二十一世纪",
+  "country": "意大利",
+  "yearLabel": "2013",
+  "topics": [
+    "女性",
+    "劳动",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "勒农结婚并继续写作，仍在那不勒斯的莉拉一度进入工厂，再从那里寻找可自立的技术和人脉。",
+  "idea": "阶层流动后，出身仍会影响亲属如何索取援助，也改变旧朋友可以直截了当地说些什么。",
+  "reason": "将学院、工厂和家庭的场景交叉读，两位主人公怎样争取发言时间而不只是生活地点。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "动荡中的私人生活",
+    "工厂与新的技术",
+    "家庭里写下的书"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Storia di chi fugge e di chi resta",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Storia+di+chi+fugge+e+di+chi+resta%22+au%3A%22Elena+Ferrante%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Those Who Leave and Those Who Stay",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Those+Who+Leave+and+Those+Who+Stay%22+au%3A%22Elena+Ferrante%22",
+      "detail": "Those Who Leave and Those Who Stay / Europa Editions, 2014，Ann Goldstein 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Storia di chi fugge e di chi resta",
+  "aliases": [
+    "Those Who Leave and Those Who Stay"
+  ],
+  "englishTranslator": "Ann Goldstein",
+  "englishEdition": "Those Who Leave and Those Who Stay / Europa Editions, 2014"
+}

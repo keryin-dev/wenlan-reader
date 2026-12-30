@@ -1,0 +1,54 @@
+{
+  "id": "yuko-tsushima-territory-of-light",
+  "title": "光的领地",
+  "authorId": "yuko-tsushima",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1978–1979",
+  "topics": [
+    "女性",
+    "居所"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "与丈夫分居的女人带女儿住进一间明亮的楼上公寓。",
+  "idea": "得到决定权也要承认疲劳和失控。",
+  "reason": "每一章的光照方式变化，照见同一居所里的不同母女关系。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "新住处",
+    "水",
+    "消失的阳光"
+  ],
+  "originalTitle": "光の領分",
+  "aliases": [
+    "Territory of Light"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 光の領分",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%89%E3%81%AE%E9%A0%98%E5%88%86%22+au%3A%22Y%C5%ABko+Tsushima%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Territory of Light",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Territory+of+Light%22+au%3A%22Geraldine+Harcourt%22",
+      "detail": "Territory of Light, Farrar, Straus and Giroux",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Geraldine Harcourt",
+  "englishEdition": "Territory of Light, Farrar, Straus and Giroux",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ted-chiang-story-of-your-life",
+  "title": "Story of Your Life",
+  "authorId": "ted-chiang",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1998",
+  "topics": [
+    "语言",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "语言学家学习外星文字，同时向女儿讲述相处的时光。",
+  "idea": "预知失去是否改变爱与选择？",
+  "reason": "留意写给女儿的句子里时态如何移动，语言形式已经演示了谜底。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "接触",
+    "文字",
+    "女儿"
+  ],
+  "chineseTitle": "你一生的故事",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Stories of Your Life and Others",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Stories+of+Your+Life+and+Others%22+au%3A%22Ted+Chiang%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

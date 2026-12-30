@@ -1,0 +1,55 @@
+{
+  "id": "guy-de-maupassant-the-horla",
+  "title": "奥尔拉",
+  "authorId": "guy-de-maupassant",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1887",
+  "topics": [
+    "心理",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "日记主人怀疑家中住着一种看不见的生物。",
+  "idea": "越急于验证，就越难分辨证据和恐惧。",
+  "reason": "先列出水瓶和镜子的实验，再读他为实验写下的解释。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "日记",
+    "水瓶",
+    "镜面"
+  ],
+  "originalTitle": "Le Horla",
+  "aliases": [
+    "The Horla"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Le Horla",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Le+Horla%22+au%3A%22Guy+de+Maupassant%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Horla",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Horla%22+au%3A%22Roger+Colet%22",
+      "detail": "Penguin Classics, Selected Short Stories",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Roger Colet",
+  "englishEdition": "Penguin Classics, Selected Short Stories",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

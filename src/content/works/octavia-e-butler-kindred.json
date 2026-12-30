@@ -1,0 +1,43 @@
+{
+  "id": "octavia-e-butler-kindred",
+  "title": "Kindred",
+  "authorId": "octavia-e-butler",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1979",
+  "topics": [
+    "家族",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "当代作家反复回到奴隶制时代的马里兰，必须救助自己的祖先。",
+  "idea": "家谱怎样把后人与一段压迫史连在一起？",
+  "reason": "现代家中流逝的几分钟和种植园的几年落在同一个身体上。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "河边",
+    "种植园",
+    "伤痕"
+  ],
+  "chineseTitle": "亲缘",
+  "sources": [
+    {
+      "label": "WorldCat · Kindred",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kindred%22+au%3A%22Octavia+E.+Butler%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

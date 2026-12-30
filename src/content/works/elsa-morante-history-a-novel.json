@@ -1,0 +1,56 @@
+{
+  "id": "elsa-morante-history-a-novel",
+  "title": "历史",
+  "authorId": "elsa-morante",
+  "form": "novel",
+  "subform": "历史小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1974",
+  "topics": [
+    "战乱",
+    "家庭",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女教师伊达和两个儿子在战争时期的罗马求生，年份开头简短概括的世界大事不断同他们的日子相交。",
+  "idea": "大事年表极易越过没有指挥权的人，小说让平民和孩子受到的伤害占有长篇叙事的时间。",
+  "reason": "每读完卷首纪事便回看食物、猫狗或街巷的场景，两类文字因细节密度不同而互相校正。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "战时的家庭秘密",
+    "撤离与回城",
+    "孩子的观察"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La Storia",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Storia%22+au%3A%22Elsa+Morante%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · History: A Novel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22History%3A+A+Novel%22+au%3A%22Elsa+Morante%22",
+      "detail": "History: A Novel / Steerforth Press, 2000，William Weaver 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La Storia",
+  "aliases": [
+    "历史，一个小说",
+    "History: A Novel"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "History: A Novel / Steerforth Press, 2000"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "arthur-c-clarke-childhoods-end",
+  "title": "Childhood’s End",
+  "authorId": "arthur-c-clarke",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1953",
+  "topics": [
+    "童真",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "外来统治者终止战争，数代之后儿童身上出现变化。",
+  "idea": "一种文明的圆满也可能意味着它的终结。",
+  "reason": "叙述随世代更替撤走熟悉的人物，使群体成为主角。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "降临",
+    "乌托邦",
+    "孩子"
+  ],
+  "chineseTitle": "童年的终结",
+  "sources": [
+    {
+      "label": "WorldCat · Childhood’s End",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Childhood%E2%80%99s+End%22+au%3A%22Arthur+C.+Clarke%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

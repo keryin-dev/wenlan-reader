@@ -1,0 +1,55 @@
+{
+  "id": "bruno-schulz-the-street-of-crocodiles",
+  "title": "肉桂色铺子",
+  "authorId": "bruno-schulz",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1934",
+  "topics": [
+    "童真",
+    "梦境"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "孩子在街巷迷路，父亲在阁楼养鸟。",
+  "idea": "童年有自己的空间法则。",
+  "reason": "橱窗与父亲的假人理论让物件获得身世。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "鸟群",
+    "假人",
+    "街巷"
+  ],
+  "originalTitle": "Sklepy cynamonowe",
+  "aliases": [
+    "The Street of Crocodiles"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Sklepy cynamonowe",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sklepy+cynamonowe%22+au%3A%22Bruno+Schulz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Street of Crocodiles",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Street+of+Crocodiles%22+au%3A%22Celina+Wieniewska%22",
+      "detail": "The Street of Crocodiles",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Celina Wieniewska",
+  "englishEdition": "The Street of Crocodiles",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

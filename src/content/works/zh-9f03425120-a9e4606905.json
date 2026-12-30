@@ -1,0 +1,45 @@
+{
+  "id": "zh-9f03425120-a9e4606905",
+  "title": "盐铁论",
+  "authorId": "zh-9f03425120",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "西汉",
+  "topics": [
+    "经济思想",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "官员与贤良文学争论盐铁经营、边费和农民生计。",
+  "idea": "政策的收益与代价可能由不同人承担。",
+  "reason": "比较双方如何引述同一批先贤，能看见事实与价值如何交错。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "本议",
+    "力耕",
+    "通有"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #26920 · 鹽鐵論",
+      "url": "https://www.gutenberg.org/ebooks/26920",
+      "detail": "按电子版题名查阅《盐铁论》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

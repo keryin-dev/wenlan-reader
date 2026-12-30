@@ -1,0 +1,61 @@
+{
+  "id": "wen-ting-yun-pu-sa-man",
+  "title": "菩萨蛮·小山重叠金明灭",
+  "authorId": "wen-ting-yun",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "女性",
+    "独处",
+    "审美"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "女子起身梳妆，前后照镜，最后穿上绣着成双鹧鸪的罗衣。",
+  "lines": [
+    "小山重叠金明灭，鬓云欲度香腮雪。",
+    "懒起画蛾眉，弄妆梳洗迟。",
+    "",
+    "照花前后镜，花面交相映。",
+    "新帖绣罗襦，双双金鹧鸪。"
+  ],
+  "translation": [
+    "小山重叠，金光时明时暗，云一样的鬓发快掩过雪白的香腮。",
+    "懒懒起身描眉，梳洗妆扮，慢慢腾腾。",
+    "",
+    "前后两面镜子照着簪花，花朵和人脸交相映衬。",
+    "新贴绣的绫罗短衣上，金线绣的鹧鸪一双一双。"
+  ],
+  "notes": [
+    {
+      "id": "wen-ting-yun-pu-sa-man-note-1",
+      "line": 1,
+      "quote": "蛾眉",
+      "text": "细长秀美的眉。"
+    },
+    {
+      "id": "wen-ting-yun-pu-sa-man-note-2",
+      "line": 4,
+      "quote": "帖绣",
+      "text": "把绣好的花样贴缝在衣料上。"
+    }
+  ],
+  "reason": "从最后的“双双”回望镜子里重叠的脸，看看哪一种成双只能靠镜子得到。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 菩萨蛮·小山重叠金明灭",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%8A%B1%E9%96%93%E9%9B%86/%E5%8D%B7%E4%B8%80",
+      "detail": "《花间集》卷一温庭筠《菩萨蛮》十四首之首。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

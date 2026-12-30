@@ -1,0 +1,54 @@
+{
+  "id": "ismail-kadare-broken-april",
+  "title": "破碎的四月",
+  "authorId": "ismail-kadare",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "sq",
+  "era": "二十世纪",
+  "country": "阿尔巴尼亚",
+  "yearLabel": "1980",
+  "topics": [
+    "礼俗",
+    "复仇"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "青年在血仇后的休战期走访缴税，遇见一对新婚夫妇。",
+  "idea": "习俗能把时间本身变成刑罚。",
+  "reason": "倒数的日子和游客的蜜月共用一条山路。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "休战",
+    "山塔",
+    "旅店"
+  ],
+  "originalTitle": "Prilli i thyer",
+  "aliases": [
+    "Broken April"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Prilli i thyer",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Prilli+i+thyer%22+au%3A%22Ismail+Kadare%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Broken April",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Broken+April%22+au%3A%22John+Hodgson%22",
+      "detail": "Broken April",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "John Hodgson",
+  "englishEdition": "Broken April",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

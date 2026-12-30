@@ -1,0 +1,44 @@
+{
+  "id": "cao-xue-qin-zh-7ea2697c68a6b7846c82b1541f",
+  "title": "红楼梦·葬花吟",
+  "authorId": "cao-xue-qin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "社会",
+    "人生",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "曹雪芹在《红楼梦·葬花吟》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《红楼梦·葬花吟》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《红楼梦·葬花吟》的叙述视角、结构节奏和具体意象入手，可以看见曹雪芹写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 红楼梦·葬花吟",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E8%91%AC%E8%8A%B1%E5%90%9F%22+au%3A%22%E6%9B%B9%E9%9B%AA%E8%8A%B9%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fei-xiaotong-xiangtu",
+  "title": "乡土中国",
+  "authorId": "zh-720d91b794",
+  "form": "essay",
+  "subform": "社会学随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现当代",
+  "topics": [
+    "社会",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡土中国以从差序格局、乡土本色和礼治秩序观察中国乡村社会为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "社会关系如何通过称谓、空间和习惯组织起来？",
+  "reason": "先从对读“差序格局”和“无讼”两章入手，再看作品如何把从差序格局、乡土本色和礼治秩序观察中国乡村社会写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "从差序格局、乡土本色和礼治秩序观察中国乡村社会",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 乡土中国",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B9%A1%E5%9C%9F%E4%B8%AD%E5%9B%BD%22+au%3A%22%E8%B4%B9%E5%AD%9D%E9%80%9A%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

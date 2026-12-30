@@ -1,0 +1,45 @@
+{
+  "id": "jin-yong-baifamo",
+  "title": "白发魔女传",
+  "authorId": "jin-yong",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "爱情",
+    "侠义",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "练霓裳与卓一航在门派、江湖和情感之间相爱相离。",
+  "idea": "江湖身份和个人爱情为何总被门派伦理重新命名？",
+  "reason": "先从练霓裳入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "练霓裳",
+    "卓一航",
+    "门派冲突",
+    "白发意象"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 白发魔女传",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BD%E5%8F%91%E9%AD%94%E5%A5%B3%E4%BC%A0%22+au%3A%22%E6%9F%A5%E8%89%AF%E9%95%9B%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

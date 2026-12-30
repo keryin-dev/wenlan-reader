@@ -1,0 +1,56 @@
+{
+  "id": "stefan-zweig-24-hours",
+  "title": "一个女人一生中的二十四小时",
+  "authorId": "stefan-zweig",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1927",
+  "topics": [
+    "心理",
+    "选择",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一位年长女子在旅馆的争论后，向愿意听的人讲自己曾怎样试图帮助一个赌输后绝望的年轻人。",
+  "idea": "一个看似短暂的决定能在回忆里长期占用注意力，尤其当它关乎人为何帮助陌生人。",
+  "reason": "顺着赌桌上那双手的最初动作阅读，观察旁观时建立的确信如何被接下来的二十四小时反复改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旅馆争论",
+    "赌徒的手",
+    "离开赌城的打算"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Vierundzwanzig Stunden aus dem Leben einer Frau",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Vierundzwanzig+Stunden+aus+dem+Leben+einer+Frau%22+au%3A%22Stefan+Zweig%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Twenty-Four Hours in the Life of a Woman",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Twenty-Four+Hours+in+the+Life+of+a+Woman%22+au%3A%22Stefan+Zweig%22",
+      "detail": "Twenty-Four Hours in the Life of a Woman / Pushkin Press, 2006，Anthea Bell 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Vierundzwanzig Stunden aus dem Leben einer Frau",
+  "aliases": [
+    "Twenty-Four Hours in the Life of a Woman"
+  ],
+  "englishTranslator": "Anthea Bell",
+  "englishEdition": "Twenty-Four Hours in the Life of a Woman / Pushkin Press, 2006",
+  "catalogReason": "novella"
+}

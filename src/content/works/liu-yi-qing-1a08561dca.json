@@ -1,0 +1,45 @@
+{
+  "id": "liu-yi-qing-1a08561dca",
+  "title": "幽明录",
+  "authorId": "liu-yi-qing",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南朝宋",
+  "country": "中国",
+  "yearLabel": "南朝宋",
+  "topics": [
+    "想象",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旧籍散佚后由引文辑出的鬼神、梦境和游仙故事。",
+  "idea": "奇遇让人重新衡量平常岁月。",
+  "reason": "刘晨阮肇返乡时的时间错位比入山更令人意外。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山行",
+    "异遇",
+    "还乡"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #52278 · 幽明錄",
+      "url": "https://www.gutenberg.org/ebooks/52278",
+      "detail": "按电子版题名查阅《幽明录》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ge-fei-shanhe",
+  "title": "山河入梦",
+  "authorId": "zh-f6e8fee58f",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2007",
+  "topics": [
+    "理想社会",
+    "城市",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "县长谭功达想依照自己的蓝图改造梅城，与秘书姚佩佩的交往却使计划之外的人生闯了进来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "江南三部曲·山河入梦"
+  ],
+  "idea": "替未来的人设计生活时，谁来听取身边人的愿望？",
+  "reason": "把工程图景与人物往来书信放在一起读，看看距离最近的两个人为何仍在错过。",
+  "contents": [
+    "梅城蓝图",
+    "姚佩佩",
+    "书信与梦"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 山河入梦",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B1%B1%E6%B2%B3%E5%85%A5%E6%A2%A6%22+au%3A%22%E6%A0%BC%E9%9D%9E%22",
+      "detail": "江南三部曲第二部。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

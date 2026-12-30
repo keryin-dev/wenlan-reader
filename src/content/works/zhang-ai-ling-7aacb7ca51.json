@@ -1,0 +1,45 @@
+{
+  "id": "zhang-ai-ling-7aacb7ca51",
+  "title": "半生缘",
+  "authorId": "zhang-ai-ling",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1968",
+  "topics": [
+    "婚姻",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "曼桢与世钧在上海相识，家庭变故让二人多年后才又见面。",
+  "idea": "错过也由贫困与家庭中的权力造成。",
+  "reason": "从重逢时的对话回看早年的误会，留意记忆如何补写空白。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "工厂",
+    "姐妹",
+    "重逢"
+  ],
+  "aliases": [
+    "十八春"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 半生缘",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8D%8A%E7%94%9F%E7%BC%98%22+au%3A%22%E5%BC%A0%E7%88%B1%E7%8E%B2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ngugi-wa-thiongo-the-river-between",
+  "title": "The River Between",
+  "authorId": "ngugi-wa-thiongo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "肯尼亚",
+  "yearLabel": "1965",
+  "topics": [
+    "信仰",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两座山岭的村庄分属不同信仰，青年教师尝试调解。",
+  "idea": "教育承载的希望与社群忠诚相撞。",
+  "reason": "起首两山夹河的地形贯穿了人物的选择。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山岭",
+    "学校",
+    "誓约"
+  ],
+  "chineseTitle": "大河两岸",
+  "sources": [
+    {
+      "label": "WorldCat · The River Between",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+River+Between%22+au%3A%22Ng%C5%A9g%C4%A9+wa+Thiong%E2%80%99o%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

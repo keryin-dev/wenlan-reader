@@ -1,0 +1,55 @@
+{
+  "id": "ryunosuke-akutagawa-spinning-gears",
+  "title": "齿轮",
+  "authorId": "ryunosuke-akutagawa",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1927",
+  "topics": [
+    "创作",
+    "疾病"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旅馆里的作家被幻视、街头偶合和逐次加重的恐惧缠住。",
+  "idea": "经验变得破碎后，人的解释欲反而更强。",
+  "reason": "注意哪些字词突然浮现在感官里，城市景物何时开始变成私语。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旅馆",
+    "街道",
+    "眼前的齿轮"
+  ],
+  "originalTitle": "歯車",
+  "aliases": [
+    "Spinning Gears"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 歯車",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%AD%AF%E8%BB%8A%22+au%3A%22Ry%C5%ABnosuke+Akutagawa%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Spinning Gears",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Spinning+Gears%22+au%3A%22Jay+Rubin%22",
+      "detail": "Rashōmon and Seventeen Other Stories, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Jay Rubin",
+  "englishEdition": "Rashōmon and Seventeen Other Stories, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

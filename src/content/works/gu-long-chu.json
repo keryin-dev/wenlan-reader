@@ -1,0 +1,43 @@
+{
+  "id": "gu-long-chu",
+  "title": "楚留香传奇",
+  "authorId": "gu-long",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1960年代起",
+  "topics": [
+    "悬疑",
+    "侠义",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海上浮尸、大漠失踪与画眉鸟的踪迹，把楚留香和朋友们引向彼此牵连的谜案。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "在人人各有隐情的江湖，倾听与推断怎样改变侠客的选择？",
+  "reason": "从前三部入手，试着在真相揭开前列出每个角色有意漏说的事。",
+  "contents": [
+    "血海飘香",
+    "大沙漠",
+    "画眉鸟"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 楚留香传奇",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%A5%9A%E7%95%99%E9%A6%99%E4%BC%A0%E5%A5%87%22+au%3A%22%E5%8F%A4%E9%BE%99%22",
+      "detail": "以早期三部为阅读起点，后续故事在不同版本中另有编排。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

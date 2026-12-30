@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-4eb48c40b5",
+  "title": "藤野先生",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "教育",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "留学生回忆仙台求学时一位为他订正讲义的教师。",
+  "idea": "细致的教导能穿过民族成见。",
+  "reason": "留心红笔添改的讲义和多年后书桌上的照片怎样相互映照。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "仙台",
+    "讲义",
+    "照片"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25271 · 朝花夕拾",
+      "url": "https://www.gutenberg.org/ebooks/25271",
+      "detail": "按电子版题名查阅《藤野先生》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

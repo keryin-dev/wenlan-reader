@@ -1,0 +1,51 @@
+{
+  "id": "kundera-joke",
+  "title": "玩笑",
+  "authorId": "milan-kundera",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "cs",
+  "country": "捷克",
+  "era": "二十世纪",
+  "yearLabel": "1967",
+  "topics": [
+    "权力",
+    "爱情",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一句玩笑改变了学生的政治命运，复仇、爱情和音乐随后纠缠在一起。",
+  "idea": "语言的偶然如何被制度放大成一生的后果？",
+  "reason": "先从明信片玩笑入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "明信片玩笑",
+    "政治审查",
+    "复仇",
+    "民歌与身份"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Žert",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%C5%BDert%22+au%3A%22Milan+Kundera%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Žert",
+  "aliases": [
+    "Žert"
+  ],
+  "englishTranslator": "Michael Henry Heim",
+  "englishEdition": "The Joke"
+}

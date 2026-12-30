@@ -1,0 +1,43 @@
+{
+  "id": "zh-abf5162ac5-bf768c36ef",
+  "title": "春风沉醉的晚上",
+  "authorId": "zh-abf5162ac5",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1923",
+  "topics": [
+    "贫困",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "穷困的写作者与烟厂女工比邻而居，渐渐了解彼此的夜行。",
+  "idea": "同情需要越过怎样的误会？",
+  "reason": "两人对出门时间的猜测让劳动与写作互相解释。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "租屋",
+    "晚归",
+    "面包"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 春风沉醉的晚上",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%98%A5%E9%A3%8E%E6%B2%89%E9%86%89%E7%9A%84%E6%99%9A%E4%B8%8A%22+au%3A%22%E9%83%81%E8%BE%BE%E5%A4%AB%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

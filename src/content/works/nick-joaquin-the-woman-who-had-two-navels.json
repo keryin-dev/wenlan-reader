@@ -1,0 +1,43 @@
+{
+  "id": "nick-joaquin-the-woman-who-had-two-navels",
+  "title": "The Woman Who Had Two Navels",
+  "authorId": "nick-joaquin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "菲律宾",
+  "yearLabel": "1961",
+  "topics": [
+    "身份",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "战后的香港，一名女子向医生诉说自己有两个肚脐。",
+  "idea": "家族怎样承受殖民历史留下的双重身份。",
+  "reason": "身体谜题逐渐牵出马尼拉和香港的两套往事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "诊室",
+    "母女",
+    "旧城"
+  ],
+  "chineseTitle": "有两个肚脐的女人",
+  "sources": [
+    {
+      "label": "WorldCat · The Woman Who Had Two Navels",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Woman+Who+Had+Two+Navels%22+au%3A%22Nick+Joaquin%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

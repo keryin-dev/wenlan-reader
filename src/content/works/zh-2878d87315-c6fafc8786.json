@@ -1,0 +1,42 @@
+{
+  "id": "zh-2878d87315-c6fafc8786",
+  "title": "画室",
+  "authorId": "zh-2878d87315",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "新加坡",
+  "yearLabel": "2010",
+  "topics": [
+    "语言",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年老画家回到新加坡，一间旧画室牵出青年时代的同学与理想。",
+  "idea": "一代人的自我叙述怎样受到后来经历的修正？",
+  "reason": "比较信件、谈话和当事人的回忆，逐渐辨认谁有机会留下版本。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "画室",
+    "同学",
+    "重返"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 画室",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%94%BB%E5%AE%A4%22+au%3A%22%E8%8B%B1%E5%9F%B9%E5%AE%89%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

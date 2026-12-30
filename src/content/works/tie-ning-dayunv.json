@@ -1,0 +1,44 @@
+{
+  "id": "tie-ning-dayunv",
+  "title": "大浴女",
+  "authorId": "zh-c8fb92eef6",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2000",
+  "topics": [
+    "家庭",
+    "女性",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "尹小跳成年以后，仍不断回到童年妹妹意外死亡的那个下午，追问自己与家人的责任。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "没有说出口的往事怎样参与一个人日后的亲密关系？",
+  "reason": "每次回忆都多出一点先前隐去的细节，试着辨别姐姐和妹妹各自害怕承认的事。",
+  "contents": [
+    "童年事故",
+    "姐妹相处",
+    "母女关系",
+    "迟来的讲述"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 大浴女",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%A4%A7%E6%B5%B4%E5%A5%B3%22+au%3A%22%E9%93%81%E5%87%9D%22",
+      "detail": "铁凝长篇小说《大浴女》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

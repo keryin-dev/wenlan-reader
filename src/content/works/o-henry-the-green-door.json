@@ -1,0 +1,44 @@
+{
+  "id": "o-henry-the-green-door",
+  "title": "The Green Door（绿色门）",
+  "authorId": "o-henry",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "Early 20th century",
+  "country": "United States",
+  "yearLabel": "Early 20th century",
+  "topics": [
+    "社会",
+    "人生",
+    "文学"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "O. Henry在《The Green Door（绿色门）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《The Green Door（绿色门）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《The Green Door（绿色门）》的叙述视角、结构节奏和具体意象入手，可以看见O. Henry写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Green Door（绿色门）",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Green%20Door%EF%BC%88%E7%BB%BF%E8%89%B2%E9%97%A8%EF%BC%89%22+au%3A%22O.%20Henry%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "dulce-maria-cardoso-the-return",
+  "title": "归来",
+  "authorId": "dulce-maria-cardoso",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "2011",
+  "topics": [
+    "迁徙",
+    "殖民",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "葡萄牙撤离安哥拉之际，少年鲁伊与母亲、妹妹被安置进里斯本近海的旅馆，等候留在那里的父亲。",
+  "idea": "一个地方被叫作祖国，同在当地拥有亲友、住所与可以落脚的日常相距很远。",
+  "reason": "细看旅馆的视线如何同时望向海边与大堂，被安顿下来的人还在为下一次迁移作准备。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "登上撤离航班",
+    "旅馆临时生活",
+    "等候家人"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · O Retorno",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Retorno%22+au%3A%22Dulce+Maria+Cardoso%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Return",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Return%22+au%3A%22Dulce+Maria+Cardoso%22",
+      "detail": "The Return / MacLehose Press, 2016，Ángel Gurría-Quintana 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "O Retorno",
+  "aliases": [
+    "返回",
+    "The Return"
+  ],
+  "englishTranslator": "Ángel Gurría-Quintana",
+  "englishEdition": "The Return / MacLehose Press, 2016"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "zh-f5896317a5-db40b2b57c",
+  "title": "三国志",
+  "authorId": "zh-f5896317a5",
+  "form": "essay",
+  "subform": "历史文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西晋",
+  "country": "中国",
+  "yearLabel": "西晋",
+  "topics": [
+    "历史",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "魏、蜀、吴各有一组君臣传记，同一事件在数处出现。",
+  "idea": "记述位置会改变读者对成败的理解。",
+  "reason": "比较三方如何写赤壁，先区分陈寿正文与裴松之注。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "武帝纪",
+    "先主传",
+    "周瑜传"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25606 · 三國志",
+      "url": "https://www.gutenberg.org/ebooks/25606",
+      "detail": "按电子版题名查阅《三国志》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

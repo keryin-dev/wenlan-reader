@@ -1,0 +1,46 @@
+{
+  "id": "abdulrazak-gurnah-afterlives",
+  "title": "Afterlives",
+  "authorId": "abdulrazak-gurnah",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "坦桑尼亚",
+  "yearLabel": "2020",
+  "topics": [
+    "殖民",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "德国殖民军中的东非士兵回乡，从木工铺重新开始。",
+  "idea": "战争的后果延伸到下一代的名字与梦。",
+  "reason": "小说用很长篇幅写学手艺，给幸存者以战场之外的时间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "参军",
+    "木工铺",
+    "寻人"
+  ],
+  "chineseTitle": "来世",
+  "aliases": [
+    "余生"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Afterlives",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Afterlives%22+au%3A%22Abdulrazak+Gurnah%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

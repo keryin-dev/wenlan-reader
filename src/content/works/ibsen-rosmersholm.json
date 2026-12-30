@@ -1,0 +1,48 @@
+{
+  "id": "ibsen-rosmersholm",
+  "title": "Rosmersholm",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1886",
+  "topics": [
+    "罪疚",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "牧师与女伴希望摆脱往事，亡妻的死却不断被人重提。",
+  "idea": "内疚会沿家庭习惯传递。",
+  "reason": "白马的传说让台上未出现的人拥有影响力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "来客",
+    "水车",
+    "白马"
+  ],
+  "originalTitle": "Rosmersholm",
+  "englishTranslator": "R. Farquharson Sharp",
+  "englishEdition": "Project Gutenberg #2289 · Rosmersholm",
+  "chineseTitle": "罗斯莫庄",
+  "sources": [
+    {
+      "label": "Project Gutenberg #2289 · Rosmersholm",
+      "url": "https://www.gutenberg.org/ebooks/2289",
+      "detail": "按电子版题名查阅《罗斯莫庄》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

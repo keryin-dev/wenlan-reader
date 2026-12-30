@@ -1,0 +1,63 @@
+{
+  "id": "pedro-calderon-de-la-barca-life-is-a-dream",
+  "title": "人生如梦",
+  "authorId": "pedro-calderon-de-la-barca",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十七世纪",
+  "country": "西班牙",
+  "yearLabel": "1636",
+  "topics": [
+    "梦境",
+    "自由",
+    "王权"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "国王因预言将儿子塞希斯蒙多锁在塔里，成年后试着让他一觉醒来成为王子。",
+  "idea": "如果昨日和今日都可能是梦，行动的一点自制仍能让人改变下一步。",
+  "reason": "对照王子两次醒来的处境，分辨旁人如何用衣服、称谓和回忆给他规定现实。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "塔中的囚徒",
+    "宫廷试验",
+    "两次选择"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #6363 · Life Is a Dream",
+      "url": "https://www.gutenberg.org/ebooks/6363",
+      "detail": "英语版全书。Denis Florence MacCarthy 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · La vida es sueño",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+vida+es+sue%C3%B1o%22+au%3A%22Pedro+Calder%C3%B3n+de+la+Barca%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Life Is a Dream",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Life+Is+a+Dream%22+au%3A%22Pedro+Calder%C3%B3n+de+la+Barca%22",
+      "detail": "Life Is a Dream / Project Gutenberg #6363，Denis Florence MacCarthy 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "La vida es sueño",
+  "aliases": [
+    "Life Is a Dream"
+  ],
+  "englishTranslator": "Denis Florence MacCarthy",
+  "englishEdition": "Life Is a Dream / Project Gutenberg #6363",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

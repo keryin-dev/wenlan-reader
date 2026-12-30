@@ -1,0 +1,43 @@
+{
+  "id": "achebe-no-longer-at-ease",
+  "title": "No Longer at Ease",
+  "authorId": "achebe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1960",
+  "topics": [
+    "殖民",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "留英归来的奥比在拉各斯任职，被债务和婚事缠住。",
+  "idea": "清廉也要面对人情债。",
+  "reason": "开篇审判与后来的逐笔开支构成两份判词。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "同乡会",
+    "聘礼",
+    "办公室"
+  ],
+  "chineseTitle": "动荡",
+  "sources": [
+    {
+      "label": "WorldCat · No Longer at Ease",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22No+Longer+at+Ease%22+au%3A%22Chinua+Achebe%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

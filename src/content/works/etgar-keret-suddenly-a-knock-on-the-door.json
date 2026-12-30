@@ -1,0 +1,55 @@
+{
+  "id": "etgar-keret-suddenly-a-knock-on-the-door",
+  "title": "突然，响起一阵敲门声",
+  "authorId": "etgar-keret",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "he",
+  "era": "二十一世纪",
+  "country": "以色列",
+  "yearLabel": "2010",
+  "topics": [
+    "荒诞",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家被陌生访客逼着讲故事，别的短篇又让谎话和愿望成真。",
+  "idea": "人们向虚构索取什么？",
+  "reason": "标题篇在故事还没开始时已把听众变成情节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "访客",
+    "讲述",
+    "再敲门"
+  ],
+  "originalTitle": "פתאום דפיקה בדלת",
+  "aliases": [
+    "Suddenly, a Knock on the Door"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · פתאום דפיקה בדלת",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D7%A4%D7%AA%D7%90%D7%95%D7%9D+%D7%93%D7%A4%D7%99%D7%A7%D7%94+%D7%91%D7%93%D7%9C%D7%AA%22+au%3A%22Etgar+Keret%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Suddenly, a Knock on the Door",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Suddenly%2C+a+Knock+on+the+Door%22+au%3A%22Etgar+Keret%22",
+      "detail": "Suddenly, a Knock on the Door",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Miriam Shlesinger、Sondra Silverston、Nathan Englander",
+  "englishEdition": "Suddenly, a Knock on the Door",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

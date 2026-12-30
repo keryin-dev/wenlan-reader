@@ -1,0 +1,46 @@
+{
+  "id": "o-henry-the-furnished-room",
+  "title": "The Furnished Room",
+  "authorId": "o-henry",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1904",
+  "topics": [
+    "城市",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "寻人的青年在纽约租下一间留下无数旧住客痕迹的房间。",
+  "idea": "城市如何迅速抹去一个人的生活？",
+  "reason": "家具上的损痕与一缕花香组成两种互相冲突的证据。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "询问",
+    "气味",
+    "房东"
+  ],
+  "chineseTitle": "带家具出租的房间",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Furnished Room",
+      "url": "https://standardebooks.org/ebooks/o-henry/short-fiction",
+      "detail": "按电子版题名查阅《带家具出租的房间》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

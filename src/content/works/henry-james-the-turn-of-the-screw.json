@@ -1,0 +1,46 @@
+{
+  "id": "henry-james-the-turn-of-the-screw",
+  "title": "The Turn of the Screw",
+  "authorId": "henry-james",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1898",
+  "topics": [
+    "悬疑",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "家庭女教师在乡间宅邸看见陌生身影，认为孩子们有危险。",
+  "idea": "保护者的确信也能制造恐惧。",
+  "reason": "序幕里手稿几次转手，读者接触不到其他目击者的独立证言。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "壁炉边",
+    "湖畔",
+    "窗前"
+  ],
+  "chineseTitle": "螺丝在拧紧",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Turn of the Screw",
+      "url": "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw",
+      "detail": "按电子版题名查阅《螺丝在拧紧》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

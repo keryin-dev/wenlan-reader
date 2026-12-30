@@ -1,0 +1,43 @@
+{
+  "id": "patricia-highsmith-the-talented-mr-ripley",
+  "title": "The Talented Mr. Ripley",
+  "authorId": "patricia-highsmith",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1955",
+  "topics": [
+    "身份",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "汤姆受托到意大利劝富家子回家，逐渐渴望拥有对方的人生。",
+  "idea": "模仿可以深入一个人的自我感觉。",
+  "reason": "跟随汤姆挑选衣服和模仿签名时，读者也在不知不觉中担心他露馅。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "船票",
+    "镜子",
+    "信件"
+  ],
+  "chineseTitle": "天才雷普利",
+  "sources": [
+    {
+      "label": "WorldCat · The Talented Mr. Ripley",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Talented+Mr.+Ripley%22+au%3A%22Patricia+Highsmith%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

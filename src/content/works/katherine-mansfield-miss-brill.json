@@ -1,0 +1,44 @@
+{
+  "id": "katherine-mansfield-miss-brill",
+  "title": "Miss Brill",
+  "authorId": "katherine-mansfield",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "新西兰",
+  "yearLabel": "1920",
+  "topics": [
+    "孤独",
+    "音乐"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "独居女子戴上毛皮围巾去听公园音乐，把人群想成一台戏。",
+  "idea": "归属感有时系在想象中的一个角色上。",
+  "reason": "开头从盒中取出的皮毛在收尾时仿佛替她哭了起来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "围巾",
+    "乐队",
+    "长椅"
+  ],
+  "chineseTitle": "布里尔小姐",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Garden Party and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Garden+Party+and+Other+Stories%22+au%3A%22Katherine+Mansfield%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

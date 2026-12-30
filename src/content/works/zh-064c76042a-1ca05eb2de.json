@@ -1,0 +1,45 @@
+{
+  "id": "zh-064c76042a-1ca05eb2de",
+  "title": "墨子",
+  "authorId": "zh-064c76042a",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "伦理",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "门人记言、层层推演的论说和墨家辩学并存。",
+  "idea": "评价主张要看能否减少实际损害。",
+  "reason": "对照《兼爱》上中下篇，论证从追问乱源转向回应反对意见。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "兼爱",
+    "非攻",
+    "公输"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24240 · 墨子",
+      "url": "https://www.gutenberg.org/ebooks/24240",
+      "detail": "按电子版题名查阅《墨子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

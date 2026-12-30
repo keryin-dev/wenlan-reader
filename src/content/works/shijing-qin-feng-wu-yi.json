@@ -1,0 +1,65 @@
+{
+  "id": "shijing-qin-feng-wu-yi",
+  "title": "秦风·无衣",
+  "aliases": [
+    "无衣·秦风",
+    "无衣"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "家国",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "军中同伴相约共衣同行，歌声一问一答。",
+  "reason": "同仇、偕作、偕行逐章递进，合唱的节奏也是队伍出发的节奏。",
+  "lines": [
+    "岂曰无衣？与子同袍。王于兴师，修我戈矛。与子同仇！",
+    "",
+    "岂曰无衣？与子同泽。王于兴师，修我矛戟。与子偕作！",
+    "",
+    "岂曰无衣？与子同裳。王于兴师，修我甲兵。与子偕行！"
+  ],
+  "translation": [
+    "谁说没有衣裳？我同你共一件袍。王要起兵，整好戈矛，和你同仇敌忾！",
+    "",
+    "谁说没有衣裳？我同你共一件贴身衣。王要起兵，整好矛戟，和你一道起身！",
+    "",
+    "谁说没有衣裳？我同你共一件下裳。王要起兵，整好甲胄兵器，和你一同出发！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-qin-feng-wu-yi-note-1",
+      "line": 2,
+      "quote": "同泽",
+      "text": "共用贴身衣物。泽，通“襗”。"
+    },
+    {
+      "id": "shijing-qin-feng-wu-yi-note-2",
+      "line": 2,
+      "quote": "偕",
+      "text": "共同，一起。",
+      "reading": "xié"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 秦风·无衣",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·秦风·无衣》全文，共3章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

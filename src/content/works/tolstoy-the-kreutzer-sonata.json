@@ -1,0 +1,49 @@
+{
+  "id": "tolstoy-the-kreutzer-sonata",
+  "title": "The Kreutzer Sonata",
+  "authorId": "tolstoy",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1889",
+  "topics": [
+    "婚姻",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乘客在列车上争论婚姻，一人突然讲起自己的往事。",
+  "idea": "嫉妒能把个人辩护装扮成普遍真理。",
+  "reason": "二重奏一场尤其能听出音乐如何被当事人误读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "车厢",
+    "回忆",
+    "合奏"
+  ],
+  "originalTitle": "Крейцерова соната",
+  "catalogReason": "novella",
+  "englishTranslator": "Benjamin Ricketson Tucker",
+  "englishEdition": "Project Gutenberg #689 · The Kreutzer Sonata and Other Stories",
+  "chineseTitle": "克莱采奏鸣曲",
+  "sources": [
+    {
+      "label": "Project Gutenberg #689 · The Kreutzer Sonata and Other Stories",
+      "url": "https://www.gutenberg.org/ebooks/689",
+      "detail": "按电子版题名查阅《克莱采奏鸣曲》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

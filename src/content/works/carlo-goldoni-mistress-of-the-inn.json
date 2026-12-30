@@ -1,0 +1,56 @@
+{
+  "id": "carlo-goldoni-mistress-of-the-inn",
+  "title": "女店主",
+  "authorId": "carlo-goldoni",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十八世纪",
+  "country": "意大利",
+  "yearLabel": "1753",
+  "topics": [
+    "女性",
+    "劳动",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "旅店老板米兰多丽娜观察各色客人，决定让公开轻视女人的骑士体验动心。",
+  "idea": "旅店的款待以互利为条件，在客人开始自认拥有她的情感后就变得危险。",
+  "reason": "看米兰多丽娜如何更换待客姿态，在台词底下分别照顾收入、身体自由和声誉。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "几位房客的礼物",
+    "骑士放下戒备",
+    "一桩婚事关门"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La locandiera",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+locandiera%22+au%3A%22Carlo+Goldoni%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Three Comedies",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Three+Comedies%22+au%3A%22Carlo+Goldoni%22",
+      "detail": "The Mistress of the Inn, in Three Comedies / Penguin Classics，Frederick H. Davies 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La locandiera",
+  "aliases": [
+    "旅店老板娘",
+    "The Mistress of the Inn"
+  ],
+  "englishTranslator": "Frederick H. Davies",
+  "englishEdition": "The Mistress of the Inn, in Three Comedies / Penguin Classics"
+}

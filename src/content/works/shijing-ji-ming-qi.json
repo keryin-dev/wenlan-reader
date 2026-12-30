@@ -1,0 +1,71 @@
+{
+  "id": "shijing-ji-ming-qi",
+  "title": "鸡鸣",
+  "aliases": [
+    "齐风·鸡鸣"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "婚姻",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "一场关于鸡鸣和天色的争论，把清早起身的难舍写得活灵活现。",
+  "reason": "原文没有标出说话人，试着轮换角色读，能听出两种不同的打趣。",
+  "lines": [
+    "鸡既鸣矣，朝既盈矣。",
+    "匪鸡则鸣，苍蝇之声。",
+    "",
+    "东方明矣，朝既昌矣。",
+    "匪东方则明，月出之光。",
+    "",
+    "虫飞薨薨，甘与子同梦。",
+    "会且归矣，无庶予子憎。"
+  ],
+  "translation": [
+    "鸡叫了呀，朝堂上人都到了。",
+    "哪里是鸡叫，分明是苍蝇的响声。",
+    "",
+    "东方亮了呀，朝堂上已经热闹了。",
+    "哪里是东方亮，分明是月亮升起的光。",
+    "",
+    "虫子飞得嗡嗡响，我也愿与你同做一个梦。",
+    "可上朝的人快散了，别让人家连你我一同埋怨。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-ji-ming-qi-note-1",
+      "line": 0,
+      "quote": "朝",
+      "text": "朝堂。",
+      "reading": "cháo"
+    },
+    {
+      "id": "shijing-ji-ming-qi-note-2",
+      "line": 6,
+      "quote": "薨薨",
+      "text": "虫群飞动的声音。",
+      "reading": "hōng hōng"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 齐风·鸡鸣",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·齐风·鸡鸣》全文，共3章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

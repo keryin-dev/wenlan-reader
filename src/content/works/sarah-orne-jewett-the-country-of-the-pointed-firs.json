@@ -1,0 +1,45 @@
+{
+  "id": "sarah-orne-jewett-the-country-of-the-pointed-firs",
+  "title": "The Country of the Pointed Firs",
+  "authorId": "sarah-orne-jewett",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1896",
+  "topics": [
+    "航海",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女作家在渔村租住一夏，跟随草药师拜访海岛居民。",
+  "idea": "陌生人何时能听懂地方记忆？",
+  "reason": "一个个近似独立的来访片段借闲谈接成共同体。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "校舍",
+    "海岛",
+    "聚会"
+  ],
+  "chineseTitle": "尖杉之乡",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Country of the Pointed Firs",
+      "url": "https://standardebooks.org/ebooks/sarah-orne-jewett/the-country-of-the-pointed-firs",
+      "detail": "按电子版题名查阅《尖杉之乡》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "o-henry-the-last-leaf",
+  "title": "The Last Leaf",
+  "authorId": "o-henry",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1907",
+  "topics": [
+    "友情",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "病中画家把生命系在窗外逐日减少的藤叶上。",
+  "idea": "一件作品的价值可能只由一位观者决定。",
+  "reason": "反复望向同一扇窗，读者和病人共享受限的视角。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "肺炎",
+    "风雨",
+    "画具"
+  ],
+  "chineseTitle": "最后一片叶子",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Last Leaf",
+      "url": "https://standardebooks.org/ebooks/o-henry/short-fiction",
+      "detail": "按电子版题名查阅《最后一片叶子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

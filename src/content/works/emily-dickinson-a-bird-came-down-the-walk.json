@@ -1,0 +1,44 @@
+{
+  "id": "emily-dickinson-a-bird-came-down-the-walk",
+  "title": "A Bird, came down the Walk（鸟儿走下小径）",
+  "authorId": "emily-dickinson",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "19th century",
+  "country": "United States",
+  "yearLabel": "19th century",
+  "topics": [
+    "文学",
+    "审美",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "Emily Dickinson在《A Bird, came down the Walk（鸟儿走下小径）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《A Bird, came down the Walk（鸟儿走下小径）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《A Bird, came down the Walk（鸟儿走下小径）》的叙述视角、结构节奏和具体意象入手，可以看见Emily Dickinson写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · A Bird, came down the Walk（鸟儿走下小径）",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A%20Bird%2C%20came%20down%20the%20Walk%EF%BC%88%E9%B8%9F%E5%84%BF%E8%B5%B0%E4%B8%8B%E5%B0%8F%E5%BE%84%EF%BC%89%22+au%3A%22Emily%20Dickinson%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

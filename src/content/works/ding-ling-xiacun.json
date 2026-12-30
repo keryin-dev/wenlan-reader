@@ -1,0 +1,45 @@
+{
+  "id": "ding-ling-xiacun",
+  "title": "我在霞村的时候",
+  "authorId": "zh-d5301dd82a",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现代",
+  "topics": [
+    "女性",
+    "战乱",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "战争年代的乡村女性在流言、伤痕和重新生活之间寻找自己的位置。",
+  "idea": "社会如何在战争之后继续审判女性的身体与选择？",
+  "reason": "先从返乡入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "返乡",
+    "流言与身体",
+    "村庄目光",
+    "重新生活"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 我在霞村的时候",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%88%91%E5%9C%A8%E9%9C%9E%E6%9D%91%E7%9A%84%E6%97%B6%E5%80%99%22+au%3A%22%E4%B8%81%E7%8E%B2%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

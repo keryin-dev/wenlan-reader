@@ -1,0 +1,54 @@
+{
+  "id": "naguib-mahfouz-midaq-alley",
+  "title": "米达格胡同",
+  "authorId": "naguib-mahfouz",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十世纪",
+  "country": "埃及",
+  "yearLabel": "1947",
+  "topics": [
+    "城市",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "战争带来新的工作机会，哈米达想离开旧胡同。",
+  "idea": "走出贫困的愿望会遭谁利用？",
+  "reason": "咖啡店里说书人让位于收音机，预示整个社区的改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "咖啡店",
+    "婚约",
+    "出走"
+  ],
+  "originalTitle": "زقاق المدق",
+  "aliases": [
+    "Midaq Alley"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · زقاق المدق",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%B2%D9%82%D8%A7%D9%82+%D8%A7%D9%84%D9%85%D8%AF%D9%82%22+au%3A%22Naguib+Mahfouz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Midaq Alley",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Midaq+Alley%22+au%3A%22Trevor+Le+Gassick%22",
+      "detail": "Midaq Alley",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Trevor Le Gassick",
+  "englishEdition": "Midaq Alley",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

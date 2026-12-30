@@ -1,0 +1,43 @@
+{
+  "id": "zh-0adb09cead-a575039d12",
+  "title": "百鬼夜行街",
+  "authorId": "zh-0adb09cead",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2010",
+  "topics": [
+    "童真",
+    "技术"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "鬼街里的宁哥慢慢发现照顾自己的鬼怪与一座游乐设施有关。",
+  "idea": "人工照料能否形成真的亲缘？",
+  "reason": "先按童话读一遍，再回看那些关于维修和电力的细节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街巷",
+    "身世",
+    "告别"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 百鬼夜行街",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BE%E9%AC%BC%E5%A4%9C%E8%A1%8C%E8%A1%97%22+au%3A%22%E5%A4%8F%E7%AC%B3%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

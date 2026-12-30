@@ -1,0 +1,43 @@
+{
+  "id": "yang-mo-qingchun",
+  "title": "青春之歌",
+  "authorId": "yang-mo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1958",
+  "topics": [
+    "成长",
+    "女性",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "离家求学的林道静先在爱情里寻找出路，随后投身北平的学生运动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一个人何时开始对自己的公共选择负责？",
+  "reason": "把她与余永泽、卢嘉川等人的谈话分开读，辨认哪些观念后来成了她自己的语言。",
+  "contents": [
+    "离家",
+    "北平生活",
+    "学生运动"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 青春之歌",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%9D%92%E6%98%A5%E4%B9%8B%E6%AD%8C%22+au%3A%22%E6%9D%A8%E6%B2%AB%22",
+      "detail": "杨沫长篇小说，初版与修订版内容有别。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

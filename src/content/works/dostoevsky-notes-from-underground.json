@@ -1,0 +1,49 @@
+{
+  "id": "dostoevsky-notes-from-underground",
+  "title": "Notes from Underground",
+  "authorId": "dostoevsky",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1864",
+  "topics": [
+    "心理",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "隐居者向假想读者挑战，又回忆自己同旧同学和丽莎的交往。",
+  "idea": "人有时宁可损害自己也要保住意志。",
+  "reason": "后半部令人难堪的行动能检验前半的理性辩词。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "自辩",
+    "晚宴",
+    "丽莎"
+  ],
+  "originalTitle": "Записки из подполья",
+  "catalogReason": "novella",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Project Gutenberg #600 · Notes from the Underground",
+  "chineseTitle": "地下室手记",
+  "sources": [
+    {
+      "label": "Project Gutenberg #600 · Notes from the Underground",
+      "url": "https://www.gutenberg.org/ebooks/600",
+      "detail": "按电子版题名查阅《地下室手记》，英文篇名为 Notes from Underground。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

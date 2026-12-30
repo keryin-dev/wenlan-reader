@@ -1,0 +1,43 @@
+{
+  "id": "zh-ec5a8d41b0-0d974e69ee",
+  "title": "命若琴弦",
+  "authorId": "zh-ec5a8d41b0",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1985",
+  "topics": [
+    "音乐",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "盲人师徒走村说唱，老者相信弹断足够多的琴弦就能复明。",
+  "idea": "维持希望的究竟是目的还是行走？",
+  "reason": "琴槽里的纸条有两次生命，第二次由谁放入尤其重要。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "师徒",
+    "琴槽",
+    "药方"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 命若琴弦",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%91%BD%E8%8B%A5%E7%90%B4%E5%BC%A6%22+au%3A%22%E5%8F%B2%E9%93%81%E7%94%9F%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

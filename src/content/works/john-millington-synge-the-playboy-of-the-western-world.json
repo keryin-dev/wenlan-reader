@@ -1,0 +1,43 @@
+{
+  "id": "john-millington-synge-the-playboy-of-the-western-world",
+  "title": "The Playboy of the Western World",
+  "authorId": "john-millington-synge",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1907",
+  "topics": [
+    "语言",
+    "名声"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "自称弑父的外乡人把酒馆众人说得神魂颠倒。",
+  "idea": "关于勇气的传说怎样由听众一起制造？",
+  "reason": "父亲出现后，重新听众人赞美同一个故事的措辞。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "酒馆",
+    "讲述",
+    "父亲"
+  ],
+  "chineseTitle": "西方世界的花花公子",
+  "sources": [
+    {
+      "label": "WorldCat · The Playboy of the Western World",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Playboy+of+the+Western+World%22+au%3A%22John+Millington+Synge%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

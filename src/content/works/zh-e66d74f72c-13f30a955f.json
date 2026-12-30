@@ -1,0 +1,43 @@
+{
+  "id": "zh-e66d74f72c-13f30a955f",
+  "title": "诗论",
+  "authorId": "zh-e66d74f72c",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1943",
+  "topics": [
+    "创作",
+    "音乐"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从节奏、情趣、意象和中西诗体考察诗如何成立。",
+  "idea": "诗的声音与意义怎样互相约束？",
+  "reason": "试着把文中的诗例读出声，便能检验停顿与格律的论点。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "诗的起源",
+    "意象",
+    "节奏"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 诗论",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%AF%97%E8%AE%BA%22+au%3A%22%E6%9C%B1%E5%85%89%E6%BD%9C%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

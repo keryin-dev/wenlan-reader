@@ -1,0 +1,46 @@
+{
+  "id": "edgar-allan-poe-the-black-cat",
+  "title": "The Black Cat",
+  "authorId": "edgar-allan-poe",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1843",
+  "topics": [
+    "心理",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "行刑前的囚犯追述自己对宠物和家人的暴行。",
+  "idea": "解释罪行的人也在布置自己的形象。",
+  "reason": "每次宣称头脑清醒之处都值得与他的行动对照。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "独眼",
+    "新猫",
+    "墙壁"
+  ],
+  "chineseTitle": "黑猫",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Black Cat",
+      "url": "https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction",
+      "detail": "按电子版题名查阅《黑猫》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "olga-tokarczuk-drive-your-plow-over-the-bones-of-the-dead",
+  "title": "糜骨之壤",
+  "authorId": "olga-tokarczuk",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十一世纪",
+  "country": "波兰",
+  "yearLabel": "2009",
+  "topics": [
+    "自然",
+    "正义"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "边境小村接连死人，爱好占星的老妇提出动物复仇说。",
+  "idea": "哪些生命值得进入正义的计算？",
+  "reason": "给邻居起的外号同时透露叙述人的偏见和洞察。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雪地",
+    "星盘",
+    "狩猎"
+  ],
+  "originalTitle": "Prowadź swój pług przez kości umarłych",
+  "aliases": [
+    "Drive Your Plow Over the Bones of the Dead"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Prowadź swój pług przez kości umarłych",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Prowad%C5%BA+sw%C3%B3j+p%C5%82ug+przez+ko%C5%9Bci+umar%C5%82ych%22+au%3A%22Olga+Tokarczuk%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Drive Your Plow Over the Bones of the Dead",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Drive+Your+Plow+Over+the+Bones+of+the+Dead%22+au%3A%22Antonia+Lloyd-Jones%22",
+      "detail": "Drive Your Plow Over the Bones of the Dead",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Antonia Lloyd-Jones",
+  "englishEdition": "Drive Your Plow Over the Bones of the Dead",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

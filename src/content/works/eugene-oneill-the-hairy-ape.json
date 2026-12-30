@@ -1,0 +1,45 @@
+{
+  "id": "eugene-oneill-the-hairy-ape",
+  "title": "The Hairy Ape",
+  "authorId": "eugene-oneill",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1922",
+  "topics": [
+    "劳动",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "邮轮司炉工因一次相遇开始追问自己属于哪里。",
+  "idea": "把劳动当成身份的人被工作空间排除时会怎样？",
+  "reason": "从炉舱到第五大道再到兽笼，场景不断窄化人与人的交会。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "炉舱",
+    "街道",
+    "动物园"
+  ],
+  "chineseTitle": "毛猿",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Hairy Ape",
+      "url": "https://standardebooks.org/ebooks/eugene-oneill/the-hairy-ape",
+      "detail": "按电子版题名查阅《毛猿》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

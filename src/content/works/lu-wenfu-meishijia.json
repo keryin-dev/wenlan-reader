@@ -1,0 +1,44 @@
+{
+  "id": "lu-wenfu-meishijia",
+  "title": "美食家",
+  "authorId": "zh-61aac5c567",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "饮食",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "美食家以扬州饮食、人物性情和地方社会围绕一位美食家展开为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "味觉如何成为地方记忆与阶层关系的隐秘语言？",
+  "reason": "先从把宴席、家常菜和人物选择并读入手，再看作品如何把扬州饮食、人物性情和地方社会围绕一位美食家展开写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "扬州饮食、人物性情和地方社会围绕一位美食家展开",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 美食家",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BE%8E%E9%A3%9F%E5%AE%B6%22+au%3A%22%E9%99%86%E6%96%87%E5%A4%AB%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

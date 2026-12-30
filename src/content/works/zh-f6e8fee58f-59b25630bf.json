@@ -1,0 +1,42 @@
+{
+  "id": "zh-f6e8fee58f-59b25630bf",
+  "title": "人面桃花",
+  "authorId": "zh-f6e8fee58f",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2004",
+  "topics": [
+    "女性",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "陆秀米在父亲离家后接触陌生来客，逐渐卷进改变村庄的理想。",
+  "idea": "个人欲望怎样寄身于理想社会的蓝图？",
+  "reason": "两座花园的相似与差异留下通往历史的线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "日记",
+    "花家舍",
+    "普济"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 人面桃花",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BA%BA%E9%9D%A2%E6%A1%83%E8%8A%B1%22+au%3A%22%E6%A0%BC%E9%9D%9E%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

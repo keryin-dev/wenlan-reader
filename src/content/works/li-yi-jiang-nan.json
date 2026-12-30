@@ -1,0 +1,67 @@
+{
+  "id": "li-yi-jiang-nan",
+  "title": "江南词",
+  "authorId": "li-yi",
+  "form": "poetry",
+  "subform": "五言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "婚姻",
+    "行舟"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "商人一再误了归期，等他的人气恼地拿他和潮水比起了守信。",
+  "reason": "靠潮水的准时挑破归期一再落空，末句的气话锋利又亲切。",
+  "lines": [
+    "嫁得瞿塘贾，",
+    "朝朝悮妾期。",
+    "早知潮有信，",
+    "嫁与弄潮儿。"
+  ],
+  "translation": [
+    "嫁给瞿塘的商人，",
+    "他天天耽误与我说定的归期。",
+    "早知道潮水倒很守信，",
+    "我当初就嫁给那个弄潮的少年。"
+  ],
+  "notes": [
+    {
+      "id": "li-yi-jiang-nan-note-1",
+      "line": 0,
+      "quote": "瞿塘贾",
+      "text": "往来瞿塘峡做买卖的商人。贾，商人。",
+      "reading": "qú táng gǔ"
+    },
+    {
+      "id": "li-yi-jiang-nan-note-2",
+      "line": 1,
+      "quote": "悮",
+      "text": "同“误”，耽搁，错过。",
+      "reading": "wù"
+    },
+    {
+      "id": "li-yi-jiang-nan-note-3",
+      "line": 3,
+      "quote": "弄潮儿",
+      "text": "在潮头戏水、善于游水的青年。",
+      "reading": "nòng cháo ér"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "李益 · 江南詞。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

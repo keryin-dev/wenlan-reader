@@ -1,0 +1,43 @@
+{
+  "id": "zh-09bf5f87b8-395479f7ad",
+  "title": "陈小手",
+  "authorId": "zh-09bf5f87b8",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1981",
+  "topics": [
+    "社会",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "擅长接生的男医生被请到军营救人。",
+  "idea": "职业需要与性别禁忌如何冲撞。",
+  "reason": "前面写医术的平实句子使末尾骤然变冷。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "白马",
+    "接生",
+    "赏钱"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 陈小手",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%99%88%E5%B0%8F%E6%89%8B%22+au%3A%22%E6%B1%AA%E6%9B%BE%E7%A5%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "federico-garcia-lorca-house-of-bernarda-alba",
+  "title": "贝尔纳达·阿尔瓦之家",
+  "authorId": "federico-garcia-lorca",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1945",
+  "topics": [
+    "女性",
+    "权力",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "父亲去世后，贝尔纳达命五个女儿守丧，窗外教人向往的生活被压缩为一次次隔墙传出的声响。",
+  "idea": "看得见的规矩还要借邻里的目光支撑，生活越向内收，相关传闻越往外扩张。",
+  "reason": "留意没在台上现身的男人如何被谈论，再听高墙外传来的动静怎样改变屋里的站位。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "闭门守丧",
+    "窗下求婚",
+    "夜间收束"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La casa de Bernarda Alba",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+casa+de+Bernarda+Alba%22+au%3A%22Federico+Garc%C3%ADa+Lorca%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The House of Bernarda Alba, in Three Plays",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+House+of+Bernarda+Alba%2C+in+Three+Plays%22+au%3A%22Federico+Garc%C3%ADa+Lorca%22",
+      "detail": "The House of Bernarda Alba, in Three Plays / Penguin, 1992，Michael Dewell、Carmen Zapata 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La casa de Bernarda Alba",
+  "aliases": [
+    "贝尔纳达·阿尔巴之家",
+    "The House of Bernarda Alba, in Three Plays"
+  ],
+  "englishTranslator": "Michael Dewell、Carmen Zapata",
+  "englishEdition": "The House of Bernarda Alba, in Three Plays / Penguin, 1992"
+}

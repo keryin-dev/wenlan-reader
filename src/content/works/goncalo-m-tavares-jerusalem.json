@@ -1,0 +1,55 @@
+{
+  "id": "goncalo-m-tavares-jerusalem",
+  "title": "耶路撒冷",
+  "authorId": "goncalo-m-tavares",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "2004",
+  "topics": [
+    "心理",
+    "权力",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "几个互不熟识的人在城里相继错过或相遇，对暴力历史执迷的医生及其昔日病人都在其中。",
+  "idea": "以分类理解他人的痛苦，可以逐渐变成用知识决定谁可以被牺牲。",
+  "reason": "回看开头的午夜游走怎样被后文的病院往事打开，再辨认城市地图上的交会并非全靠巧合。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "夜路上的几个人",
+    "病院史",
+    "在城中会合"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Jerusalém",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Jerusal%C3%A9m%22+au%3A%22Gon%C3%A7alo+M.+Tavares%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Jerusalem",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Jerusalem%22+au%3A%22Gon%C3%A7alo+M.+Tavares%22",
+      "detail": "Jerusalem / Dalkey Archive Press, 2009，Anna Kushner 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Jerusalém",
+  "aliases": [
+    "Jerusalem"
+  ],
+  "englishTranslator": "Anna Kushner",
+  "englishEdition": "Jerusalem / Dalkey Archive Press, 2009"
+}

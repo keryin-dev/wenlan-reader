@@ -1,0 +1,43 @@
+{
+  "id": "nadine-gordimer-the-conservationist",
+  "title": "The Conservationist",
+  "authorId": "nadine-gordimer",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1974",
+  "topics": [
+    "土地",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "企业家在农场里发现一具无名尸体。",
+  "idea": "拥有土地的契据无法排除旧日记忆。",
+  "reason": "洪水和季节把地下之物重新推到叙事表面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "农场",
+    "埋葬",
+    "洪水"
+  ],
+  "chineseTitle": "保护者",
+  "sources": [
+    {
+      "label": "WorldCat · The Conservationist",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Conservationist%22+au%3A%22Nadine+Gordimer%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

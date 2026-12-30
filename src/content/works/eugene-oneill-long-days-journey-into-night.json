@@ -1,0 +1,43 @@
+{
+  "id": "eugene-oneill-long-days-journey-into-night",
+  "title": "Long Day’s Journey into Night",
+  "authorId": "eugene-oneill",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1956",
+  "topics": [
+    "家庭",
+    "疾病"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一家四口在夏屋度过一天，谈起药物、疾病和旧日选择。",
+  "idea": "指责与疼惜怎样在同一家人之间反复转化？",
+  "reason": "浓雾每次被提起都改变说话人的停留位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "早饭",
+    "黄昏",
+    "深夜"
+  ],
+  "chineseTitle": "进入黑夜的漫长旅程",
+  "sources": [
+    {
+      "label": "WorldCat · Long Day’s Journey into Night",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Long+Day%E2%80%99s+Journey+into+Night%22+au%3A%22Eugene+O%E2%80%99Neill%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

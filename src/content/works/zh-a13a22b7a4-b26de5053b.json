@@ -1,0 +1,45 @@
+{
+  "id": "zh-a13a22b7a4-b26de5053b",
+  "title": "列子",
+  "authorId": "zh-a13a22b7a4",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦至魏晋",
+  "country": "中国",
+  "yearLabel": "先秦至魏晋",
+  "topics": [
+    "寓言",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从天地生成到梦醒之分，借学艺与远游故事设问。",
+  "idea": "习以为常的尺度也能成为认识的阻碍。",
+  "reason": "《汤问》中关于大小远近的问答能和寓言里的夸张互证。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "黄帝",
+    "周穆王",
+    "汤问"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #7341 · 列子",
+      "url": "https://www.gutenberg.org/ebooks/7341",
+      "detail": "按电子版题名查阅《列子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-1f76d7b60a-0abeca8030",
+  "title": "缘缘堂随笔",
+  "authorId": "zh-1f76d7b60a",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1931",
+  "topics": [
+    "童真",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "儿女、邻居和寻常物件不断引作者停下来观看。",
+  "idea": "生活里被忽略的动作也值得细察。",
+  "reason": "把儿童问话和画家取景放在一起，能看出观看如何先于判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "儿女",
+    "闲居",
+    "画意"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 缘缘堂随笔",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BC%98%E7%BC%98%E5%A0%82%E9%9A%8F%E7%AC%94%22+au%3A%22%E4%B8%B0%E5%AD%90%E6%81%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

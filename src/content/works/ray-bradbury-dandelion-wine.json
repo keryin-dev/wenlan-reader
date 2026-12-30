@@ -1,0 +1,46 @@
+{
+  "id": "ray-bradbury-dandelion-wine",
+  "title": "Dandelion Wine",
+  "authorId": "ray-bradbury",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1957",
+  "topics": [
+    "童真",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十二岁的道格拉斯用一瓶瓶蒲公英酒记住小镇夏日。",
+  "idea": "意识到自己活着也就开始懂得告别。",
+  "reason": "把发明、球鞋和老人故事看作不同的时间容器。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "新鞋",
+    "机器",
+    "收夏"
+  ],
+  "chineseTitle": "蒲公英醇夏",
+  "aliases": [
+    "蒲公英酒"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Dandelion Wine",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Dandelion+Wine%22+au%3A%22Ray+Bradbury%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

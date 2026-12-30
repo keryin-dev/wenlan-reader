@@ -1,0 +1,56 @@
+{
+  "id": "alberto-moravia-the-time-of-indifference",
+  "title": "冷漠的人",
+  "authorId": "alberto-moravia",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1929",
+  "topics": [
+    "家庭",
+    "财富",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马丽亚格拉齐娅及一对子女应付一笔威胁住房的债务，她的情人同时试图接近年轻一代。",
+  "idea": "一家人的依赖可以被误以为安稳，表态与行动之间的距离却已使真正的关系变样。",
+  "reason": "把几场近似舞台调度的家庭会面连起来看，留意灯光、服装和离席掩盖的意图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家庭晚餐",
+    "房产所受的威胁",
+    "自认采取行动"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Gli indifferenti",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Gli+indifferenti%22+au%3A%22Alberto+Moravia%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Time of Indifference",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Time+of+Indifference%22+au%3A%22Alberto+Moravia%22",
+      "detail": "The Time of Indifference / New Directions, 2000，Angus Davidson 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Gli indifferenti",
+  "aliases": [
+    "冷漠时代",
+    "The Time of Indifference"
+  ],
+  "englishTranslator": "Angus Davidson",
+  "englishEdition": "The Time of Indifference / New Directions, 2000"
+}

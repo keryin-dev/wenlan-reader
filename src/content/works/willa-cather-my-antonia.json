@@ -1,0 +1,45 @@
+{
+  "id": "willa-cather-my-antonia",
+  "title": "My Ántonia",
+  "authorId": "willa-cather",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1918",
+  "topics": [
+    "思乡",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "律师回乡，追记波希米亚移民女孩在草原上的成长。",
+  "idea": "谁在替故乡命名？",
+  "reason": "卷首手稿题名多出的物主代词让整部回忆带上了讲述者的立场。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "移居",
+    "镇上",
+    "果窖"
+  ],
+  "chineseTitle": "我的安东尼娅",
+  "sources": [
+    {
+      "label": "Standard Ebooks · My Ántonia",
+      "url": "https://standardebooks.org/ebooks/willa-cather/my-antonia",
+      "detail": "按电子版题名查阅《我的安东尼娅》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

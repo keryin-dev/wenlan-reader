@@ -1,0 +1,55 @@
+{
+  "id": "benito-perez-galdos-fortuntata-jacinta",
+  "title": "福尔图纳塔与哈辛塔",
+  "authorId": "benito-perez-galdos",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十九世纪",
+  "country": "西班牙",
+  "yearLabel": "1886–1887",
+  "topics": [
+    "婚姻",
+    "阶层",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "同一个男人的婚姻与情史把出身悬殊的福尔图纳塔和哈辛塔牵到一起，孩子进一步改变两人的位置。",
+  "idea": "家庭名分、财产和母职在城市里分配给不同的人，人物于是对何谓妻子有了相冲的回答。",
+  "reason": "不要只沿着男主角的艳事读，留意街区和商铺如何把两位女子的日常活动分隔开。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "初遇与婚后调查",
+    "两个家庭的门槛",
+    "孩子的归属"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Fortunata y Jacinta",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fortunata+y+Jacinta%22+au%3A%22Benito+P%C3%A9rez+Gald%C3%B3s%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Fortunata and Jacinta: Two Stories of Married Women",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fortunata+and+Jacinta%3A+Two+Stories+of+Married+Women%22+au%3A%22Benito+P%C3%A9rez+Gald%C3%B3s%22",
+      "detail": "Fortunata and Jacinta: Two Stories of Married Women / University of Georgia Press, 1986，Agnes Moncy Gullón 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Fortunata y Jacinta",
+  "aliases": [
+    "Fortunata and Jacinta: Two Stories of Married Women"
+  ],
+  "englishTranslator": "Agnes Moncy Gullón",
+  "englishEdition": "Fortunata and Jacinta: Two Stories of Married Women / University of Georgia Press, 1986"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ingeborg-bachmann-malina",
+  "title": "马利纳",
+  "authorId": "ingeborg-bachmann",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1971",
+  "topics": [
+    "心理",
+    "语言",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女作家叙述维也纳生活中的两个男人、通话和梦境，居所里逐渐出现不能被上一个场景解释的断裂。",
+  "idea": "在一段关系中能否说完一句话，有时关系到当事人能否保留自己的叙述位置。",
+  "reason": "对照开头所列日常地址与后段梦里反复出现的空间，尝试读出第一人称失去空间的过程。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "物件与打电话",
+    "梦里的父亲",
+    "谁留在房间"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Malina",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Malina%22+au%3A%22Ingeborg+Bachmann%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Malina",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Malina%22+au%3A%22Ingeborg+Bachmann%22",
+      "detail": "Malina / New Directions, 2019，Philip Boehm 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Malina",
+  "englishTranslator": "Philip Boehm",
+  "englishEdition": "Malina / New Directions, 2019"
+}

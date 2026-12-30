@@ -1,0 +1,51 @@
+{
+  "id": "machado-de-assis-dom-casmurro",
+  "title": "唐·卡斯穆罗",
+  "authorId": "machado-de-assis",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十九世纪",
+  "country": "巴西",
+  "yearLabel": "1899",
+  "topics": [
+    "婚姻",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "退休律师重建旧宅，追忆青梅竹马的妻子是否曾背叛自己。",
+  "idea": "回忆会被控诉者整理成证据。",
+  "reason": "试着只列出卡皮图亲口说过的话，案情会大不相同。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "复制的房子",
+    "修院",
+    "肖像"
+  ],
+  "originalTitle": "Dom Casmurro",
+  "sources": [
+    {
+      "label": "WorldCat · Dom Casmurro",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Dom+Casmurro%22+au%3A%22Machado+de+Assis%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Dom Casmurro",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Dom+Casmurro%22+au%3A%22Helen+Caldwell%22",
+      "detail": "Dom Casmurro",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Helen Caldwell",
+  "englishEdition": "Dom Casmurro",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

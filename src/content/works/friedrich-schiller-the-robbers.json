@@ -1,0 +1,55 @@
+{
+  "id": "friedrich-schiller-the-robbers",
+  "title": "强盗",
+  "authorId": "friedrich-schiller",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1781",
+  "topics": [
+    "自由",
+    "家族",
+    "正义"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "弗朗茨用伪造消息使父亲与兄长决裂，卡尔在外成了强盗首领，后来自己的正义想法反过来为难他。",
+  "idea": "以恢复正义为名闯出法律边界，仍要对不能预见的伤害负责。",
+  "reason": "各找一句两个兄弟说自己为何有权行动的台词，便会发现相反立场共有的盲点。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "伪造的信",
+    "山林中的团伙",
+    "归家及判断"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die Räuber",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+R%C3%A4uber%22+au%3A%22Friedrich+Schiller%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Five Plays",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Five+Plays%22+au%3A%22Friedrich+Schiller%22",
+      "detail": "The Robbers, in Five Plays / Oberon Books, 2008，Robert David MacDonald 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Die Räuber",
+  "aliases": [
+    "The Robbers"
+  ],
+  "englishTranslator": "Robert David MacDonald",
+  "englishEdition": "The Robbers, in Five Plays / Oberon Books, 2008"
+}

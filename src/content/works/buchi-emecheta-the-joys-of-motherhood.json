@@ -1,0 +1,43 @@
+{
+  "id": "buchi-emecheta-the-joys-of-motherhood",
+  "title": "The Joys of Motherhood",
+  "authorId": "buchi-emecheta",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1979",
+  "topics": [
+    "女性",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "努努·埃戈随丈夫住进拉各斯，靠零售养育子女。",
+  "idea": "母职的荣誉由谁兑现。",
+  "reason": "题名的喜悦在每次计算学费时都发生变化。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "故乡",
+    "小摊",
+    "学费"
+  ],
+  "chineseTitle": "为人母的喜悦",
+  "sources": [
+    {
+      "label": "WorldCat · The Joys of Motherhood",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Joys+of+Motherhood%22+au%3A%22Buchi+Emecheta%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

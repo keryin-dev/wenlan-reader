@@ -1,0 +1,54 @@
+{
+  "id": "witold-gombrowicz-cosmos",
+  "title": "宇宙",
+  "authorId": "witold-gombrowicz",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1965",
+  "topics": [
+    "悬疑",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两名青年在山中发现一只悬挂的麻雀。",
+  "idea": "寻找联系会不会制造联系？",
+  "reason": "把被圈作线索的物件分栏记录，能看见推理逐步失控。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "麻雀",
+    "箭头",
+    "聚餐"
+  ],
+  "originalTitle": "Kosmos",
+  "aliases": [
+    "Cosmos"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Kosmos",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kosmos%22+au%3A%22Witold+Gombrowicz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Cosmos",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cosmos%22+au%3A%22Danuta+Borchardt%22",
+      "detail": "Cosmos",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Danuta Borchardt",
+  "englishEdition": "Cosmos",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

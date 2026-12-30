@@ -1,0 +1,54 @@
+{
+  "id": "vaino-linna-unknown-soldiers",
+  "title": "无名战士",
+  "authorId": "vaino-linna",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fi",
+  "era": "二十世纪",
+  "country": "芬兰",
+  "yearLabel": "1954",
+  "topics": [
+    "战乱",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "芬兰一支连队在森林与阵地之间转移。",
+  "idea": "公共的英雄叙事怎样容纳普通士兵的恐惧。",
+  "reason": "人物先由方言和笑话区分，军衔反倒退到后面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "出发",
+    "林地",
+    "撤退"
+  ],
+  "originalTitle": "Tuntematon sotilas",
+  "aliases": [
+    "Unknown Soldiers"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Tuntematon sotilas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Tuntematon+sotilas%22+au%3A%22V%C3%A4in%C3%B6+Linna%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Unknown Soldiers",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Unknown+Soldiers%22+au%3A%22Liesl+Yamaguchi%22",
+      "detail": "Unknown Soldiers",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Liesl Yamaguchi",
+  "englishEdition": "Unknown Soldiers",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

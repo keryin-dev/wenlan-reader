@@ -1,0 +1,43 @@
+{
+  "id": "michael-ondaatje-the-english-patient",
+  "title": "The English Patient",
+  "authorId": "michael-ondaatje",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "加拿大",
+  "yearLabel": "1992",
+  "topics": [
+    "战乱",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "战末意大利别墅里的四个人各自保守一段来历，一本旧书保存了沙漠往事。",
+  "idea": "战争如何迫使人替自己选定国籍？",
+  "reason": "地图、手写批注和床边的阅读让私人情史与军事地理逐渐相遇。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "别墅",
+    "沙漠",
+    "批注"
+  ],
+  "chineseTitle": "英国病人",
+  "sources": [
+    {
+      "label": "WorldCat · The English Patient",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+English+Patient%22+au%3A%22Michael+Ondaatje%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

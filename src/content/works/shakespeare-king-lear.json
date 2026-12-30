@@ -1,0 +1,45 @@
+{
+  "id": "shakespeare-king-lear",
+  "title": "King Lear",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十七世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1605–1606",
+  "topics": [
+    "亲情",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "老王以公开表达爱意为条件分割国土。",
+  "idea": "要求被爱的人怎样亲手破坏信任？",
+  "reason": "暴风雨里君王、弄人和失明者的语言改变了剧中的判断尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "分国",
+    "荒野",
+    "相认"
+  ],
+  "chineseTitle": "李尔王",
+  "sources": [
+    {
+      "label": "Standard Ebooks · King Lear",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/king-lear",
+      "detail": "按电子版题名查阅《李尔王》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "kurt-mother-night",
+  "title": "Mother Night",
+  "authorId": "kurt-vonnegut",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1961",
+  "topics": [
+    "身份",
+    "战乱",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "宣传者战后的自我辩护在广播、审判和战时行为的证据间摇摆。",
+  "idea": "公开行为和内心意图能否被彻底分开？",
+  "reason": "先从broadcasts入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "broadcasts",
+    "trial",
+    "complicity",
+    "identity"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Mother Night",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mother+Night%22+au%3A%22Kurt+Vonnegut%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ibsen-the-lady-from-the-sea",
+  "title": "The Lady from the Sea",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1888",
+  "topics": [
+    "航海",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一名水手归来，艾梨达必须面对婚前的约定。",
+  "idea": "选择的条件会改变选择本身。",
+  "reason": "从海湾到外海的距离对应她能活动的边界。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "水手",
+    "约定",
+    "决定"
+  ],
+  "originalTitle": "Fruen fra havet",
+  "englishTranslator": "Eleanor Marx Aveling",
+  "englishEdition": "Project Gutenberg #2765 · The Lady from the Sea",
+  "chineseTitle": "海上夫人",
+  "sources": [
+    {
+      "label": "Project Gutenberg #2765 · The Lady from the Sea",
+      "url": "https://www.gutenberg.org/ebooks/2765",
+      "detail": "按电子版题名查阅《海上夫人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

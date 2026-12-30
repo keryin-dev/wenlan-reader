@@ -1,0 +1,43 @@
+{
+  "id": "lorraine-hansberry-a-raisin-in-the-sun",
+  "title": "A Raisin in the Sun",
+  "authorId": "lorraine-hansberry",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1959",
+  "topics": [
+    "家庭",
+    "居所"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一家人对同一笔保险金有不同愿望，搬家计划又遭邻居反对。",
+  "idea": "进步如何在家庭成员之间分配？",
+  "reason": "注意窗前小盆栽在几次争执中的位置，梦想还有照料的维度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "支票",
+    "来客",
+    "盆栽"
+  ],
+  "chineseTitle": "阳光下的葡萄干",
+  "sources": [
+    {
+      "label": "WorldCat · A Raisin in the Sun",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Raisin+in+the+Sun%22+au%3A%22Lorraine+Hansberry%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

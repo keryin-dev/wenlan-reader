@@ -1,0 +1,54 @@
+{
+  "id": "willem-frederik-hermans-the-darkroom-of-damocles",
+  "title": "达摩克利斯的暗室",
+  "authorId": "willem-frederik-hermans",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "nl",
+  "era": "二十世纪",
+  "country": "荷兰",
+  "yearLabel": "1958",
+  "topics": [
+    "战乱",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "烟店老板接受一个酷似自己之人的秘密委托，战后急需证明他的存在。",
+  "idea": "无法验证的真相能支撑身份吗？",
+  "reason": "留意相机、底片和冲洗过程怎样改变证据地位。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "烟店",
+    "委托",
+    "暗室"
+  ],
+  "originalTitle": "De donkere kamer van Damokles",
+  "aliases": [
+    "The Darkroom of Damocles"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · De donkere kamer van Damokles",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22De+donkere+kamer+van+Damokles%22+au%3A%22Willem+Frederik+Hermans%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Darkroom of Damocles",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Darkroom+of+Damocles%22+au%3A%22Ina+Rilke%22",
+      "detail": "The Darkroom of Damocles",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Ina Rilke",
+  "englishEdition": "The Darkroom of Damocles",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

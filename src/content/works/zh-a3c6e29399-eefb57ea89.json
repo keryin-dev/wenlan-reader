@@ -1,0 +1,45 @@
+{
+  "id": "zh-a3c6e29399-eefb57ea89",
+  "title": "韩非子",
+  "authorId": "zh-a3c6e29399",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "战国",
+  "country": "中国",
+  "yearLabel": "战国",
+  "topics": [
+    "语言",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "用历史争辩和日常寓言检验君臣用人、听言的难题。",
+  "idea": "一句话被接受的条件有时在说话人之外。",
+  "reason": "《说难》把听者的欲望写成说客必须面对的另一篇文章。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "说难",
+    "五蠹",
+    "储说"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24049 · 韩非子",
+      "url": "https://www.gutenberg.org/ebooks/24049",
+      "detail": "按电子版题名查阅《韩非子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-4e52aad67f-d8daf25073",
+  "title": "酒后",
+  "authorId": "zh-4e52aad67f",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "婚姻",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一对夫妻在客人醉倒后谈起一个出人意料的请求。",
+  "idea": "婚姻中的许可和愿望能否分开？",
+  "reason": "人物用试探和玩笑绕开直说，对话的停顿尤其有意味。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "来客",
+    "请求",
+    "沉默"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 花之寺",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8A%B1%E4%B9%8B%E5%AF%BA%22+au%3A%22%E5%87%8C%E5%8F%94%E5%8D%8E%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

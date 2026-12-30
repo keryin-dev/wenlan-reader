@@ -1,0 +1,50 @@
+{
+  "id": "tang-xian-zu-nan-ke",
+  "title": "南柯记",
+  "authorId": "tang-xian-zu",
+  "form": "drama",
+  "subform": "传奇",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "明",
+  "country": "中国",
+  "yearLabel": "明",
+  "topics": [
+    "梦境",
+    "权力",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "淳于棼醉入槐安国，成了驸马和南柯太守，经历丧妻、失势，醒后循梦寻访蚁穴。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "南柯梦记"
+  ],
+  "idea": "梦醒后，梦中的亲人和责任是否也随之消失？",
+  "reason": "把醒后寻蚁的行动与入梦前的醉态并看，细读一场幻梦如何留下真实的牵挂。",
+  "contents": [
+    "醉卧",
+    "槐安国",
+    "南柯郡",
+    "寻穴",
+    "度脱"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "维基文库 · 南柯记",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E6%9F%AF%E8%A8%98",
+      "detail": "《南柯记》传奇，取材于李公佐《南柯太守传》。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《南柯记》传奇，取材于李公佐《南柯太守传》。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

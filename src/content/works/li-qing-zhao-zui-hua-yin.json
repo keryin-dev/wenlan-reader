@@ -1,0 +1,45 @@
+{
+  "id": "li-qing-zhao-zui-hua-yin",
+  "title": "醉花阴",
+  "authorId": "li-qing-zhao",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "北宋末南宋初",
+  "yearLabel": "北宋末南宋初",
+  "topics": [
+    "重阳",
+    "相思",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "重阳佳节里，薄雾、浓云、瑞脑和黄花都加深了独居者的相思。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "节令和器物怎样把不可直说的思念变成身体感受？",
+  "reason": "从香炉、枕席和黄花的触觉一路读到“人比黄花瘦”，看比喻如何落回身体。",
+  "contents": [
+    "重阳独居",
+    "瑞脑与香",
+    "帘卷西风",
+    "人比黄花瘦"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 醉花阴",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%86%89%E8%8A%B1%E9%98%B4%22+au%3A%22%E6%9D%8E%E6%B8%85%E7%85%A7%22",
+      "detail": "李清照词集通行本，题作《醉花阴·薄雾浓云愁永昼》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

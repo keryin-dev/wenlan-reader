@@ -1,0 +1,42 @@
+{
+  "id": "zh-6ef852463c-d201729b22",
+  "title": "科尔沁旗草原",
+  "authorId": "zh-6ef852463c",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1939",
+  "topics": [
+    "家族",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "草原上一个家族的兴衰牵动牧民、农民和地方势力。",
+  "idea": "土地所有的变化会怎样改写亲缘？",
+  "reason": "开阔草原和封闭宅院之间的转换划出了不同生活的尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家业",
+    "草场",
+    "变局"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 科尔沁旗草原",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A7%91%E5%B0%94%E6%B2%81%E6%97%97%E8%8D%89%E5%8E%9F%22+au%3A%22%E7%AB%AF%E6%9C%A8%E8%95%BB%E8%89%AF%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

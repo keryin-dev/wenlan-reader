@@ -1,0 +1,45 @@
+{
+  "id": "zh-88827d7376-46210df880",
+  "title": "新序",
+  "authorId": "zh-88827d7376",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "西汉",
+  "country": "中国",
+  "yearLabel": "西汉",
+  "topics": [
+    "历史",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "编选前代言论和故事，追问臣子在困局中的选择。",
+  "idea": "一则旧闻如何成为当代劝谏。",
+  "reason": "把一人一事与篇后评语分开读，体会取材与裁断的距离。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "杂事",
+    "节士",
+    "善谋"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #23945 · 新序",
+      "url": "https://www.gutenberg.org/ebooks/23945",
+      "detail": "按电子版题名查阅《新序》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

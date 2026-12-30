@@ -1,0 +1,45 @@
+{
+  "id": "jia-yi-diao-quyuan",
+  "title": "吊屈原赋",
+  "authorId": "jia-yi",
+  "form": "essay",
+  "subform": "辞赋",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "西汉",
+  "yearLabel": "西汉",
+  "topics": [
+    "品格",
+    "离愁",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "贾谊渡湘水凭吊屈原，从楚国贤圣倒置的现实写到远离浊世的选择。",
+  "idea": "自伤身世的悼文，如何借古人的遭际重新判断当下？",
+  "reason": "先读序中的“因以自谕”，再看辞中凤凰、麒麟和吞舟之鱼的比喻。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "渡湘吊屈",
+    "贤圣倒置",
+    "凤凰远逝",
+    "吞舟之鱼"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 吊屈原赋",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%90%8A%E5%B1%88%E5%8E%9F%E8%B5%8B%22+au%3A%22%E8%B4%BE%E8%B0%8A%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

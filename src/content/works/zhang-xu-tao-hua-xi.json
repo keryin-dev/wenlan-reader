@@ -1,0 +1,66 @@
+{
+  "id": "zhang-xu-tao-hua-xi",
+  "title": "桃花溪",
+  "authorId": "zhang-xu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "山水",
+    "桃源"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "溪面漂着桃花，有人站在岩石旁向渔人打听通往桃源的洞口。",
+  "reason": "渡桥、渔舟和流水将寻访的空间一点点推远，桃源停在一个问句里。",
+  "lines": [
+    "隐隐飞桥隔野烟，",
+    "石矶西畔问渔船。",
+    "桃花尽日随流水，",
+    "洞在清谿何处边。"
+  ],
+  "translation": [
+    "一座高桥隔着野外烟雾隐隐可见，",
+    "我在石矶西边向渔船打听。",
+    "桃花整日随流水漂下，",
+    "那洞口究竟在清溪的哪一边？"
+  ],
+  "notes": [
+    {
+      "id": "zhang-xu-tao-hua-xi-note-1",
+      "line": 1,
+      "quote": "石矶",
+      "text": "从水边伸出的岩石。",
+      "reading": "shí jī"
+    },
+    {
+      "id": "zhang-xu-tao-hua-xi-note-2",
+      "line": 3,
+      "quote": "清谿",
+      "text": "清澈的溪流。谿，同“溪”。",
+      "reading": "qīng xī"
+    },
+    {
+      "id": "zhang-xu-tao-hua-xi-note-3",
+      "line": 3,
+      "quote": "洞",
+      "text": "用《桃花源记》的故事，渔人沿溪走到水的尽头，发现山上有小口。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "張旭 · 桃花谿。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

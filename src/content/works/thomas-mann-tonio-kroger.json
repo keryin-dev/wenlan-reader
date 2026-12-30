@@ -1,0 +1,56 @@
+{
+  "id": "thomas-mann-tonio-kroger",
+  "title": "托尼奥·克勒格尔",
+  "authorId": "thomas-mann",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1903",
+  "topics": [
+    "创作",
+    "友情",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家托尼奥回看北方小城的少年友谊，成年后远行又从舞会旁观察与旧友相似的人。",
+  "idea": "成了旁观的写作者之后，一个人仍会羡慕自己已经离开的共同生活。",
+  "reason": "比较少年时邀朋友读书和成年后隔窗观看两段，距离让同一种感情改变了表达方式。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "少年好友",
+    "画室里的谈话",
+    "北方舞会"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Tonio Kröger",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Tonio+Kr%C3%B6ger%22+au%3A%22Thomas+Mann%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Death in Venice and Seven Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Death+in+Venice+and+Seven+Other+Stories%22+au%3A%22Thomas+Mann%22",
+      "detail": "Tonio Kröger, in Death in Venice and Seven Other Stories / Vintage International, 1989，H. T. Lowe-Porter 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Tonio Kröger",
+  "aliases": [
+    "托尼奥·克罗格"
+  ],
+  "englishTranslator": "H. T. Lowe-Porter",
+  "englishEdition": "Tonio Kröger, in Death in Venice and Seven Other Stories / Vintage International, 1989",
+  "catalogReason": "novella"
+}

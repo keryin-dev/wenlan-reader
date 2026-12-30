@@ -1,0 +1,44 @@
+{
+  "id": "melville-bartleby-the-scrivener",
+  "title": "Bartleby, the Scrivener",
+  "authorId": "melville",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1853",
+  "topics": [
+    "劳动",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "华尔街抄写员开始礼貌地拒绝老板的要求。",
+  "idea": "善意的管理者能理解拒绝工作的理由吗？",
+  "reason": "留意律师怎样渐渐也说起雇员的口头禅。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "办公室",
+    "屏风",
+    "死信局"
+  ],
+  "chineseTitle": "抄写员巴特比",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · The Piazza Tales",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Piazza+Tales%22+au%3A%22Herman+Melville%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

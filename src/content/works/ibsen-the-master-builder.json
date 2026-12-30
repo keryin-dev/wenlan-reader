@@ -1,0 +1,48 @@
+{
+  "id": "ibsen-the-master-builder",
+  "title": "The Master Builder",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1892",
+  "topics": [
+    "创作",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "成名的建筑师惧怕年轻同行，年轻的希尔达却来讨一座王国。",
+  "idea": "创造的喜悦要谁付代价？",
+  "reason": "反复出现的塔楼把怕高写成职业困境。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "图纸",
+    "旧约",
+    "登塔"
+  ],
+  "originalTitle": "Bygmester Solness",
+  "englishTranslator": "William Archer、Edmund Gosse",
+  "englishEdition": "Project Gutenberg #4070 · The Master Builder",
+  "chineseTitle": "建筑师",
+  "sources": [
+    {
+      "label": "Project Gutenberg #4070 · The Master Builder",
+      "url": "https://www.gutenberg.org/ebooks/4070",
+      "detail": "按电子版题名查阅《建筑师》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

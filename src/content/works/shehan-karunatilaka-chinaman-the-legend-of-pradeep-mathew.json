@@ -1,0 +1,43 @@
+{
+  "id": "shehan-karunatilaka-chinaman-the-legend-of-pradeep-mathew",
+  "title": "Chinaman: The Legend of Pradeep Mathew",
+  "authorId": "shehan-karunatilaka",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "斯里兰卡",
+  "yearLabel": "2010",
+  "topics": [
+    "回忆",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "体育记者寻找一名被遗忘的板球投手。",
+  "idea": "集体记忆也会筛掉不合叙事的天才。",
+  "reason": "假档案与体育解说让传记像一场难判的比赛。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "录像",
+    "采访",
+    "记分表"
+  ],
+  "chineseTitle": "左手球王",
+  "sources": [
+    {
+      "label": "WorldCat · Chinaman: The Legend of Pradeep Mathew",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Chinaman%3A+The+Legend+of+Pradeep+Mathew%22+au%3A%22Shehan+Karunatilaka%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-c16227ba20-30506d241f",
+  "title": "台北人",
+  "authorId": "zh-c16227ba20",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1971",
+  "topics": [
+    "迁徙",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "舞厅、宴席、公园和租屋里的旧识各自回想离开的城市。",
+  "idea": "一个人能把往日的生活带到新城多远？",
+  "reason": "比较不同故事里赴宴者的衣着与称呼，时间的落差往往先从礼数中显露。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "永远的尹雪艳",
+    "游园惊梦",
+    "冬夜"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 台北人",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8F%B0%E5%8C%97%E4%BA%BA%22+au%3A%22%E7%99%BD%E5%85%88%E5%8B%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

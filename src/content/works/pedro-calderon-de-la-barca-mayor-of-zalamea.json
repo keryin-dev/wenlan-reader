@@ -1,0 +1,56 @@
+{
+  "id": "pedro-calderon-de-la-barca-mayor-of-zalamea",
+  "title": "萨拉梅亚镇长",
+  "authorId": "pedro-calderon-de-la-barca",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十七世纪",
+  "country": "西班牙",
+  "yearLabel": "1651",
+  "topics": [
+    "正义",
+    "阶层",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "军队在小镇借宿，军官伤害了农民佩德罗的女儿。父亲当选镇长后，家事成为军民两套法度争执的焦点。",
+  "idea": "新获得的公职让私人伤害得到审理，也迫使人追问审理权可到哪里。",
+  "reason": "观察佩德罗怎样先以父亲的身份请求，再以镇长的身份当面宣布判决。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "部队借宿",
+    "父亲的请求",
+    "镇长释权"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · El alcalde de Zalamea",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+alcalde+de+Zalamea%22+au%3A%22Pedro+Calder%C3%B3n+de+la+Barca%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Mayor of Zalamea, in Four Great Plays of the Golden Age",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Mayor+of+Zalamea%2C+in+Four+Great+Plays+of+the+Golden+Age%22+au%3A%22Pedro+Calder%C3%B3n+de+la+Barca%22",
+      "detail": "The Mayor of Zalamea, in Four Great Plays of the Golden Age / Methuen Drama，Gwynne Edwards 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "El alcalde de Zalamea",
+  "aliases": [
+    "萨拉梅阿的市长",
+    "The Mayor of Zalamea, in Four Great Plays of the Golden Age"
+  ],
+  "englishTranslator": "Gwynne Edwards",
+  "englishEdition": "The Mayor of Zalamea, in Four Great Plays of the Golden Age / Methuen Drama"
+}

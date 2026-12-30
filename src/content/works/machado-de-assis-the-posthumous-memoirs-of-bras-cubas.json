@@ -1,0 +1,54 @@
+{
+  "id": "machado-de-assis-the-posthumous-memoirs-of-bras-cubas",
+  "title": "布拉斯·库巴斯死后回忆录",
+  "authorId": "machado-de-assis",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十九世纪",
+  "country": "巴西",
+  "yearLabel": "1881",
+  "topics": [
+    "死亡",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "死者回顾自己的情史、仕途与发明壮志。",
+  "idea": "免于名誉顾虑的人仍会粉饰自己。",
+  "reason": "极短章节和留白把读者卷进叙述者的恶作剧。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "献辞",
+    "神奇药膏",
+    "末章的账目"
+  ],
+  "originalTitle": "Memórias Póstumas de Brás Cubas",
+  "aliases": [
+    "The Posthumous Memoirs of Brás Cubas"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Memórias Póstumas de Brás Cubas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mem%C3%B3rias+P%C3%B3stumas+de+Br%C3%A1s+Cubas%22+au%3A%22Machado+de+Assis%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Posthumous Memoirs of Brás Cubas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Posthumous+Memoirs+of+Br%C3%A1s+Cubas%22+au%3A%22Flora+Thomson-DeVeaux%22",
+      "detail": "Penguin Classics, The Posthumous Memoirs of Brás Cubas",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Flora Thomson-DeVeaux",
+  "englishEdition": "Penguin Classics, The Posthumous Memoirs of Brás Cubas",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

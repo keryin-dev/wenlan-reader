@@ -1,0 +1,44 @@
+{
+  "id": "zhang-wei-guchuan",
+  "title": "古船",
+  "authorId": "zh-55eaaea7b6",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "家族",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "古船以北方小镇三代人的家族、土地和时代记忆交织成一条长河为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "家族史如何成为理解地方社会变迁的入口？",
+  "reason": "先从比较三代人的土地观与叙事声音入手，再看作品如何把北方小镇三代人的家族、土地和时代记忆交织成一条长河写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "北方小镇三代人的家族、土地和时代记忆交织成一条长河",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 古船",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8F%A4%E8%88%B9%22+au%3A%22%E5%BC%A0%E7%82%9C%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

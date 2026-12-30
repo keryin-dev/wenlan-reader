@@ -1,0 +1,48 @@
+{
+  "id": "yuan-mei-b8277f322d",
+  "title": "子不语",
+  "authorId": "yuan-mei",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "荒诞",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "书生、差役与鬼神打交道，阴间也有人情世故。",
+  "idea": "怪异故事如何容纳日常秩序的裂缝？",
+  "reason": "鬼神也怕麻烦的地方往往最有讽刺意味。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "自序",
+    "奇闻",
+    "冥府"
+  ],
+  "aliases": [
+    "新齐谐"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25245 · 子不語",
+      "url": "https://www.gutenberg.org/ebooks/25245",
+      "detail": "按电子版题名查阅《子不语》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

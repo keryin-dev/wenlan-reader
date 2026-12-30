@@ -1,0 +1,55 @@
+{
+  "id": "enrique-vila-matas-montanos-malady",
+  "title": "蒙塔诺的文学病",
+  "authorId": "enrique-vila-matas",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十至二十一世纪",
+  "country": "西班牙",
+  "yearLabel": "2002",
+  "topics": [
+    "创作",
+    "阅读",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "故事先从停止写作的儿子说起，父亲却不断在来往的路途中用引用和日记把自己改写成别的人。",
+  "idea": "当所有经验都借书里的句子进入记忆时，文本在帮人记住生活，也在覆盖生活。",
+  "reason": "观察书的不同部分如何更换自述者的身份标记，对照此前读到的细节会突然改换来历。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "蒙塔诺的症结",
+    "旅途与日记",
+    "自传真伪"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · El mal de Montano",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+mal+de+Montano%22+au%3A%22Enrique+Vila-Matas%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Montano’s Malady",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Montano%E2%80%99s+Malady%22+au%3A%22Enrique+Vila-Matas%22",
+      "detail": "Montano’s Malady / New Directions, 2007，Jonathan Dunne 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "El mal de Montano",
+  "aliases": [
+    "Montano’s Malady"
+  ],
+  "englishTranslator": "Jonathan Dunne",
+  "englishEdition": "Montano’s Malady / New Directions, 2007"
+}

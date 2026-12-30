@@ -1,0 +1,44 @@
+{
+  "id": "zhao-shuli-liyoucai",
+  "title": "李有才板话",
+  "authorId": "zhao-shuli",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1943",
+  "topics": [
+    "讽刺",
+    "语言",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阎家山的李有才把村中不平事编成顺口的板话。消息从老槐树下传开，搅动了一场选举。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "谁能把众人看见的事说出口，又让它流传下去？",
+  "reason": "把每段板话和它前面的散文叙事对照，看看压成几句韵语之后多出了怎样的判断。",
+  "contents": [
+    "老槐树下",
+    "村里的选举",
+    "板话的流传"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 李有才板话",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9D%8E%E6%9C%89%E6%89%8D%E6%9D%BF%E8%AF%9D%22+au%3A%22%E8%B5%B5%E6%A0%91%E7%90%86%22",
+      "detail": "赵树理中篇小说，按题名检索单行本与作品选。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

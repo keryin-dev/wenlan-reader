@@ -1,0 +1,48 @@
+{
+  "id": "euripides-hippolytus",
+  "title": "Hippolytus",
+  "authorId": "euripides",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前428",
+  "topics": [
+    "欲望",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "王后向乳母吐露秘密，一封信改变王子命运。",
+  "idea": "缄默的誓言能让谎言独占解释权。",
+  "reason": "开头和结尾各有一位女神发言，中间的人只能据残缺信息判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "乳母",
+    "誓言",
+    "书信"
+  ],
+  "originalTitle": "Ἱππόλυτος",
+  "englishTranslator": "Gilbert Murray",
+  "englishEdition": "Project Gutenberg #8418 · Hippolytus; The Bacchae",
+  "chineseTitle": "希波吕托斯",
+  "sources": [
+    {
+      "label": "Project Gutenberg #8418 · Hippolytus; The Bacchae",
+      "url": "https://www.gutenberg.org/ebooks/8418",
+      "detail": "按电子版题名查阅《希波吕托斯》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

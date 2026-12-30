@@ -1,0 +1,55 @@
+{
+  "id": "antoine-de-saint-exupery-the-little-prince",
+  "title": "小王子",
+  "authorId": "antoine-de-saint-exupery",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1943",
+  "topics": [
+    "童真",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "迫降的飞行员在沙漠遇到来自另一颗星球的孩子。",
+  "idea": "建立关系也意味着承担告别。",
+  "reason": "开头看不懂的画与末尾空下来的风景要求两次不同的观看。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "画羊",
+    "狐狸",
+    "水井"
+  ],
+  "originalTitle": "Le Petit Prince",
+  "aliases": [
+    "The Little Prince"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Le Petit Prince",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Le+Petit+Prince%22+au%3A%22Antoine+de+Saint-Exup%C3%A9ry%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Little Prince",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Little+Prince%22+au%3A%22Katherine+Woods%22",
+      "detail": "Reynal & Hitchcock, The Little Prince",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Katherine Woods",
+  "englishEdition": "Reynal & Hitchcock, The Little Prince",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

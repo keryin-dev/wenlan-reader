@@ -1,0 +1,43 @@
+{
+  "id": "sam-selvon-the-lonely-londoners",
+  "title": "The Lonely Londoners",
+  "authorId": "sam-selvon",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "特立尼达和多巴哥",
+  "yearLabel": "1956",
+  "topics": [
+    "迁徙",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "摩西在滑铁卢车站迎接新来的人，教他们在伦敦找住处和工作。",
+  "idea": "同一种城市生活为何既热闹又孤单？",
+  "reason": "叙述者也使用人物的口语，整座城市听起来有了不同的节拍。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "车站",
+    "租屋",
+    "夏季长句"
+  ],
+  "chineseTitle": "孤独的伦敦人",
+  "sources": [
+    {
+      "label": "WorldCat · The Lonely Londoners",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Lonely+Londoners%22+au%3A%22Sam+Selvon%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

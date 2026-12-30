@@ -1,0 +1,55 @@
+{
+  "id": "jorge-luis-borges-el-aleph",
+  "title": "阿莱夫",
+  "authorId": "jorge-luis-borges",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1949",
+  "topics": [
+    "时间",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从不死者的旅途到地下室中的一点，人物遭遇无法容纳的广大世界。",
+  "idea": "语言必须依次叙述同时发生的事。",
+  "reason": "把首篇的无尽生命与末篇的一瞬全景对读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "不死之城",
+    "神学家的争论",
+    "地窖"
+  ],
+  "originalTitle": "El Aleph",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · El Aleph",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+Aleph%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Aleph",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Fictions%22+au%3A%22Jorge+Luis+Borges%22",
+      "detail": "Collected Fictions, Viking, 1998 · The Aleph",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Andrew Hurley",
+  "englishEdition": "Collected Fictions, Viking, 1998 · The Aleph",
+  "aliases": [
+    "The Aleph"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-ec5a8d41b0-460a5a3af8",
+  "title": "病隙碎笔",
+  "authorId": "zh-ec5a8d41b0",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2002",
+  "topics": [
+    "疾病",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者在病中分段记下关于身体、写作、爱情和信仰的思考。",
+  "idea": "人怎样与无法预先解决的困境共处。",
+  "reason": "编号短章不断回来修订同一问题，适合跨章追读一个词。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "身体",
+    "欲望",
+    "写作"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 病隙碎笔",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%97%85%E9%9A%99%E7%A2%8E%E7%AC%94%22+au%3A%22%E5%8F%B2%E9%93%81%E7%94%9F%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

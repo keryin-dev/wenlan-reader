@@ -1,0 +1,56 @@
+{
+  "id": "elsa-morante-arturos-island",
+  "title": "阿图罗的岛",
+  "authorId": "elsa-morante",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1957",
+  "topics": [
+    "成长",
+    "家庭",
+    "理想社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阿图罗在普罗奇达岛上长大，把时常离家的父亲想成英雄。父亲娶来的年轻女子使他开始怀疑原先的故事。",
+  "idea": "对父亲的崇敬帮助孩子度过独处，也妨碍他看见同住的人的真实愿望。",
+  "reason": "读海岸探游时留意男孩在哪些地方会停下，再拿这些边界和他发现的成年人秘密对照。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "岛上的自学与嬉游",
+    "新来的主妇",
+    "离岛前见到父亲"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · L’isola di Arturo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%E2%80%99isola+di+Arturo%22+au%3A%22Elsa+Morante%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Arturo’s Island",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Arturo%E2%80%99s+Island%22+au%3A%22Elsa+Morante%22",
+      "detail": "Arturo’s Island / Liveright, 2019，Ann Goldstein 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "L’isola di Arturo",
+  "aliases": [
+    "阿图罗之岛",
+    "Arturo’s Island"
+  ],
+  "englishTranslator": "Ann Goldstein",
+  "englishEdition": "Arturo’s Island / Liveright, 2019"
+}

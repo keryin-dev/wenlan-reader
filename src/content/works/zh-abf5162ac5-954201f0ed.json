@@ -1,0 +1,43 @@
+{
+  "id": "zh-abf5162ac5-954201f0ed",
+  "title": "故都的秋",
+  "authorId": "zh-abf5162ac5",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1934",
+  "topics": [
+    "秋日",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从院中牵牛花、落蕊和街头对话写北平的秋天。",
+  "idea": "个人趣味如何组织一座城市的颜色与声响？",
+  "reason": "留意作者先挑选花色再挑选声音，秋意是一层层筛出来的。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "小院",
+    "槐蕊",
+    "秋雨"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 达夫游记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%BE%BE%E5%A4%AB%E6%B8%B8%E8%AE%B0%22+au%3A%22%E9%83%81%E8%BE%BE%E5%A4%AB%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

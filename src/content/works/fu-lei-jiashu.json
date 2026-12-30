@@ -1,0 +1,44 @@
+{
+  "id": "fu-lei-jiashu",
+  "title": "傅雷家书",
+  "authorId": "zh-332187d7d0",
+  "form": "essay",
+  "subform": "书信集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现当代",
+  "topics": [
+    "家庭",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "傅雷家书以写给子女的书信谈艺术、做人、学业和远行为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "家书如何在亲密关系中同时承担教育与自我反省？",
+  "reason": "先从比较谈音乐、礼仪和情绪的几类书信入手，再看作品如何把写给子女的书信谈艺术、做人、学业和远行写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "写给子女的书信谈艺术、做人、学业和远行",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 傅雷家书",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%82%85%E9%9B%B7%E5%AE%B6%E4%B9%A6%22+au%3A%22%E5%82%85%E9%9B%B7%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "pasternak-zhivago",
+  "title": "日瓦戈医生",
+  "authorId": "boris-pasternak",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ru",
+  "country": "俄国",
+  "era": "二十世纪",
+  "yearLabel": "1957",
+  "topics": [
+    "战乱",
+    "爱情",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "医生与诗人在革命、内战和迁徙中不断失去家园与亲人。",
+  "idea": "历史巨变如何进入爱情、职业和诗歌的私人尺度？",
+  "reason": "先从革命与内战入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "革命与内战",
+    "拉拉与日瓦戈",
+    "火车迁徙",
+    "诗歌插章"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Доктор Живаго",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80+%D0%96%D0%B8%D0%B2%D0%B0%D0%B3%D0%BE%22+au%3A%22%D0%91%D0%BE%D1%80%D0%B8%D1%81+%D0%9F%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D0%BA%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Доктор Живаго",
+  "aliases": [
+    "Доктор Живаго"
+  ],
+  "englishTranslator": "Max Hayward and Manya Harari",
+  "englishEdition": "Doctor Zhivago, 1958"
+}

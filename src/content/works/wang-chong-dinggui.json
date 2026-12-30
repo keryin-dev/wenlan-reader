@@ -1,0 +1,45 @@
+{
+  "id": "wang-chong-dinggui",
+  "title": "订鬼",
+  "authorId": "zh-80403ef6d7",
+  "form": "essay",
+  "subform": "论说文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "东汉",
+  "yearLabel": "东汉",
+  "topics": [
+    "科学",
+    "信仰",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "王充从鬼的形状、声音和传闻入手，逐项质疑人死为鬼的说法。",
+  "idea": "面对流行传闻，经验和推理如何重新排列证据？",
+  "reason": "先从鬼的形状入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "鬼的形状",
+    "梦与病",
+    "传闻与验证",
+    "气的变化"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 订鬼",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%AE%A2%E9%AC%BC%22+au%3A%22%E7%8E%8B%E5%85%85%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "wilkie-collins-the-woman-in-white",
+  "title": "The Woman in White",
+  "authorId": "wilkie-collins",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1860",
+  "topics": [
+    "女性",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "画师夜遇白衣女子，后来发现她酷似自己的学生。",
+  "idea": "法律文件怎样把活人从身份中剥离？",
+  "reason": "多名证人按接力方式交出叙述权，缺席的那个人最值得追问。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "夜路",
+    "婚书",
+    "墓碑"
+  ],
+  "chineseTitle": "白衣女人",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Woman in White",
+      "url": "https://standardebooks.org/ebooks/wilkie-collins/the-woman-in-white",
+      "detail": "按电子版题名查阅《白衣女人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

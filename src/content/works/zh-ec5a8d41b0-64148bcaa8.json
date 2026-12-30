@@ -1,0 +1,42 @@
+{
+  "id": "zh-ec5a8d41b0-64148bcaa8",
+  "title": "务虚笔记",
+  "authorId": "zh-ec5a8d41b0",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1996",
+  "topics": [
+    "人生",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "写作者将童年记忆分给画家、医生和诗人等数个可能的自己。",
+  "idea": "如果交换处境，人的选择还能否如初？",
+  "reason": "字母代号让同一个童年场景可以重新分配给不同人物。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "写作之夜",
+    "墙",
+    "生日"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 务虚笔记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8A%A1%E8%99%9A%E7%AC%94%E8%AE%B0%22+au%3A%22%E5%8F%B2%E9%93%81%E7%94%9F%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

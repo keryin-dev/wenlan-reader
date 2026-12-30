@@ -1,0 +1,50 @@
+{
+  "id": "yuko-tsushima-child",
+  "title": "寂寞的孩子",
+  "authorId": "yuko-tsushima",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "country": "日本",
+  "era": "二十世纪",
+  "yearLabel": "1978",
+  "topics": [
+    "女性",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "寂寞的孩子以单亲母亲和孩子在城市生活中寻找不稳定的亲密为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "照料关系如何同时带来自由与疲惫？",
+  "reason": "先从把母亲的工作、居所和孩子的游戏并读入手，再看作品如何把单亲母亲和孩子在城市生活中寻找不稳定的亲密写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "单亲母亲和孩子在城市生活中寻找不稳定的亲密",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 寂しい子ども",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%82%E3%81%97%E3%81%84%E5%AD%90%E3%81%A9%E3%82%82%22+au%3A%22Y%C5%ABko+Tsushima%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "寂しい子ども",
+  "aliases": [
+    "寂しい子ども"
+  ],
+  "englishTranslator": "Edward Seidensticker",
+  "englishEdition": "Selected Japanese Fiction"
+}

@@ -16,8 +16,12 @@ test('reading lists and unconfirmed attributions stay out of the initial catalog
   const search = (query, options = {}) => findReferences(index.references, { ...defaultCatalogFilters, query, ...options })
   assert.deepEqual(search('李太白').map(match => match.id), ['li-bai'])
   assert.deepEqual(search('李白').map(match => match.id), ['li-bai'])
-  assert.equal(search('梦游天姥吟留别')[0].title, '梦游天姥吟留别')
-  assert.equal(search('达洛维夫人')[0].id, 'virginia-woolf')
+  assert.equal(search('关山月')[0].title, '关山月')
+  assert.deepEqual(search('梦游天姥吟留别'), [])
+  assert.ok(works.some(work => work.authorId === 'li-bai' && work.title === '梦游天姥吟留别' && work.mode === 'full'))
+  assert.equal(search('普通读者')[0].id, 'virginia-woolf')
+  assert.deepEqual(search('达洛维夫人'), [])
+  assert.ok(catalog.works.some(work => work.authorId === 'virginia-woolf' && work.chineseTitle === '达洛维夫人'))
   assert.equal(search('自信人生二百年')[0].section, 'pending')
   assert.equal(search('七绝.咏蛙')[0].section, 'pending')
   assert.equal(search('毛泽东').find(item => item.section === 'pending').count, 21)
@@ -28,6 +32,17 @@ test('reading lists and unconfirmed attributions stay out of the initial catalog
     assert.deepEqual(search('咏蛙', { mode }), [])
   assert.ok(works.every(work => work.title !== '七绝·咏蛙'))
   assert.ok(index.references.every(author => !author.bio && !author.pending?.some(title => typeof title !== 'string')))
+})
+
+test('deferred titles stay out of works and references while the namesake essay remains searchable', () => {
+  const search = query => findReferences(index.references, { ...defaultCatalogFilters, mode: 'all', query })
+  const titles = works.flatMap(work => [work.title, work.chineseTitle, work.originalTitle, ...(work.aliases || [])])
+  for (const title of ['十个词汇里的中国', '秧歌', '赤地之恋', 'China in Ten Words', 'The Rice-Sprout Song', 'Naked Earth']) {
+    assert.ok(!titles.includes(title), title)
+    assert.deepEqual(search(title), [], title)
+  }
+  assert.deepEqual(search('为人民服务').map(match => [match.id, match.section]), [['mao-ze-dong', 'readingList']])
+  assert.ok(!titles.includes('为人民服务'))
 })
 
 function setupCatalog(context, fetchResource) {

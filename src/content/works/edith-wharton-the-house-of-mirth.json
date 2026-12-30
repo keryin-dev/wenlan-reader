@@ -1,0 +1,45 @@
+{
+  "id": "edith-wharton-the-house-of-mirth",
+  "title": "The House of Mirth",
+  "authorId": "edith-wharton",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1905",
+  "topics": [
+    "财富",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "莉莉在社交季寻找婚姻保障，债务使她越来越依赖他人。",
+  "idea": "美貌作为资本有怎样的期限？",
+  "reason": "第一次火车误点引出的访问在后文被一再重新定价。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "车站",
+    "纸牌",
+    "制帽间"
+  ],
+  "chineseTitle": "欢乐之家",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The House of Mirth",
+      "url": "https://standardebooks.org/ebooks/edith-wharton/the-house-of-mirth",
+      "detail": "按电子版题名查阅《欢乐之家》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

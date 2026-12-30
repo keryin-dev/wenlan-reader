@@ -1,0 +1,43 @@
+{
+  "id": "zh-b585342c3a-874f769456",
+  "title": "流浪地球",
+  "authorId": "zh-b585342c3a",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2000",
+  "topics": [
+    "科学",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "孩子在地球迁往新恒星的漫长计划中长大。",
+  "idea": "人能否对自己无法活到的未来负责？",
+  "reason": "通过学校、家人和天空颜色的改变来测量行星运动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "刹车",
+    "地下城",
+    "远航"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 流浪地球",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%83%22+au%3A%22%E5%88%98%E6%85%88%E6%AC%A3%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-09bf5f87b8-52d7d8e432",
+  "title": "受戒",
+  "authorId": "zh-09bf5f87b8",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1980",
+  "topics": [
+    "童真",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小和尚明海在荸荠庵生活，与小英子一起划船赶集。",
+  "idea": "习俗间隙里长出自然的情意。",
+  "reason": "受戒前后的两段水路让礼仪和人心各有去向。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庵里",
+    "渡口",
+    "芦花荡"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 受戒",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8F%97%E6%88%92%22+au%3A%22%E6%B1%AA%E6%9B%BE%E7%A5%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

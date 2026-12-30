@@ -1,0 +1,56 @@
+{
+  "id": "johann-wolfgang-von-goethe-wilhelm-meister",
+  "title": "威廉·迈斯特的学习时代",
+  "authorId": "johann-wolfgang-von-goethe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1795–1796",
+  "topics": [
+    "成长",
+    "创作",
+    "学习"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "商人家庭的儿子威廉投身戏班，接触不同社会来历的人，一边排剧一边发觉还有旁观者在安排自己的试炼。",
+  "idea": "成长包括学习如何担任角色，也包括发现此前悄悄替自己定下的剧本无须照演。",
+  "reason": "追看威廉排练《哈姆雷特》时的新解释怎样影响他对身边事，体会阅读经验怎样加入情节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "离家参加戏班",
+    "排演哈姆雷特",
+    "学徒生涯再辨认"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Wilhelm Meisters Lehrjahre",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Wilhelm+Meisters+Lehrjahre%22+au%3A%22Johann+Wolfgang+von+Goethe%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Wilhelm Meister’s Apprenticeship",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Wilhelm+Meister%E2%80%99s+Apprenticeship%22+au%3A%22Johann+Wolfgang+von+Goethe%22",
+      "detail": "Wilhelm Meister’s Apprenticeship / Princeton University Press, 1989，Eric A. Blackall 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Wilhelm Meisters Lehrjahre",
+  "aliases": [
+    "威廉·麦斯特的学徒时代",
+    "Wilhelm Meister’s Apprenticeship"
+  ],
+  "englishTranslator": "Eric A. Blackall",
+  "englishEdition": "Wilhelm Meister’s Apprenticeship / Princeton University Press, 1989"
+}

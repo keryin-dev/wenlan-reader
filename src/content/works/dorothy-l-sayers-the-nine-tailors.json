@@ -1,0 +1,43 @@
+{
+  "id": "dorothy-l-sayers-the-nine-tailors",
+  "title": "The Nine Tailors",
+  "authorId": "dorothy-l-sayers",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1934",
+  "topics": [
+    "音乐",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "温西勋爵在洪水威胁下的乡村教堂参与鸣钟，此后发现墓中异状。",
+  "idea": "地方共同体如何保守一个跨年的秘密？",
+  "reason": "钟序与故事的时间组织彼此照应，声音最后成为物证。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "除夕",
+    "墓地",
+    "洪水"
+  ],
+  "chineseTitle": "九曲丧钟",
+  "sources": [
+    {
+      "label": "WorldCat · The Nine Tailors",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Nine+Tailors%22+au%3A%22Dorothy+L.+Sayers%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

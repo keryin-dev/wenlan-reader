@@ -1,0 +1,56 @@
+{
+  "id": "heinrich-boll-the-clown",
+  "title": "小丑之见",
+  "authorId": "heinrich-boll",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1963",
+  "topics": [
+    "信仰",
+    "爱情",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "腿受伤的职业小丑施尼尔回到波恩，打电话找钱和援手，在短短一夜里回想离去的恋人及战后旧友。",
+  "idea": "选择不参与一套体面往来的制度会保住一些话，也可能让求援终于无人愿意听。",
+  "reason": "只跟电话那一条线读，看每个拨出去的号码都使一段恼人的旧事重新有了现在时。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "受伤回家",
+    "打给亲朋",
+    "车站的表演"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Ansichten eines Clowns",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ansichten+eines+Clowns%22+au%3A%22Heinrich+B%C3%B6ll%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Clown",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Clown%22+au%3A%22Heinrich+B%C3%B6ll%22",
+      "detail": "The Clown / Melville House, 2010，Leila Vennewitz 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Ansichten eines Clowns",
+  "aliases": [
+    "小丑",
+    "The Clown"
+  ],
+  "englishTranslator": "Leila Vennewitz",
+  "englishEdition": "The Clown / Melville House, 2010"
+}

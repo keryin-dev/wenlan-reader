@@ -1,0 +1,50 @@
+{
+  "id": "cesar-ghosts",
+  "title": "幽灵",
+  "authorId": "cesar-aira",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "country": "阿根廷",
+  "era": "二十世纪",
+  "yearLabel": "1990",
+  "topics": [
+    "家庭",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "幽灵以一家人在新年夜参观尚未完工的公寓，幽灵与建筑同时出现为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "家庭生活如何在未完成的空间里制造幻觉？",
+  "reason": "先从比较建筑平面、节庆和幽灵的视线入手，再看作品如何把一家人在新年夜参观尚未完工的公寓，幽灵与建筑同时出现写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "一家人在新年夜参观尚未完工的公寓，幽灵与建筑同时出现",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Los fantasmas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Los+fantasmas%22+au%3A%22C%C3%A9sar+Aira%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Los fantasmas",
+  "aliases": [
+    "Los fantasmas"
+  ],
+  "englishTranslator": "Edith Grossman",
+  "englishEdition": "Modern Spanish and Latin American Fiction"
+}

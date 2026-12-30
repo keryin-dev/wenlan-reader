@@ -1,0 +1,76 @@
+{
+  "id": "shijing-feng-yu-zheng",
+  "title": "风雨",
+  "aliases": [
+    "郑风·风雨"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "爱情",
+    "阴晴"
+  ],
+  "mood": "rain",
+  "mode": "full",
+  "summary": "风雨中鸡叫不止，盼望的人终于出现。",
+  "reason": "天地逐章变暗，人的心情却从安定走向欢喜。",
+  "lines": [
+    "风雨凄凄，鸡鸣喈喈。",
+    "既见君子，云胡不夷？",
+    "",
+    "风雨潇潇，鸡鸣胶胶。",
+    "既见君子，云胡不瘳？",
+    "",
+    "风雨如晦，鸡鸣不已。",
+    "既见君子，云胡不喜？"
+  ],
+  "translation": [
+    "风雨凄冷，鸡声相和。",
+    "见到了你，我怎能不安下心来？",
+    "",
+    "风雨潇潇，鸡鸣声声。",
+    "见到了你，我的心病怎能不好？",
+    "",
+    "风雨昏暗如夜，鸡鸣不歇。",
+    "见到了你，我怎能不欢喜？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-feng-yu-zheng-note-1",
+      "line": 1,
+      "quote": "夷",
+      "text": "平静，安定。"
+    },
+    {
+      "id": "shijing-feng-yu-zheng-note-2",
+      "line": 4,
+      "quote": "瘳",
+      "text": "病愈。",
+      "reading": "chōu"
+    },
+    {
+      "id": "shijing-feng-yu-zheng-note-3",
+      "line": 6,
+      "quote": "晦",
+      "text": "昏暗。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 郑风·风雨",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·郑风·风雨》全文，共3章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "karen-seven-gothic",
+  "title": "七个哥特故事",
+  "authorId": "karen-blixen",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "da",
+  "country": "丹麦",
+  "era": "二十世纪",
+  "yearLabel": "1934",
+  "topics": [
+    "爱情",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "七个哥特故事以贵族、旅行者和幽灵在哥特式故事中交换身份与秘密为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "讲故事本身如何成为逃离现实的社交仪式？",
+  "reason": "先从挑选不同叙述者比较其隐瞒方式入手，再看作品如何把贵族、旅行者和幽灵在哥特式故事中交换身份与秘密写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "贵族、旅行者和幽灵在哥特式故事中交换身份与秘密",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Seven Gothic Tales",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Seven+Gothic+Tales%22+au%3A%22Karen+Blixen%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为da，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Seven Gothic Tales",
+  "aliases": [
+    "Seven Gothic Tales"
+  ],
+  "englishTranslator": "Tiina Nunnally",
+  "englishEdition": "Modern Danish Fiction"
+}

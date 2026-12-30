@@ -1,0 +1,57 @@
+{
+  "id": "eca-de-queiros-mandarin-and-stories",
+  "title": "中国官员与其他故事",
+  "authorId": "eca-de-queiros",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十九世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1880起",
+  "topics": [
+    "财富",
+    "伦理",
+    "寓言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "收入英译本的多篇故事体裁各异，同名篇从里斯本小职员可以按铃继承一位遥远文官的财富开始。",
+  "idea": "把受害者摆得越远，选择就越像一桩抽象题目，得到钱以后责任却重新长出具体面目。",
+  "reason": "从铃与信件这样的小物翻查短篇中的因果链，看看愿望靠何种叙述规则变成已经做过的事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "同名篇的铃",
+    "财富的来处",
+    "英译本其余短篇"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · O Mandarim",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Mandarim%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Mandarin and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Mandarin+and+Other+Stories%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "The Mandarin and Other Stories / Dedalus Books, 2009，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "O Mandarim",
+  "aliases": [
+    "文官与其他故事",
+    "The Mandarin and Other Stories"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "The Mandarin and Other Stories / Dedalus Books, 2009",
+  "catalogReason": "collection"
+}

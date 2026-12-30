@@ -1,0 +1,44 @@
+{
+  "id": "ye-shengtao-daocao",
+  "title": "稻草人",
+  "authorId": "zh-d17a220534",
+  "form": "story",
+  "subform": "童话集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现代",
+  "topics": [
+    "社会",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "稻草人以稻草人站在田野里看见农人的困苦、孩子和小动物的命运为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "童话的拟人形式如何承载对社会不公的观察？",
+  "reason": "先从从稻草人的“看见”读到它不能行动的结局入手，再看作品如何把稻草人站在田野里看见农人的困苦、孩子和小动物的命运写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "稻草人站在田野里看见农人的困苦、孩子和小动物的命运",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 稻草人",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A8%BB%E8%8D%89%E4%BA%BA%22+au%3A%22%E5%8F%B6%E5%9C%A3%E9%99%B6%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

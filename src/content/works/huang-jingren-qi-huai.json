@@ -1,0 +1,50 @@
+{
+  "id": "huang-jingren-qi-huai",
+  "title": "绮怀",
+  "authorId": "huang-jingren",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清",
+  "country": "中国",
+  "yearLabel": "清",
+  "topics": [
+    "爱情",
+    "回忆",
+    "失落"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "灯影、笛声、花木与旧游交替出现，追忆的人一次次回到当时未能说破的心事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "绮怀十六首"
+  ],
+  "idea": "回忆一场相遇的人怎样区别当日所见与后来所想？",
+  "reason": "读到第十五首时辨认几个时间词，把诗里的今宵与往昔重新排一遍。",
+  "contents": [
+    "旧游",
+    "夜色与声响",
+    "第十五首",
+    "回望"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 绮怀",
+      "url": "https://zh.wikisource.org/zh-hans/%E7%B6%BA%E6%87%B7",
+      "detail": "黄景仁《两当轩集》所收《绮怀》十六首。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "黄景仁《两当轩集》所收《绮怀》十六首。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "liu-xie-shensi",
+  "title": "神思",
+  "authorId": "zh-7d46064b3d",
+  "form": "essay",
+  "subform": "文论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南朝梁",
+  "yearLabel": "南朝梁",
+  "topics": [
+    "文学批评",
+    "想象",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "《文心雕龙·神思》讨论构思、想象、情感和语言如何在创作中相互启动。",
+  "idea": "文学创作中的想象如何从经验进入语言？",
+  "reason": "先从神思与物游入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "神思与物游",
+    "积学储宝",
+    "情动辞发",
+    "陶钧文思"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 神思",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A5%9E%E6%80%9D%22+au%3A%22%E5%88%98%E5%8B%B0%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

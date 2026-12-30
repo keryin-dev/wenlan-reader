@@ -1,0 +1,55 @@
+{
+  "id": "hermann-hesse-glass-bead-game",
+  "title": "玻璃球游戏",
+  "authorId": "hermann-hesse",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1943",
+  "topics": [
+    "学习",
+    "创作",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "未来的教育团体用玻璃球游戏汇通各门学艺，精于此道的克乃西特开始为学术生活如何对待外部世界操心。",
+  "idea": "知识共同体保存成果所需的边界，也会使它忘记持续供养它的人及各有阻力的现实。",
+  "reason": "将游戏理论的长篇序述同后段他实际教导学生的日子并读，两处的学习并不使用同一把尺子。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "游戏的来历",
+    "教育生涯及来访者",
+    "辞任与最后一课"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Das Glasperlenspiel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Das+Glasperlenspiel%22+au%3A%22Hermann+Hesse%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Glass Bead Game",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Glass+Bead+Game%22+au%3A%22Hermann+Hesse%22",
+      "detail": "The Glass Bead Game / Picador, 2002，Richard Winston、Clara Winston 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Das Glasperlenspiel",
+  "aliases": [
+    "The Glass Bead Game"
+  ],
+  "englishTranslator": "Richard Winston、Clara Winston",
+  "englishEdition": "The Glass Bead Game / Picador, 2002"
+}

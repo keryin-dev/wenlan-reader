@@ -1,0 +1,42 @@
+{
+  "id": "mao-dun-bc2438bf1e",
+  "title": "腐蚀",
+  "authorId": "mao-dun",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1941",
+  "topics": [
+    "罪疚",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "赵惠明用日记记下战时重庆的隐秘工作和内心冲突。",
+  "idea": "一个人怎样在服从中逐渐失去判断。",
+  "reason": "追看她何时改写对旧友的称呼，日记也会替自己遮掩。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "来信",
+    "跟踪",
+    "自问"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 腐蚀",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%85%90%E8%9A%80%22+au%3A%22%E8%8C%85%E7%9B%BE%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

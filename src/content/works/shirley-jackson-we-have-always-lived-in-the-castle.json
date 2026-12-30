@@ -1,0 +1,43 @@
+{
+  "id": "shirley-jackson-we-have-always-lived-in-the-castle",
+  "title": "We Have Always Lived in the Castle",
+  "authorId": "shirley-jackson",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1962",
+  "topics": [
+    "家族",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "姐妹和叔父闭门生活，表兄的到来打破了家规。",
+  "idea": "保护家园和囚禁家人之间的距离有多远？",
+  "reason": "先听梅里凯特如何给物品分类，再看她怎样讲过去的晚餐。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "购物",
+    "糖罐",
+    "来客"
+  ],
+  "chineseTitle": "我们一直住在城堡里",
+  "sources": [
+    {
+      "label": "WorldCat · We Have Always Lived in the Castle",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22We+Have+Always+Lived+in+the+Castle%22+au%3A%22Shirley+Jackson%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

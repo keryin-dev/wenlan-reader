@@ -1,0 +1,43 @@
+{
+  "id": "mo-yan-f856a3495c",
+  "title": "白狗秋千架",
+  "authorId": "mo-yan",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1985",
+  "topics": [
+    "思乡",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "还乡人遇见白狗和旧日伙伴暖，回想秋千上的事故。",
+  "idea": "叙述者有没有勇气面对自己造成的亏欠？",
+  "reason": "现在的问答总被往日画面打断，告白因而迟迟未完。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "白狗",
+    "秋千",
+    "告别"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 白狗秋千架",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BD%E7%8B%97%E7%A7%8B%E5%8D%83%E6%9E%B6%22+au%3A%22%E8%8E%AB%E8%A8%80%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

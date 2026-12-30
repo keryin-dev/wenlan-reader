@@ -1,0 +1,43 @@
+{
+  "id": "arundhati-roy-the-god-of-small-things",
+  "title": "The God of Small Things",
+  "authorId": "arundhati-roy",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1997",
+  "topics": [
+    "童真",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "双胞胎重返旧家，童年那场悲剧逐渐拼合。",
+  "idea": "规定谁能爱谁的秩序也伤害孩子。",
+  "reason": "把儿童误拆的单词同后来重现的物件相连。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "葬礼",
+    "河流",
+    "历史之屋"
+  ],
+  "chineseTitle": "微物之神",
+  "sources": [
+    {
+      "label": "WorldCat · The God of Small Things",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+God+of+Small+Things%22+au%3A%22Arundhati+Roy%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

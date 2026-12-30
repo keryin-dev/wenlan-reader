@@ -1,0 +1,79 @@
+{
+  "id": "shijing-fu-yi",
+  "title": "芣苡",
+  "aliases": [
+    "周南·芣苡",
+    "芣苢"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "劳动",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "采集车前草的歌声，随着手中的收获一步步向前。",
+  "reason": "每次重唱只换一个动词，从零星拾取到用衣襟兜起，动作本身就写出了丰收。",
+  "lines": [
+    "采采芣苡，薄言采之。",
+    "采采芣苡，薄言有之。",
+    "",
+    "采采芣苡，薄言掇之。",
+    "采采芣苡，薄言捋之。",
+    "",
+    "采采芣苡，薄言袺之。",
+    "采采芣苡，薄言襭之。"
+  ],
+  "translation": [
+    "采呀采那车前草，动手来采它。",
+    "采呀采那车前草，采到手里啦。",
+    "",
+    "采呀采那车前草，一点一点拾起来。",
+    "采呀采那车前草，一把一把捋下来。",
+    "",
+    "采呀采那车前草，提起衣襟兜起来。",
+    "采呀采那车前草，掖好衣襟满载归。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-fu-yi-note-1",
+      "line": 0,
+      "quote": "芣苡",
+      "text": "车前草。",
+      "reading": "fú yǐ"
+    },
+    {
+      "id": "shijing-fu-yi-note-2",
+      "line": 6,
+      "quote": "袺",
+      "text": "提起衣襟兜东西。",
+      "reading": "jié"
+    },
+    {
+      "id": "shijing-fu-yi-note-3",
+      "line": 7,
+      "quote": "襭",
+      "text": "把衣襟掖进腰带里兜东西。",
+      "reading": "xié"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 周南·芣苡",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·周南·芣苡》全文，共3章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

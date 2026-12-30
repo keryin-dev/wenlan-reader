@@ -1,0 +1,45 @@
+{
+  "id": "yuan-mei-jimei",
+  "title": "祭妹文",
+  "authorId": "yuan-mei",
+  "form": "essay",
+  "subform": "祭文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清",
+  "yearLabel": "清",
+  "topics": [
+    "亲情",
+    "哀悼",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "袁枚追祭三妹素文，从童年同读、婚姻遭际、病中相守写到葬后无尽的疑问。",
+  "idea": "私人书信般的祭文，怎样把琐碎往事变成无法替代的证词？",
+  "reason": "找出文中反复出现的“汝”与“予”，听叙述者如何在责悔、回忆和问天之间移动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "童年同读",
+    "婚姻遭际",
+    "病中诀别",
+    "羊山祭葬"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 祭妹文",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A5%AD%E5%A6%B9%E6%96%87%22+au%3A%22%E8%A2%81%E6%9E%9A%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

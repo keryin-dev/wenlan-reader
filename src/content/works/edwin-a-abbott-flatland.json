@@ -1,0 +1,46 @@
+{
+  "id": "edwin-a-abbott-flatland",
+  "title": "Flatland",
+  "authorId": "edwin-a-abbott",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1884",
+  "topics": [
+    "科学",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个正方形接待来自三维世界的球体，又想象更高维度。",
+  "idea": "认识的限制如何变成社会规矩？",
+  "reason": "先弄懂平面居民如何辨认彼此，再看叙述者也拒绝他人无法证明的事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "识形",
+    "球体",
+    "第四维"
+  ],
+  "chineseTitle": "平面国",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "Project Gutenberg #201 · Flatland: A Romance of Many Dimensions",
+      "url": "https://www.gutenberg.org/ebooks/201",
+      "detail": "按电子版题名查阅《平面国》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

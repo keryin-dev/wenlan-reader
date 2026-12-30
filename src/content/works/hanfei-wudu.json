@@ -1,0 +1,45 @@
+{
+  "id": "hanfei-wudu",
+  "title": "五蠹",
+  "authorId": "zh-a3c6e29399",
+  "form": "essay",
+  "subform": "政论文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "战国",
+  "yearLabel": "战国",
+  "topics": [
+    "权力",
+    "社会",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "韩非从五类妨害国家治理的人与事写法术、时势和制度，语言锋利而富于反讽。",
+  "idea": "古代经验为何不能直接替代当下的制度判断？",
+  "reason": "先从五蠹分类入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "五蠹分类",
+    "守株待兔",
+    "古今之变",
+    "法术与时势"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 五蠹",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BA%94%E8%A0%B9%22+au%3A%22%E9%9F%A9%E9%9D%9E%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

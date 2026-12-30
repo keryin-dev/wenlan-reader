@@ -1,0 +1,54 @@
+{
+  "id": "friedrich-durrenmatt-the-physicists",
+  "title": "物理学家",
+  "authorId": "friedrich-durrenmatt",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "瑞士",
+  "yearLabel": "1962",
+  "topics": [
+    "科学",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三位自称或假扮物理学家的病人同住疗养院。",
+  "idea": "知识能否被个人的牺牲封存？",
+  "reason": "两幕重复一套调查动作，嫌疑和权力却彻底转向。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "命案",
+    "晚餐",
+    "病历"
+  ],
+  "originalTitle": "Die Physiker",
+  "aliases": [
+    "The Physicists"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die Physiker",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Physiker%22+au%3A%22Friedrich+D%C3%BCrrenmatt%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Physicists",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Physicists%22+au%3A%22James+Kirkup%22",
+      "detail": "The Physicists",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "James Kirkup",
+  "englishEdition": "The Physicists",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "han-kang-human-acts",
+  "title": "少年来了",
+  "authorId": "han-kang",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ko",
+  "era": "二十一世纪",
+  "country": "韩国",
+  "yearLabel": "2014",
+  "topics": [
+    "回忆",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小说围绕光州事件后的死者、家属和幸存者展开，逐步呈现暴力留下的记忆。",
+  "idea": "当官方叙述无法承认痛苦，个人如何保存死者的尊严。",
+  "reason": "第一章里的“你”指向一个少年。往后每换一个讲述者，留意他们记住了少年的哪个动作，又把哪些话留到了多年以后。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "体育馆",
+    "审讯",
+    "悼念"
+  ],
+  "originalTitle": "소년이 온다",
+  "aliases": [
+    "Human Acts"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 소년이 온다",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%EC%86%8C%EB%85%84%EC%9D%B4+%EC%98%A8%EB%8B%A4%22+au%3A%22Han+Kang%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Human Acts",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Human+Acts%22+au%3A%22Deborah+Smith%22",
+      "detail": "Human Acts, Portobello Books, 2016",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Deborah Smith",
+  "englishEdition": "Human Acts, Portobello Books, 2016",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

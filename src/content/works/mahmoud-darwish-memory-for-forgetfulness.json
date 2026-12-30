@@ -1,0 +1,55 @@
+{
+  "id": "mahmoud-darwish-memory-for-forgetfulness",
+  "title": "遗忘的记忆",
+  "authorId": "mahmoud-darwish",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十世纪",
+  "country": "巴勒斯坦",
+  "yearLabel": "1987",
+  "topics": [
+    "战乱",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "被围困的贝鲁特，一名诗人想为自己煮杯咖啡。",
+  "idea": "灾难如何改变最小的生活仪式。",
+  "reason": "从夜到晨的一天里交织着广播、诗句和嗅觉。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "咖啡",
+    "海面",
+    "广播"
+  ],
+  "originalTitle": "ذاكرة للنسيان",
+  "aliases": [
+    "Memory for Forgetfulness"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · ذاكرة للنسيان",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%B0%D8%A7%D9%83%D8%B1%D8%A9+%D9%84%D9%84%D9%86%D8%B3%D9%8A%D8%A7%D9%86%22+au%3A%22Mahmoud+Darwish%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Memory for Forgetfulness",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Memory+for+Forgetfulness%22+au%3A%22Ibrahim+Muhawi%22",
+      "detail": "Memory for Forgetfulness",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Ibrahim Muhawi",
+  "englishEdition": "Memory for Forgetfulness",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

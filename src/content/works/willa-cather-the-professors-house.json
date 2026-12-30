@@ -1,0 +1,45 @@
+{
+  "id": "willa-cather-the-professors-house",
+  "title": "The Professor’s House",
+  "authorId": "willa-cather",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1925",
+  "topics": [
+    "居所",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "历史教授迟迟不肯搬离旧书房，回想已故学生的发现。",
+  "idea": "成就带来的生活怎样挤走了创造的条件？",
+  "reason": "中段突然交给学生自述，旧宅与悬崖遗址彼此映照。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "阁楼",
+    "遗址",
+    "独居"
+  ],
+  "chineseTitle": "教授的房子",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Professor’s House",
+      "url": "https://standardebooks.org/ebooks/willa-cather/the-professors-house",
+      "detail": "按电子版题名查阅《教授的房子》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

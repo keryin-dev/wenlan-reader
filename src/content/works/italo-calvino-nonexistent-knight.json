@@ -1,0 +1,55 @@
+{
+  "id": "italo-calvino-nonexistent-knight",
+  "title": "不存在的骑士",
+  "authorId": "italo-calvino",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1959",
+  "topics": [
+    "身份",
+    "伦理",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "查理大帝麾下有一副靠意志维持的空盔甲，守规矩的骑士和几位年轻同伴追查各自的来历。",
+  "idea": "用严格的自我约束拼成一个身份以后，人仍需接受自己会同不可预料的身体和他人共处。",
+  "reason": "既看战地报名时空甲的说辞，也看抄写这段故事的人何时露面，两种存在都需要文字维持。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "点兵时的空甲",
+    "几段交错的追索",
+    "抄写者与骑士"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il cavaliere inesistente",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+cavaliere+inesistente%22+au%3A%22Italo+Calvino%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Nonexistent Knight and The Cloven Viscount",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Nonexistent+Knight+and+The+Cloven+Viscount%22+au%3A%22Italo+Calvino%22",
+      "detail": "The Nonexistent Knight, in The Nonexistent Knight and The Cloven Viscount / Mariner Books, 1977，Archibald Colquhoun 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il cavaliere inesistente",
+  "aliases": [
+    "The Nonexistent Knight"
+  ],
+  "englishTranslator": "Archibald Colquhoun",
+  "englishEdition": "The Nonexistent Knight, in The Nonexistent Knight and The Cloven Viscount / Mariner Books, 1977"
+}

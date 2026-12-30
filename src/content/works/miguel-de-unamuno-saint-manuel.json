@@ -1,0 +1,57 @@
+{
+  "id": "miguel-de-unamuno-saint-manuel",
+  "title": "圣曼努埃尔·布埃诺，殉道者",
+  "authorId": "miguel-de-unamuno",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1931",
+  "topics": [
+    "信仰",
+    "伦理",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "安赫拉回忆湖畔村庄的神父，尝试说清这位给人坚定信念的人怎样度过自己的疑惑。",
+  "idea": "守护他人的希望与诚实说出自己的疑惑，在村中落到同一个人身上。",
+  "reason": "留意幸存叙述者何时借他人的见证说话，再回看湖与山怎样接住无法明言的部分。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "湖畔村庄",
+    "兄妹的见证",
+    "遗稿与叙述边界"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · San Manuel Bueno, mártir",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22San+Manuel+Bueno%2C+m%C3%A1rtir%22+au%3A%22Miguel+de+Unamuno%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Saint Manuel Bueno, Martyr, in Three Exemplary Novels",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Saint+Manuel+Bueno%2C+Martyr%2C+in+Three+Exemplary+Novels%22+au%3A%22Miguel+de+Unamuno%22",
+      "detail": "Saint Manuel Bueno, Martyr, in Three Exemplary Novels / Princeton University Press, 1989，Anthony Kerrigan 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "San Manuel Bueno, mártir",
+  "aliases": [
+    "圣曼努埃尔·布埃诺",
+    "Saint Manuel Bueno, Martyr, in Three Exemplary Novels"
+  ],
+  "englishTranslator": "Anthony Kerrigan",
+  "englishEdition": "Saint Manuel Bueno, Martyr, in Three Exemplary Novels / Princeton University Press, 1989",
+  "catalogReason": "novella"
+}

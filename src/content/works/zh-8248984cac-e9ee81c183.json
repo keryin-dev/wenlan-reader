@@ -1,0 +1,42 @@
+{
+  "id": "zh-8248984cac-e9ee81c183",
+  "title": "我城",
+  "authorId": "zh-8248984cac",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1975",
+  "topics": [
+    "城市",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阿果离开学校开始工作，和朋友重新认识居住的城市。",
+  "idea": "年轻人怎样为眼前生活发明自己的说法？",
+  "reason": "把短句、插图和街头物件连起来看，城市像第一次被认出来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "找工作",
+    "电话",
+    "街道"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 我城",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%88%91%E5%9F%8E%22+au%3A%22%E8%A5%BF%E8%A5%BF%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "derek-walcott-omeros",
+  "title": "Omeros",
+  "authorId": "derek-walcott",
+  "form": "poetry",
+  "subform": "史诗",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "圣卢西亚",
+  "yearLabel": "1990",
+  "topics": [
+    "航海",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "圣卢西亚渔夫和船工带着荷马史诗中的名字经历竞争、疾病与远行。",
+  "idea": "被殖民的海岸如何重新命名自己的历史？",
+  "reason": "留意渔民修补独木舟的劳动怎样与史诗中的航海相接。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "渔船",
+    "伤口",
+    "跨海"
+  ],
+  "chineseTitle": "奥梅罗斯",
+  "catalogReason": "epic",
+  "sources": [
+    {
+      "label": "WorldCat · Omeros",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Omeros%22+au%3A%22Derek+Walcott%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

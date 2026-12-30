@@ -1,0 +1,43 @@
+{
+  "id": "zh-b585342c3a-231b5b0e88",
+  "title": "乡村教师",
+  "authorId": "zh-b585342c3a",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2001",
+  "topics": [
+    "教育",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "山村教师在生命最后时刻给学生上课，星际文明同时进行筛选。",
+  "idea": "传授知识的影响有多远？",
+  "reason": "课堂与银河的两种尺度在一道看似平常的问题上相接。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "病榻",
+    "星际",
+    "答题"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 乡村教师",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B9%A1%E6%9D%91%E6%95%99%E5%B8%88%22+au%3A%22%E5%88%98%E6%85%88%E6%AC%A3%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

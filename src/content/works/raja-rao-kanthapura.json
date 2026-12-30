@@ -1,0 +1,43 @@
+{
+  "id": "raja-rao-kanthapura",
+  "title": "Kanthapura",
+  "authorId": "raja-rao",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1938",
+  "topics": [
+    "田园",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "老妇讲述甘地运动怎样改变南方山村。",
+  "idea": "民族历史进入地方神话。",
+  "reason": "长句里插入的亲属称谓像一张口述地图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "女神",
+    "纺车",
+    "离村"
+  ],
+  "chineseTitle": "坎塔普拉",
+  "sources": [
+    {
+      "label": "WorldCat · Kanthapura",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kanthapura%22+au%3A%22Raja+Rao%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

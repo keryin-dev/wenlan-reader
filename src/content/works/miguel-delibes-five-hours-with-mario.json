@@ -1,0 +1,55 @@
+{
+  "id": "miguel-delibes-five-hours-with-mario",
+  "title": "与马里奥共度五小时",
+  "authorId": "miguel-delibes",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1966",
+  "topics": [
+    "婚姻",
+    "礼俗",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "妻子卡门在马里奥遗体旁度过五个小时，从丈夫划下的经句开始讲起两人长年的婚姻。",
+  "idea": "只让一个人说话，也能通过指责、引语和回忆呈现对方长期保持的沉默。",
+  "reason": "按她每次引用经句时想到的人来阅读，那些回忆会以极细小的方式动摇她自己的归因。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "守灵",
+    "经句和往事",
+    "夜尽时的发问"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Cinco horas con Mario",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cinco+horas+con+Mario%22+au%3A%22Miguel+Delibes%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Five Hours with Mario",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Five+Hours+with+Mario%22+au%3A%22Miguel+Delibes%22",
+      "detail": "Five Hours with Mario / Columbia University Press, 1988，Frances M. López-Morillas 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Cinco horas con Mario",
+  "aliases": [
+    "Five Hours with Mario"
+  ],
+  "englishTranslator": "Frances M. López-Morillas",
+  "englishEdition": "Five Hours with Mario / Columbia University Press, 1988"
+}

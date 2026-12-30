@@ -1,0 +1,54 @@
+{
+  "id": "natsume-soseki-the-gate",
+  "title": "门",
+  "authorId": "natsume-soseki",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1910",
+  "topics": [
+    "选择",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "宗助和妻子过着节制的生活，听到旧友消息后上山参禅。",
+  "idea": "退守的清静仍会受到旧事打扰。",
+  "reason": "宅门和寺门给沉默划出了不同的边界。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "租屋",
+    "访问",
+    "禅寺"
+  ],
+  "originalTitle": "門",
+  "aliases": [
+    "The Gate"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 門",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%96%80%22+au%3A%22Natsume+S%C5%8Dseki%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Gate",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Gate%22+au%3A%22William+F.+Sibley%22",
+      "detail": "The Gate, New York Review Books",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "William F. Sibley",
+  "englishEdition": "The Gate, New York Review Books",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

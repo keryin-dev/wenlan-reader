@@ -1,0 +1,55 @@
+{
+  "id": "alberto-moravia-the-conformist",
+  "title": "顺从者",
+  "authorId": "alberto-moravia",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1951",
+  "topics": [
+    "身份",
+    "权力",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马尔切洛一心过上和旁人一样的生活，成婚后接受任务去巴黎找已流亡的昔日老师。",
+  "idea": "渴望正常生活可以促成一次次顺从，直至当事人将他人命运当作自己的合格证明。",
+  "reason": "看他在童年和结婚前后怎样概括自己的过去，任务为何能被说成一次普通拜访。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "童年事件",
+    "婚姻与巴黎任务",
+    "政治变局"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il conformista",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+conformista%22+au%3A%22Alberto+Moravia%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Conformist",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Conformist%22+au%3A%22Alberto+Moravia%22",
+      "detail": "The Conformist / Steerforth Press, 1999，Tami Calliope 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il conformista",
+  "aliases": [
+    "The Conformist"
+  ],
+  "englishTranslator": "Tami Calliope",
+  "englishEdition": "The Conformist / Steerforth Press, 1999"
+}

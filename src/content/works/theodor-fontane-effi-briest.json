@@ -1,0 +1,52 @@
+{
+  "id": "theodor-fontane-effi-briest",
+  "title": "艾菲·布里斯特",
+  "authorId": "theodor-fontane",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1895",
+  "topics": [
+    "婚姻",
+    "女性",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少女艾菲嫁给年长官员后住进海边小城，多年以后偶然被发现的旧信又让各家重订关系。",
+  "idea": "有些人私下已不把陈年过失当回事，仍因想象旁人的眼光而执行伤人的礼俗。",
+  "reason": "先从艾菲家院内的秋千读起，再追后来几次门槛前的停留，意愿如何表现在动作里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "在父母家定婚",
+    "海边小城与旧信",
+    "关系改变后回家"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Effi Briest",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Effi+Briest%22+au%3A%22Theodor+Fontane%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Effi Briest",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Effi+Briest%22+au%3A%22Theodor+Fontane%22",
+      "detail": "Effi Briest / Penguin Classics, 2000，Hugh Rorrison、Helen Chambers 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Effi Briest",
+  "englishTranslator": "Hugh Rorrison、Helen Chambers",
+  "englishEdition": "Effi Briest / Penguin Classics, 2000"
+}

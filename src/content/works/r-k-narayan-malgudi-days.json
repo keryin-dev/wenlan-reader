@@ -1,0 +1,44 @@
+{
+  "id": "r-k-narayan-malgudi-days",
+  "title": "Malgudi Days",
+  "authorId": "r-k-narayan",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1943",
+  "topics": [
+    "城市",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "占星人、邮差与商贩轮流讲出小城奇遇。",
+  "idea": "谋生也靠揣摩人心。",
+  "reason": "职业在每篇都给人物划出不同的观察范围。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "路边摊",
+    "邮差",
+    "小店"
+  ],
+  "chineseTitle": "马尔古迪的日子",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Malgudi Days",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Malgudi+Days%22+au%3A%22R.+K.+Narayan%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

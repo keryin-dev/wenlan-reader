@@ -1,0 +1,44 @@
+{
+  "id": "wang-xiaobo-huangjin",
+  "title": "黄金时代",
+  "authorId": "wang-xiaobo",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1990年代",
+  "topics": [
+    "自由",
+    "语言",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "王二回忆在云南插队时与陈清扬的交往，两人反复被要求写出自己的经历。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "当一个人必须把私事写给别人审阅，谁有权决定故事的意义？",
+  "reason": "把交代材料与多年后的讲述并读，留意同一件事如何因读者的不同而改写。",
+  "contents": [
+    "农场相识",
+    "交代材料",
+    "多年后重逢"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "馆藏检索 · 黄金时代",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%BB%84%E9%87%91%E6%97%B6%E4%BB%A3%22+au%3A%22%E7%8E%8B%E5%B0%8F%E6%B3%A2%22",
+      "detail": "据时代三部曲第一部所收同名中篇列目。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

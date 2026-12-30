@@ -1,0 +1,45 @@
+{
+  "id": "jack-london-white-fang",
+  "title": "White Fang",
+  "authorId": "jack-london",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1906",
+  "topics": [
+    "自然",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一头狼犬从荒野进入人的营地，学习信任。",
+  "idea": "生物习性会怎样被对待它的方式改变？",
+  "reason": "与《野性的呼唤》反向阅读，观察接近人与离开人的两条路。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "洞穴",
+    "营地",
+    "南方"
+  ],
+  "chineseTitle": "白牙",
+  "sources": [
+    {
+      "label": "Standard Ebooks · White Fang",
+      "url": "https://standardebooks.org/ebooks/jack-london/white-fang",
+      "detail": "按电子版题名查阅《白牙》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

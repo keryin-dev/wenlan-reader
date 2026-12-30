@@ -1,0 +1,45 @@
+{
+  "id": "cao-zhi-baima",
+  "title": "白马篇",
+  "authorId": "cao-zhi",
+  "form": "poetry",
+  "subform": "乐府诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "曹魏",
+  "yearLabel": "曹魏",
+  "topics": [
+    "家国",
+    "侠义",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "白马游侠从西北驰骋、精于骑射写到投身国难、视死如归。",
+  "idea": "个人的勇武怎样被放入国家危难与家庭牵挂之间？",
+  "reason": "把中段的骑射动作与末尾的“父母且不顾”对照，观察英雄形象的代价。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "白马驰骋",
+    "弓矢骑射",
+    "边城警急",
+    "捐躯赴难"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 白马篇",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BD%E9%A9%AC%E7%AF%87%22+au%3A%22%E6%9B%B9%E6%A4%8D%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

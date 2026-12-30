@@ -1,0 +1,55 @@
+{
+  "id": "clarice-lispector-family-ties",
+  "title": "家庭纽带",
+  "authorId": "clarice-lispector",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1960",
+  "topics": [
+    "家庭",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "主妇、母亲和女儿在出行或聚会中短暂偏离原来的角色。",
+  "idea": "生活惯例也有令人安心的力量。",
+  "reason": "《爱》中盲人嚼口香糖的动作就足以搅乱一天。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "电车",
+    "植物园",
+    "生日宴"
+  ],
+  "originalTitle": "Laços de família",
+  "aliases": [
+    "Family Ties"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Laços de família",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La%C3%A7os+de+fam%C3%ADlia%22+au%3A%22Clarice+Lispector%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Family Ties",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Family+Ties%22+au%3A%22Giovanni+Pontiero%22",
+      "detail": "Family Ties",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Giovanni Pontiero",
+  "englishEdition": "Family Ties",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

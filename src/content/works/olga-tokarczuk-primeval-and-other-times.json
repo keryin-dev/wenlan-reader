@@ -1,0 +1,54 @@
+{
+  "id": "olga-tokarczuk-primeval-and-other-times",
+  "title": "太古和其他的时间",
+  "authorId": "olga-tokarczuk",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1996",
+  "topics": [
+    "田园",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小村里几代人经历两场战争，磨豆机和果园也分得篇章。",
+  "idea": "不同生命拥有不同尺度的时间。",
+  "reason": "轮到器物做主角时，人的寿命忽然显得很短。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "四界",
+    "磨豆机",
+    "游戏"
+  ],
+  "originalTitle": "Prawiek i inne czasy",
+  "aliases": [
+    "Primeval and Other Times"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Prawiek i inne czasy",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Prawiek+i+inne+czasy%22+au%3A%22Olga+Tokarczuk%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Primeval and Other Times",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Primeval+and+Other+Times%22+au%3A%22Antonia+Lloyd-Jones%22",
+      "detail": "Primeval and Other Times",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Antonia Lloyd-Jones",
+  "englishEdition": "Primeval and Other Times",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

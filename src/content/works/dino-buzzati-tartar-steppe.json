@@ -1,0 +1,56 @@
+{
+  "id": "dino-buzzati-tartar-steppe",
+  "title": "鞑靼荒漠",
+  "authorId": "dino-buzzati",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1940",
+  "topics": [
+    "时间",
+    "孤独",
+    "名声"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻军官德罗戈到边境堡垒报到，原想尽快离职，却把全部年岁寄托在终于有所作为的一天。",
+  "idea": "期待未来的紧迫感有时能使人无限推迟当下的选择。",
+  "reason": "读完初抵要塞的路线再看中段休假回城，熟悉和陌生究竟来自地方还是岁月。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "初到堡垒",
+    "望远镜与北方空地",
+    "等待后来怎样结束"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il deserto dei Tartari",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+deserto+dei+Tartari%22+au%3A%22Dino+Buzzati%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Tartar Steppe",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Tartar+Steppe%22+au%3A%22Dino+Buzzati%22",
+      "detail": "The Tartar Steppe / David R. Godine, 1985，Stuart C. Hood 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il deserto dei Tartari",
+  "aliases": [
+    "鞑靼人沙漠",
+    "The Tartar Steppe"
+  ],
+  "englishTranslator": "Stuart C. Hood",
+  "englishEdition": "The Tartar Steppe / David R. Godine, 1985"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "stanisaw-lem-solaris",
+  "title": "索拉里斯星",
+  "authorId": "stanisaw-lem",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1961",
+  "topics": [
+    "科学",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "心理学家抵达空间站，遇见来自自己往事的访客。",
+  "idea": "接触异类时人类在寻找谁？",
+  "reason": "厚重的研究史与卧室里的私密恐惧彼此质询。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海洋",
+    "访客",
+    "图书馆"
+  ],
+  "originalTitle": "Solaris",
+  "sources": [
+    {
+      "label": "WorldCat · Solaris",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Solaris%22+au%3A%22Stanis%C5%82aw+Lem%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Solaris",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Solaris%22+au%3A%22Bill+Johnston%22",
+      "detail": "Solaris, 2011",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Bill Johnston",
+  "englishEdition": "Solaris, 2011",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

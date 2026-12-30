@@ -1,0 +1,56 @@
+{
+  "id": "alessandro-manzoni-the-betrothed",
+  "title": "约婚夫妇",
+  "authorId": "alessandro-manzoni",
+  "form": "novel",
+  "subform": "历史小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十九世纪",
+  "country": "意大利",
+  "yearLabel": "1827",
+  "topics": [
+    "婚姻",
+    "历史",
+    "疾病"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "村民伦佐与露琪娅的婚事被地方恶霸阻挠，两人在战事、饥荒和瘟疫中一再失散。",
+  "idea": "法律规定和村民可实际依靠的保护并不相同，危机把这种距离显得更清楚。",
+  "reason": "比较婚礼受阻和米兰粮食暴动的两段，两种规模的恐慌都有具体的口耳之路。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "推迟的婚礼",
+    "米兰的面包与瘟疫",
+    "两人再相见"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · I promessi sposi",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22I+promessi+sposi%22+au%3A%22Alessandro+Manzoni%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Betrothed",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Betrothed%22+au%3A%22Alessandro+Manzoni%22",
+      "detail": "The Betrothed / Penguin Classics, 1972，Bruce Penman 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "I promessi sposi",
+  "aliases": [
+    "订婚夫妇",
+    "The Betrothed"
+  ],
+  "englishTranslator": "Bruce Penman",
+  "englishEdition": "The Betrothed / Penguin Classics, 1972"
+}

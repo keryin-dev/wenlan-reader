@@ -1,0 +1,44 @@
+{
+  "id": "kate-chopin-the-story-of-an-hour",
+  "title": "The Story of an Hour",
+  "authorId": "kate-chopin",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1894",
+  "topics": [
+    "女性",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "得知丈夫死讯的女人独自走进房间。",
+  "idea": "悲痛可以与突然获得的自由同时出现。",
+  "reason": "窗外的春景比最后的医学解释更早告诉读者她的感受。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "楼梯",
+    "窗口",
+    "门锁"
+  ],
+  "chineseTitle": "一小时的故事",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Complete Works of Kate Chopin",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Complete+Works+of+Kate+Chopin%22+au%3A%22Kate+Chopin%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

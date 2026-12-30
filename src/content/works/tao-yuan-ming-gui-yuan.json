@@ -1,0 +1,51 @@
+{
+  "id": "tao-yuan-ming-gui-yuan",
+  "title": "归园田居",
+  "authorId": "tao-yuan-ming",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东晋",
+  "country": "中国",
+  "yearLabel": "东晋",
+  "topics": [
+    "田园",
+    "归隐",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗人归田后写居处、邻里、耕作、荒村和归来的欢饮。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "归园田居五首"
+  ],
+  "idea": "离开仕途之后，日常生活怎样重新获得秩序？",
+  "reason": "把第一首的规划与第三首的收成对照，第四首再让人看到村舍终将变成什么。",
+  "contents": [
+    "少无适俗韵",
+    "野外罕人事",
+    "种豆南山下",
+    "久去山泽游",
+    "怅恨独策还"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 归园田居",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%AD%B8%E5%9C%92%E7%94%B0%E5%B1%85",
+      "detail": "陶渊明《归园田居》按通行五首本列篇，别本所附第六首归属有异议。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "陶渊明《归园田居》按通行五首本列篇，别本所附第六首归属有异议。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

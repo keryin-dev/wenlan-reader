@@ -1,0 +1,54 @@
+{
+  "id": "ousmane-sembene-gods-bits-of-wood",
+  "title": "上帝的儿女",
+  "authorId": "ousmane-sembene",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "塞内加尔",
+  "yearLabel": "1960",
+  "topics": [
+    "劳动",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "达喀尔至尼日尔铁路沿线的家庭一同经历罢工。",
+  "idea": "集体行动也会改变家中谁能做决定。",
+  "reason": "叙事沿铁路线切换城市，后半程由步行妇女改写地理。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "铁路",
+    "断粮",
+    "长征"
+  ],
+  "originalTitle": "Les Bouts de bois de Dieu",
+  "aliases": [
+    "God’s Bits of Wood"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Les Bouts de bois de Dieu",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Les+Bouts+de+bois+de+Dieu%22+au%3A%22Ousmane+Semb%C3%A8ne%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · God’s Bits of Wood",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22God%E2%80%99s+Bits+of+Wood%22+au%3A%22Francis+Price%22",
+      "detail": "God’s Bits of Wood",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Francis Price",
+  "englishEdition": "God’s Bits of Wood",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

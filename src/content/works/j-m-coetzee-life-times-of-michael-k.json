@@ -1,0 +1,43 @@
+{
+  "id": "j-m-coetzee-life-times-of-michael-k",
+  "title": "Life & Times of Michael K",
+  "authorId": "j-m-coetzee",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1983",
+  "topics": [
+    "战乱",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "园丁推车送母亲回乡，随后在荒废农场种瓜。",
+  "idea": "生命所需的最小空间仍可能遭到征用。",
+  "reason": "医生接过叙述后，读者才发现园丁拒绝讲述的分量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "手推车",
+    "瓜地",
+    "营地"
+  ],
+  "chineseTitle": "迈克尔·K的生活和时代",
+  "sources": [
+    {
+      "label": "WorldCat · Life & Times of Michael K",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Life+%26+Times+of+Michael+K%22+au%3A%22J.+M.+Coetzee%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

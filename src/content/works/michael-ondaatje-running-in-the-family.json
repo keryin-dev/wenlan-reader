@@ -1,0 +1,44 @@
+{
+  "id": "michael-ondaatje-running-in-the-family",
+  "title": "Running in the Family",
+  "authorId": "michael-ondaatje",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "加拿大",
+  "yearLabel": "1982",
+  "topics": [
+    "家族",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者回到斯里兰卡，凭照片、旅途和亲族闲谈拼出父母的青春。",
+  "idea": "接受记忆中的夸张，能否更接近一段家史？",
+  "reason": "诗、照片与笑话并列，每种材料都纠正另一种材料的自信。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "照片",
+    "火车",
+    "父亲"
+  ],
+  "chineseTitle": "家中遗事",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · Running in the Family",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Running+in+the+Family%22+au%3A%22Michael+Ondaatje%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

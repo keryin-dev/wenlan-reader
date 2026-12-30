@@ -1,0 +1,45 @@
+{
+  "id": "tan-twan-gift-rain",
+  "title": "The Gift of Rain",
+  "authorId": "tan-twan-eng",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "en",
+  "country": "马来西亚",
+  "era": "二十一世纪",
+  "yearLabel": "2007",
+  "topics": [
+    "战乱",
+    "家庭",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "槟城青年与日本外交官的友谊在二战占领期间转为背叛和道德困境。",
+  "idea": "跨文化友谊在战争暴力中如何转为伦理负担？",
+  "reason": "先从Penang入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Penang",
+    "friendship",
+    "occupation",
+    "betrayal"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · The Gift of Rain",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Gift+of+Rain%22+au%3A%22Tan+Twan+Eng%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

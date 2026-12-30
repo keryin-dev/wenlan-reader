@@ -1,0 +1,55 @@
+{
+  "id": "naguib-mahfouz-the-thief-and-the-dogs",
+  "title": "小偷与狗",
+  "authorId": "naguib-mahfouz",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十世纪",
+  "country": "埃及",
+  "yearLabel": "1961",
+  "topics": [
+    "复仇",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "赛义德出狱后找寻背弃自己的人。",
+  "idea": "拒绝承认时间过去会使复仇失准。",
+  "reason": "第三人称不断滑进人物的自语，街上的动静也带上猜忌。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "出狱",
+    "旧友",
+    "墓地"
+  ],
+  "originalTitle": "اللص والكلاب",
+  "aliases": [
+    "The Thief and the Dogs"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · اللص والكلاب",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%A7%D9%84%D9%84%D8%B5+%D9%88%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%A8%22+au%3A%22Naguib+Mahfouz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Thief and the Dogs",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Thief+and+the+Dogs%22+au%3A%22Naguib+Mahfouz%22",
+      "detail": "The Thief and the Dogs",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Trevor Le Gassick、M. M. Badawi",
+  "englishEdition": "The Thief and the Dogs",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

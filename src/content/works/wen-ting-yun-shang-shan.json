@@ -1,0 +1,76 @@
+{
+  "id": "wen-ting-yun-shang-shan",
+  "title": "商山早行",
+  "authorId": "wen-ting-yun",
+  "form": "poetry",
+  "subform": "五言律诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "羁旅",
+    "思乡",
+    "梦境"
+  ],
+  "mood": "moon",
+  "mode": "full",
+  "summary": "旅客趁月色出发，看见山路的霜和驿墙的花，想起故园之梦。",
+  "lines": [
+    "晨起动征铎，",
+    "客行悲故乡。",
+    "鸡声茅店月，",
+    "人迹板桥霜。",
+    "槲叶落山路，",
+    "枳花明驿墙。",
+    "因思杜陵梦，",
+    "凫雁满回塘。"
+  ],
+  "translation": [
+    "清晨上路，车马的铃响了，",
+    "作客远行，想起故乡便伤心。",
+    "鸡鸣声里，月亮还挂在茅店上，",
+    "板桥白霜上已经有了脚印。",
+    "槲叶飘落山路，",
+    "枳花照亮驿站的墙。",
+    "于是想起梦中的杜陵，",
+    "野鸭和雁满布曲折的池塘。"
+  ],
+  "notes": [
+    {
+      "id": "wen-ting-yun-shang-shan-note-1",
+      "line": 4,
+      "quote": "槲",
+      "text": "落叶乔木，枯叶常经冬不落。",
+      "reading": "hú"
+    },
+    {
+      "id": "wen-ting-yun-shang-shan-note-2",
+      "line": 5,
+      "quote": "枳",
+      "text": "白花灌木或小乔木。",
+      "reading": "zhǐ"
+    },
+    {
+      "id": "wen-ting-yun-shang-shan-note-3",
+      "line": 7,
+      "quote": "凫雁",
+      "text": "野鸭和雁。",
+      "reading": "fú yàn"
+    }
+  ],
+  "reason": "试在颔联找一个动词，再听四个名词之间如何生出先后与远近。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 商山早行",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%95%86%E5%B1%B1%E6%97%A9%E8%A1%8C",
+      "detail": "温庭筠《商山早行》，见《全唐诗》温庭筠卷。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

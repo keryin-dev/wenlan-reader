@@ -1,0 +1,56 @@
+{
+  "id": "carmen-martin-gaite-behind-the-curtains",
+  "title": "窗帘背后",
+  "authorId": "carmen-martin-gaite",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1958",
+  "topics": [
+    "女性",
+    "教育",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个新来的教师在省城任教，多位年轻女性在教室、舞会与窗前讨论各自能不能另有前程。",
+  "idea": "女性的日常被出门时间和往来对象划出边界，学习和写作提供了重新测量这些边界的办法。",
+  "reason": "对照娜塔莉娅的手记和来任教者的观察，他们所看见的城镇并不重合。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "教师到来",
+    "日记与来往",
+    "能否外出求学"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Entre visillos",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Entre+visillos%22+au%3A%22Carmen+Mart%C3%ADn+Gaite%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Behind the Curtains",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Behind+the+Curtains%22+au%3A%22Carmen+Mart%C3%ADn+Gaite%22",
+      "detail": "Behind the Curtains / Columbia University Press, 1990，Frances M. López-Morillas 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Entre visillos",
+  "aliases": [
+    "窗帘之间",
+    "Behind the Curtains"
+  ],
+  "englishTranslator": "Frances M. López-Morillas",
+  "englishEdition": "Behind the Curtains / Columbia University Press, 1990"
+}

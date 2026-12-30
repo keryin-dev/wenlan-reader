@@ -1,0 +1,57 @@
+{
+  "id": "e-t-a-hoffmann-the-golden-pot",
+  "title": "金罐",
+  "authorId": "e-t-a-hoffmann",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1814",
+  "topics": [
+    "想象",
+    "城市",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "德累斯顿学生安塞尔穆斯听见枝叶间的声音，受雇抄写一批手稿后，现实与另一种生活逐渐叠在一起。",
+  "idea": "保持对日常精细差异的感觉，可能把一个人引到与旁人公认的出息不同的地方。",
+  "reason": "对照破篮子、墨水和玻璃瓶三样东西的出现，熟悉的器物被不同人物看成了不同的现场。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "树下传来的声音",
+    "档案馆抄写",
+    "升迁或另一个世界"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Der goldne Topf",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+goldne+Topf%22+au%3A%22E.+T.+A.+Hoffmann%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Golden Pot and Other Tales",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Golden+Pot+and+Other+Tales%22+au%3A%22E.+T.+A.+Hoffmann%22",
+      "detail": "The Golden Pot, in The Golden Pot and Other Tales / Oxford World’s Classics, 2009，Ritchie Robertson 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Der goldne Topf",
+  "aliases": [
+    "金壶",
+    "The Golden Pot"
+  ],
+  "englishTranslator": "Ritchie Robertson",
+  "englishEdition": "The Golden Pot, in The Golden Pot and Other Tales / Oxford World’s Classics, 2009",
+  "catalogReason": "novella"
+}

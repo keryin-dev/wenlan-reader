@@ -1,0 +1,56 @@
+{
+  "id": "giorgio-bassani-gold-rimmed-spectacles",
+  "title": "金丝眼镜",
+  "authorId": "giorgio-bassani",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1958",
+  "topics": [
+    "族群",
+    "孤独",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "费拉拉一位曾受礼遇的医生逐渐被闲谈孤立，同他一道乘车的年轻犹太叙述者回想这一变化。",
+  "idea": "被认为守规矩并不能保障一个人在小城的地位，曾热心接纳的人也可能迅速参与流言。",
+  "reason": "把一次列车谈话与夏日海滩的相遇放在一起，空间开阔后排斥反而有了更多旁观者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "医生和小城名望",
+    "同一列火车",
+    "海滩与新法令"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Gli occhiali d’oro",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Gli+occhiali+d%E2%80%99oro%22+au%3A%22Giorgio+Bassani%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Novel of Ferrara",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Novel+of+Ferrara%22+au%3A%22Giorgio+Bassani%22",
+      "detail": "The Gold-Rimmed Spectacles, in The Novel of Ferrara / W. W. Norton, 2018，Jamie McKendrick 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Gli occhiali d’oro",
+  "aliases": [
+    "The Gold-Rimmed Spectacles"
+  ],
+  "englishTranslator": "Jamie McKendrick",
+  "englishEdition": "The Gold-Rimmed Spectacles, in The Novel of Ferrara / W. W. Norton, 2018",
+  "catalogReason": "novella"
+}

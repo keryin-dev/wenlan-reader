@@ -1,0 +1,43 @@
+{
+  "id": "zh-f931b3e205-a5a1b36991",
+  "title": "干校六记",
+  "authorId": "zh-f931b3e205",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1981",
+  "topics": [
+    "劳动",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者在劳动、种菜、读信的小事中记录干校岁月。",
+  "idea": "人在生活失去把握时怎样继续关心他人？",
+  "reason": "对照《学圃记闲》与《小趋记情》，空间的远近决定了相见的难易。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "学圃",
+    "探望",
+    "小狗"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 干校六记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B9%B2%E6%A0%A1%E5%85%AD%E8%AE%B0%22+au%3A%22%E6%9D%A8%E7%BB%9B%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

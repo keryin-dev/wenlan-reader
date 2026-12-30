@@ -1,0 +1,55 @@
+{
+  "id": "hans-christian-andersen-the-snow-queen",
+  "title": "白雪皇后",
+  "authorId": "hans-christian-andersen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "da",
+  "era": "十九世纪",
+  "country": "丹麦",
+  "yearLabel": "1844",
+  "topics": [
+    "友情",
+    "雪"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "格尔达远行寻找被冰雪带走的小伙伴。",
+  "idea": "友情要在记忆受损时重新建立。",
+  "reason": "七个故事中的花园和冰宫都在诱人停留。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "镜片",
+    "强盗女孩",
+    "冰宫"
+  ],
+  "originalTitle": "Snedronningen",
+  "aliases": [
+    "The Snow Queen"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Snedronningen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Snedronningen%22+au%3A%22Hans+Christian+Andersen%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Snow Queen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Snow+Queen%22+au%3A%22Tiina+Nunnally%22",
+      "detail": "Fairy Tales, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Tiina Nunnally",
+  "englishEdition": "Fairy Tales, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

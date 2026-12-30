@@ -1,0 +1,43 @@
+{
+  "id": "chimamanda-ngozi-adichie-half-of-a-yellow-sun",
+  "title": "Half of a Yellow Sun",
+  "authorId": "chimamanda-ngozi-adichie",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "尼日利亚",
+  "yearLabel": "2006",
+  "topics": [
+    "战乱",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "双胞胎姐妹、家仆和英国作家卷入比夫拉战争。",
+  "idea": "写下苦难的资格关乎见证和位置。",
+  "reason": "书中之书的署名改变了读者对叙述中心的判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "六十年代初",
+    "战地",
+    "书稿"
+  ],
+  "chineseTitle": "半轮黄日",
+  "sources": [
+    {
+      "label": "WorldCat · Half of a Yellow Sun",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Half+of+a+Yellow+Sun%22+au%3A%22Chimamanda+Ngozi+Adichie%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

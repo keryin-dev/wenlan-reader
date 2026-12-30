@@ -1,0 +1,50 @@
+{
+  "id": "tao-yuan-ming-yin-jiu",
+  "title": "饮酒",
+  "authorId": "tao-yuan-ming",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "东晋",
+  "country": "中国",
+  "yearLabel": "东晋",
+  "topics": [
+    "饮酒",
+    "哲思",
+    "归隐"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小序说酒后题诗，二十首中既有东篱采菊，也有访客劝仕、穷居读书与历史兴亡。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "饮酒二十首"
+  ],
+  "idea": "独处的人怎样同他所处的时代交谈？",
+  "reason": "在著名的第五首之后接读第九首，听田父来访时诗人如何当面解释自己的选择。",
+  "contents": [
+    "小序",
+    "结庐在人境",
+    "清晨闻叩门",
+    "羲农去我久"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 饮酒",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2692638",
+      "detail": "陶渊明《饮酒二十首》并序，按传本次序读。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "陶渊明《饮酒二十首》并序，按传本次序读。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

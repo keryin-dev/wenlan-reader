@@ -1,0 +1,45 @@
+{
+  "id": "kate-chopin-the-awakening",
+  "title": "The Awakening",
+  "authorId": "kate-chopin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1899",
+  "topics": [
+    "女性",
+    "航海"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "埃德娜在海边学会游泳，回城后试着重新安排生活。",
+  "idea": "一个人要怎样拥有自己的身体与时间？",
+  "reason": "每次听见海声时她的处境都有变化。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海湾",
+    "画室",
+    "海岸"
+  ],
+  "chineseTitle": "觉醒",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Awakening",
+      "url": "https://standardebooks.org/ebooks/kate-chopin/the-awakening",
+      "detail": "按电子版题名查阅《觉醒》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

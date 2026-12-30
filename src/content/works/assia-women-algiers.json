@@ -1,0 +1,51 @@
+{
+  "id": "assia-women-algiers",
+  "title": "Women of Algiers in Their Apartment",
+  "authorId": "assia-djebar",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "country": "阿尔及利亚",
+  "era": "二十世纪",
+  "yearLabel": "1980",
+  "topics": [
+    "女性",
+    "历史",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阿尔及利亚女性在殖民历史与独立后的城市生活中讲述身体、家庭和公共记忆。",
+  "idea": "谁能讲述战争和独立后女性的经验？",
+  "reason": "先从colonial history入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "colonial history",
+    "city women",
+    "body",
+    "memory"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Femmes d’Alger dans leur appartement",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Femmes+d%E2%80%99Alger+dans+leur+appartement%22+au%3A%22Assia+Djebar%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Femmes d’Alger dans leur appartement",
+  "aliases": [
+    "Femmes d’Alger dans leur appartement"
+  ],
+  "englishTranslator": "Marjolijn de Jager",
+  "englishEdition": "Women of Algiers in Their Apartment, 1992"
+}

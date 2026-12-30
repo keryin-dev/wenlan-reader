@@ -1,0 +1,55 @@
+{
+  "id": "sadegh-hedayat-the-blind-owl",
+  "title": "盲猫头鹰",
+  "authorId": "sadegh-hedayat",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "fa",
+  "era": "二十世纪",
+  "country": "伊朗",
+  "yearLabel": "1936",
+  "topics": [
+    "梦境",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "画笔盒的男子向墙上自己的影子倾诉一次相遇。",
+  "idea": "孤独怎样扰乱叙述的时间和身份。",
+  "reason": "柏树、老者与花朵在两部分中重组，像两幅相互覆盖的画。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "影子",
+    "细颈瓶",
+    "重现"
+  ],
+  "originalTitle": "بوف کور",
+  "aliases": [
+    "The Blind Owl"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · بوف کور",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%A8%D9%88%D9%81+%DA%A9%D9%88%D8%B1%22+au%3A%22Sadegh+Hedayat%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Blind Owl",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Blind+Owl%22+au%3A%22D.+P.+Costello%22",
+      "detail": "The Blind Owl",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "D. P. Costello",
+  "englishEdition": "The Blind Owl",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

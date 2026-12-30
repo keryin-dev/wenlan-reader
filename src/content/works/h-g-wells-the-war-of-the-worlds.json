@@ -1,0 +1,45 @@
+{
+  "id": "h-g-wells-the-war-of-the-worlds",
+  "title": "The War of the Worlds",
+  "authorId": "h-g-wells",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1898",
+  "topics": [
+    "殖民",
+    "科学"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "圆筒落在英国郊外，叙述者和弟弟沿不同道路逃离。",
+  "idea": "当殖民者变成被观察的物种，文明的自信还剩多少？",
+  "reason": "开头对塔斯马尼亚的引述给后文的种种惊骇预留了反问。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "圆筒",
+    "伦敦",
+    "废屋"
+  ],
+  "chineseTitle": "世界大战",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The War of the Worlds",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds",
+      "detail": "按电子版题名查阅《世界大战》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

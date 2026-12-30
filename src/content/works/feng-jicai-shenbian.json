@@ -1,0 +1,44 @@
+{
+  "id": "feng-jicai-shenbian",
+  "title": "神鞭",
+  "authorId": "feng-jicai",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1980年代",
+  "topics": [
+    "历史",
+    "讽刺",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "天津人傻二靠一条长辫赢得声名，遭逢时代剧变，这手绝活也碰到前所未有的难题。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "靠一种本领安身的人，能不能舍得丢掉它的外形？",
+  "reason": "看乡人怎样添油加醋地讲述傻二的传奇，再读结尾那次重逢。",
+  "contents": [
+    "天津街头",
+    "一辫成名",
+    "故人重逢"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 神鞭",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A5%9E%E9%9E%AD%22+au%3A%22%E5%86%AF%E9%AA%A5%E6%89%8D%22",
+      "detail": "按冯骥才同名中篇检索。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

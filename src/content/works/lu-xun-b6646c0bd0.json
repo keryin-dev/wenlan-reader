@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-b6646c0bd0",
+  "title": "伤逝",
+  "authorId": "lu-xun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1925",
+  "topics": [
+    "爱情",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "涓生追记与子君离开会馆后的同居生活。",
+  "idea": "谋生的压力重新分配了两人的自由。",
+  "reason": "手记只剩一人的声音，子君说得最响亮的话却一直回返。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "会馆",
+    "油鸡",
+    "空屋"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24042 · 徬徨",
+      "url": "https://www.gutenberg.org/ebooks/24042",
+      "detail": "按电子版题名查阅《伤逝》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

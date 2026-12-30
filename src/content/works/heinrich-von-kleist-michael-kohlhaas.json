@@ -1,0 +1,56 @@
+{
+  "id": "heinrich-von-kleist-michael-kohlhaas",
+  "title": "米夏埃尔·科尔哈斯",
+  "authorId": "heinrich-von-kleist",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1810",
+  "topics": [
+    "正义",
+    "选择",
+    "王权"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马贩的马被贵族扣下，提起申诉屡受阻挠，继而把个人求偿变成跨越领地的追索。",
+  "idea": "权利受损时坚持追究自有依据，把愤怒扩至全部旁人则会产生新的不公。",
+  "reason": "把马贩最早的请求同他后来颁发的命令并置，观察两种合法措辞如何要求听者加入完全不同的行动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "关卡扣马",
+    "申诉与集众",
+    "重新开庭"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Michael Kohlhaas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Michael+Kohlhaas%22+au%3A%22Heinrich+von+Kleist%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Marquise of O— and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Marquise+of+O%E2%80%94+and+Other+Stories%22+au%3A%22Heinrich+von+Kleist%22",
+      "detail": "Michael Kohlhaas, in The Marquise of O— and Other Stories / Penguin Classics, 1978，David Luke、Nigel Reeves 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Michael Kohlhaas",
+  "aliases": [
+    "马贩科尔哈斯"
+  ],
+  "englishTranslator": "David Luke、Nigel Reeves",
+  "englishEdition": "Michael Kohlhaas, in The Marquise of O— and Other Stories / Penguin Classics, 1978",
+  "catalogReason": "novella"
+}

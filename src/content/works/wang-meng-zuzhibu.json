@@ -1,0 +1,47 @@
+{
+  "id": "wang-meng-zuzhibu",
+  "title": "组织部新来的年轻人",
+  "authorId": "wang-meng",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1956",
+  "topics": [
+    "社会",
+    "成长",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "青年林震进入区委组织部，试图推动麻袋厂问题的解决，遇到的多是熟练而疲惫的应答。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "组织部来了个年轻人"
+  ],
+  "idea": "当经验成为推迟行动的理由，年轻人的热情还能起多大作用？",
+  "reason": "盯住刘世吾屡次使用的那句口头禅，看一句话怎样同时容纳清醒和倦怠。",
+  "contents": [
+    "报到",
+    "麻袋厂",
+    "刘世吾的谈话"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 组织部新来的年轻人",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BB%84%E7%BB%87%E9%83%A8%E6%96%B0%E6%9D%A5%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%22+au%3A%22%E7%8E%8B%E8%92%99%22",
+      "detail": "初刊于《人民文学》1956 年第 9 期，另题《组织部来了个年轻人》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

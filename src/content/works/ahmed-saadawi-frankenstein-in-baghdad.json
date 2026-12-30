@@ -1,0 +1,54 @@
+{
+  "id": "ahmed-saadawi-frankenstein-in-baghdad",
+  "title": "弗兰肯斯坦在巴格达",
+  "authorId": "ahmed-saadawi",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "era": "二十一世纪",
+  "country": "伊拉克",
+  "yearLabel": "2013",
+  "topics": [
+    "战乱",
+    "复仇"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "拾荒者将爆炸之后的身体残片拼成一个人。",
+  "idea": "当受害者与加害者同在一身，复仇还有尽头吗？",
+  "reason": "跟踪怪物每一次更换的部位，正义的对象也在变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "拾荒者",
+    "录音",
+    "追捕"
+  ],
+  "originalTitle": "فرانكشتاين في بغداد",
+  "aliases": [
+    "Frankenstein in Baghdad"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · فرانكشتاين في بغداد",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D9%81%D8%B1%D8%A7%D9%86%D9%83%D8%B4%D8%AA%D8%A7%D9%8A%D9%86+%D9%81%D9%8A+%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%22+au%3A%22Ahmed+Saadawi%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Frankenstein in Baghdad",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Frankenstein+in+Baghdad%22+au%3A%22Jonathan+Wright%22",
+      "detail": "Frankenstein in Baghdad",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Jonathan Wright",
+  "englishEdition": "Frankenstein in Baghdad",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

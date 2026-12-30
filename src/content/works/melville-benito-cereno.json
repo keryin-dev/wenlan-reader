@@ -1,0 +1,44 @@
+{
+  "id": "melville-benito-cereno",
+  "title": "Benito Cereno",
+  "authorId": "melville",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1855",
+  "topics": [
+    "航海",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "美国船长登上一艘遇险的西班牙船，沿途为种种反常寻找解释。",
+  "idea": "习惯的种族判断会限制亲眼所见。",
+  "reason": "读完法庭记录再回看剃须一幕，危险的位置完全改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "登船",
+    "剃须",
+    "证词"
+  ],
+  "chineseTitle": "贝尼托·塞雷诺",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · The Piazza Tales",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Piazza+Tales%22+au%3A%22Herman+Melville%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

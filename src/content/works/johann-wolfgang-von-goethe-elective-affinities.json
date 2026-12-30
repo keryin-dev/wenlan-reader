@@ -1,0 +1,56 @@
+{
+  "id": "johann-wolfgang-von-goethe-elective-affinities",
+  "title": "亲和力",
+  "authorId": "johann-wolfgang-von-goethe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十八世纪",
+  "country": "德国",
+  "yearLabel": "1809",
+  "topics": [
+    "婚姻",
+    "欲望",
+    "科学"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡间夫妻邀旧友和一名年轻女子同住，曾在闲谈中提到的化学亲和逐渐有了人际上的对应。",
+  "idea": "把感情比作自然规律可以解释吸引，却也可能成为淡忘承诺与选择的办法。",
+  "reason": "读到围绕化学实验的对话后，再观察众人改建园地的做法，两处都涉及人能改变什么。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "四人聚会的缘由",
+    "实验比喻与园地",
+    "家庭秩序重排"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die Wahlverwandtschaften",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Wahlverwandtschaften%22+au%3A%22Johann+Wolfgang+von+Goethe%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Elective Affinities",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Elective+Affinities%22+au%3A%22Johann+Wolfgang+von+Goethe%22",
+      "detail": "Elective Affinities / Oxford World’s Classics, 1994，David Constantine 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Die Wahlverwandtschaften",
+  "aliases": [
+    "选择的亲和性",
+    "Elective Affinities"
+  ],
+  "englishTranslator": "David Constantine",
+  "englishEdition": "Elective Affinities / Oxford World’s Classics, 1994"
+}

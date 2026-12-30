@@ -1,0 +1,54 @@
+{
+  "id": "georges-perec-life-a-users-manual",
+  "title": "人生拼图版",
+  "authorId": "georges-perec",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1978",
+  "topics": [
+    "居所",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "巴黎公寓楼的外墙仿佛被揭去，叙事逐间穿过房间。",
+  "idea": "物品如何储存互不相识者的人生。",
+  "reason": "留意拼图计划的起点和终点，整幢房子也像一副拼图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "楼梯",
+    "收藏",
+    "拼图"
+  ],
+  "originalTitle": "La Vie mode d’emploi",
+  "aliases": [
+    "Life A User’s Manual"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La Vie mode d’emploi",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Vie+mode+d%E2%80%99emploi%22+au%3A%22Georges+Perec%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Life A User’s Manual",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Life+A+User%E2%80%99s+Manual%22+au%3A%22David+Bellos%22",
+      "detail": "Life A User’s Manual",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "David Bellos",
+  "englishEdition": "Life A User’s Manual",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

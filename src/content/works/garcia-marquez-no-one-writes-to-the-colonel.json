@@ -1,0 +1,55 @@
+{
+  "id": "garcia-marquez-no-one-writes-to-the-colonel",
+  "title": "没有人给他写信的上校",
+  "authorId": "garcia-marquez",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "哥伦比亚",
+  "yearLabel": "1961",
+  "topics": [
+    "贫困",
+    "希望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "退伍上校每逢周五去码头等养老金批文，家中只剩一只斗鸡。",
+  "idea": "尊严能靠什么维持。",
+  "reason": "夫妇的算账声与全镇押在鸡身上的热望相互抵牾。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "星期五的邮船",
+    "妻子的病",
+    "斗鸡的口粮"
+  ],
+  "originalTitle": "El coronel no tiene quien le escriba",
+  "aliases": [
+    "No One Writes to the Colonel"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · El coronel no tiene quien le escriba",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+coronel+no+tiene+quien+le+escriba%22+au%3A%22Gabriel+Garc%C3%ADa+M%C3%A1rquez%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · No One Writes to the Colonel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22No+One+Writes+to+the+Colonel%22+au%3A%22J.+S.+Bernstein%22",
+      "detail": "No One Writes to the Colonel and Other Stories",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "J. S. Bernstein",
+  "englishEdition": "No One Writes to the Colonel and Other Stories",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

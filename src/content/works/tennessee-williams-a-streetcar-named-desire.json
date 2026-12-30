@@ -1,0 +1,43 @@
+{
+  "id": "tennessee-williams-a-streetcar-named-desire",
+  "title": "A Streetcar Named Desire",
+  "authorId": "tennessee-williams",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1947",
+  "topics": [
+    "欲望",
+    "居所"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "布兰奇来到新奥尔良妹妹家，同妹夫争夺说话的空间。",
+  "idea": "谁可以决定他人讲出的往事可信与否？",
+  "reason": "灯罩被拆下前后，现实和表演不再由同一个人控制。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街车",
+    "纸灯罩",
+    "舞曲"
+  ],
+  "chineseTitle": "欲望号街车",
+  "sources": [
+    {
+      "label": "WorldCat · A Streetcar Named Desire",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Streetcar+Named+Desire%22+au%3A%22Tennessee+Williams%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

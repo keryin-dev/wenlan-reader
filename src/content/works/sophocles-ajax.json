@@ -1,0 +1,48 @@
+{
+  "id": "sophocles-ajax",
+  "title": "Ajax",
+  "authorId": "sophocles",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前五世纪",
+  "topics": [
+    "名声",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "勇士在失去神志后恢复清醒，发现自己的所作所为。",
+  "idea": "荣誉如何压倒一个人同他人的关系。",
+  "reason": "主人公退场后的埋葬争论令旧日对手显出另一面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "营地",
+    "海边",
+    "安葬"
+  ],
+  "originalTitle": "Αἴας",
+  "englishTranslator": "Lewis Campbell",
+  "englishEdition": "Project Gutenberg #14484 · The Seven Plays in English Verse",
+  "chineseTitle": "埃阿斯",
+  "sources": [
+    {
+      "label": "Project Gutenberg #14484 · The Seven Plays in English Verse",
+      "url": "https://www.gutenberg.org/ebooks/14484",
+      "detail": "按电子版题名查阅《埃阿斯》，英文篇名为 Ajax。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

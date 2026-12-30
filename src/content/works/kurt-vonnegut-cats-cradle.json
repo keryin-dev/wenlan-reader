@@ -1,0 +1,43 @@
+{
+  "id": "kurt-vonnegut-cats-cradle",
+  "title": "Cat’s Cradle",
+  "authorId": "kurt-vonnegut",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1963",
+  "topics": [
+    "科学",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家追访科学家的家庭，跟随几件遗物抵达岛国。",
+  "idea": "知识生产者能把后果完全交给使用者吗？",
+  "reason": "短章把儿童游戏、虚构宗教和科学家传记编在一起。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "采访",
+    "岛屿",
+    "细绳"
+  ],
+  "chineseTitle": "猫的摇篮",
+  "sources": [
+    {
+      "label": "WorldCat · Cat’s Cradle",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cat%E2%80%99s+Cradle%22+au%3A%22Kurt+Vonnegut%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

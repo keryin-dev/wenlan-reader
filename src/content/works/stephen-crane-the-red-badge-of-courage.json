@@ -1,0 +1,45 @@
+{
+  "id": "stephen-crane-the-red-badge-of-courage",
+  "title": "The Red Badge of Courage",
+  "authorId": "stephen-crane",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1895",
+  "topics": [
+    "战乱",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "投身内战的青年在初战后害怕自己会被当作懦夫。",
+  "idea": "勇气的自我评价常受旁人眼光影响。",
+  "reason": "军团很少有名字，烟尘与颜色替新兵限定了视野。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "行军",
+    "逃离",
+    "旗帜"
+  ],
+  "chineseTitle": "红色英勇勋章",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Red Badge of Courage",
+      "url": "https://standardebooks.org/ebooks/stephen-crane/the-red-badge-of-courage",
+      "detail": "按电子版题名查阅《红色英勇勋章》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "zhuang-zi-xiaoyao",
+  "title": "逍遥游",
+  "authorId": "zhuang-zi",
+  "form": "essay",
+  "subform": "哲理散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "战国",
+  "yearLabel": "战国",
+  "topics": [
+    "哲思",
+    "想象",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从鲲鹏、蜩鸠、列子御风到无所凭借的至人，文章不断改变观察事物大小的尺度。",
+  "idea": "自由是否意味着摆脱一切凭借，还是换一种与万物相处的方式？",
+  "reason": "把小知与大知、远游与近地的几组对照并读，观察寓言如何先夸张再反转。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "鲲鹏南游",
+    "小大之辩",
+    "列子御风",
+    "无所凭借"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 逍遥游",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%80%8D%E9%81%A5%E6%B8%B8%22+au%3A%22%E5%BA%84%E5%AD%90%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

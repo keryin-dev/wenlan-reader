@@ -1,0 +1,45 @@
+{
+  "id": "charles-chesnutt-marrow-tradition",
+  "title": "The Marrow of Tradition",
+  "authorId": "charles-w-chesnutt",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "十九世纪",
+  "yearLabel": "1901",
+  "topics": [
+    "社会",
+    "城市",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "虚构南方城市中的种族暴力通过新闻、家庭和政治秩序蔓延。",
+  "idea": "谁有权解释一场城市暴力，谁的记忆会被压下？",
+  "reason": "先从Wellington入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Wellington",
+    "families",
+    "newspaper",
+    "racial violence"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · The Marrow of Tradition",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Marrow+of+Tradition%22+au%3A%22Charles+W.+Chesnutt%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

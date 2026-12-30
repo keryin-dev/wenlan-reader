@@ -1,0 +1,45 @@
+{
+  "id": "zhang-dai-62c780fd93",
+  "title": "西湖梦寻",
+  "authorId": "zhang-dai",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "明末清初",
+  "country": "中国",
+  "yearLabel": "明末清初",
+  "topics": [
+    "山水",
+    "怀古"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者按地景追忆湖山间的旧游，并辑录相关诗文。",
+  "idea": "同一地点能叠放多少代人的记忆？",
+  "reason": "旧诗与自述在景点间交错，重游也是一次校读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "北路",
+    "南路",
+    "湖中"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #27165 · 西湖夢尋",
+      "url": "https://www.gutenberg.org/ebooks/27165",
+      "detail": "按电子版题名查阅《西湖梦寻》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

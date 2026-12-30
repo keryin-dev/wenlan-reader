@@ -1,0 +1,44 @@
+{
+  "id": "katherine-mansfield-the-dolls-house",
+  "title": "The Doll’s House",
+  "authorId": "katherine-mansfield",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "新西兰",
+  "yearLabel": "1922",
+  "topics": [
+    "童真",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "姐妹得到精巧的玩具屋，全班只有贫穷的凯尔维姐妹被排除。",
+  "idea": "孩子怎样从成人那里学会划分界线？",
+  "reason": "只有两个人注意到那盏小灯，这个微小共识比说理更持久。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "礼物",
+    "校院",
+    "小灯"
+  ],
+  "chineseTitle": "玩具屋",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Dove’s Nest and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Dove%E2%80%99s+Nest+and+Other+Stories%22+au%3A%22Katherine+Mansfield%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

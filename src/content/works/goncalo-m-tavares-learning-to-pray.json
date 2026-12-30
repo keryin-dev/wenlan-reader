@@ -1,0 +1,55 @@
+{
+  "id": "goncalo-m-tavares-learning-to-pray",
+  "title": "技术时代学祈祷",
+  "authorId": "goncalo-m-tavares",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "2007",
+  "topics": [
+    "权力",
+    "技术",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "外科医生伦茨把精确和控制当成个人准则，转入政界以后，他渐渐发现身体和城市都不如他的计划听话。",
+  "idea": "技术能控制部分条件，把控制感搬到公共生活往往会遮住他人的脆弱处境。",
+  "reason": "作两次阅读，分别追查手术台和会议席上的命令怎样写成，然后看这种语言怎么对付医生自己的衰弱。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "受训练的手",
+    "由手术室到政界",
+    "自己的病症"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Aprender a rezar na Era da Técnica",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Aprender+a+rezar+na+Era+da+T%C3%A9cnica%22+au%3A%22Gon%C3%A7alo+M.+Tavares%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Learning to Pray in the Age of Technique",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Learning+to+Pray+in+the+Age+of+Technique%22+au%3A%22Gon%C3%A7alo+M.+Tavares%22",
+      "detail": "Learning to Pray in the Age of Technique / Dalkey Archive Press, 2011，Daniel Hahn 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Aprender a rezar na Era da Técnica",
+  "aliases": [
+    "Learning to Pray in the Age of Technique"
+  ],
+  "englishTranslator": "Daniel Hahn",
+  "englishEdition": "Learning to Pray in the Age of Technique / Dalkey Archive Press, 2011"
+}

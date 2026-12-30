@@ -1,0 +1,55 @@
+{
+  "id": "robert-walser-the-walk",
+  "title": "散步",
+  "authorId": "robert-walser",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "瑞士",
+  "yearLabel": "1917",
+  "topics": [
+    "城市",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "写作者出门办事，同书商、银行职员和税务官谈话。",
+  "idea": "漫游也是一种劳动。",
+  "reason": "对税务官的辩词恰好解释眼前这篇文章如何写成。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "书店",
+    "午餐",
+    "税务局"
+  ],
+  "originalTitle": "Der Spaziergang",
+  "aliases": [
+    "The Walk"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · Der Spaziergang",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+Spaziergang%22+au%3A%22Robert+Walser%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Walk",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Walk%22+au%3A%22Robert+Walser%22",
+      "detail": "The Walk, New Directions",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Christopher Middleton、Susan Bernofsky",
+  "englishEdition": "The Walk, New Directions",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

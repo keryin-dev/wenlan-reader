@@ -1,0 +1,43 @@
+{
+  "id": "lao-she-00796caf4f",
+  "title": "济南的冬天",
+  "authorId": "lao-she",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1931",
+  "topics": [
+    "自然",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "老城在山和水的包围中度过温晴的冬日。",
+  "idea": "对气候的感受也牵连居住的安全感。",
+  "reason": "反复缩小远景的比喻像把整座城捧进手里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "群山",
+    "薄雪",
+    "水色"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 济南的冬天",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B5%8E%E5%8D%97%E7%9A%84%E5%86%AC%E5%A4%A9%22+au%3A%22%E8%80%81%E8%88%8D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "hanan-zahra",
+  "title": "The Story of Zahra",
+  "authorId": "hanan-al-shaykh",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ar",
+  "country": "黎巴嫩",
+  "era": "二十世纪",
+  "yearLabel": "1980",
+  "topics": [
+    "女性",
+    "战乱",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "贝鲁特战乱中的扎赫拉在家庭控制、身体创伤和情感关系间寻找出口。",
+  "idea": "战争如何进入女性身体和家庭内部的权力关系？",
+  "reason": "先从family control入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "family control",
+    "body",
+    "Beirut",
+    "choice"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · حكاية زهرة",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%D8%AD%D9%83%D8%A7%D9%8A%D8%A9+%D8%B2%D9%87%D8%B1%D8%A9%22+au%3A%22Hanan+al-Shaykh%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "حكاية زهرة",
+  "aliases": [
+    "حكاية زهرة"
+  ],
+  "englishTranslator": "Peter Ford",
+  "englishEdition": "The Story of Zahra, 1986"
+}

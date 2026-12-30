@@ -1,0 +1,48 @@
+{
+  "id": "ivan-turgenev-a-house-of-gentlefolk",
+  "title": "A House of Gentlefolk",
+  "authorId": "ivan-turgenev",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1859",
+  "topics": [
+    "家庭",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "拉夫列茨基归乡结识莉莎，国外的消息改变了两人的打算。",
+  "idea": "感情与宗教责任会在同一个家中相互拉扯。",
+  "reason": "听音乐师的谈话，再留意莉莎的沉默。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "返乡",
+    "夜曲",
+    "旧事"
+  ],
+  "originalTitle": "Дворянское гнездо",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Standard Ebooks · A House of Gentlefolk",
+  "chineseTitle": "贵族之家",
+  "sources": [
+    {
+      "label": "Standard Ebooks · A House of Gentlefolk",
+      "url": "https://standardebooks.org/ebooks/ivan-turgenev/a-house-of-gentlefolk/constance-garnett",
+      "detail": "按电子版题名查阅《贵族之家》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

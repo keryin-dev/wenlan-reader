@@ -1,0 +1,44 @@
+{
+  "id": "qiong-yao-huanzhu",
+  "title": "还珠格格",
+  "authorId": "qiong-yao",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1990年代末",
+  "topics": [
+    "身份",
+    "友情",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "小燕子替紫薇传递身世信物，误被认作皇女。两位姑娘需要在宫廷礼制之内把错认纠正过来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "当身份只凭一件信物确认，血缘、承诺和情谊何者更可靠？",
+  "reason": "留意小燕子怎样误读宫廷用语，那些令人发笑的错误也暴露出谁有资格解释规矩。",
+  "contents": [
+    "信物",
+    "错认",
+    "宫廷考验",
+    "姐妹相助"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 还珠格格",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%BF%98%E7%8F%A0%E6%A0%BC%E6%A0%BC%22+au%3A%22%E7%90%BC%E7%91%B6%22",
+      "detail": "按琼瑶小说版本检索，情节以第一部为起点。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

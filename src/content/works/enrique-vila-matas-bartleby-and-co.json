@@ -1,0 +1,56 @@
+{
+  "id": "enrique-vila-matas-bartleby-and-co",
+  "title": "巴托比及伙伴",
+  "authorId": "enrique-vila-matas",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十至二十一世纪",
+  "country": "西班牙",
+  "yearLabel": "2000",
+  "topics": [
+    "创作",
+    "阅读",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "有书写障碍的职员给一篇始终未出现的正文写脚注，寻访种种搁笔、拒绝或从未写成的人。",
+  "idea": "放弃写作也会制造轶事、引文和期待，因而成为另一种文学行为的开端。",
+  "reason": "顺着脚注中的交叉指认去找真实人物和虚构人物，测试读书札记何时已经变成小说。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "脚注的手稿",
+    "留下来与放弃的作者",
+    "报告本身的去向"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Bartleby y compañía",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bartleby+y+compa%C3%B1%C3%ADa%22+au%3A%22Enrique+Vila-Matas%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Bartleby & Co.",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bartleby+%26+Co.%22+au%3A%22Enrique+Vila-Matas%22",
+      "detail": "Bartleby & Co. / New Directions, 2007，Jonathan Dunne 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Bartleby y compañía",
+  "aliases": [
+    "巴托比与同伴",
+    "Bartleby & Co."
+  ],
+  "englishTranslator": "Jonathan Dunne",
+  "englishEdition": "Bartleby & Co. / New Directions, 2007"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dorothy-l-sayers-gaudy-night",
+  "title": "Gaudy Night",
+  "authorId": "dorothy-l-sayers",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1935",
+  "topics": [
+    "女性",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "侦探小说家回母校调查匿名信事件。",
+  "idea": "学术诚实、爱与职业独立是否相容？",
+  "reason": "女学院里的争论同时是案件的线索和主人公的自问。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "校友会",
+    "匿名信",
+    "河上"
+  ],
+  "chineseTitle": "俗丽之夜",
+  "aliases": [
+    "学院之夜"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Gaudy Night",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Gaudy+Night%22+au%3A%22Dorothy+L.+Sayers%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "selma-lagerlof-the-wonderful-adventures-of-nils",
+  "title": "尼尔斯骑鹅旅行记",
+  "authorId": "selma-lagerlof",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "二十世纪",
+  "country": "瑞典",
+  "yearLabel": "1906–1907",
+  "topics": [
+    "自然",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "被变小的男孩随大雁穿越瑞典。",
+  "idea": "地理知识也能来自对其他生灵的照顾。",
+  "reason": "俯瞰和贴地两种视点轮换，课本的地图开始活动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "农场",
+    "雁群",
+    "北方"
+  ],
+  "originalTitle": "Nils Holgerssons underbara resa genom Sverige",
+  "aliases": [
+    "The Wonderful Adventures of Nils"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Nils Holgerssons underbara resa genom Sverige",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nils+Holgerssons+underbara+resa+genom+Sverige%22+au%3A%22Selma+Lagerl%C3%B6f%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Wonderful Adventures of Nils",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Wonderful+Adventures+of+Nils%22+au%3A%22Velma+Swanston+Howard%22",
+      "detail": "The Wonderful Adventures of Nils 及 Further Adventures of Nils",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Velma Swanston Howard",
+  "englishEdition": "The Wonderful Adventures of Nils 及 Further Adventures of Nils",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

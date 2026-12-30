@@ -1,0 +1,55 @@
+{
+  "id": "hermann-hesse-siddhartha",
+  "title": "悉达多",
+  "authorId": "hermann-hesse",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1922",
+  "topics": [
+    "信仰",
+    "人生",
+    "山水"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "婆罗门之子悉达多随好友离家，从苦修和城市生活走到渡口，长时间靠倾听河水来练习理解人生。",
+  "idea": "知道一条道理和能从经历里体会它有距离，亲子之间尤其无法给对方省去同一段路。",
+  "reason": "将两场告别父亲的情节并读，再听河水怎样在每次返回时留下不同的声部。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "离家苦修",
+    "城市生活",
+    "渡口与河声"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Siddhartha",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Siddhartha%22+au%3A%22Hermann+Hesse%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Siddhartha",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Siddhartha%22+au%3A%22Hermann+Hesse%22",
+      "detail": "Siddhartha / New Directions, 1951，Hilda Rosner 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Siddhartha",
+  "aliases": [
+    "悉达多，一首印度的诗"
+  ],
+  "englishTranslator": "Hilda Rosner",
+  "englishEdition": "Siddhartha / New Directions, 1951"
+}

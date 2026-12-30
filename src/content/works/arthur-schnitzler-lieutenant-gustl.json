@@ -1,0 +1,56 @@
+{
+  "id": "arthur-schnitzler-lieutenant-gustl",
+  "title": "古斯特少尉",
+  "authorId": "arthur-schnitzler",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九至二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1900",
+  "topics": [
+    "名声",
+    "心理",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "演出散场时，年轻军官觉得面包师的言行损害了自己的名誉，深夜独自考虑该怎样收场。",
+  "idea": "没有旁人作证的窘迫仍能被荣誉规则放大，自己心中的观众有时比现实的人群更严酷。",
+  "reason": "顺着独白从音乐厅走到清晨街头，留意短句怎样在焦虑、琐事和自我夸奖中切换。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "散场后的争执",
+    "公园独行",
+    "清晨听见消息"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Leutnant Gustl",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Leutnant+Gustl%22+au%3A%22Arthur+Schnitzler%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Night Games and Other Stories and Novellas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Night+Games+and+Other+Stories+and+Novellas%22+au%3A%22Arthur+Schnitzler%22",
+      "detail": "Lieutenant Gustl, in Night Games and Other Stories and Novellas / Ivan R. Dee, 2002，Margret Schaefer 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Leutnant Gustl",
+  "aliases": [
+    "Lieutenant Gustl"
+  ],
+  "englishTranslator": "Margret Schaefer",
+  "englishEdition": "Lieutenant Gustl, in Night Games and Other Stories and Novellas / Ivan R. Dee, 2002",
+  "catalogReason": "novella"
+}

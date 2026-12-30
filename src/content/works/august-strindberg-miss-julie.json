@@ -1,0 +1,54 @@
+{
+  "id": "august-strindberg-miss-julie",
+  "title": "朱莉小姐",
+  "authorId": "august-strindberg",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "十九世纪",
+  "country": "瑞典",
+  "yearLabel": "1888",
+  "topics": [
+    "阶层",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "仲夏夜，贵族小姐走进厨房与男仆谈出走。",
+  "idea": "阶层优势和性别弱势同时左右谈判。",
+  "reason": "从擦靴到伯爵的铃声，主人始终在场却无需露面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "厨房",
+    "列车计划",
+    "铃声"
+  ],
+  "originalTitle": "Fröken Julie",
+  "aliases": [
+    "Miss Julie"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Fröken Julie",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fr%C3%B6ken+Julie%22+au%3A%22August+Strindberg%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Miss Julie",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Miss+Julie%22+au%3A%22Michael+Meyer%22",
+      "detail": "Miss Julie and Other Plays",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Michael Meyer",
+  "englishEdition": "Miss Julie and Other Plays",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

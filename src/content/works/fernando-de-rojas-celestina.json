@@ -1,0 +1,56 @@
+{
+  "id": "fernando-de-rojas-celestina",
+  "title": "塞莱斯蒂娜",
+  "authorId": "fernando-de-rojas",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十五至十六世纪",
+  "country": "西班牙",
+  "yearLabel": "约1499",
+  "topics": [
+    "爱情",
+    "欲望",
+    "财富"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卡利斯托借媒婆塞莱斯蒂娜接近梅利贝娅，仆人盼着分到赏金，交易在秘密传递中失控。",
+  "idea": "媒人、仆役和恋人各自给欲望定价，这些价格最终无法相容。",
+  "reason": "注意谁在场时同一句话可以被听成情话、契约或威胁，体会对话体带来的危险。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "请媒",
+    "交换报酬",
+    "夜间相会的后果"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Tragicomedia de Calisto y Melibea",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Tragicomedia+de+Calisto+y+Melibea%22+au%3A%22Fernando+de+Rojas%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Celestina",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Celestina%22+au%3A%22Fernando+de+Rojas%22",
+      "detail": "Celestina / Dedalus, 2009，Peter Bush 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Tragicomedia de Calisto y Melibea",
+  "aliases": [
+    "卡利斯托与梅利贝娅悲喜剧",
+    "Celestina"
+  ],
+  "englishTranslator": "Peter Bush",
+  "englishEdition": "Celestina / Dedalus, 2009"
+}

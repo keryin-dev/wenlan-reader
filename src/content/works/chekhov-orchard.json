@@ -1,0 +1,48 @@
+{
+  "id": "chekhov-orchard",
+  "title": "The Cherry Orchard",
+  "authorId": "anton-chekhov",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "二十世纪",
+  "country": "俄国",
+  "yearLabel": "1904",
+  "topics": [
+    "阶层",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "朗涅夫斯卡娅从国外回来，祖传庄园即将被拍卖，农奴的后代提出改建度假屋。",
+  "idea": "同一处土地可以存放截然不同的历史记忆。",
+  "reason": "争吵中总有停顿和岔开的话题，剧末砍树的声音终于盖过所有辩词。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Cherry Orchard",
+      "url": "https://standardebooks.org/ebooks/anton-chekhov/the-cherry-orchard/constance-garnett",
+      "detail": "按所列版本定位《樱桃园》。"
+    }
+  ],
+  "chineseTitle": "樱桃园",
+  "originalTitle": "Вишнёвый сад",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Standard Ebooks · The Cherry Orchard",
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "回家",
+    "土地出售",
+    "告别"
+  ],
+  "rights": {
+    "text": "本站提供自行撰写的导读。外部底本的权利信息见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开外部版本阅读。"
+  }
+}

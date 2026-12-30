@@ -1,0 +1,45 @@
+{
+  "id": "august-joe-turner",
+  "title": "Joe Turner’s Come and Gone",
+  "authorId": "august-wilson",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1984",
+  "topics": [
+    "迁徙",
+    "身份",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "大迁徙后的黑人旅客在寄宿房里重建名字、归属和精神生活。",
+  "idea": "迁徙者如何重建名字、归属和精神生活？",
+  "reason": "先从boardinghouse入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "boardinghouse",
+    "migration",
+    "Bynum",
+    "naming"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Joe Turner’s Come and Gone",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Joe+Turner%E2%80%99s+Come+and+Gone%22+au%3A%22August+Wilson%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

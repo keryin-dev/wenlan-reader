@@ -1,0 +1,50 @@
+{
+  "id": "chekhov-bishop",
+  "title": "The Bishop",
+  "authorId": "anton-chekhov",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "二十世纪",
+  "country": "俄国",
+  "yearLabel": "1902",
+  "topics": [
+    "家庭",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "忙于复活节礼仪的主教意外见到多年未见的母亲。",
+  "idea": "声望能使最亲近的人也只敢隔着礼节说话。",
+  "reason": "仪式的公共时间和回忆里的童年交替，母子的称呼在二者之间改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #13419 · The Bishop and Other Stories · The Bishop",
+      "url": "https://www.gutenberg.org/ebooks/13419",
+      "detail": "所列版本中的篇目为《主教》。"
+    }
+  ],
+  "chineseTitle": "主教",
+  "originalTitle": "Архиерей",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Project Gutenberg #13419 · The Bishop and Other Stories · The Bishop",
+  "catalogReason": "length",
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "节日前的礼仪",
+    "母亲来访",
+    "病榻"
+  ],
+  "extentSource": "Project Gutenberg #13419 · The Bishop and Other Stories · The Bishop",
+  "rights": {
+    "text": "本站提供自行撰写的导读。外部底本的权利信息见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开外部版本阅读。"
+  }
+}

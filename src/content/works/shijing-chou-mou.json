@@ -1,0 +1,83 @@
+{
+  "id": "shijing-chou-mou",
+  "title": "绸缪",
+  "aliases": [
+    "唐风·绸缪"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "婚姻",
+    "夜"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "三星移动，束薪换成束草，新婚的欢喜化成一遍遍询问。",
+  "reason": "今夕何夕的惊讶没有得到日期作答，星位却已经替它标出夜色的推移。",
+  "lines": [
+    "绸缪束薪，三星在天。",
+    "今夕何夕，见此良人？",
+    "子兮子兮，如此良人何？",
+    "",
+    "绸缪束刍，三星在隅。",
+    "今夕何夕，见此邂逅？",
+    "子兮子兮，如此邂逅何？",
+    "",
+    "绸缪束楚，三星在户。",
+    "今夕何夕，见此粲者？",
+    "子兮子兮，如此粲者何？"
+  ],
+  "translation": [
+    "紧紧捆起一束柴，三颗星在天上。",
+    "今夜是什么好日子，竟见到这位良人？",
+    "你呀你呀，遇上这样的良人该如何是好？",
+    "",
+    "紧紧捆起一束草，三颗星在角落。",
+    "今夜是什么好日子，竟有这样的相逢？",
+    "你呀你呀，碰上这样的相逢该如何是好？",
+    "",
+    "紧紧捆起一束荆条，三颗星照着门户。",
+    "今夜是什么好日子，竟见到这位美人？",
+    "你呀你呀，遇上这样的美人该如何是好？"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-chou-mou-note-1",
+      "line": 0,
+      "quote": "绸缪",
+      "text": "紧密缠缚。",
+      "reading": "chóu móu"
+    },
+    {
+      "id": "shijing-chou-mou-note-2",
+      "line": 4,
+      "quote": "刍",
+      "text": "割取的草。",
+      "reading": "chú"
+    },
+    {
+      "id": "shijing-chou-mou-note-3",
+      "line": 9,
+      "quote": "粲者",
+      "text": "容貌鲜明美好的人。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 唐风·绸缪",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·唐风·绸缪》全文，共3章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

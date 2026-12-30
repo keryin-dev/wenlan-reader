@@ -1,0 +1,42 @@
+{
+  "id": "zh-3c57d550b4-5badb16692",
+  "title": "流俗地",
+  "authorId": "zh-3c57d550b4",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "马来西亚",
+  "yearLabel": "2020",
+  "topics": [
+    "城市",
+    "感官"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "盲女银霞与组屋邻居的生活牵出一座锡矿城市的变迁。",
+  "idea": "一座城市可以怎样被听见？",
+  "reason": "电话、收音机和楼道里的声响共同构成一张非视觉地图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "组屋",
+    "电话",
+    "旧街"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 流俗地",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B5%81%E4%BF%97%E5%9C%B0%22+au%3A%22%E9%BB%8E%E7%B4%AB%E4%B9%A6%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

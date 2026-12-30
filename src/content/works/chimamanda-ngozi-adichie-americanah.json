@@ -1,0 +1,43 @@
+{
+  "id": "chimamanda-ngozi-adichie-americanah",
+  "title": "Americanah",
+  "authorId": "chimamanda-ngozi-adichie",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "尼日利亚",
+  "yearLabel": "2013",
+  "topics": [
+    "身份",
+    "迁徙"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伊菲梅卢从美国返回拉各斯，重遇少年恋人。",
+  "idea": "肤色与口音的含义随地理位置而变。",
+  "reason": "编辫店里的一次等待串起多年的跨洋生活。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "发廊",
+    "博客",
+    "重逢"
+  ],
+  "chineseTitle": "美国佬",
+  "sources": [
+    {
+      "label": "WorldCat · Americanah",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Americanah%22+au%3A%22Chimamanda+Ngozi+Adichie%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

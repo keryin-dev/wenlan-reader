@@ -1,0 +1,48 @@
+{
+  "id": "euripides-the-trojan-women",
+  "title": "The Trojan Women",
+  "authorId": "euripides",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前415",
+  "topics": [
+    "女性",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "陷落后的城中，幸存者等待自己被分配给哪位胜者。",
+  "idea": "战事结束时另一种漫长的失去才开始。",
+  "reason": "每位信使带来一个名字，集体悲哀因此有了具体去处。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "王后",
+    "俘虏",
+    "火光"
+  ],
+  "originalTitle": "Τρῳάδες",
+  "englishTranslator": "Gilbert Murray",
+  "englishEdition": "Project Gutenberg #10096 · The Trojan women of Euripides",
+  "chineseTitle": "特洛伊妇女",
+  "sources": [
+    {
+      "label": "Project Gutenberg #10096 · The Trojan women of Euripides",
+      "url": "https://www.gutenberg.org/ebooks/10096",
+      "detail": "按电子版题名查阅《特洛伊妇女》，英文篇名为 The Trojan Women。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

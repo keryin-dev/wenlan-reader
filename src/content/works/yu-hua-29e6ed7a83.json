@@ -1,0 +1,43 @@
+{
+  "id": "yu-hua-29e6ed7a83",
+  "title": "十八岁出门远行",
+  "authorId": "yu-hua",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1987",
+  "topics": [
+    "行旅",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少年第一次离家搭车，装苹果的卡车遭人哄抢。",
+  "idea": "成人世界的秩序与少年期待有多远？",
+  "reason": "旅店这个词从路边目标变成身体感受，重新解释了开场的寻找。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "柏油路",
+    "苹果",
+    "车厢"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 十八岁出门远行",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8D%81%E5%85%AB%E5%B2%81%E5%87%BA%E9%97%A8%E8%BF%9C%E8%A1%8C%22+au%3A%22%E4%BD%99%E5%8D%8E%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

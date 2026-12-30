@@ -1,0 +1,43 @@
+{
+  "id": "patricia-highsmith-strangers-on-a-train",
+  "title": "Strangers on a Train",
+  "authorId": "patricia-highsmith",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1950",
+  "topics": [
+    "罪疚",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两名陌生旅客在车上交谈，其中一人把闲谈视作约定。",
+  "idea": "被动听取何时成了参与？",
+  "reason": "两个男人的关系从一次巧遇变成互相追索的心理牢笼。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "列车",
+    "电话",
+    "重逢"
+  ],
+  "chineseTitle": "火车怪客",
+  "sources": [
+    {
+      "label": "WorldCat · Strangers on a Train",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Strangers+on+a+Train%22+au%3A%22Patricia+Highsmith%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

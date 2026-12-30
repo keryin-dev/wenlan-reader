@@ -1,0 +1,45 @@
+{
+  "id": "sarah-orne-jewett-deephaven",
+  "title": "Deephaven",
+  "authorId": "sarah-orne-jewett",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "十九世纪",
+  "yearLabel": "1877",
+  "topics": [
+    "山水",
+    "女性",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两位年轻女性在缅因海滨小镇的访问、散步和倾听中保存地方共同体记忆。",
+  "idea": "外来者的倾听如何让小镇日常经验成为文学记忆？",
+  "reason": "先从coastal town入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "coastal town",
+    "local voices",
+    "work",
+    "seasons"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Deephaven",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Deephaven%22+au%3A%22Sarah+Orne+Jewett%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

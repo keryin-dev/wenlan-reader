@@ -1,0 +1,44 @@
+{
+  "id": "ma-zhi-yuan-1f53175c81",
+  "title": "汉宫秋",
+  "authorId": "ma-zhi-yuan",
+  "form": "drama",
+  "subform": "戏曲",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "家国",
+    "离别"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "昭君出塞后，汉元帝在宫中反复听见雁声。",
+  "idea": "帝王的权力为何留不住一个人？",
+  "reason": "历史故事以送别后的漫长听觉场面收尾，悲剧重心移向缺席者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "画像",
+    "灞桥",
+    "孤雁"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #52199 · 漢宮秋",
+      "url": "https://www.gutenberg.org/ebooks/52199",
+      "detail": "按电子版题名查阅《汉宫秋》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "selma-lagerlof-the-story-of-gosta-berling",
+  "title": "The Story of Gösta Berling",
+  "authorId": "selma-lagerlof",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "sv",
+  "era": "十九世纪",
+  "country": "瑞典",
+  "yearLabel": "1891",
+  "topics": [
+    "寓言",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "失去教职的牧师加入庄园中的骑士团体。",
+  "idea": "纵情生活的代价常由当地人承担。",
+  "reason": "炉边传说各自成篇，却用同一座庄园联结。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "舞会",
+    "契约",
+    "庄园"
+  ],
+  "originalTitle": "Gösta Berlings saga",
+  "englishTranslator": "Pauline Bancroft Flach",
+  "englishEdition": "Standard Ebooks · The Story of Gösta Berling",
+  "chineseTitle": "古斯泰·贝林的故事",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Story of Gösta Berling",
+      "url": "https://standardebooks.org/ebooks/selma-lagerlof/the-story-of-gosta-berling/pauline-bancroft-flach",
+      "detail": "按电子版题名查阅《古斯泰·贝林的故事》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

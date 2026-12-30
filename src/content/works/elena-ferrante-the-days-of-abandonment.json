@@ -1,0 +1,56 @@
+{
+  "id": "elena-ferrante-the-days-of-abandonment",
+  "title": "被遗弃的日子",
+  "authorId": "elena-ferrante",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十至二十一世纪",
+  "country": "意大利",
+  "yearLabel": "2002",
+  "topics": [
+    "女性",
+    "婚姻",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "丈夫离家后，奥尔加在都灵的公寓照料两个孩子和狗，感到熟悉的门、钟点和习惯迅速陌生。",
+  "idea": "遭抛弃之后能否继续生活，取决于谁能帮她重新识别每天迫切的小事。",
+  "reason": "注意文本何时开始无法准确量出一个下午的长度，再看那些时间怎样一点点还给奥尔加。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "告知离去",
+    "公寓中的长日",
+    "重新出门"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · I giorni dell’abbandono",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22I+giorni+dell%E2%80%99abbandono%22+au%3A%22Elena+Ferrante%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Days of Abandonment",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Days+of+Abandonment%22+au%3A%22Elena+Ferrante%22",
+      "detail": "The Days of Abandonment / Europa Editions, 2005，Ann Goldstein 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "I giorni dell’abbandono",
+  "aliases": [
+    "The Days of Abandonment"
+  ],
+  "englishTranslator": "Ann Goldstein",
+  "englishEdition": "The Days of Abandonment / Europa Editions, 2005",
+  "catalogReason": "novella"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mulk-raj-anand-untouchable",
+  "title": "Untouchable",
+  "authorId": "mulk-raj-anand",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1935",
+  "topics": [
+    "阶层",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "清扫工巴卡度过屡受侮辱的一天。",
+  "idea": "社会等级侵入身体习惯。",
+  "reason": "一杯水的取得比抽象议论更能显示距离。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "水井",
+    "街道",
+    "演说"
+  ],
+  "chineseTitle": "不可接触者",
+  "sources": [
+    {
+      "label": "WorldCat · Untouchable",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Untouchable%22+au%3A%22Mulk+Raj+Anand%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

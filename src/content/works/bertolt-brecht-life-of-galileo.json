@@ -1,0 +1,56 @@
+{
+  "id": "bertolt-brecht-life-of-galileo",
+  "title": "伽利略传",
+  "authorId": "bertolt-brecht",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1943",
+  "topics": [
+    "科学",
+    "权力",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伽利略改进望远镜，推广观察所得的天象，后来面对审讯保全自己。曾跟随他的学生多年后带走新手稿。",
+  "idea": "科学需要能让他人接续的证据与方法，判断一个学者也须说明他如何使用有限的发言机会。",
+  "reason": "比较船厂为仪器付费与枢机主教决定谁能看观测结果，两场都牵涉谁为知识提供路径。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "望远镜与赞助",
+    "审理及改口",
+    "手稿能否出境"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Leben des Galilei",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Leben+des+Galilei%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Collected Plays 5",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Plays+5%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "Life of Galileo, in Collected Plays 5 / Methuen Drama, 1995，John Willett 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Leben des Galilei",
+  "aliases": [
+    "伽利略的一生",
+    "Life of Galileo"
+  ],
+  "englishTranslator": "John Willett",
+  "englishEdition": "Life of Galileo, in Collected Plays 5 / Methuen Drama, 1995"
+}

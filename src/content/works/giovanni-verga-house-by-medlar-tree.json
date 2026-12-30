@@ -1,0 +1,56 @@
+{
+  "id": "giovanni-verga-house-by-medlar-tree",
+  "title": "马拉沃利亚一家",
+  "authorId": "giovanni-verga",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十九至二十世纪",
+  "country": "意大利",
+  "yearLabel": "1881",
+  "topics": [
+    "家族",
+    "劳动",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "西西里渔村的马拉沃利亚人家借钱做生意，货物随船沉没，家宅及一家人的生计开始解体。",
+  "idea": "一笔债务能改变外人如何称呼这个家，劳作和名声在同一套村落信用中涨落。",
+  "reason": "标记村里旁人接话时使用的谚语，小说几乎把无形的经济判断交给了集体的嗓音。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "赊买商品",
+    "船与债",
+    "家宅来去"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · I Malavoglia",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22I+Malavoglia%22+au%3A%22Giovanni+Verga%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The House by the Medlar-Tree",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+House+by+the+Medlar-Tree%22+au%3A%22Giovanni+Verga%22",
+      "detail": "The House by the Medlar-Tree / Harper & Brothers, 1890，Mary A. Craig 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "I Malavoglia",
+  "aliases": [
+    "枇杷树下的家",
+    "The House by the Medlar-Tree"
+  ],
+  "englishTranslator": "Mary A. Craig",
+  "englishEdition": "The House by the Medlar-Tree / Harper & Brothers, 1890"
+}

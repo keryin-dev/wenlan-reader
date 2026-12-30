@@ -1,0 +1,63 @@
+{
+  "id": "shijing-jiao-tong",
+  "title": "狡童",
+  "aliases": [
+    "郑风·狡童"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "爱情",
+    "失落"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "对方不肯交谈，也不肯同食，留下一个人寝食难安。",
+  "reason": "故意赌气的称呼与后一句坦率的表白贴得很近。",
+  "lines": [
+    "彼狡童兮，不与我言兮。",
+    "维子之故，使我不能餐兮。",
+    "",
+    "彼狡童兮，不与我食兮。",
+    "维子之故，使我不能息兮。"
+  ],
+  "translation": [
+    "那个狡黠的少年啊，不肯同我说话。",
+    "都是因为你，让我饭也吃不下。",
+    "",
+    "那个狡黠的少年啊，不肯同我吃饭。",
+    "都是因为你，让我觉也睡不安。"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-jiao-tong-note-1",
+      "line": 0,
+      "quote": "狡童",
+      "text": "狡黠的少年，这里按嗔怪口气理解。"
+    },
+    {
+      "id": "shijing-jiao-tong-note-2",
+      "line": 4,
+      "quote": "息",
+      "text": "歇息。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 郑风·狡童",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·郑风·狡童》全文，共2章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

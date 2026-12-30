@@ -1,0 +1,44 @@
+{
+  "id": "virginia-woolf-the-mark-on-the-wall",
+  "title": "The Mark on the Wall",
+  "authorId": "virginia-woolf",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1917",
+  "topics": [
+    "创作",
+    "感官"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "壁炉旁的人看见墙上一点痕迹，迟迟没有起身辨认。",
+  "idea": "停在不确定里能发生哪些思考？",
+  "reason": "每次猜测都改变句子的去向，末尾的辨认则把人骤然拉回房间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "壁炉",
+    "猜测",
+    "蜗牛"
+  ],
+  "chineseTitle": "墙上的斑点",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Monday or Tuesday",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Monday+or+Tuesday%22+au%3A%22Virginia+Woolf%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

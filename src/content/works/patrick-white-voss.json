@@ -1,0 +1,43 @@
+{
+  "id": "patrick-white-voss",
+  "title": "Voss",
+  "authorId": "patrick-white",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "澳大利亚",
+  "yearLabel": "1957",
+  "topics": [
+    "行旅",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "探险者进入澳大利亚内陆，留在悉尼的劳拉通过书信与想象继续同行。",
+  "idea": "征服地理的野心如何在荒野里失去依据？",
+  "reason": "客厅与沙漠来回切换，两位主人公很少相见却不断彼此改写。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "宴会",
+    "内陆",
+    "纪念碑"
+  ],
+  "chineseTitle": "沃斯",
+  "sources": [
+    {
+      "label": "WorldCat · Voss",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Voss%22+au%3A%22Patrick+White%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

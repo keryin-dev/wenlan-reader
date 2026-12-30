@@ -1,0 +1,56 @@
+{
+  "id": "federico-garcia-lorca-yerma",
+  "title": "叶尔玛",
+  "authorId": "federico-garcia-lorca",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1934",
+  "topics": [
+    "女性",
+    "婚姻",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "叶尔玛渴望孩子，丈夫宁愿维持体面的家庭日常，越亲近的人越把她的愿望当成麻烦。",
+  "idea": "当社会只认可一种人生完成方式，愿望会逐渐绑住说出它的人。",
+  "reason": "顺着洗衣妇和朝圣人群的合唱听去，村庄说的话像一组不断移动的合唱队。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "向邻人打听",
+    "洗衣妇的歌",
+    "山间朝圣"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Yerma",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Yerma%22+au%3A%22Federico+Garc%C3%ADa+Lorca%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Yerma, in Three Plays",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Yerma%2C+in+Three+Plays%22+au%3A%22Federico+Garc%C3%ADa+Lorca%22",
+      "detail": "Yerma, in Three Plays / Penguin, 1992，Michael Dewell、Carmen Zapata 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Yerma",
+  "aliases": [
+    "耶尔玛",
+    "Yerma, in Three Plays"
+  ],
+  "englishTranslator": "Michael Dewell、Carmen Zapata",
+  "englishEdition": "Yerma, in Three Plays / Penguin, 1992"
+}

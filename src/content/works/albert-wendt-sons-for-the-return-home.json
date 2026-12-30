@@ -1,0 +1,43 @@
+{
+  "id": "albert-wendt-sons-for-the-return-home",
+  "title": "Sons for the Return Home",
+  "authorId": "albert-wendt",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "萨摩亚",
+  "yearLabel": "1973",
+  "topics": [
+    "迁徙",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "萨摩亚青年在新西兰与当地姑娘相恋，家人仍把回岛当作终点。",
+  "idea": "故乡会不会成为另一处陌生地方？",
+  "reason": "把父母计划的归程和青年实际踏上的旅程并读，两种乡愁出现了分歧。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "移居",
+    "恋人",
+    "返岛"
+  ],
+  "chineseTitle": "归乡的儿女",
+  "sources": [
+    {
+      "label": "WorldCat · Sons for the Return Home",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sons+for+the+Return+Home%22+au%3A%22Albert+Wendt%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

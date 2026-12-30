@@ -1,0 +1,43 @@
+{
+  "id": "shehan-karunatilaka-the-seven-moons-of-maali-almeida",
+  "title": "The Seven Moons of Maali Almeida",
+  "authorId": "shehan-karunatilaka",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "斯里兰卡",
+  "yearLabel": "2022",
+  "topics": [
+    "死亡",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "死去的摄影师有七夜时间引导朋友找到底片。",
+  "idea": "留下影像和让人看见是两件事。",
+  "reason": "第二人称的死后追踪把读者变成照片的保管人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "登记处",
+    "底片",
+    "月亮"
+  ],
+  "chineseTitle": "马利·阿尔梅达的七个月亮",
+  "sources": [
+    {
+      "label": "WorldCat · The Seven Moons of Maali Almeida",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Seven+Moons+of+Maali+Almeida%22+au%3A%22Shehan+Karunatilaka%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

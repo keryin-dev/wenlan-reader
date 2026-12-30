@@ -1,0 +1,55 @@
+{
+  "id": "clarice-lispector-the-hour-of-the-star",
+  "title": "星辰时刻",
+  "authorId": "clarice-lispector",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1977",
+  "topics": [
+    "女性",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "男作家试图讲述里约一个来自东北部的打字员的一生。",
+  "idea": "代言也可能遮蔽被代言者。",
+  "reason": "观察叙述人每次抢走玛卡贝娅话语的时刻。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "十三个题名",
+    "收音机",
+    "算命"
+  ],
+  "originalTitle": "A hora da estrela",
+  "aliases": [
+    "The Hour of the Star"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · A hora da estrela",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+hora+da+estrela%22+au%3A%22Clarice+Lispector%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Hour of the Star",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Hour+of+the+Star%22+au%3A%22Benjamin+Moser%22",
+      "detail": "New Directions, The Hour of the Star",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Benjamin Moser",
+  "englishEdition": "New Directions, The Hour of the Star",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

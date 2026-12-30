@@ -1,0 +1,45 @@
+{
+  "id": "ou-yang-xiu-c636542391",
+  "title": "归田录",
+  "authorId": "ou-yang-xiu",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "北宋",
+  "country": "中国",
+  "yearLabel": "北宋",
+  "topics": [
+    "怀古",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "欧阳修晚年随手记朝廷掌故、文人对答与市井奇事。",
+  "idea": "正史之外的琐闻也能保留一代人的气质。",
+  "reason": "比较直叙的官场逸事和突然落在一句俏皮话上的短篇。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "朝中旧闻",
+    "士人交游",
+    "技艺"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25431 · 歸田錄",
+      "url": "https://www.gutenberg.org/ebooks/25431",
+      "detail": "按电子版题名查阅《归田录》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

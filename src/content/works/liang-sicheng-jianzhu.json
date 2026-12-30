@@ -1,0 +1,44 @@
+{
+  "id": "liang-sicheng-jianzhu",
+  "title": "中国建筑史",
+  "authorId": "zh-9e7e4ea867",
+  "form": "essay",
+  "subform": "建筑史论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现当代",
+  "topics": [
+    "历史",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "中国建筑史以从木构、城市、宫殿和园林梳理中国建筑的形制与观念为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "建筑形式怎样承载制度、礼俗和审美记忆？",
+  "reason": "先从先看木构体系，再看城市与宫殿的关系入手，再看作品如何把从木构、城市、宫殿和园林梳理中国建筑的形制与观念写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "从木构、城市、宫殿和园林梳理中国建筑的形制与观念",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 中国建筑史",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%AD%E5%9B%BD%E5%BB%BA%E7%AD%91%E5%8F%B2%22+au%3A%22%E6%A2%81%E6%80%9D%E6%88%90%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

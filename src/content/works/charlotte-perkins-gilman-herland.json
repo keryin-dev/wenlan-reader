@@ -1,0 +1,48 @@
+{
+  "id": "charlotte-perkins-gilman-herland",
+  "title": "Herland",
+  "authorId": "charlotte-perkins-gilman",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1915",
+  "topics": [
+    "女性",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三名探险者来到由女性独自组织的社会。",
+  "idea": "外来者视为天性的事有多少来自教育？",
+  "reason": "三位男性对同一套育儿制度的反应暴露了各自的预设。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "抵达",
+    "授课",
+    "婚姻"
+  ],
+  "chineseTitle": "她乡",
+  "aliases": [
+    "女儿国"
+  ],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Herland",
+      "url": "https://standardebooks.org/ebooks/charlotte-perkins-gilman/herland",
+      "detail": "按电子版题名查阅《她乡》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

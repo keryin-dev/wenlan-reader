@@ -1,0 +1,44 @@
+{
+  "id": "zhou-libo-baofeng",
+  "title": "暴风骤雨",
+  "authorId": "zhou-libo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1948–1949",
+  "topics": [
+    "土地",
+    "社会",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "东北元茂屯迎来土改工作队，赵玉林、郭全海等人在清算旧账和分配土地时重新认识彼此。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "土地关系改变时，旧有的威望、恐惧与人情如何松动？",
+  "reason": "对照两部里村民开会时的发言次序，谁敢先开口就是村庄变化的标志。",
+  "contents": [
+    "元茂屯",
+    "赵玉林",
+    "郭全海",
+    "土地分配"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 暴风骤雨",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9A%B4%E9%A3%8E%E9%AA%A4%E9%9B%A8%22+au%3A%22%E5%91%A8%E7%AB%8B%E6%B3%A2%22",
+      "detail": "周立波《暴风骤雨》上下两部。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "orhan-pamuk-the-museum-of-innocence",
+  "title": "纯真博物馆",
+  "authorId": "orhan-pamuk",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "tr",
+  "era": "二十一世纪",
+  "country": "土耳其",
+  "yearLabel": "2008",
+  "topics": [
+    "爱情",
+    "咏物"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "凯末尔把与恋人有关的物品逐件收藏起来。",
+  "idea": "保存爱情也可能把另一个人变成藏品。",
+  "reason": "把章节当展柜看，物件的编号和记忆彼此牵制。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "耳环",
+    "晚餐",
+    "展柜"
+  ],
+  "originalTitle": "Masumiyet Müzesi",
+  "aliases": [
+    "The Museum of Innocence"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Masumiyet Müzesi",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Masumiyet+M%C3%BCzesi%22+au%3A%22Orhan+Pamuk%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Museum of Innocence",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Museum+of+Innocence%22+au%3A%22Maureen+Freely%22",
+      "detail": "The Museum of Innocence",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Maureen Freely",
+  "englishEdition": "The Museum of Innocence",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

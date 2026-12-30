@@ -1,0 +1,50 @@
+{
+  "id": "ernesto-sabato-tunnel",
+  "title": "隧道",
+  "authorId": "ernesto-sabato",
+  "form": "novel",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "country": "阿根廷",
+  "era": "二十世纪",
+  "yearLabel": "1948",
+  "topics": [
+    "孤独",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "隧道以画家从监狱中回望一段由凝视、误解和杀人组成的爱情为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "极端的自我解释为何只能通向孤独？",
+  "reason": "先从比较画作、窗户和审讯式叙述入手，再看作品如何把画家从监狱中回望一段由凝视、误解和杀人组成的爱情写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "画家从监狱中回望一段由凝视、误解和杀人组成的爱情",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · El túnel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+t%C3%BAnel%22+au%3A%22Ernesto+Sabato%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "El túnel",
+  "aliases": [
+    "El túnel"
+  ],
+  "englishTranslator": "Edith Grossman",
+  "englishEdition": "Modern Spanish and Latin American Fiction"
+}

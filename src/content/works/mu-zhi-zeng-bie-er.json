@@ -1,0 +1,58 @@
+{
+  "id": "mu-zhi-zeng-bie-er",
+  "title": "赠别二首·其二",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "离别",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "饯别席上勉强一笑也做不到，只有桌上的蜡烛一夜流泪。",
+  "reason": "离席之人无从落泪，烛火接过情绪，替两个人一直流泪到天亮。",
+  "lines": [
+    "多情却似总无情，",
+    "唯觉尊前笑不成。",
+    "蜡烛有心还惜别，",
+    "替人垂泪到天明。"
+  ],
+  "translation": [
+    "情意太深，反而像是毫无情意。",
+    "只觉得酒杯前怎么也笑不出来。",
+    "蜡烛也有心，还知道惋惜这一别，",
+    "替离人流泪，一直流到天亮。"
+  ],
+  "notes": [
+    {
+      "id": "mu-zhi-zeng-bie-er-note-1",
+      "line": 1,
+      "quote": "尊前",
+      "text": "酒杯之前，指饯别的酒席。尊，同“樽”。"
+    },
+    {
+      "id": "mu-zhi-zeng-bie-er-note-2",
+      "line": 2,
+      "quote": "有心",
+      "text": "既写蜡烛有烛芯，也写它仿佛懂得人的惜别之情。"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "杜牧 · 贈別二首 二。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

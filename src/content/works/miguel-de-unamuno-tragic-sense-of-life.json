@@ -1,0 +1,65 @@
+{
+  "id": "miguel-de-unamuno-tragic-sense-of-life",
+  "title": "生命的悲剧意识",
+  "authorId": "miguel-de-unamuno",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1913",
+  "topics": [
+    "信仰",
+    "哲思",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "这部思想随笔从有肉身、会死亡的人出发，考察渴望不灭的情感如何与理性解释共存。",
+  "idea": "对死亡的认识与继续生活的欲望并行交缠，思想并不总能将它们调和为同一种声音。",
+  "reason": "连读开头对具体个人的强调和面对不灭渴望的几章，看哲学论证何处放慢让位于自述。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "血肉之人",
+    "渴望不灭",
+    "理性与信仰的相持"
+  ],
+  "sources": [
+    {
+      "label": "Project Gutenberg #14636 · Tragic Sense of Life",
+      "url": "https://www.gutenberg.org/ebooks/14636",
+      "detail": "英语版全书。J. E. Crawford Flitch 译。按电子书页面说明使用。"
+    },
+    {
+      "label": "WorldCat · Del sentimiento trágico de la vida",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Del+sentimiento+tr%C3%A1gico+de+la+vida%22+au%3A%22Miguel+de+Unamuno%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Tragic Sense of Life",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Tragic+Sense+of+Life%22+au%3A%22Miguel+de+Unamuno%22",
+      "detail": "Tragic Sense of Life / Project Gutenberg #14636，J. E. Crawford Flitch 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读。英语版见 Project Gutenberg，使用条件以来源页为准。"
+  },
+  "originalTitle": "Del sentimiento trágico de la vida",
+  "aliases": [
+    "人生的悲剧感",
+    "Tragic Sense of Life"
+  ],
+  "englishTranslator": "J. E. Crawford Flitch",
+  "englishEdition": "Tragic Sense of Life / Project Gutenberg #14636",
+  "catalogReason": "book",
+  "edition": {
+    "type": "partial",
+    "scope": "来源页提供所列英文版全书，本站提供目录导读。"
+  }
+}

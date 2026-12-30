@@ -1,0 +1,48 @@
+{
+  "id": "sophocles-oedipus-at-colonus",
+  "title": "Oedipus at Colonus",
+  "authorId": "sophocles",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前401",
+  "topics": [
+    "思乡",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "失明的老王由女儿扶持，来到林地寻找最后居所。",
+  "idea": "失去权力的人仍可选择安葬之地。",
+  "reason": "把林地的禁令与流浪者的请求合起来读，陌生人的权利由此浮现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "林地",
+    "忒修斯",
+    "告别"
+  ],
+  "originalTitle": "Οἰδίπους ἐπὶ Κολωνῷ",
+  "englishTranslator": "Lewis Campbell",
+  "englishEdition": "Project Gutenberg #14484 · The Seven Plays in English Verse",
+  "chineseTitle": "俄狄浦斯在科洛诺斯",
+  "sources": [
+    {
+      "label": "Project Gutenberg #14484 · The Seven Plays in English Verse",
+      "url": "https://www.gutenberg.org/ebooks/14484",
+      "detail": "按电子版题名查阅《俄狄浦斯在科洛诺斯》，英文篇名为 Oedipus at Colonus。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

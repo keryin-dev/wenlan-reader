@@ -1,0 +1,48 @@
+{
+  "id": "chekhov-seagull",
+  "title": "The Seagull",
+  "authorId": "anton-chekhov",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1896",
+  "topics": [
+    "创作",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "湖畔庄园的一场演出引出特列普列夫、妮娜和几位成名艺术家之间的角力。",
+  "idea": "想在艺术中成为自己时，也可能过分依赖自己所反抗的人。",
+  "reason": "第一幕的戏中戏与末幕妮娜说的海鸥相互照应，给表演和观看划出了不同代价。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Seagull",
+      "url": "https://standardebooks.org/ebooks/anton-chekhov/the-seagull/constance-garnett",
+      "detail": "按所列版本定位《海鸥》。"
+    }
+  ],
+  "chineseTitle": "海鸥",
+  "originalTitle": "Чайка",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Standard Ebooks · The Seagull",
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "湖畔演出",
+    "死去的海鸥",
+    "故人来访"
+  ],
+  "rights": {
+    "text": "本站提供自行撰写的导读。外部底本的权利信息见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开外部版本阅读。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "anita-desai-in-custody",
+  "title": "In Custody",
+  "authorId": "anita-desai",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1984",
+  "topics": [
+    "语言",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "教师借来录音机拜访垂老的乌尔都语诗人。",
+  "idea": "保存传统也会误解活人。",
+  "reason": "录音带上最杂乱的声音反而保存了诗人的日常。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "邀约",
+    "录音",
+    "账单"
+  ],
+  "chineseTitle": "监护",
+  "sources": [
+    {
+      "label": "WorldCat · In Custody",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22In+Custody%22+au%3A%22Anita+Desai%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

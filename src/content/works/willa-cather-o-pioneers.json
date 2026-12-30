@@ -1,0 +1,45 @@
+{
+  "id": "willa-cather-o-pioneers",
+  "title": "O Pioneers!",
+  "authorId": "willa-cather",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1913",
+  "topics": [
+    "土地",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "亚历山德拉接手负债的农场，兄弟们却另有打算。",
+  "idea": "经营土地的能力和家庭权力未必相称。",
+  "reason": "田垄在十六年空白后重现，读者先从地貌读到她的劳动。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "遗嘱",
+    "旷野",
+    "丰年"
+  ],
+  "chineseTitle": "啊，拓荒者！",
+  "sources": [
+    {
+      "label": "Standard Ebooks · O Pioneers!",
+      "url": "https://standardebooks.org/ebooks/willa-cather/o-pioneers",
+      "detail": "按电子版题名查阅《啊，拓荒者！》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

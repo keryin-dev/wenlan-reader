@@ -1,0 +1,43 @@
+{
+  "id": "qu-bo-linhai",
+  "title": "林海雪原",
+  "authorId": "qu-bo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1957",
+  "topics": [
+    "战乱",
+    "山林",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少剑波带队走进东北雪林，杨子荣以另一重身份进入威虎山。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "集体的信任如何支撑一个人独自承担的风险？",
+  "reason": "从叙述者掌握的全貌转到杨子荣必须扮演的角色，读者的知情使每句应答都带有悬念。",
+  "contents": [
+    "雪原行进",
+    "杨子荣",
+    "威虎山"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 林海雪原",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9E%97%E6%B5%B7%E9%9B%AA%E5%8E%9F%22+au%3A%22%E6%9B%B2%E6%B3%A2%22",
+      "detail": "曲波长篇小说，按原著题名检索。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ernesto-sabato-sobre-heroes-y-tumbas",
+  "title": "英雄与坟墓",
+  "authorId": "ernesto-sabato",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1961",
+  "topics": [
+    "历史",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马丁遇见古老家族的阿莱杭德拉，家族秘密与阿根廷往事纠缠。",
+  "idea": "个人的偏执会借历史获得貌似完整的解释。",
+  "reason": "嵌入书中的《盲人报告》突然改换声音，动摇了此前的现实尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "马丁与阿莱杭德拉",
+    "盲人报告",
+    "南行"
+  ],
+  "originalTitle": "Sobre héroes y tumbas",
+  "sources": [
+    {
+      "label": "WorldCat · Sobre héroes y tumbas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sobre+h%C3%A9roes+y+tumbas%22+au%3A%22Ernesto+Sabato%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · On Heroes and Tombs",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22On+Heroes+and+Tombs%22+au%3A%22Ernesto+Sabato%22",
+      "detail": "On Heroes and Tombs, David R. Godine",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Helen R. Lane",
+  "englishEdition": "On Heroes and Tombs, David R. Godine",
+  "aliases": [
+    "On Heroes and Tombs"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zh-6436d2ab31-a92d8eafdc",
+  "title": "青衣",
+  "authorId": "zh-6436d2ab31",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2000",
+  "topics": [
+    "音乐",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "中年戏曲演员争取重新扮演嫦娥，剧团迎来更年轻的演员。",
+  "idea": "角色的生命与演员的年龄并不同步。",
+  "reason": "唱腔把人物从现实中暂时托起，落回生活时尤其疼痛。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "复排",
+    "师徒",
+    "雪地"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 青衣",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%9D%92%E8%A1%A3%22+au%3A%22%E6%AF%95%E9%A3%9E%E5%AE%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

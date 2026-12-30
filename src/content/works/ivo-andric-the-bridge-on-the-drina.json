@@ -1,0 +1,54 @@
+{
+  "id": "ivo-andric-the-bridge-on-the-drina",
+  "title": "德里纳河上的桥",
+  "authorId": "ivo-andric",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "sh",
+  "era": "二十世纪",
+  "country": "南斯拉夫",
+  "yearLabel": "1945",
+  "topics": [
+    "历史",
+    "家族"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "石桥见证几百年间各族居民的聚会离散。",
+  "idea": "建筑可以比王朝活得更久。",
+  "reason": "让桥代替家族贯穿全书，短暂出场的人都有了邻居。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "建桥",
+    "桥心",
+    "战事"
+  ],
+  "originalTitle": "Na Drini ćuprija",
+  "aliases": [
+    "The Bridge on the Drina"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Na Drini ćuprija",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Na+Drini+%C4%87uprija%22+au%3A%22Ivo+Andri%C4%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Bridge on the Drina",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Bridge+on+the+Drina%22+au%3A%22Lovett+F.+Edwards%22",
+      "detail": "The Bridge on the Drina",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Lovett F. Edwards",
+  "englishEdition": "The Bridge on the Drina",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

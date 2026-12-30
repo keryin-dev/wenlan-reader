@@ -1,0 +1,48 @@
+{
+  "id": "emile-zola-his-masterpiece",
+  "title": "His Masterpiece",
+  "authorId": "emile-zola",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1886",
+  "topics": [
+    "创作",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "画家克洛德反复修改一幅巨画，朋友们的道路渐渐分开。",
+  "idea": "创作的执念也会消耗亲密关系。",
+  "reason": "观察画面尺寸怎样挤占生活空间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "画室",
+    "沙龙",
+    "巨画"
+  ],
+  "originalTitle": "L’Œuvre",
+  "englishTranslator": "Ernest Alfred Vizetelly",
+  "englishEdition": "Standard Ebooks · His Masterpiece",
+  "chineseTitle": "杰作",
+  "sources": [
+    {
+      "label": "Standard Ebooks · His Masterpiece",
+      "url": "https://standardebooks.org/ebooks/emile-zola/his-masterpiece/ernest-alfred-vizetelly",
+      "detail": "按电子版题名查阅《杰作》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

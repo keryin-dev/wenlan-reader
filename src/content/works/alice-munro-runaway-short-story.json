@@ -1,0 +1,44 @@
+{
+  "id": "alice-munro-runaway-short-story",
+  "title": "Runaway (short story)",
+  "authorId": "alice-munro",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "加拿大",
+  "yearLabel": "2004",
+  "topics": [
+    "女性",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卡拉想逃开和克拉克共同经营的马场，邻居为她安排远行。",
+  "idea": "获得出路和真正离开并非同一个时刻。",
+  "reason": "山羊的失踪与重现给人物不肯追问的部分留下痕迹。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山羊",
+    "车票",
+    "回信"
+  ],
+  "chineseTitle": "逃离（同名短篇）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Runaway",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Runaway%22+au%3A%22Alice+Munro%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

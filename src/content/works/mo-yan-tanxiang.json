@@ -1,0 +1,45 @@
+{
+  "id": "mo-yan-tanxiang",
+  "title": "檀香刑",
+  "authorId": "mo-yan",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "历史",
+    "权力",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "晚清山东地方社会在刑罚、戏曲、义和团和权力冲突中走向极端。",
+  "idea": "身体的痛苦如何被权力、观看和叙事同时利用？",
+  "reason": "先从猫腔叙事入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "猫腔叙事",
+    "檀香刑",
+    "地方权力",
+    "多声部历史"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 檀香刑",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%AA%80%E9%A6%99%E5%88%91%22+au%3A%22%E7%AE%A1%E8%B0%9F%E4%B8%9A%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

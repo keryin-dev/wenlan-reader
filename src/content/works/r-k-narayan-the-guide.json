@@ -1,0 +1,43 @@
+{
+  "id": "r-k-narayan-the-guide",
+  "title": "The Guide",
+  "authorId": "r-k-narayan",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1958",
+  "topics": [
+    "信仰",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "昔日导游被村民奉为圣人。",
+  "idea": "扮演的角色会反过来要求人负责。",
+  "reason": "过去的第一人称与当下的旁观叙事逐渐追上彼此。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "车站",
+    "舞者",
+    "禁食"
+  ],
+  "chineseTitle": "向导",
+  "sources": [
+    {
+      "label": "WorldCat · The Guide",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Guide%22+au%3A%22R.+K.+Narayan%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "li-bai-zh-83e9842886eeb75e7367976f206f2070df59827ec7ff084f20ff09",
+  "title": "菩萨蛮·平林漠漠烟如织（传）",
+  "authorId": "li-bai",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "文学",
+    "审美",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "李白在《菩萨蛮·平林漠漠烟如织（传）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《菩萨蛮·平林漠漠烟如织（传）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《菩萨蛮·平林漠漠烟如织（传）》的叙述视角、结构节奏和具体意象入手，可以看见李白写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 菩萨蛮·平林漠漠烟如织（传）",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8F%A9%E8%90%A8%E8%9B%AE%C2%B7%E5%B9%B3%E6%9E%97%E6%BC%A0%E6%BC%A0%E7%83%9F%E5%A6%82%E7%BB%87%EF%BC%88%E4%BC%A0%EF%BC%89%22+au%3A%22%E6%9D%8E%E7%99%BD%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

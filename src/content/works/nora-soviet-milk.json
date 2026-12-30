@@ -1,0 +1,51 @@
+{
+  "id": "nora-soviet-milk",
+  "title": "Soviet Milk",
+  "authorId": "nora-ikstena",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "lv",
+  "country": "拉脱维亚",
+  "era": "二十一世纪",
+  "yearLabel": "2015",
+  "topics": [
+    "家庭",
+    "国家",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "苏联时期拉脱维亚母女在政治压抑、医疗制度和私人记忆中成长。",
+  "idea": "政治体制如何进入母女身体经验和代际关系？",
+  "reason": "先从mother and daughter入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "mother and daughter",
+    "Soviet Latvia",
+    "medicine",
+    "memory"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Mātes piens",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22M%C4%81tes+piens%22+au%3A%22Nora+Ikstena%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Mātes piens",
+  "aliases": [
+    "Mātes piens"
+  ],
+  "englishTranslator": "Margita Gailitis",
+  "englishEdition": "Soviet Milk, 2018"
+}

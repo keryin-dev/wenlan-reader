@@ -1,0 +1,53 @@
+{
+  "id": "chekhov-darling",
+  "title": "The Darling",
+  "authorId": "anton-chekhov",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1899",
+  "topics": [
+    "家庭",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "奥莲卡几次把所爱之人的职业、言语和关切变成自己的生活。",
+  "idea": "对他人的体贴与失去自己的声音可以同出一源。",
+  "reason": "连人物的词汇也随伴侣而变，感伤与讽刺最终在照料孩子的日常里并存。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #13416 · The Darling and Other Stories · The Darling",
+      "url": "https://www.gutenberg.org/ebooks/13416",
+      "detail": "所列版本中的篇目为《宝贝儿》。"
+    }
+  ],
+  "chineseTitle": "宝贝儿",
+  "originalTitle": "Душечка",
+  "aliases": [
+    "可爱的人"
+  ],
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Project Gutenberg #13416 · The Darling and Other Stories · The Darling",
+  "catalogReason": "length",
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "剧场与木材商",
+    "独居",
+    "学生萨沙"
+  ],
+  "extentSource": "Project Gutenberg #13416 · The Darling and Other Stories · The Darling",
+  "rights": {
+    "text": "本站提供自行撰写的导读。外部底本的权利信息见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开外部版本阅读。"
+  }
+}

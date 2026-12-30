@@ -1,0 +1,49 @@
+{
+  "id": "zh-335dbe8581-bf680e1e39",
+  "title": "世界上所有的夜晚",
+  "authorId": "zh-335dbe8581",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2005",
+  "topics": [
+    "亲情",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "失去丈夫的女人来到矿区小城，听见另一户人家的秘密。",
+  "idea": "个人悲伤怎样通向对陌生人的理解。",
+  "reason": "两条丧亲线索被一次停留接合，夜色有了不同含义。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "出行",
+    "矿镇",
+    "隐瞒"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "版本资料 · 世界上所有的夜晚",
+      "url": "https://www.zhongshanzazhi.com/end.html?id=311",
+      "detail": "《钟山》2005 年第 3 期。",
+      "type": "reference"
+    },
+    {
+      "label": "WorldCat · 世界上所有的夜晚",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%96%E7%95%8C%E4%B8%8A%E6%89%80%E6%9C%89%E7%9A%84%E5%A4%9C%E6%99%9A%22+au%3A%22%E8%BF%9F%E5%AD%90%E5%BB%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

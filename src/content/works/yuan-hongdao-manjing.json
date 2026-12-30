@@ -1,0 +1,45 @@
+{
+  "id": "yuan-hongdao-manjing",
+  "title": "满井游记",
+  "authorId": "yuan-hongdao",
+  "form": "essay",
+  "subform": "游记",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "明",
+  "yearLabel": "明",
+  "topics": [
+    "春日",
+    "山水",
+    "审美"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "北京早春的井陉、柳条、麦田和游人从城门外展开，身体的轻快成为观察季节的尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "游记如何把个人的出城经验变成对城市生活的重新判断？",
+  "reason": "从“冻风时作”读到“始知郊田之外未始无春”，看感官变化怎样带出议论。",
+  "contents": [
+    "出城与冻风",
+    "早春物候",
+    "游人和鸟",
+    "郊田之外"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 满井游记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%BB%A1%E4%BA%95%E6%B8%B8%E8%AE%B0%22+au%3A%22%E8%A2%81%E5%AE%8F%E9%81%93%22",
+      "detail": "《袁宏道集》所收《满井游记》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

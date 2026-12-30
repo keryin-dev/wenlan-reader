@@ -1,0 +1,45 @@
+{
+  "id": "charles-chesnutt-house-cedars",
+  "title": "The House Behind the Cedars",
+  "authorId": "charles-w-chesnutt",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "十九世纪",
+  "yearLabel": "1900",
+  "topics": [
+    "族群",
+    "家庭",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "南方兄妹试图越过种族身份边界，爱情和阶层流动随之付出代价。",
+  "idea": "身份边界如何通过姓名、外表和沉默进入家庭关系？",
+  "reason": "先从passing入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "passing",
+    "family",
+    "marriage",
+    "identity"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · The House Behind the Cedars",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+House+Behind+the+Cedars%22+au%3A%22Charles+W.+Chesnutt%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

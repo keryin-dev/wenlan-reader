@@ -1,0 +1,55 @@
+{
+  "id": "bertolt-brecht-threepenny-opera",
+  "title": "三分钱歌剧",
+  "authorId": "bertolt-brecht",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1928",
+  "topics": [
+    "讽刺",
+    "市场",
+    "音乐"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "伦敦的犯罪头领麦基同乞丐生意人的女儿私下结婚，警察、买卖伙伴与昔日情人各自下注。",
+  "idea": "企业和犯罪同样仰赖可靠关系与现金来往，台上不同身份的人因此使用近似词汇。",
+  "reason": "在台词读到同谋关系最紧时听一段插歌，歌曲会让台下有空看见每个人的算盘。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "婚礼与赃物",
+    "人际债务和警署",
+    "行刑前的变调"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Die Dreigroschenoper",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Dreigroschenoper%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Collected Plays 2",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Collected+Plays+2%22+au%3A%22Bertolt+Brecht%22",
+      "detail": "The Threepenny Opera, in Collected Plays 2 / Methuen Drama, 1994，Ralph Manheim、John Willett 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Die Dreigroschenoper",
+  "aliases": [
+    "The Threepenny Opera"
+  ],
+  "englishTranslator": "Ralph Manheim、John Willett",
+  "englishEdition": "The Threepenny Opera, in Collected Plays 2 / Methuen Drama, 1994"
+}

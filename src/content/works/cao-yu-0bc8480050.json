@@ -1,0 +1,42 @@
+{
+  "id": "cao-yu-0bc8480050",
+  "title": "家",
+  "authorId": "cao-yu",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1942–1943",
+  "topics": [
+    "家庭",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "曹禺从巴金的家族小说中选取觉新、瑞珏与梅的悲剧重心。",
+  "idea": "克制情感也可能加深对别人的伤害。",
+  "reason": "对照原著中被删去的支线，能看出戏剧如何压缩家庭时间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "重逢",
+    "婚房",
+    "别离"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 家",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AE%B6%22+au%3A%22%E6%9B%B9%E7%A6%BA%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

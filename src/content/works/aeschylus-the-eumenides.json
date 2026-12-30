@@ -1,0 +1,51 @@
+{
+  "id": "aeschylus-the-eumenides",
+  "title": "The Eumenides",
+  "authorId": "aeschylus",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前458",
+  "topics": [
+    "正义",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "雅典娜召集公民审理弑母案。",
+  "idea": "血亲的索偿如何进入公共裁判。",
+  "reason": "留意判决后仍然持续的劝说，表决没有令争论自动消失。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "追逐",
+    "投票",
+    "安置神灵"
+  ],
+  "originalTitle": "Εὐμενίδες",
+  "aliases": [
+    "善女神"
+  ],
+  "englishTranslator": "E. D. A. Morshead",
+  "englishEdition": "Project Gutenberg #8604 · The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+  "chineseTitle": "报仇神",
+  "sources": [
+    {
+      "label": "Project Gutenberg #8604 · The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+      "url": "https://www.gutenberg.org/ebooks/8604",
+      "detail": "按电子版题名查阅《报仇神》，英文篇名为 The Eumenides。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

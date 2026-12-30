@@ -1,0 +1,54 @@
+{
+  "id": "ricardas-gavelis-vilnius-poker",
+  "title": "维尔纽斯扑克",
+  "authorId": "ricardas-gavelis",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "lt",
+  "era": "二十世纪",
+  "country": "立陶宛",
+  "yearLabel": "1989",
+  "topics": [
+    "城市",
+    "悬疑"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "图书馆职员确信城市受神秘力量控制，又有人重述他的经历。",
+  "idea": "绝对的怀疑也能制造封闭世界。",
+  "reason": "后半几位叙述人让开篇的每个确信都成了待查证词。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "图书馆",
+    "旧城",
+    "异声"
+  ],
+  "originalTitle": "Vilniaus pokeris",
+  "aliases": [
+    "Vilnius Poker"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Vilniaus pokeris",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Vilniaus+pokeris%22+au%3A%22Ri%C4%8Dardas+Gavelis%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Vilnius Poker",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Vilnius+Poker%22+au%3A%22Elizabeth+Novickas%22",
+      "detail": "Vilnius Poker",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Elizabeth Novickas",
+  "englishEdition": "Vilnius Poker",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

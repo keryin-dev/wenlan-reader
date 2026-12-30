@@ -1,0 +1,44 @@
+{
+  "id": "gu-long-lu",
+  "title": "陆小凤传奇",
+  "authorId": "gu-long",
+  "form": "novel",
+  "subform": "武侠小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1970年代起",
+  "topics": [
+    "悬疑",
+    "友情",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "长着四条眉毛的陆小凤常被朋友带进疑案，身份和目击证词都经不起再三追问。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "最想信赖的人一旦成了证人，判断会偏向何处？",
+  "reason": "可从《绣花大盗》读起，留意人物讲述所见时默认了谁能看见、谁看不见。",
+  "contents": [
+    "金鹏王朝",
+    "绣花大盗",
+    "决战前后",
+    "银钩赌坊"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 陆小凤传奇",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%99%86%E5%B0%8F%E5%87%A4%E4%BC%A0%E5%A5%87%22+au%3A%22%E5%8F%A4%E9%BE%99%22",
+      "detail": "系列小说，列举前期篇目，收录范围随版本而异。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

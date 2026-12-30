@@ -1,0 +1,43 @@
+{
+  "id": "zh-c953c14512-6c1b6a7ac8",
+  "title": "城南旧事",
+  "authorId": "zh-c953c14512",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1960",
+  "topics": [
+    "童真",
+    "离别"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "英子在北平胡同里认识秀贞、兰姨娘和宋妈，又不断送别身边的人。",
+  "idea": "长大意味着逐渐理解大人说不出的事。",
+  "reason": "每一篇都有一个孩子认得却不能尽懂的成年人，串起来便是成长的次序。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "惠安馆",
+    "我们看海去",
+    "爸爸的花儿落了"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 城南旧事",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%9F%8E%E5%8D%97%E6%97%A7%E4%BA%8B%22+au%3A%22%E6%9E%97%E6%B5%B7%E9%9F%B3%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

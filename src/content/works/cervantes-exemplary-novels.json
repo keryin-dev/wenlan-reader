@@ -1,0 +1,57 @@
+{
+  "id": "cervantes-exemplary-novels",
+  "title": "训诫小说集",
+  "authorId": "cervantes",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "文艺复兴时期",
+  "country": "西班牙",
+  "yearLabel": "1613",
+  "topics": [
+    "社会",
+    "自由",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十二篇故事从流浪儿的市井见闻写到冒险、婚恋与欺骗，还让两条狗在夜间交谈。",
+  "idea": "在这些故事里，能否公开说出自己经历过的事，往往与出身和名声有关。",
+  "reason": "把《林孔内特与科尔塔迪略》的行帮规矩与《狗的对话》的叙述资格放在一起看。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "塞维利亚的行帮",
+    "变装、失踪与重逢",
+    "两条狗的夜谈"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Novelas ejemplares",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Novelas+ejemplares%22+au%3A%22Miguel+de+Cervantes%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Exemplary Novels",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Exemplary+Novels%22+au%3A%22Miguel+de+Cervantes%22",
+      "detail": "Exemplary Novels / Yale University Press, 2016，Edith Grossman 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Novelas ejemplares",
+  "aliases": [
+    "典范小说集",
+    "Exemplary Novels"
+  ],
+  "englishTranslator": "Edith Grossman",
+  "englishEdition": "Exemplary Novels / Yale University Press, 2016",
+  "catalogReason": "collection"
+}

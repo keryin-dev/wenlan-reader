@@ -1,0 +1,43 @@
+{
+  "id": "john-wyndham-the-midwich-cuckoos",
+  "title": "The Midwich Cuckoos",
+  "authorId": "john-wyndham",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1957",
+  "topics": [
+    "童真",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "村庄集体昏睡后，一群异常相似的孩子出生。",
+  "idea": "亲属责任和物种利益发生冲突时如何判断？",
+  "reason": "安静的村民会议逐次改变读者对孩子们的称呼。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "沉睡",
+    "学校",
+    "会议"
+  ],
+  "chineseTitle": "米德威奇的杜鹃",
+  "sources": [
+    {
+      "label": "WorldCat · The Midwich Cuckoos",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Midwich+Cuckoos%22+au%3A%22John+Wyndham%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

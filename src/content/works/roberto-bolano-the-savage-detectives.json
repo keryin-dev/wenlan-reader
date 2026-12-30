@@ -1,0 +1,54 @@
+{
+  "id": "roberto-bolano-the-savage-detectives",
+  "title": "荒野侦探",
+  "authorId": "roberto-bolano",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "智利",
+  "yearLabel": "1998",
+  "topics": [
+    "创作",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "两名青年诗人离开墨西哥城，去索诺拉沙漠寻找失踪的女诗人。",
+  "idea": "一代写作者的命运散在旁人的回忆里。",
+  "reason": "中段横跨多年的证词被夹在两段少年日记之间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "日记",
+    "证言",
+    "沙漠图谜"
+  ],
+  "originalTitle": "Los detectives salvajes",
+  "aliases": [
+    "The Savage Detectives"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Los detectives salvajes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Los+detectives+salvajes%22+au%3A%22Roberto+Bola%C3%B1o%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Savage Detectives",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Savage+Detectives%22+au%3A%22Natasha+Wimmer%22",
+      "detail": "The Savage Detectives",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Natasha Wimmer",
+  "englishEdition": "The Savage Detectives",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

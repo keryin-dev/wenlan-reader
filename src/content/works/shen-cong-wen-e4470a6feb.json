@@ -1,0 +1,43 @@
+{
+  "id": "shen-cong-wen-e4470a6feb",
+  "title": "丈夫",
+  "authorId": "shen-cong-wen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1930",
+  "topics": [
+    "亲情",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡下丈夫来河船上探望谋生的妻子，度过局促的一夜。",
+  "idea": "生计怎样改变夫妻之间的尊严。",
+  "reason": "船舱里的座次一次次重新划分谁是客人。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "上船",
+    "等候",
+    "天亮"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 丈夫",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%88%E5%A4%AB%22+au%3A%22%E6%B2%88%E4%BB%8E%E6%96%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

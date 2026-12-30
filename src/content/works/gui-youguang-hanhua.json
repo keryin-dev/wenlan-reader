@@ -1,0 +1,45 @@
+{
+  "id": "gui-youguang-hanhua",
+  "title": "寒花葬志",
+  "authorId": "gui-youguang",
+  "form": "essay",
+  "subform": "墓志小品",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "明",
+  "yearLabel": "明",
+  "topics": [
+    "亲情",
+    "回忆",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "短篇墓志写婢女寒花的性情、劳作和早逝，以极少的笔墨留下一个普通女子的身影。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "谁有资格被记住，取决于怎样的文字和怎样的亲密关系？",
+  "reason": "把衣食、劳作和称谓细节列出来，观察小传如何抵抗被遗忘。",
+  "contents": [
+    "身世与称谓",
+    "日常劳作",
+    "病中相对",
+    "葬志结尾"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 寒花葬志",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%92%E8%8A%B1%E8%91%AC%E5%BF%97%22+au%3A%22%E5%BD%92%E6%9C%89%E5%85%89%22",
+      "detail": "《震川先生集》所收《寒花葬志》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

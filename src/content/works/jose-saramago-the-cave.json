@@ -1,0 +1,55 @@
+{
+  "id": "jose-saramago-the-cave",
+  "title": "洞穴",
+  "authorId": "jose-saramago",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "2000",
+  "topics": [
+    "劳动",
+    "市场",
+    "居所"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "陶工的器物失去订单，他同女儿和在购物中心任职的女婿着手应付搬迁与新的营业要求。",
+  "idea": "手持材料得来的知识常会被交易表格抹去，作坊的失去还会改变人与家屋的亲密感。",
+  "reason": "把捏制和烧制的段落与购物中心内层层通道并读，感受两种空间让身体怎样工作。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "陶坊积货",
+    "试制小人",
+    "中心深处"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · A Caverna",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Caverna%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Cave",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Cave%22+au%3A%22Jos%C3%A9+Saramago%22",
+      "detail": "The Cave / Harcourt, 2002，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "A Caverna",
+  "aliases": [
+    "The Cave"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "The Cave / Harcourt, 2002"
+}

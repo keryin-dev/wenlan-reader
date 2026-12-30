@@ -1,0 +1,43 @@
+{
+  "id": "mo-yan-fengru",
+  "title": "丰乳肥臀",
+  "authorId": "mo-yan",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1990年代",
+  "topics": [
+    "女性",
+    "家族",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "上官鲁氏和她的儿女在战争、灾荒和社会变迁中求生，儿子金童始终依赖母亲。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "由一个难以长大的儿子讲述母亲的坚韧，哪些经历会被他的眼光遮蔽？",
+  "reason": "将金童的依赖同姐妹各自的出走并读，辨认叙述人无力解释的选择。",
+  "contents": [
+    "上官家",
+    "女儿们的去向",
+    "金童的依赖"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 丰乳肥臀",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%B0%E4%B9%B3%E8%82%A5%E8%87%80%22+au%3A%22%E8%8E%AB%E8%A8%80%22",
+      "detail": "可查作家出版社莫言作品系列中的同名长篇。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

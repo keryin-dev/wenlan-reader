@@ -1,0 +1,43 @@
+{
+  "id": "ursula-k-le-guin-a-wizard-of-earthsea",
+  "title": "A Wizard of Earthsea",
+  "authorId": "ursula-k-le-guin",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1968",
+  "topics": [
+    "成长",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少年格得逞强招来影子，随后出海寻找摆脱它的方法。",
+  "idea": "承认自己造成的伤害是成长的一部分。",
+  "reason": "看真名在学习、追逐和最终相遇时分别起什么作用。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "命名",
+    "学院",
+    "航海"
+  ],
+  "chineseTitle": "地海巫师",
+  "sources": [
+    {
+      "label": "WorldCat · A Wizard of Earthsea",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Wizard+of+Earthsea%22+au%3A%22Ursula+K.+Le+Guin%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

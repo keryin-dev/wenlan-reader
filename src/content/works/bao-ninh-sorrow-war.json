@@ -1,0 +1,51 @@
+{
+  "id": "bao-ninh-sorrow-war",
+  "title": "The Sorrow of War",
+  "authorId": "bao-ninh",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "vi",
+  "country": "越南",
+  "era": "二十世纪",
+  "yearLabel": "1990",
+  "topics": [
+    "战乱",
+    "回忆",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "越战幸存者基恩在记忆碎片中重写战友、爱情和写作。",
+  "idea": "创伤记忆为什么不按战争时间顺序返回？",
+  "reason": "先从battlefield入手，再看作品如何把人物和时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "battlefield",
+    "lost love",
+    "memory",
+    "writing"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 版本检索 · Nỗi buồn chiến tranh",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22N%E1%BB%97i+bu%E1%BB%93n+chi%E1%BA%BFn+tranh%22+au%3A%22B%E1%BA%A3o+Ninh%22",
+      "detail": "按题名和作者检索版本与馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Nỗi buồn chiến tranh",
+  "aliases": [
+    "Nỗi buồn chiến tranh"
+  ],
+  "englishTranslator": "Phan Thanh Hảo and Frank Palmos",
+  "englishEdition": "The Sorrow of War, 1994"
+}

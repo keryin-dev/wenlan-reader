@@ -1,0 +1,45 @@
+{
+  "id": "lu-xun-f5834d4ce0",
+  "title": "雪",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "散文诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1925",
+  "topics": [
+    "雪",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "江南可塑的雪与朔方旋转的雪在篇中相遇。",
+  "idea": "同一种自然物可以呈现不同的生命姿态。",
+  "reason": "比较两段中孩子的动作和风的动作，句法也由舒展转为紧迫。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Project Gutenberg #25242 · 野草",
+      "url": "https://www.gutenberg.org/ebooks/25242",
+      "detail": "按电子版题名查阅《雪》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "catalogReason": "edition",
+  "edition": {
+    "type": "partial",
+    "scope": "可在《野草》电子版中按篇名阅读。"
+  },
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "雪罗汉",
+    "旷野",
+    "旋风"
+  ]
+}

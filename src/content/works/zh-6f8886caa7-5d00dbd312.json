@@ -1,0 +1,45 @@
+{
+  "id": "zh-6f8886caa7-5d00dbd312",
+  "title": "沧浪诗话",
+  "authorId": "zh-6f8886caa7",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南宋",
+  "country": "中国",
+  "yearLabel": "南宋",
+  "topics": [
+    "文学批评",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从学诗入门写到诗体、诗法和历代评说。",
+  "idea": "熟读与领悟怎样相互作用？",
+  "reason": "把妙悟的主张同具体评诗放在一起，可检验理论能解释多少语言细节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "诗辨",
+    "诗法",
+    "诗评"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25289 · 滄浪詩話",
+      "url": "https://www.gutenberg.org/ebooks/25289",
+      "detail": "按电子版题名查阅《沧浪诗话》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

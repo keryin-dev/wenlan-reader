@@ -1,0 +1,45 @@
+{
+  "id": "virginia-woolf-mrs-dalloway",
+  "title": "Mrs Dalloway",
+  "authorId": "virginia-woolf",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1925",
+  "topics": [
+    "城市",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "克拉丽莎为晚宴出门买花，同一天里陌生人在城中穿行。",
+  "idea": "城市的共同时间如何容纳彼此不相知的生命？",
+  "reason": "钟声把同一小时分给几个意识，伦敦街头由此成为小说结构。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "买花",
+    "钟声",
+    "晚宴"
+  ],
+  "chineseTitle": "达洛维夫人",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Mrs Dalloway",
+      "url": "https://standardebooks.org/ebooks/virginia-woolf/mrs-dalloway",
+      "detail": "按电子版题名查阅《达洛维夫人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

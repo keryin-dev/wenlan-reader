@@ -1,0 +1,45 @@
+{
+  "id": "lu-you-shufen",
+  "title": "书愤",
+  "authorId": "lu-you",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南宋",
+  "yearLabel": "南宋",
+  "topics": [
+    "家国",
+    "历史",
+    "坚守"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "《书愤》五首反复写北望中原、报国无门和老而未衰的孤忠。",
+  "idea": "个人未酬的壮志，如何在历史人物和山河记忆中延续？",
+  "reason": "以“早岁那知世事艰”和“死去犹能作鬼雄”为两端，比较五首诗的时间跨度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "中原北望",
+    "楼船铁马",
+    "出师一表",
+    "孤忠鬼雄"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 书愤",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B9%A6%E6%84%A4%22+au%3A%22%E9%99%86%E6%B8%B8%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

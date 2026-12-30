@@ -1,0 +1,55 @@
+{
+  "id": "ryunosuke-akutagawa-hell-screen",
+  "title": "地狱变",
+  "authorId": "ryunosuke-akutagawa",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1918",
+  "topics": [
+    "创作",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "画师受命绘制地狱屏风，要求亲眼看见火焰中的事物。",
+  "idea": "艺术完成能替造成的伤害辩护吗？",
+  "reason": "留意侍从怎样称呼画师和主人，叙述者自己的忠诚也影响证言。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "屏风",
+    "画师的女儿",
+    "火光"
+  ],
+  "originalTitle": "地獄変",
+  "aliases": [
+    "Hell Screen"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 地獄変",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%9C%B0%E7%8D%84%E5%A4%89%22+au%3A%22Ry%C5%ABnosuke+Akutagawa%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Hell Screen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Hell+Screen%22+au%3A%22Jay+Rubin%22",
+      "detail": "Rashōmon and Seventeen Other Stories, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Jay Rubin",
+  "englishEdition": "Rashōmon and Seventeen Other Stories, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

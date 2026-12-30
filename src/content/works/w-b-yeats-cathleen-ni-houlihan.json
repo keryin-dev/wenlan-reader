@@ -1,0 +1,43 @@
+{
+  "id": "w-b-yeats-cathleen-ni-houlihan",
+  "title": "Cathleen ni Houlihan",
+  "authorId": "w-b-yeats",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1902",
+  "topics": [
+    "思乡",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻人婚前遇到一位声称失去田地的老妇。",
+  "idea": "公共理想怎样借亲密语言提出牺牲？",
+  "reason": "末场对老妇外貌的两种说法改变了开篇来客的身份。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "婚资",
+    "门口",
+    "老妇"
+  ],
+  "chineseTitle": "凯瑟琳·尼·胡里汉",
+  "sources": [
+    {
+      "label": "WorldCat · Cathleen ni Houlihan",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cathleen+ni+Houlihan%22+au%3A%22W.+B.+Yeats%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

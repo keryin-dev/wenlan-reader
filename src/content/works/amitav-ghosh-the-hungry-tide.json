@@ -1,0 +1,43 @@
+{
+  "id": "amitav-ghosh-the-hungry-tide",
+  "title": "The Hungry Tide",
+  "authorId": "amitav-ghosh",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "印度",
+  "yearLabel": "2004",
+  "topics": [
+    "自然",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "研究江豚的女子和渔民在孙德尔本斯寻找豚群。",
+  "idea": "保护自然与保障居民生计有时相冲。",
+  "reason": "看不同语言的搭档如何在潮汐里协作。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "河口",
+    "笔记本",
+    "风暴"
+  ],
+  "chineseTitle": "饥饿的潮水",
+  "sources": [
+    {
+      "label": "WorldCat · The Hungry Tide",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Hungry+Tide%22+au%3A%22Amitav+Ghosh%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

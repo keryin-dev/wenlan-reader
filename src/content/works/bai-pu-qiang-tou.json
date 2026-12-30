@@ -1,0 +1,49 @@
+{
+  "id": "bai-pu-qiang-tou",
+  "title": "墙头马上",
+  "authorId": "bai-pu",
+  "form": "drama",
+  "subform": "杂剧",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "元",
+  "country": "中国",
+  "yearLabel": "元",
+  "topics": [
+    "爱情",
+    "女性",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "李千金与裴少俊隔墙相识，随他私奔后多年藏在花园里，终于被裴父发现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "裴少俊墙头马上"
+  ],
+  "idea": "谁有资格给一段婚姻命名？",
+  "reason": "留心同一位女子怎样被先后称为私奔者、母亲和名门女儿，末折她的拒绝尤其值得细读。",
+  "contents": [
+    "墙头相见",
+    "花园藏身",
+    "休书",
+    "重逢"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "维基文库 · 墙头马上",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%A3%B4%E5%B0%91%E4%BF%8A%E7%89%86%E9%A0%AD%E9%A6%AC%E4%B8%8A",
+      "detail": "白朴《裴少俊墙头马上》，据白居易《井底引银瓶》诗意敷演。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "白朴《裴少俊墙头马上》，据白居易《井底引银瓶》诗意敷演。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

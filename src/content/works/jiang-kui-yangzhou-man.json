@@ -1,0 +1,45 @@
+{
+  "id": "jiang-kui-yangzhou-man",
+  "title": "扬州慢",
+  "authorId": "jiang-kui",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "南宋",
+  "yearLabel": "南宋",
+  "topics": [
+    "怀古",
+    "城市",
+    "战乱"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "词人经过战乱后的扬州，从淮左名都写到荠麦青青、废池乔木与杜郎俊赏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一座城市的繁华如何在废墟中以声音和典故复活？",
+  "reason": "把“名都”与“空城”的词语并排，再听箫声和桥边红药怎样保存旧日。",
+  "contents": [
+    "淮左名都",
+    "战后荠麦",
+    "杜郎俊赏",
+    "桥边红药"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 扬州慢",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%89%AC%E5%B7%9E%E6%85%A2%22+au%3A%22%E5%A7%9C%E5%A4%94%22",
+      "detail": "姜夔《扬州慢·淮左名都》，《白石道人歌曲》本。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

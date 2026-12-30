@@ -1,0 +1,48 @@
+{
+  "id": "chekhov-sisters",
+  "title": "Three Sisters",
+  "authorId": "anton-chekhov",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "二十世纪",
+  "country": "俄国",
+  "yearLabel": "1901",
+  "topics": [
+    "家庭",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "普罗佐罗夫家的三姐妹住在外省驻军城镇，反复谈起回莫斯科。",
+  "idea": "盼望未来也可能替代今天的行动。",
+  "reason": "钟表、来信和军乐反复出现，顺着这些声响能找到剧本隐蔽的时间结构。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Three Sisters",
+      "url": "https://standardebooks.org/ebooks/anton-chekhov/three-sisters/julius-west",
+      "detail": "按所列版本定位《三姐妹》。"
+    }
+  ],
+  "chineseTitle": "三姐妹",
+  "originalTitle": "Три сестры",
+  "englishTranslator": "Julius West",
+  "englishEdition": "Standard Ebooks · Three Sisters",
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "命名日",
+    "城中大火",
+    "军队离开"
+  ],
+  "rights": {
+    "text": "本站提供自行撰写的导读。外部底本的权利信息见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开外部版本阅读。"
+  }
+}

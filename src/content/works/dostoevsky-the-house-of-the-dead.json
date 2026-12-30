@@ -1,0 +1,48 @@
+{
+  "id": "dostoevsky-the-house-of-the-dead",
+  "title": "The House of the Dead",
+  "authorId": "dostoevsky",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1860–1862",
+  "topics": [
+    "社会",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "叙述者在苦役营观察狱友的手艺、劳作与节庆。",
+  "idea": "自由被剥夺后，能自行支配的工夫有了分量。",
+  "reason": "浴室与临时剧场让看似同处一境的人活出各异的样子。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "入狱",
+    "演戏",
+    "释放"
+  ],
+  "originalTitle": "Записки из Мёртвого дома",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Standard Ebooks · The House of the Dead",
+  "chineseTitle": "死屋手记",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The House of the Dead",
+      "url": "https://standardebooks.org/ebooks/fyodor-dostoevsky/the-house-of-the-dead/constance-garnett",
+      "detail": "按电子版题名查阅《死屋手记》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "italo-svevo-zenos-conscience",
+  "title": "泽诺的意识",
+  "authorId": "italo-svevo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "十九至二十世纪",
+  "country": "意大利",
+  "yearLabel": "1923",
+  "topics": [
+    "心理",
+    "疾病",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "为了治疗而动笔的泽诺从吸烟、父亲和婚恋分别讲起，却总能替自己眼下的做法找到理由。",
+  "idea": "回忆可以是理解自己的方式，也可能靠反复重写把无法承担的部分移给听者。",
+  "reason": "比较每根最后一支烟所伴的日期和大事，便能看出时间表怎样成为延迟的工具。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "治疗者刊出手稿",
+    "最后一支烟",
+    "战争中的个人账簿"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La coscienza di Zeno",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+coscienza+di+Zeno%22+au%3A%22Italo+Svevo%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Zeno’s Conscience",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Zeno%E2%80%99s+Conscience%22+au%3A%22Italo+Svevo%22",
+      "detail": "Zeno’s Conscience / Vintage, 2003，William Weaver 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "La coscienza di Zeno",
+  "aliases": [
+    "泽诺的自白",
+    "Zeno’s Conscience"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "Zeno’s Conscience / Vintage, 2003"
+}

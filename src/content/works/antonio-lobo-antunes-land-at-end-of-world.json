@@ -1,0 +1,55 @@
+{
+  "id": "antonio-lobo-antunes-land-at-end-of-world",
+  "title": "世界尽头的土地",
+  "authorId": "antonio-lobo-antunes",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十至二十一世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1979",
+  "topics": [
+    "殖民",
+    "战乱",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一位从安哥拉退役的军医在里斯本酒吧同一名陌生女子讲起前线和归国后的夜晚。",
+  "idea": "战争余波往往具有身体的形式，会闯入任何一次原本无关的谈话。",
+  "reason": "留意酒吧当下的句子何时被军营里带有气味的回忆截断，这种回返构成了小说的节拍。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "酒吧发言",
+    "军中记忆",
+    "黎明前的城市"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Os Cus de Judas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Os+Cus+de+Judas%22+au%3A%22Ant%C3%B3nio+Lobo+Antunes%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Land at the End of the World",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Land+at+the+End+of+the+World%22+au%3A%22Ant%C3%B3nio+Lobo+Antunes%22",
+      "detail": "The Land at the End of the World / W. W. Norton, 2011，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Os Cus de Judas",
+  "aliases": [
+    "The Land at the End of the World"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "The Land at the End of the World / W. W. Norton, 2011"
+}

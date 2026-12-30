@@ -1,0 +1,43 @@
+{
+  "id": "shen-cong-wen-101eae270a",
+  "title": "萧萧",
+  "authorId": "shen-cong-wen",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1929",
+  "topics": [
+    "女性",
+    "田园"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "童养媳带着小丈夫玩耍，在村外听说女学生的故事。",
+  "idea": "看似温和的习俗仍会复制命运。",
+  "reason": "把迎亲的开头和收尾放在一处，时间像是绕了一个圈。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "童养媳",
+    "女学生",
+    "迎亲"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 萧萧",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%90%A7%E8%90%A7%22+au%3A%22%E6%B2%88%E4%BB%8E%E6%96%87%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

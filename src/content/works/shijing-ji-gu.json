@@ -1,0 +1,100 @@
+{
+  "id": "shijing-ji-gu",
+  "title": "击鼓",
+  "aliases": [
+    "邶风·击鼓"
+  ],
+  "authorId": "shi-jing",
+  "form": "poetry",
+  "subform": "四言诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "战乱",
+    "誓言"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "鼓声中远行的人从寻马想到旧约，最后只剩呼告。",
+  "reason": "将常被单独引用的偕老之誓放回前后的离散中，才听得见末章失约的痛楚。",
+  "lines": [
+    "击鼓其镗，踊跃用兵。",
+    "土国城漕，我独南行。",
+    "",
+    "从孙子仲，平陈与宋。",
+    "不我以归，忧心有忡。",
+    "",
+    "爰居爰处？",
+    "爰丧其马？",
+    "于以求之？",
+    "于林之下。",
+    "",
+    "死生契阔，与子成说。",
+    "执子之手，与子偕老。",
+    "",
+    "于嗟阔兮，不我活兮。",
+    "于嗟洵兮，不我信兮。"
+  ],
+  "translation": [
+    "鼓声咚咚响，众人忙着操练。",
+    "有人修筑国都，有人在漕筑城，唯独我往南去。",
+    "",
+    "跟着孙子仲，调解陈、宋两国的争端。",
+    "无人带我回去，我心里忧惧不安。",
+    "",
+    "在哪里停下，在哪里歇脚？",
+    "在哪里丢了马？",
+    "到哪里寻找呢？",
+    "去那林子底下。",
+    "",
+    "生死相离相聚，我曾和你约定。",
+    "握着你的手，和你一起老去。",
+    "",
+    "唉，离得这样远，不能与你相会了！",
+    "唉，相隔这样久，不能向你兑现诺言了！"
+  ],
+  "translationCredit": "文澜选读译写",
+  "notes": [
+    {
+      "id": "shijing-ji-gu-note-1",
+      "line": 0,
+      "quote": "镗",
+      "text": "鼓声。",
+      "reading": "tāng"
+    },
+    {
+      "id": "shijing-ji-gu-note-2",
+      "line": 11,
+      "quote": "契阔",
+      "text": "常释为聚散，也有辛苦之说。",
+      "reading": "qì kuò"
+    },
+    {
+      "id": "shijing-ji-gu-note-3",
+      "line": 11,
+      "quote": "成说",
+      "text": "定下约言。"
+    },
+    {
+      "id": "shijing-ji-gu-note-4",
+      "line": 15,
+      "quote": "信兮",
+      "text": "守信，履行约定。",
+      "reading": "xìn xī"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《诗经》电子底本 · 邶风·击鼓",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json",
+      "detail": "《国风·邶风·击鼓》全文，共5章。依底本分章，按阅读需要调整标点。"
+    }
+  ],
+  "rights": {
+    "text": "古典原作属公版。注释由文澜选读编写。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

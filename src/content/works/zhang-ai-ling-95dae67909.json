@@ -1,0 +1,43 @@
+{
+  "id": "zhang-ai-ling-95dae67909",
+  "title": "流言",
+  "authorId": "zhang-ai-ling",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1944",
+  "topics": [
+    "城市",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家在战时城市谈服装、公寓、音乐和自己所见的普通人。",
+  "idea": "私人爱好也是认识时代的路径。",
+  "reason": "把声音和衣料的质感放回战时背景，细小偏好有了历史分量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "更衣记",
+    "公寓生活",
+    "烬余录"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 流言",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B5%81%E8%A8%80%22+au%3A%22%E5%BC%A0%E7%88%B1%E7%8E%B2%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "edith-wharton-the-age-of-innocence",
+  "title": "The Age of Innocence",
+  "authorId": "edith-wharton",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1920",
+  "topics": [
+    "婚姻",
+    "礼俗"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "订婚的律师与离婚归来的伯爵夫人日渐亲近。",
+  "idea": "群体无须明说也能决定个人的去留。",
+  "reason": "从歌剧院的座位读到送别宴的座次，规矩自始就在说话。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "包厢",
+    "订婚",
+    "宴会"
+  ],
+  "chineseTitle": "纯真年代",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Age of Innocence",
+      "url": "https://standardebooks.org/ebooks/edith-wharton/the-age-of-innocence",
+      "detail": "按电子版题名查阅《纯真年代》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "j-m-coetzee-foe",
+  "title": "Foe",
+  "authorId": "j-m-coetzee",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1986",
+  "topics": [
+    "阅读",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "苏珊从荒岛归来，请作家福把自己的见闻写成故事。",
+  "idea": "写作者怎样面对无法替人补足的空白？",
+  "reason": "与《鲁滨孙漂流记》对读，沉默的星期五成为全书中心。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "岛上",
+    "写信",
+    "水下"
+  ],
+  "chineseTitle": "福",
+  "sources": [
+    {
+      "label": "WorldCat · Foe",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Foe%22+au%3A%22J.+M.+Coetzee%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

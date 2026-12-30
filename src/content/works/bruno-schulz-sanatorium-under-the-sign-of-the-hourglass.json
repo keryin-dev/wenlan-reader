@@ -1,0 +1,55 @@
+{
+  "id": "bruno-schulz-sanatorium-under-the-sign-of-the-hourglass",
+  "title": "沙漏做招牌的疗养院",
+  "authorId": "bruno-schulz",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "pl",
+  "era": "二十世纪",
+  "country": "波兰",
+  "yearLabel": "1937",
+  "topics": [
+    "时间",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "约瑟夫探望在别处已经死去的父亲。",
+  "idea": "回忆延缓告别也带来恐惧。",
+  "reason": "列车时刻和疗养院时钟给出了两种生命时间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "旅程",
+    "探病",
+    "逃离"
+  ],
+  "originalTitle": "Sanatorium pod Klepsydrą",
+  "aliases": [
+    "Sanatorium Under the Sign of the Hourglass"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Sanatorium pod Klepsydrą",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sanatorium+pod+Klepsydr%C4%85%22+au%3A%22Bruno+Schulz%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Sanatorium Under the Sign of the Hourglass",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sanatorium+Under+the+Sign+of+the+Hourglass%22+au%3A%22Celina+Wieniewska%22",
+      "detail": "Sanatorium Under the Sign of the Hourglass",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Celina Wieniewska",
+  "englishEdition": "Sanatorium Under the Sign of the Hourglass",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

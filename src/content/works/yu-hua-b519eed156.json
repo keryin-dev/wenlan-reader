@@ -1,0 +1,43 @@
+{
+  "id": "yu-hua-b519eed156",
+  "title": "鲜血梅花",
+  "authorId": "yu-hua",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1989",
+  "topics": [
+    "侠义",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少年带剑寻找杀父仇人，沿途听到不同人物的消息。",
+  "idea": "一个人能否在毫不知情时完成命定任务？",
+  "reason": "武侠故事的中心行动退到叙述之外，行路反倒占满篇幅。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "母命",
+    "同行者",
+    "传闻"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 鲜血梅花",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%B2%9C%E8%A1%80%E6%A2%85%E8%8A%B1%22+au%3A%22%E4%BD%99%E5%8D%8E%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

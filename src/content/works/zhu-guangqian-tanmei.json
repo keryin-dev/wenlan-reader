@@ -1,0 +1,44 @@
+{
+  "id": "zhu-guangqian-tanmei",
+  "title": "谈美",
+  "authorId": "zh-e66d74f72c",
+  "form": "essay",
+  "subform": "美学随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现代",
+  "topics": [
+    "审美",
+    "文学批评"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "谈美以从欣赏、创造、悲剧和人生谈艺术经验为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "美感教育如何改变人观看世界和自己的方式？",
+  "reason": "先从把“慢慢走，欣赏啊”与悲剧观念并读入手，再看作品如何把从欣赏、创造、悲剧和人生谈艺术经验写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "从欣赏、创造、悲剧和人生谈艺术经验",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 谈美",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%B0%88%E7%BE%8E%22+au%3A%22%E6%9C%B1%E5%85%89%E6%BD%9C%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

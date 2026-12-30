@@ -1,0 +1,42 @@
+{
+  "id": "zh-21ec6c1823-861bfb3474",
+  "title": "少年巴比伦",
+  "authorId": "zh-21ec6c1823",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2007",
+  "topics": [
+    "成长",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "路小路回忆九十年代在糖精厂做学徒的日子。",
+  "idea": "青年怎样在分配来的工作里寻找自己的方向？",
+  "reason": "车间绰号和机器名称构成了一套私人青春词典。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "入厂",
+    "师傅",
+    "白蓝"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 少年巴比伦",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B0%91%E5%B9%B4%E5%B7%B4%E6%AF%94%E4%BC%A6%22+au%3A%22%E8%B7%AF%E5%86%85%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

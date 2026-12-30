@@ -1,0 +1,56 @@
+{
+  "id": "arthur-schnitzler-la-ronde",
+  "title": "轮舞",
+  "authorId": "arthur-schnitzler",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九至二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1903",
+  "topics": [
+    "欲望",
+    "阶层",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十场两人戏轮换搭档，一个场景保有的人物跟随新伴侣进入下一场，最后回到开头。",
+  "idea": "亲密关系看起来私下发生，人物轮流说起的要求和推诿却显露了阶层流动及声誉交换。",
+  "reason": "追踪同一个人物换了对象后如何重新措辞，每一个断开处都给城市的下一段关系传递一手材料。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "反复更换搭档",
+    "阶层与称谓变化",
+    "首尾重接"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Reigen",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Reigen%22+au%3A%22Arthur+Schnitzler%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · La Ronde",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Ronde%22+au%3A%22Arthur+Schnitzler%22",
+      "detail": "La Ronde / Applause Theatre Books, 2003，Eric Bentley 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Reigen",
+  "aliases": [
+    "手拉手",
+    "La Ronde"
+  ],
+  "englishTranslator": "Eric Bentley",
+  "englishEdition": "La Ronde / Applause Theatre Books, 2003"
+}

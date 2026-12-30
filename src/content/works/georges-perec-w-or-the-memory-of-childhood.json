@@ -1,0 +1,55 @@
+{
+  "id": "georges-perec-w-or-the-memory-of-childhood",
+  "title": "W或童年回忆",
+  "authorId": "georges-perec",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1975",
+  "topics": [
+    "回忆",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "童年残片与虚构运动岛隔章出现。",
+  "idea": "无法直接叙述的失去仍会塑造幻想。",
+  "reason": "两条线靠近时，比赛规则开始显出暴力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "相片",
+    "岛屿",
+    "赛制"
+  ],
+  "originalTitle": "W ou le souvenir d’enfance",
+  "aliases": [
+    "W, or The Memory of Childhood"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · W ou le souvenir d’enfance",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22W+ou+le+souvenir+d%E2%80%99enfance%22+au%3A%22Georges+Perec%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · W, or The Memory of Childhood",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22W%2C+or+The+Memory+of+Childhood%22+au%3A%22David+Bellos%22",
+      "detail": "W, or The Memory of Childhood",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "David Bellos",
+  "englishEdition": "W, or The Memory of Childhood",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

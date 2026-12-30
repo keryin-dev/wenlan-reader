@@ -1,0 +1,55 @@
+{
+  "id": "lope-de-vega-knight-of-olmedo",
+  "title": "奥尔梅多骑士",
+  "authorId": "lope-de-vega",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十六至十七世纪",
+  "country": "西班牙",
+  "yearLabel": "1641",
+  "topics": [
+    "爱情",
+    "死亡",
+    "人生"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "奥尔梅多骑士赴梅迪纳节庆赢得伊内丝的爱，也因出众引起情敌嫉妒；回程路上已传来预言般的歌。",
+  "idea": "歌谣预先让死亡成为人人似乎听过的事，却没有人能在当下截住它。",
+  "reason": "先读相会场面的轻快对白，之后跟着半途听到的歌声感受全剧由喜入悲。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "为伊内丝送信",
+    "庆典夺目",
+    "夜路与歌谣"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · El caballero de Olmedo",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+caballero+de+Olmedo%22+au%3A%22Lope+de+Vega%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Knight from Olmedo, in Three Major Plays",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Knight+from+Olmedo%2C+in+Three+Major+Plays%22+au%3A%22Lope+de+Vega%22",
+      "detail": "The Knight from Olmedo, in Three Major Plays / Oxford University Press, 1999，Gwynne Edwards 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "El caballero de Olmedo",
+  "aliases": [
+    "The Knight from Olmedo, in Three Major Plays"
+  ],
+  "englishTranslator": "Gwynne Edwards",
+  "englishEdition": "The Knight from Olmedo, in Three Major Plays / Oxford University Press, 1999"
+}

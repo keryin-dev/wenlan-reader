@@ -1,0 +1,44 @@
+{
+  "id": "liang-shiqiu-yashe",
+  "title": "雅舍小品",
+  "authorId": "zh-c4c1d23283",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现代",
+  "topics": [
+    "闲适",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "雅舍小品以居所、饮食、读书和人情在轻松而有分寸的散文中展开为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "幽默如何把困顿的日常转成可反复咀嚼的经验？",
+  "reason": "先从读“雅舍”空间和食物篇中的自嘲入手，再看作品如何把居所、饮食、读书和人情在轻松而有分寸的散文中展开写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "居所、饮食、读书和人情在轻松而有分寸的散文中展开",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 雅舍小品",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%9B%85%E8%88%8D%E5%B0%8F%E5%93%81%22+au%3A%22%E6%A2%81%E5%AE%9E%E7%A7%8B%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

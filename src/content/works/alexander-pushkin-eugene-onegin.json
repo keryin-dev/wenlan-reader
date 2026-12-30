@@ -1,0 +1,49 @@
+{
+  "id": "alexander-pushkin-eugene-onegin",
+  "title": "Eugene Onegin",
+  "authorId": "alexander-pushkin",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1825–1832",
+  "topics": [
+    "爱情",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡间相识的两个人在不同年月各自表达爱意。",
+  "idea": "错过既来自时机也来自学来的生活姿态。",
+  "reason": "把两封信并排读，听诗人如何在叙事中插入自己的闲谈。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "乡间",
+    "决斗",
+    "重逢"
+  ],
+  "originalTitle": "Евгений Онегин",
+  "catalogReason": "epic",
+  "englishTranslator": "Henry Spalding",
+  "englishEdition": "Standard Ebooks · Eugene Onegin",
+  "chineseTitle": "叶甫盖尼·奥涅金",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Eugene Onegin",
+      "url": "https://standardebooks.org/ebooks/alexander-pushkin/eugene-onegin/henry-spalding",
+      "detail": "按电子版题名查阅《叶甫盖尼·奥涅金》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

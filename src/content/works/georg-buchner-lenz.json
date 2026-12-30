@@ -1,0 +1,53 @@
+{
+  "id": "georg-buchner-lenz",
+  "title": "伦茨",
+  "authorId": "georg-buchner",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1839",
+  "topics": [
+    "心理",
+    "山水",
+    "疾病"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "剧作家伦茨翻越山地投靠牧师，日常感受在开阔和逼塞之间急转，逐渐难以维系同他人的相处。",
+  "idea": "同一景色随感官发生变化，写出一个人的病并没有权力一并解释他全部的体验。",
+  "reason": "留意开篇山行中每次地形似乎移动的位置，再看入屋后言语是如何放慢又突然失去方向。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "独行上山",
+    "借住牧师家",
+    "夜晚和再度远行"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Lenz",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Lenz%22+au%3A%22Georg+B%C3%BCchner%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Lenz",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Lenz%22+au%3A%22Georg+B%C3%BCchner%22",
+      "detail": "Lenz / Archipelago Books, 2004，Richard Sieburth 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Lenz",
+  "englishTranslator": "Richard Sieburth",
+  "englishEdition": "Lenz / Archipelago Books, 2004",
+  "catalogReason": "novella"
+}

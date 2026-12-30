@@ -1,0 +1,55 @@
+{
+  "id": "tagore-kabuliwala",
+  "title": "喀布尔人",
+  "authorId": "tagore",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "bn",
+  "era": "十九世纪",
+  "country": "印度",
+  "yearLabel": "1892",
+  "topics": [
+    "亲情",
+    "思乡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阿富汗小贩和加尔各答女孩结为朋友。",
+  "idea": "陌生人的父爱能跨越地域和阶层。",
+  "reason": "手印与婚礼把两位父亲的时间突然接通。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街巷",
+    "掌印",
+    "婚礼"
+  ],
+  "originalTitle": "কাবুলিওয়ালা",
+  "aliases": [
+    "Kabuliwala"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · কাবুলিওয়ালা",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%BE%22+au%3A%22Rabindranath+Tagore%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Kabuliwala",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kabuliwala%22+au%3A%22William+Radice%22",
+      "detail": "Selected Short Stories, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "William Radice",
+  "englishEdition": "Selected Short Stories, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

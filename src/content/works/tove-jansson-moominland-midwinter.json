@@ -1,0 +1,54 @@
+{
+  "id": "tove-jansson-moominland-midwinter",
+  "title": "姆咪谷的冬天",
+  "authorId": "tove-jansson",
+  "form": "novel",
+  "subform": "幻想小说",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "二十世纪",
+  "country": "芬兰",
+  "yearLabel": "1957",
+  "topics": [
+    "雪",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "姆咪意外从冬眠中醒来，第一次见到雪中的山谷。",
+  "idea": "熟悉的家也能成为陌生世界。",
+  "reason": "黑暗中每一种新声音都要求他修改夏天的常识。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "醒来",
+    "浴屋",
+    "解冻"
+  ],
+  "originalTitle": "Trollvinter",
+  "aliases": [
+    "Moominland Midwinter"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Trollvinter",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Trollvinter%22+au%3A%22Tove+Jansson%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Moominland Midwinter",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Moominland+Midwinter%22+au%3A%22Thomas+Warburton%22",
+      "detail": "Moominland Midwinter",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Thomas Warburton",
+  "englishEdition": "Moominland Midwinter",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

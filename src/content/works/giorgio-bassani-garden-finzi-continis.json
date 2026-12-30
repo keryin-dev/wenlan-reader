@@ -1,0 +1,55 @@
+{
+  "id": "giorgio-bassani-garden-finzi-continis",
+  "title": "芬齐-孔蒂尼家的花园",
+  "authorId": "giorgio-bassani",
+  "form": "novel",
+  "subform": "历史小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1962",
+  "topics": [
+    "族群",
+    "城市",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "费拉拉一户犹太人家在排斥加剧后向青年开放自家网球场，叙述者多年后想起那段友情与求爱。",
+  "idea": "自家的花园短暂容纳了城里不再容纳的人，给未来留下了仍可自由交谈的几刻。",
+  "reason": "将叙述者头一次入园与卷首访墓并读，同一空间的围墙既遮护也保存缺席。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "城外的墓地",
+    "隔墙内的网球场",
+    "青年各自的结局"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il giardino dei Finzi-Contini",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+giardino+dei+Finzi-Contini%22+au%3A%22Giorgio+Bassani%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Novel of Ferrara",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Novel+of+Ferrara%22+au%3A%22Giorgio+Bassani%22",
+      "detail": "The Garden of the Finzi-Continis, in The Novel of Ferrara / W. W. Norton, 2018，Jamie McKendrick 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il giardino dei Finzi-Contini",
+  "aliases": [
+    "The Garden of the Finzi-Continis"
+  ],
+  "englishTranslator": "Jamie McKendrick",
+  "englishEdition": "The Garden of the Finzi-Continis, in The Novel of Ferrara / W. W. Norton, 2018"
+}

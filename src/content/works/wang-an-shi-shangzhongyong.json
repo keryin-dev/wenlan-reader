@@ -1,0 +1,45 @@
+{
+  "id": "wang-an-shi-shangzhongyong",
+  "title": "伤仲永",
+  "authorId": "wang-an-shi",
+  "form": "essay",
+  "subform": "散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "北宋",
+  "yearLabel": "北宋",
+  "topics": [
+    "教育",
+    "成长",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "方仲永幼时才思敏捷，却因父亲逐利而失去学习机会，最终泯然众人。",
+  "idea": "天赋、教育和家庭选择之间，谁真正决定一个人的成长？",
+  "reason": "把五岁、十二三岁和七年后的三次见闻排成时间线，再看“受于人者不至”的判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "幼年作诗",
+    "父利其然",
+    "才能衰退",
+    "受于人者"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 伤仲永",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BC%A4%E4%BB%B2%E6%B0%B8%22+au%3A%22%E7%8E%8B%E5%AE%89%E7%9F%B3%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布正文。",
+    "pending": "original"
+  }
+}

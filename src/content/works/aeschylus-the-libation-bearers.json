@@ -1,0 +1,48 @@
+{
+  "id": "aeschylus-the-libation-bearers",
+  "title": "The Libation Bearers",
+  "authorId": "aeschylus",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "前458",
+  "topics": [
+    "亲情",
+    "复仇"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "俄瑞斯忒斯在墓前与姐姐相认，准备替父复仇。",
+  "idea": "服从父亲的要求也会成为对母亲的罪。",
+  "reason": "从脚印、头发到衣服，辨认亲人的证据逐渐变成行动的催促。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "祭礼",
+    "相认",
+    "复仇女神"
+  ],
+  "originalTitle": "Χοηφόροι",
+  "englishTranslator": "E. D. A. Morshead",
+  "englishEdition": "Project Gutenberg #8604 · The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+  "chineseTitle": "奠酒人",
+  "sources": [
+    {
+      "label": "Project Gutenberg #8604 · The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+      "url": "https://www.gutenberg.org/ebooks/8604",
+      "detail": "按电子版题名查阅《奠酒人》，英文篇名为 The Libation Bearers。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

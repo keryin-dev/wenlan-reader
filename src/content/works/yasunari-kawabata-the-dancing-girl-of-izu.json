@@ -1,0 +1,55 @@
+{
+  "id": "yasunari-kawabata-the-dancing-girl-of-izu",
+  "title": "伊豆的舞女",
+  "authorId": "yasunari-kawabata",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1926",
+  "topics": [
+    "行旅",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "学生在山路上遇到巡回艺人，与他们结伴几日。",
+  "idea": "短暂同行让人重新理解自己的孤独。",
+  "reason": "对照路边人如何称呼艺人和学生怎样听见舞女说话。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "山口",
+    "客栈",
+    "港口"
+  ],
+  "originalTitle": "伊豆の踊子",
+  "aliases": [
+    "The Dancing Girl of Izu"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 伊豆の踊子",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BC%8A%E8%B1%86%E3%81%AE%E8%B8%8A%E5%AD%90%22+au%3A%22Yasunari+Kawabata%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Dancing Girl of Izu",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Dancing+Girl+of+Izu%22+au%3A%22J.+Martin+Holman%22",
+      "detail": "The Dancing Girl of Izu and Other Stories, Counterpoint",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "J. Martin Holman",
+  "englishEdition": "The Dancing Girl of Izu and Other Stories, Counterpoint",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

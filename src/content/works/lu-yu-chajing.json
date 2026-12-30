@@ -1,0 +1,44 @@
+{
+  "id": "lu-yu-chajing",
+  "title": "茶经",
+  "authorId": "zh-2a8a55f234",
+  "form": "essay",
+  "subform": "生活论著",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "饮食",
+    "技术"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "茶经以茶的产地、器具、火候与饮用为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "一部技术书怎样把日常饮食提升为审美秩序？",
+  "reason": "先从从茶源、煮茶到器具看知识的层级入手，再看作品如何把茶的产地、器具、火候与饮用写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "茶的产地、器具、火候与饮用",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 茶经",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8C%B6%E7%BB%8F%22+au%3A%22%E9%99%86%E7%BE%BD%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

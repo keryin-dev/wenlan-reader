@@ -1,0 +1,43 @@
+{
+  "id": "tahmima-anam-a-golden-age",
+  "title": "A Golden Age",
+  "authorId": "tahmima-anam",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "孟加拉国",
+  "yearLabel": "2007",
+  "topics": [
+    "战乱",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "寡母为保全孩子，在战争中逐步开放自己的家。",
+  "idea": "保护家人可以引向公共行动。",
+  "reason": "院中的另一栋房子几次改换用途。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "监护权",
+    "花园",
+    "避难"
+  ],
+  "chineseTitle": "黄金时代",
+  "sources": [
+    {
+      "label": "WorldCat · A Golden Age",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Golden+Age%22+au%3A%22Tahmima+Anam%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

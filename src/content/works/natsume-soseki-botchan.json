@@ -1,0 +1,54 @@
+{
+  "id": "natsume-soseki-botchan",
+  "title": "Botchan",
+  "authorId": "natsume-soseki",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1906",
+  "topics": [
+    "教育",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年轻教师赴四国任职，很快给同事们取好了绰号。",
+  "idea": "正直的自我形象也会妨碍判断。",
+  "reason": "从绰号分辨谁在说话、谁始终没法自辩。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "火车",
+    "宿舍",
+    "山岚"
+  ],
+  "originalTitle": "坊っちゃん",
+  "sources": [
+    {
+      "label": "Project Gutenberg #8868 · Botchan (Master Darling)",
+      "url": "https://www.gutenberg.org/ebooks/8868",
+      "detail": "Yasotaro Mori 英译本。"
+    },
+    {
+      "label": "WorldCat · 坊っちゃん",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93%22+au%3A%22Natsume+S%C5%8Dseki%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读，英文版由古腾堡计划提供。"
+  },
+  "englishTranslator": "Yasotaro Mori",
+  "englishEdition": "Project Gutenberg #8868 · Botchan (Master Darling)",
+  "chineseTitle": "少爷",
+  "edition": {
+    "type": "partial",
+    "scope": "可打开古腾堡计划的英文译本阅读。"
+  }
+}

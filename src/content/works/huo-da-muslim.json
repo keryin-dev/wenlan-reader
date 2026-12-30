@@ -1,0 +1,45 @@
+{
+  "id": "huo-da-muslim",
+  "title": "穆斯林的葬礼",
+  "authorId": "huo-da",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "家庭",
+    "信仰",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "玉器世家两代人的爱情、信仰、战争和家族秘密在北京与西北之间展开。",
+  "idea": "家族记忆如何连接宗教传统与现代生活？",
+  "reason": "先从玉器世家入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "玉器世家",
+    "两代爱情",
+    "信仰与现代",
+    "家族秘密"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 穆斯林的葬礼",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A9%86%E6%96%AF%E6%9E%97%E7%9A%84%E8%91%AC%E7%A4%BC%22+au%3A%22%E9%9C%8D%E8%BE%BE%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

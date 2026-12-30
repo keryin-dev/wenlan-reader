@@ -1,0 +1,43 @@
+{
+  "id": "zh-135c6231c7-0fdabd6013",
+  "title": "儿子的大玩偶",
+  "authorId": "zh-135c6231c7",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1968",
+  "topics": [
+    "亲情",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "坤树扮成小丑背广告牌谋生，儿子却习惯了那张涂过油彩的脸。",
+  "idea": "养家所需的扮演也会改变家人认出彼此的方式。",
+  "reason": "卸妆和重新上妆两次动作，让屈辱与温柔同时出现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "广告牌",
+    "回家",
+    "镜子"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 儿子的大玩偶",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%84%BF%E5%AD%90%E7%9A%84%E5%A4%A7%E7%8E%A9%E5%81%B6%22+au%3A%22%E9%BB%84%E6%98%A5%E6%98%8E%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

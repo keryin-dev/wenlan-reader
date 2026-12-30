@@ -1,0 +1,44 @@
+{
+  "id": "alice-munro-dear-life",
+  "title": "Dear Life",
+  "authorId": "alice-munro",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "加拿大",
+  "yearLabel": "2012",
+  "topics": [
+    "亲情",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "短篇中的火车、医院和家庭聚会之后，作者以四篇文字接近自己的童年。",
+  "idea": "回忆与虚构怎样各自承担诚实？",
+  "reason": "末尾的四篇被单独标出，倒过来影响读者对前面故事的信任。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "列车",
+    "湖边",
+    "终曲"
+  ],
+  "chineseTitle": "亲爱的生活",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Dear Life",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Dear+Life%22+au%3A%22Alice+Munro%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

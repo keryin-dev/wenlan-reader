@@ -1,0 +1,45 @@
+{
+  "id": "nathaniel-hawthorne-the-scarlet-letter",
+  "title": "The Scarlet Letter",
+  "authorId": "nathaniel-hawthorne",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1850",
+  "topics": [
+    "罪疚",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "海丝特佩戴着标示通奸的字母抚养女儿，孩子的父亲仍藏身人群。",
+  "idea": "公开的羞辱与私下的悔罪怎样改变一个人？",
+  "reason": "刑台三次出现，每次站上去的人和时间都不同。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "示众",
+    "林中",
+    "重返刑台"
+  ],
+  "chineseTitle": "红字",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Scarlet Letter",
+      "url": "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-scarlet-letter",
+      "detail": "按电子版题名查阅《红字》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

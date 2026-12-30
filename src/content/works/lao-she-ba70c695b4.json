@@ -1,0 +1,43 @@
+{
+  "id": "lao-she-ba70c695b4",
+  "title": "想北平",
+  "authorId": "lao-she",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1936",
+  "topics": [
+    "思乡",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "离开北平的人从城墙、菜果和院落说起对故乡的爱。",
+  "idea": "地方之亲来自身体习惯的尺度。",
+  "reason": "读他如何借巴黎写北平，直到最后一句忽然停笔。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "母亲",
+    "城市比较",
+    "菜摊"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 想北平",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%83%B3%E5%8C%97%E5%B9%B3%22+au%3A%22%E8%80%81%E8%88%8D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

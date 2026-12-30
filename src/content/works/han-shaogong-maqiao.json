@@ -1,0 +1,44 @@
+{
+  "id": "han-shaogong-maqiao",
+  "title": "马桥词典",
+  "authorId": "zh-f7f9111c45",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "当代",
+  "topics": [
+    "语言",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马桥词典以一个乡村的词语、人物和故事组成地方社会的词典式叙事为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "语言差异如何保存地方经验并挑战标准叙述？",
+  "reason": "先从按词条跳读，再回到人物关系的长线入手，再看作品如何把一个乡村的词语、人物和故事组成地方社会的词典式叙事写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "一个乡村的词语、人物和故事组成地方社会的词典式叙事",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 马桥词典",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A9%AC%E6%A1%A5%E8%AF%8D%E5%85%B8%22+au%3A%22%E9%9F%A9%E5%B0%91%E5%8A%9F%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

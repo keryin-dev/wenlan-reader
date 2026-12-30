@@ -1,0 +1,54 @@
+{
+  "id": "tove-jansson-the-summer-book",
+  "title": "夏日书",
+  "authorId": "tove-jansson",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "sv",
+  "era": "二十世纪",
+  "country": "芬兰",
+  "yearLabel": "1972",
+  "topics": [
+    "自然",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "祖母与孙女在小岛上度夏，争论天气、上帝和邻居。",
+  "idea": "不同年龄的人可以平等地保守秘密。",
+  "reason": "两人一次次把严肃问题转成小小的手工活。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "花园",
+    "小船",
+    "风暴"
+  ],
+  "originalTitle": "Sommarboken",
+  "aliases": [
+    "The Summer Book"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Sommarboken",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sommarboken%22+au%3A%22Tove+Jansson%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Summer Book",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Summer+Book%22+au%3A%22Thomas+Teal%22",
+      "detail": "The Summer Book",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Thomas Teal",
+  "englishEdition": "The Summer Book",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

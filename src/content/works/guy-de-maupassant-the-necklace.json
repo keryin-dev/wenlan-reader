@@ -1,0 +1,55 @@
+{
+  "id": "guy-de-maupassant-the-necklace",
+  "title": "项链",
+  "authorId": "guy-de-maupassant",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1884",
+  "topics": [
+    "阶层",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "玛蒂尔德为舞会借来首饰，次日发现项链不见了。",
+  "idea": "面子如何把一次失误拖成多年劳作。",
+  "reason": "重读舞会前夫妻核算服装费用的对话，反转之前早有代价。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "请柬",
+    "借物",
+    "相遇"
+  ],
+  "originalTitle": "La Parure",
+  "aliases": [
+    "The Necklace"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · La Parure",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+Parure%22+au%3A%22Guy+de+Maupassant%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Necklace",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Necklace%22+au%3A%22Sandra+Smith%22",
+      "detail": "Penguin Classics, A Parisian Affair and Other Stories",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Sandra Smith",
+  "englishEdition": "Penguin Classics, A Parisian Affair and Other Stories",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

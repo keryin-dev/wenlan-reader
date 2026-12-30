@@ -1,0 +1,49 @@
+{
+  "id": "chekhov-ward-no-six",
+  "title": "Ward No. 6",
+  "authorId": "anton-chekhov",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1892",
+  "topics": [
+    "社会",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "省城医院的拉京医生常去一间封闭病房，同被关在里面的格罗莫夫交谈。",
+  "idea": "劝别人看淡苦难的哲学，经得起自己身受的疼痛吗？",
+  "reason": "看守手里的房门钥匙决定了谁能随时结束辩论。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "sources": [
+    {
+      "label": "Standard Ebooks · Short Fiction · Ward No. 6",
+      "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett",
+      "detail": "按所列版本定位《第六病室》。"
+    }
+  ],
+  "chineseTitle": "第六病室",
+  "originalTitle": "Палата № 6",
+  "englishTranslator": "Constance Garnett",
+  "englishEdition": "Standard Ebooks · Short Fiction · Ward No. 6",
+  "catalogReason": "novella",
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "看守尼基塔",
+    "医生来访",
+    "隔墙内外"
+  ],
+  "rights": {
+    "text": "本站提供自行撰写的导读。外部底本的权利信息见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开外部版本阅读。"
+  }
+}

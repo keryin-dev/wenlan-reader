@@ -1,0 +1,44 @@
+{
+  "id": "wu-jun-zh-4e0e65bd4ece4e8b4e66",
+  "title": "与施从事书",
+  "authorId": "wu-jun",
+  "form": "essay",
+  "subform": "思想随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南朝梁",
+  "country": "中国",
+  "yearLabel": "南朝梁",
+  "topics": [
+    "社会",
+    "人生",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "吴均在《与施从事书》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《与施从事书》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《与施从事书》的叙述视角、结构节奏和具体意象入手，可以看见吴均写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 与施从事书",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%8E%E6%96%BD%E4%BB%8E%E4%BA%8B%E4%B9%A6%22+au%3A%22%E5%90%B4%E5%9D%87%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

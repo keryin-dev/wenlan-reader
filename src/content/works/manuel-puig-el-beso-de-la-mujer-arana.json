@@ -1,0 +1,54 @@
+{
+  "id": "manuel-puig-el-beso-de-la-mujer-arana",
+  "title": "蜘蛛女之吻",
+  "authorId": "manuel-puig",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1976",
+  "topics": [
+    "创作",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "同牢的莫利纳为瓦伦丁复述老电影，两人借银幕情节交谈。",
+  "idea": "讲故事能为处境悬殊的人开辟亲近的途径。",
+  "reason": "没有说话人标记的对白迫使读者靠声音辨人，脚注又引进另一种权威。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "电影的复述",
+    "同行的梦",
+    "脚注的声音"
+  ],
+  "originalTitle": "El beso de la mujer araña",
+  "sources": [
+    {
+      "label": "WorldCat · El beso de la mujer araña",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+beso+de+la+mujer+ara%C3%B1a%22+au%3A%22Manuel+Puig%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Kiss of the Spider Woman",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kiss+of+the+Spider+Woman%22+au%3A%22Manuel+Puig%22",
+      "detail": "Kiss of the Spider Woman, Knopf, 1979",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Thomas Colchie",
+  "englishEdition": "Kiss of the Spider Woman, Knopf, 1979",
+  "aliases": [
+    "Kiss of the Spider Woman"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "jose-rizal-el-filibusterismo",
+  "title": "El Filibusterismo",
+  "authorId": "jose-rizal",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "es",
+  "era": "十九世纪",
+  "country": "菲律宾",
+  "yearLabel": "1891",
+  "topics": [
+    "复仇",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "珠宝商重返马尼拉，学生们正为教育而奔走。",
+  "idea": "复仇会使反抗者怎样对待无辜者。",
+  "reason": "和前作对照，看同一人物怎样从学校转向宴会厅。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "汽船",
+    "学生",
+    "婚宴"
+  ],
+  "originalTitle": "El filibusterismo",
+  "englishTranslator": "Charles E. Derbyshire",
+  "englishEdition": "Standard Ebooks · El Filibusterismo",
+  "chineseTitle": "起义者",
+  "sources": [
+    {
+      "label": "Standard Ebooks · El Filibusterismo",
+      "url": "https://standardebooks.org/ebooks/jose-rizal/el-filibusterismo/charles-e-derbyshire",
+      "detail": "按电子版题名查阅《起义者》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

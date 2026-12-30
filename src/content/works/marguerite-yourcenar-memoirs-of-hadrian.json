@@ -1,0 +1,54 @@
+{
+  "id": "marguerite-yourcenar-memoirs-of-hadrian",
+  "title": "哈德良回忆录",
+  "authorId": "marguerite-yourcenar",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1951",
+  "topics": [
+    "王权",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "年迈皇帝写信给未来的继承人，重述治国和失去爱人的经历。",
+  "idea": "能够规划帝国的人仍无法安排自己的死亡。",
+  "reason": "私人书信容纳了公共史料不能直接给出的迟疑。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "病体",
+    "巡行",
+    "安提诺乌斯"
+  ],
+  "originalTitle": "Mémoires d’Hadrien",
+  "aliases": [
+    "Memoirs of Hadrian"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Mémoires d’Hadrien",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22M%C3%A9moires+d%E2%80%99Hadrien%22+au%3A%22Marguerite+Yourcenar%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Memoirs of Hadrian",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Memoirs+of+Hadrian%22+au%3A%22Grace+Frick%22",
+      "detail": "Memoirs of Hadrian",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Grace Frick",
+  "englishEdition": "Memoirs of Hadrian",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

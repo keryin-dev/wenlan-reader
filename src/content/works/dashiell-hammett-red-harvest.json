@@ -1,0 +1,45 @@
+{
+  "id": "dashiell-hammett-red-harvest",
+  "title": "Red Harvest",
+  "authorId": "dashiell-hammett",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1929",
+  "topics": [
+    "城市",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "外来侦探进入矿城，发现警察与各派势力彼此勾连。",
+  "idea": "清理腐败的人能否保持清白？",
+  "reason": "密集的阵营转换使侦探对自身变化的警觉尤其刺眼。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "矿城",
+    "联盟",
+    "收场"
+  ],
+  "chineseTitle": "血腥的收获",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Red Harvest",
+      "url": "https://standardebooks.org/ebooks/dashiell-hammett/red-harvest",
+      "detail": "按电子版题名查阅《血腥的收获》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

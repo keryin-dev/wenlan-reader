@@ -1,0 +1,55 @@
+{
+  "id": "premchand-godaan",
+  "title": "戈丹",
+  "authorId": "premchand",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "hi",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1936",
+  "topics": [
+    "土地",
+    "贫困"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "农民霍里为了得到一头牛陷进层层债务。",
+  "idea": "体面、信仰和生计难以同时保全。",
+  "reason": "从牛的价值一路追到账簿和临终仪式。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "买牛",
+    "借债",
+    "献礼"
+  ],
+  "originalTitle": "गोदान",
+  "aliases": [
+    "献牛",
+    "Godaan"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · गोदान",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E0%A4%97%E0%A5%8B%E0%A4%A6%E0%A4%BE%E0%A4%A8%22+au%3A%22Premchand%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Godaan",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Godaan%22+au%3A%22Gordon+C.+Roadarmel%22",
+      "detail": "The Gift of a Cow, Indiana University Press",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Gordon C. Roadarmel",
+  "englishEdition": "The Gift of a Cow, Indiana University Press",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

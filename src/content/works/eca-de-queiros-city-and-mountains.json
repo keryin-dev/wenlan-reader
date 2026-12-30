@@ -1,0 +1,56 @@
+{
+  "id": "eca-de-queiros-city-and-mountains",
+  "title": "城市与群山",
+  "authorId": "eca-de-queiros",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十九世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1901",
+  "topics": [
+    "城市",
+    "田园",
+    "技术"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "雅辛托在巴黎的住处收集最新用品，随后在友人陪同下回到葡萄牙庄园，遇上设备与行李迟迟不到的日子。",
+  "idea": "工具给生活增加了选择，也可能让人更难注意谁正在承担看不见的服务和照顾。",
+  "reason": "城市部分数不完的物件与乡间第一顿饭，分别使讲故事的朋友发现自己以前忽略过什么。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "巴黎的设备",
+    "山中丢失行李",
+    "庄园开始有人生活"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · A Cidade e as Serras",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Cidade+e+as+Serras%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The City and the Mountains",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+City+and+the+Mountains%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "The City and the Mountains / Dedalus Books, 2008，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "A Cidade e as Serras",
+  "aliases": [
+    "城与山",
+    "The City and the Mountains"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "The City and the Mountains / Dedalus Books, 2008"
+}

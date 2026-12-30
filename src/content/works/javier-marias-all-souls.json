@@ -1,0 +1,56 @@
+{
+  "id": "javier-marias-all-souls",
+  "title": "众灵",
+  "authorId": "javier-marias",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十至二十一世纪",
+  "country": "西班牙",
+  "yearLabel": "1989",
+  "topics": [
+    "教育",
+    "回忆",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "曾在牛津授课的西班牙讲师回顾情人、藏书和一群自有规矩的同事，试着重新理解留下来的记忆。",
+  "idea": "一个旁观者以为记住了一处地方，其实记住的往往是自己当时在场的方式。",
+  "reason": "顺着几次旧书搜寻贯穿闲谈与学术幽默，会发现牛津的仪式感也能使关系忽明忽暗。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "异乡讲师",
+    "学院仪式与情人",
+    "旧书里的人"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Todas las almas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Todas+las+almas%22+au%3A%22Javier+Mar%C3%ADas%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · All Souls",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22All+Souls%22+au%3A%22Javier+Mar%C3%ADas%22",
+      "detail": "All Souls / New Directions, 2000，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Todas las almas",
+  "aliases": [
+    "万灵",
+    "All Souls"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "All Souls / New Directions, 2000"
+}

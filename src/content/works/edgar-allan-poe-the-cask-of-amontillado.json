@@ -1,0 +1,46 @@
+{
+  "id": "edgar-allan-poe-the-cask-of-amontillado",
+  "title": "The Cask of Amontillado",
+  "authorId": "edgar-allan-poe",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1846",
+  "topics": [
+    "复仇",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "叙述者在狂欢节借品酒邀人走进地下酒窖。",
+  "idea": "自称冷静的复仇者为何多年后仍要复述？",
+  "reason": "把一路关心身体的话与发生的事并置，礼貌变成了威胁。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "街头",
+    "酒窖",
+    "铃声"
+  ],
+  "chineseTitle": "一桶阿蒙蒂亚多酒",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Cask of Amontillado",
+      "url": "https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction",
+      "detail": "按电子版题名查阅《一桶阿蒙蒂亚多酒》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

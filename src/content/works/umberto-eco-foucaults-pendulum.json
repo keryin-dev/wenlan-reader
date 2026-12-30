@@ -1,0 +1,55 @@
+{
+  "id": "umberto-eco-foucaults-pendulum",
+  "title": "傅科摆",
+  "authorId": "umberto-eco",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十至二十一世纪",
+  "country": "意大利",
+  "yearLabel": "1988",
+  "topics": [
+    "悬疑",
+    "阅读",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三名出版社同事用资料和电脑编出一套贯穿几个世纪的秘密计划，读得太当真的人随后找上门。",
+  "idea": "反复把线索拼到一起可以制造事实感，有读者据此采取行动后，编造者也难以置身事外。",
+  "reason": "把书中最荒唐的附会与开头摆锤段落并读，追看一个计划如何先有支点再吸住越来越远的材料。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "摆锤旁的躲藏",
+    "出版人发明计划",
+    "想象变成追索"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Il pendolo di Foucault",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Il+pendolo+di+Foucault%22+au%3A%22Umberto+Eco%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Foucault’s Pendulum",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Foucault%E2%80%99s+Pendulum%22+au%3A%22Umberto+Eco%22",
+      "detail": "Foucault’s Pendulum / Harcourt Brace Jovanovich, 1989，William Weaver 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Il pendolo di Foucault",
+  "aliases": [
+    "Foucault’s Pendulum"
+  ],
+  "englishTranslator": "William Weaver",
+  "englishEdition": "Foucault’s Pendulum / Harcourt Brace Jovanovich, 1989"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ba-jin-79fe1e1be8",
+  "title": "秋",
+  "authorId": "ba-jin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1940",
+  "topics": [
+    "家庭",
+    "兴亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "长辈相继失去控制力，高家面临分家的现实。",
+  "idea": "秩序瓦解并不会自动补偿受害者。",
+  "reason": "曾经拥挤的宅院如何空下来，是家族变化最直观的标记。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "新丧",
+    "冲突",
+    "分家"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 秋",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A7%8B%22+au%3A%22%E5%B7%B4%E9%87%91%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

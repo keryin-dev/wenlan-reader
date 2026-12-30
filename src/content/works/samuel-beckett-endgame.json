@@ -1,0 +1,52 @@
+{
+  "id": "samuel-beckett-endgame",
+  "title": "Endgame",
+  "authorId": "samuel-beckett",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1957",
+  "topics": [
+    "荒诞",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "四个行动不便的人把最后的日子消磨在狭小房间里。",
+  "idea": "共同生活也可能只靠尚未说完的话延续。",
+  "reason": "垃圾桶、窗户和椅子的位置，几乎就是全部舞台地图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "窗户",
+    "垃圾桶",
+    "告别"
+  ],
+  "chineseTitle": "终局",
+  "sources": [
+    {
+      "label": "WorldCat · Fin de partie",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Fin+de+partie%22+au%3A%22Samuel+Beckett%22",
+      "detail": "原作题名与作者馆藏检索。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Endgame",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Endgame%22+au%3A%22Samuel+Beckett%22",
+      "detail": "Endgame, Grove Press（作者自译）",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "originalTitle": "Fin de partie",
+  "englishTranslator": "Samuel Beckett",
+  "englishEdition": "Endgame, Grove Press（作者自译）"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "francisco-de-quevedo-buscon",
+  "title": "骗子巴勃罗传",
+  "authorId": "francisco-de-quevedo",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "十七世纪",
+  "country": "西班牙",
+  "yearLabel": "1626",
+  "topics": [
+    "阶层",
+    "讽刺",
+    "名声"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "出身贫寒的巴勃罗设法改换身份，辗转进入学校、旅店和江湖团伙，仍摆脱不了旧名声。",
+  "idea": "身份好像可以借衣着和话术取得，一套排斥贫穷的体面规范又随时会使扮演穿帮。",
+  "reason": "把学生处境、马德里的冒名群像和小说收尾并读，看小把戏怎样一次次扩大场面。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "学生时代",
+    "冒名结伙",
+    "再度上路"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Historia de la vida del Buscón",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Historia+de+la+vida+del+Busc%C3%B3n%22+au%3A%22Francisco+de+Quevedo%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Swindler, in Two Spanish Picaresque Novels",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Swindler%2C+in+Two+Spanish+Picaresque+Novels%22+au%3A%22Francisco+de+Quevedo%22",
+      "detail": "The Swindler, in Two Spanish Picaresque Novels / Penguin Classics, 2003，Michael Alpert 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Historia de la vida del Buscón",
+  "aliases": [
+    "流浪汉巴勃罗传",
+    "The Swindler, in Two Spanish Picaresque Novels"
+  ],
+  "englishTranslator": "Michael Alpert",
+  "englishEdition": "The Swindler, in Two Spanish Picaresque Novels / Penguin Classics, 2003"
+}

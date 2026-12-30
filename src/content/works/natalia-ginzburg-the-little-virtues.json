@@ -1,0 +1,57 @@
+{
+  "id": "natalia-ginzburg-the-little-virtues",
+  "title": "小小的美德",
+  "authorId": "natalia-ginzburg",
+  "form": "essay",
+  "subform": "散文集",
+  "language": "zh",
+  "originalLanguage": "it",
+  "era": "二十世纪",
+  "country": "意大利",
+  "yearLabel": "1962",
+  "topics": [
+    "家庭",
+    "教育",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十一篇散文写乡居、工作、语言和养育，经历过失去的人继续整理怎样安排小事和爱人。",
+  "idea": "若把规避困难当成养育的最高准则，孩子可能反而缺少为所爱之事承担代价的能力。",
+  "reason": "连读开头的乡居记忆和结尾同名篇，先由感官经验进入后文的教育判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "冬日乡居",
+    "朋友及写作",
+    "同名篇谈子女教育"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Le piccole virtù",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Le+piccole+virt%C3%B9%22+au%3A%22Natalia+Ginzburg%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Little Virtues",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Little+Virtues%22+au%3A%22Natalia+Ginzburg%22",
+      "detail": "The Little Virtues / Arcade Publishing, 2017，Dick Davis 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Le piccole virtù",
+  "aliases": [
+    "小美德",
+    "The Little Virtues"
+  ],
+  "englishTranslator": "Dick Davis",
+  "englishEdition": "The Little Virtues / Arcade Publishing, 2017",
+  "catalogReason": "collection"
+}

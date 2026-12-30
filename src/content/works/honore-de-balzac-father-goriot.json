@@ -1,0 +1,48 @@
+{
+  "id": "honore-de-balzac-father-goriot",
+  "title": "Father Goriot",
+  "authorId": "honore-de-balzac",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "fr",
+  "era": "十九世纪",
+  "country": "法国",
+  "yearLabel": "1835",
+  "topics": [
+    "家庭",
+    "财富"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "大学生拉斯蒂涅从伏盖公寓走进巴黎上流社会，目睹邻居为女儿耗尽财产。",
+  "idea": "亲情如何被换算成进入社交圈的代价。",
+  "reason": "公寓每层的房价已为人物的升降画好地图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "公寓",
+    "舞会",
+    "墓地"
+  ],
+  "originalTitle": "Le Père Goriot",
+  "englishTranslator": "Ellen Marriage",
+  "englishEdition": "Standard Ebooks · Father Goriot",
+  "chineseTitle": "高老头",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Father Goriot",
+      "url": "https://standardebooks.org/ebooks/honore-de-balzac/father-goriot/ellen-marriage",
+      "detail": "按电子版题名查阅《高老头》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

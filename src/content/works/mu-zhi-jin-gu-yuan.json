@@ -1,0 +1,59 @@
+{
+  "id": "mu-zhi-jin-gu-yuan",
+  "title": "金谷园",
+  "authorId": "du-mu",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "怀古",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "诗人走过昔日名园，黄昏的一阵落花让他想起旧事中的绿珠。",
+  "reason": "繁华别业只留下流水与荒草，落花又把无名的遗迹拉回绿珠坠楼的瞬间。",
+  "lines": [
+    "繁华事散逐香尘，",
+    "流水无情草自春。",
+    "日暮东风怨啼鸟，",
+    "落花犹似堕楼人。"
+  ],
+  "translation": [
+    "繁华往事随着香尘消散，",
+    "流水无情，野草自顾自地又逢春天。",
+    "傍晚东风里传来鸟儿哀啼，",
+    "落花仿佛还是当年坠楼的人。"
+  ],
+  "notes": [
+    {
+      "id": "mu-zhi-jin-gu-yuan-note-1",
+      "line": 0,
+      "quote": "香尘",
+      "text": "带着香气的尘土，暗示当年园中奢华的生活。"
+    },
+    {
+      "id": "mu-zhi-jin-gu-yuan-note-2",
+      "line": 3,
+      "quote": "堕楼人",
+      "text": "指西晋石崇的侍妾绿珠。相传石崇获罪被捕时，绿珠投楼而死。",
+      "reading": "duò lóu rén"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "杜牧 · 金谷園。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

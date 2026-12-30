@@ -1,0 +1,43 @@
+{
+  "id": "octavia-e-butler-parable-of-the-sower",
+  "title": "Parable of the Sower",
+  "authorId": "octavia-e-butler",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1993",
+  "topics": [
+    "迁徙",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "失去社区保护的少女带着日记和自创的信念北行。",
+  "idea": "灾难中怎样在陌生人之间建立协作？",
+  "reason": "日记逐日清点物资，也记录一个观念变成共同体的过程。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "围墙",
+    "公路",
+    "橡实"
+  ],
+  "chineseTitle": "播种者的寓言",
+  "sources": [
+    {
+      "label": "WorldCat · Parable of the Sower",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Parable+of+the+Sower%22+au%3A%22Octavia+E.+Butler%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

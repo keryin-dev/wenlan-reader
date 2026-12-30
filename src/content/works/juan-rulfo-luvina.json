@@ -1,0 +1,51 @@
+{
+  "id": "juan-rulfo-luvina",
+  "title": "卢维纳",
+  "authorId": "juan-rulfo",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "墨西哥",
+  "yearLabel": "1953",
+  "topics": [
+    "山水",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一个去过山村的教师劝告即将赴任的后辈。",
+  "idea": "先到者的话会占据后来者的想象。",
+  "reason": "酒馆外孩子的声音与山上常年的风彼此抵牾。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "教师的自述",
+    "空村与酒馆"
+  ],
+  "originalTitle": "Luvina",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · El Llano en llamas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22El+Llano+en+llamas%22+au%3A%22Juan+Rulfo%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Luvina",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Burning+Plain+and+Other+Stories%22+au%3A%22Juan+Rulfo%22",
+      "detail": "The Burning Plain and Other Stories, University of Texas Press, 1967 · Luvina",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "George D. Schade",
+  "englishEdition": "The Burning Plain and Other Stories, University of Texas Press, 1967 · Luvina"
+}

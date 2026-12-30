@@ -1,0 +1,54 @@
+{
+  "id": "amin-maalouf-samarkand",
+  "title": "撒马尔罕",
+  "authorId": "amin-maalouf",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "黎巴嫩",
+  "yearLabel": "1988",
+  "topics": [
+    "阅读",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一部鲁拜集手稿串起诗人的年代和近代波斯。",
+  "idea": "书的流转会重写人们认识历史的顺序。",
+  "reason": "手稿的物质命运与诗中的无常互相呼应。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "诗人",
+    "手抄本",
+    "航船"
+  ],
+  "originalTitle": "Samarcande",
+  "aliases": [
+    "Samarkand"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Samarcande",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Samarcande%22+au%3A%22Amin+Maalouf%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Samarkand",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Samarkand%22+au%3A%22Russell+Harris%22",
+      "detail": "Samarkand",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Russell Harris",
+  "englishEdition": "Samarkand",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

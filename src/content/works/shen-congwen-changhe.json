@@ -1,0 +1,44 @@
+{
+  "id": "shen-congwen-changhe",
+  "title": "长河",
+  "authorId": "shen-cong-wen",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1940年代",
+  "topics": [
+    "社会",
+    "礼俗",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "湘西吕家坪的橘园到了收成的时候，新生活的传闻随河船和保安队长来到小镇。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一条河上的人怎样估量外面来的变化？",
+  "reason": "把老水手满满的闲谈与夭夭在橘园里的行动对读，流言比正式的命令更早抵达。",
+  "contents": [
+    "橘园",
+    "水上来客",
+    "新生活",
+    "夭夭"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 长河",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%95%BF%E6%B2%B3%22+au%3A%22%E6%B2%88%E4%BB%8E%E6%96%87%22",
+      "detail": "按沈从文《长河》已刊部分查找，作品未完。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

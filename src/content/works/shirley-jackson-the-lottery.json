@@ -1,0 +1,47 @@
+{
+  "id": "shirley-jackson-the-lottery",
+  "title": "The Lottery",
+  "authorId": "shirley-jackson",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1948",
+  "topics": [
+    "礼俗",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "夏日早晨，全村人在广场等待例行抽签。",
+  "idea": "传统如何使人停止追问自己的动作？",
+  "reason": "开头孩子们的游戏把结尾所需的物件提前摆好。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "石头",
+    "黑箱",
+    "纸条"
+  ],
+  "chineseTitle": "摸彩",
+  "aliases": [
+    "彩票"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · The Lottery and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Lottery+and+Other+Stories%22+au%3A%22Shirley+Jackson%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

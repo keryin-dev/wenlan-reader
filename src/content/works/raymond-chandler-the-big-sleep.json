@@ -1,0 +1,43 @@
+{
+  "id": "raymond-chandler-the-big-sleep",
+  "title": "The Big Sleep",
+  "authorId": "raymond-chandler",
+  "form": "novel",
+  "subform": "推理小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1939",
+  "topics": [
+    "城市",
+    "阶层"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "马洛受雇处理富人家的勒索信，牵出数个各怀目的的访客。",
+  "idea": "钱能把秘密留在家门内多久？",
+  "reason": "开头温室的气味已经预告了豪宅里令人窒息的关系。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "温室",
+    "书店",
+    "雨夜"
+  ],
+  "chineseTitle": "长眠不醒",
+  "sources": [
+    {
+      "label": "WorldCat · The Big Sleep",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Big+Sleep%22+au%3A%22Raymond+Chandler%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

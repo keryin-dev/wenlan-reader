@@ -1,0 +1,54 @@
+{
+  "id": "j-m-g-le-clezio-desert",
+  "title": "沙漠",
+  "authorId": "j-m-g-le-clezio",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1980",
+  "topics": [
+    "迁徙",
+    "殖民"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "蓝衣人的远征与少女拉拉的出走隔代并行。",
+  "idea": "被迫迁移的人怎样保有对故土的知觉。",
+  "reason": "马赛街道与沙丘轮替，足迹成为两条故事的共同单位。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "队伍",
+    "拉拉",
+    "马赛"
+  ],
+  "originalTitle": "Désert",
+  "aliases": [
+    "Desert"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Désert",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22D%C3%A9sert%22+au%3A%22J.+M.+G.+Le+Cl%C3%A9zio%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Desert",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Desert%22+au%3A%22C.+Dickson%22",
+      "detail": "Desert",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "C. Dickson",
+  "englishEdition": "Desert",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

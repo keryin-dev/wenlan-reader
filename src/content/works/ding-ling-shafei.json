@@ -1,0 +1,44 @@
+{
+  "id": "ding-ling-shafei",
+  "title": "莎菲女士的日记",
+  "authorId": "zh-d5301dd82a",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现代",
+  "topics": [
+    "女性",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "莎菲女士的日记以少女莎菲在病中日记里记录爱情、身体和自我判断为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "女性的自我书写怎样抵抗被他人定义？",
+  "reason": "先从比较日记中的自白与对男性的观察入手，再看作品如何把少女莎菲在病中日记里记录爱情、身体和自我判断写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "少女莎菲在病中日记里记录爱情、身体和自我判断",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 莎菲女士的日记",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8E%8E%E8%8F%B2%E5%A5%B3%E5%A3%AB%E7%9A%84%E6%97%A5%E8%AE%B0%22+au%3A%22%E4%B8%81%E7%8E%B2%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

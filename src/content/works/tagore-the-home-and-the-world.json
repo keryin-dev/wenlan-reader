@@ -1,0 +1,48 @@
+{
+  "id": "tagore-the-home-and-the-world",
+  "title": "The Home and the World",
+  "authorId": "tagore",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "bn",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1916",
+  "topics": [
+    "家国",
+    "婚姻"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "比玛拉走出内室，夹在丈夫与民族主义演说家之间。",
+  "idea": "个人崇拜如何借公共理想进入家庭。",
+  "reason": "三个人轮流回忆同一局面，说服的过程清晰可见。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "内室",
+    "演讲",
+    "抵制"
+  ],
+  "originalTitle": "ঘরে বাইরে",
+  "englishTranslator": "Surendranath Tagore",
+  "englishEdition": "Standard Ebooks · The Home and the World",
+  "chineseTitle": "家庭与世界",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Home and the World",
+      "url": "https://standardebooks.org/ebooks/rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+      "detail": "按电子版题名查阅《家庭与世界》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

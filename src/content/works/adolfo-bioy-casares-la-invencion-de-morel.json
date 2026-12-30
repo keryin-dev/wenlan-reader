@@ -1,0 +1,55 @@
+{
+  "id": "adolfo-bioy-casares-la-invencion-de-morel",
+  "title": "莫雷尔的发明",
+  "authorId": "adolfo-bioy-casares",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1940",
+  "topics": [
+    "技术",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "逃亡者躲到孤岛，发现一群度假者每天重复相同的动作。",
+  "idea": "永存的影像能替代相互回应的爱情吗？",
+  "reason": "手记里早先看似粗心的重复，后来成了解谜证据。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海岛日记",
+    "重复的一周",
+    "机器的代价"
+  ],
+  "originalTitle": "La invención de Morel",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · La invención de Morel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+invenci%C3%B3n+de+Morel%22+au%3A%22Adolfo+Bioy+Casares%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Invention of Morel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Invention+of+Morel%22+au%3A%22Adolfo+Bioy+Casares%22",
+      "detail": "The Invention of Morel, New York Review Books",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Ruth L. C. Simms",
+  "englishEdition": "The Invention of Morel, New York Review Books",
+  "aliases": [
+    "The Invention of Morel"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "zh-f1d27109a6-5be97b7b1a",
+  "title": "人间词话",
+  "authorId": "zh-f1d27109a6",
+  "form": "essay",
+  "subform": "文学评论",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清末民初",
+  "country": "中国",
+  "yearLabel": "1908–1909",
+  "topics": [
+    "文学批评",
+    "审美"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "王国维从具体词句辨析境界、隔与不隔等问题。",
+  "idea": "读者如何把直觉感受说得可讨论？",
+  "reason": "试着先读引词再看评语，尤其留意同一作者被褒贬的不同句子。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "境界",
+    "有我无我",
+    "隔与不隔"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #24112 · 人間詞話",
+      "url": "https://www.gutenberg.org/ebooks/24112",
+      "detail": "按电子版题名查阅《人间词话》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

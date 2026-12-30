@@ -1,0 +1,54 @@
+{
+  "id": "hermann-hesse-der-steppenwolf",
+  "title": "Steppenwolf",
+  "authorId": "hermann-hesse",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1927",
+  "topics": [
+    "成长",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "哈里·哈勒自认体内住着一个人和一匹狼。一本论述荒原狼的小册子却说，他把自己想得太简单了。",
+  "idea": "人一旦相信自己只有两副面孔，还能认出别的可能吗？",
+  "reason": "房东外甥的序言、哈里的手记和小册子先后为同一个人画像。读到魔剧院时，回头看看每幅画像漏掉了什么。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "房间",
+    "剧院",
+    "镜子"
+  ],
+  "originalTitle": "Der Steppenwolf",
+  "englishTranslator": "Basil Creighton",
+  "englishEdition": "Steppenwolf, Basil Creighton, 1929",
+  "chineseTitle": "荒原狼",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Steppenwolf",
+      "url": "https://standardebooks.org/ebooks/hermann-hesse/steppenwolf/basil-creighton",
+      "detail": "巴西尔·克赖顿译本，德语原作题名《Der Steppenwolf》。"
+    },
+    {
+      "label": "WorldCat · Der Steppenwolf",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+Steppenwolf%22+au%3A%22Hermann+Hesse%22",
+      "detail": "原作题名与作者馆藏检索。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

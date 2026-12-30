@@ -1,0 +1,43 @@
+{
+  "id": "liang-bin-hongqipu",
+  "title": "红旗谱",
+  "authorId": "liang-bin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1957",
+  "topics": [
+    "家族",
+    "土地",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从护钟的风波到反割头税的斗争，冀中平原朱、严两家几代人的经历相互牵连。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "家族旧怨如何转化为更多人共同参与的行动？",
+  "reason": "看开头古钟的归属和后来赋税的争执，两件事都让村民重新辨认公共利益。",
+  "contents": [
+    "古钟",
+    "朱老忠归乡",
+    "反割头税"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "sources": [
+    {
+      "label": "WorldCat · 红旗谱",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BA%A2%E6%97%97%E8%B0%B1%22+au%3A%22%E6%A2%81%E6%96%8C%22",
+      "detail": "《红旗谱》同名长篇，系列首部。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

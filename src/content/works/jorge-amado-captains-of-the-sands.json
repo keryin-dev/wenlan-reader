@@ -1,0 +1,54 @@
+{
+  "id": "jorge-amado-captains-of-the-sands",
+  "title": "沙滩船长",
+  "authorId": "jorge-amado",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1937",
+  "topics": [
+    "童真",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一群流浪儿童住在萨尔瓦多废弃的码头仓库里。",
+  "idea": "成人给孩子的标签掩住他们彼此的照料。",
+  "reason": "卷首报纸与读者来信先制造舆论，再由儿童的生活逐条修正。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "报纸来信",
+    "仓库",
+    "旋转木马"
+  ],
+  "originalTitle": "Capitães da Areia",
+  "aliases": [
+    "Captains of the Sands"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Capitães da Areia",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Capit%C3%A3es+da+Areia%22+au%3A%22Jorge+Amado%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Captains of the Sands",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Captains+of+the+Sands%22+au%3A%22Gregory+Rabassa%22",
+      "detail": "Captains of the Sands",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Gregory Rabassa",
+  "englishEdition": "Captains of the Sands",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

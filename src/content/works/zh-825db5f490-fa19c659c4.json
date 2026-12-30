@@ -1,0 +1,42 @@
+{
+  "id": "zh-825db5f490-fa19c659c4",
+  "title": "尘埃落定",
+  "authorId": "zh-825db5f490",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1998",
+  "topics": [
+    "土地",
+    "家族"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "被唤作傻子的儿子旁观土司家族的争斗和衰落。",
+  "idea": "精明与愚钝的界线是谁划定的？",
+  "reason": "种粮的选择让叙述者的判断与众人的称呼形成反差。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "庄园",
+    "边界",
+    "市集"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 尘埃落定",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B0%98%E5%9F%83%E8%90%BD%E5%AE%9A%22+au%3A%22%E9%98%BF%E6%9D%A5%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

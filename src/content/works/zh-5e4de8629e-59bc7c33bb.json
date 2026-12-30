@@ -1,0 +1,43 @@
+{
+  "id": "zh-5e4de8629e-59bc7c33bb",
+  "title": "冬牧场",
+  "authorId": "zh-5e4de8629e",
+  "form": "essay",
+  "subform": "纪实文学",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2012",
+  "topics": [
+    "自然",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者随哈萨克牧民到冬季牧地，参与照料牲畜和搭建住处。",
+  "idea": "严寒中人的作息怎样受其他生命支配？",
+  "reason": "拾粪、取水与烤馕写得细，草原才有真实的时间成本。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "转场",
+    "地窝子",
+    "羊群"
+  ],
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "WorldCat · 冬牧场",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%86%AC%E7%89%A7%E5%9C%BA%22+au%3A%22%E6%9D%8E%E5%A8%9F%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

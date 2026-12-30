@@ -1,0 +1,67 @@
+{
+  "id": "li-shang-yin-change",
+  "title": "嫦娥",
+  "authorId": "li-shang-yin",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐",
+  "yearLabel": "唐",
+  "topics": [
+    "月夜",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "独坐到天明的人，从一室烛影想到偷药奔月的嫦娥。",
+  "reason": "从屏风外一室烛影望向碧海青天，内室与月宫成为两处相照的孤境。",
+  "lines": [
+    "云母屏风烛影深，",
+    "长河渐落晓星沈。",
+    "常娥应悔偷灵药，",
+    "碧海青天夜夜心。"
+  ],
+  "translation": [
+    "云母屏风上烛影幽深，",
+    "银河渐斜，晓星沉落。",
+    "嫦娥该后悔偷吃了灵药吧，",
+    "碧海青天之下，夜夜都是这般心事。"
+  ],
+  "notes": [
+    {
+      "id": "li-shang-yin-change-note-1",
+      "line": 1,
+      "quote": "长河",
+      "text": "指银河。",
+      "reading": "cháng hé"
+    },
+    {
+      "id": "li-shang-yin-change-note-2",
+      "line": 1,
+      "quote": "沈",
+      "text": "同“沉”，说晓星渐隐。",
+      "reading": "chén"
+    },
+    {
+      "id": "li-shang-yin-change-note-3",
+      "line": 2,
+      "quote": "常娥",
+      "text": "即嫦娥。传说她偷服不死药，飞上月宫。",
+      "reading": "cháng é"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "李商隱 · 常娥。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

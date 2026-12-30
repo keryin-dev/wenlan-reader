@@ -1,0 +1,57 @@
+{
+  "id": "fernando-pessoa-message",
+  "title": "使命",
+  "authorId": "fernando-pessoa",
+  "form": "poetry",
+  "subform": "叙事长诗",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1934",
+  "topics": [
+    "历史",
+    "航海",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗组以徽章、航海和神话中的海雾排列葡萄牙旧人物，最后将历史展开为等待中的未来。",
+  "idea": "集体记忆在选择谁的姓名和哪一段远航时，也选择了可以期待的国家形象。",
+  "reason": "把前半的徽章人物与后段的雾海相照，注意空间由陆地名册转成难以确定的远景。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "纹章",
+    "葡萄牙之海",
+    "隐秘的未来"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Mensagem",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mensagem%22+au%3A%22Fernando+Pessoa%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Message",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Message%22+au%3A%22Fernando+Pessoa%22",
+      "detail": "Message / Menard Press, 1992，Jonathan Griffin 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Mensagem",
+  "aliases": [
+    "讯息",
+    "Message"
+  ],
+  "englishTranslator": "Jonathan Griffin",
+  "englishEdition": "Message / Menard Press, 1992",
+  "catalogReason": "epic"
+}

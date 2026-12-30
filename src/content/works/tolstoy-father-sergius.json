@@ -1,0 +1,49 @@
+{
+  "id": "tolstoy-father-sergius",
+  "title": "Father Sergius",
+  "authorId": "tolstoy",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "二十世纪",
+  "country": "俄国",
+  "yearLabel": "1911",
+  "topics": [
+    "信仰",
+    "欲望"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "贵族青年出家修行，名声却随着苦修传开。",
+  "idea": "受人敬仰的欲望也能藏在谦卑里。",
+  "reason": "串起旁人给修士的不同称呼，能看见他何时放下了身份。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "退隐",
+    "访客",
+    "旧识"
+  ],
+  "originalTitle": "Отец Сергий",
+  "catalogReason": "novella",
+  "englishTranslator": "Aylmer Maude、Louise Maude",
+  "englishEdition": "Project Gutenberg #985 · Father Sergius",
+  "chineseTitle": "谢尔盖神父",
+  "sources": [
+    {
+      "label": "Project Gutenberg #985 · Father Sergius",
+      "url": "https://www.gutenberg.org/ebooks/985",
+      "detail": "按电子版题名查阅《谢尔盖神父》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

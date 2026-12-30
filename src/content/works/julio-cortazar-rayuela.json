@@ -1,0 +1,54 @@
+{
+  "id": "julio-cortazar-rayuela",
+  "title": "跳房子",
+  "authorId": "julio-cortazar",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1963",
+  "topics": [
+    "阅读",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "奥利韦拉在巴黎和布宜诺斯艾利斯寻找失去的爱人和生活秩序。",
+  "idea": "读者的选择会改变人物经历的相邻关系。",
+  "reason": "按作者给出的第二条路线重排章节，留意哪些旁枝反倒成了主干。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "巴黎的桥",
+    "布宜诺斯艾利斯的马戏团",
+    "可有可无的章节"
+  ],
+  "originalTitle": "Rayuela",
+  "sources": [
+    {
+      "label": "WorldCat · Rayuela",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Rayuela%22+au%3A%22Julio+Cort%C3%A1zar%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Hopscotch",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Hopscotch%22+au%3A%22Julio+Cort%C3%A1zar%22",
+      "detail": "Hopscotch, Pantheon, 1966",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Gregory Rabassa",
+  "englishEdition": "Hopscotch, Pantheon, 1966",
+  "aliases": [
+    "Hopscotch"
+  ]
+}

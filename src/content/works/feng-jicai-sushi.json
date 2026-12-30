@@ -1,0 +1,44 @@
+{
+  "id": "feng-jicai-sushi",
+  "title": "俗世奇人",
+  "authorId": "feng-jicai",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2000年起",
+  "topics": [
+    "城市",
+    "礼俗",
+    "幽默"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "天津卫的匠人、买卖人和闲人各凭一手绝活在街巷里留下了名号。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "一门手艺怎样经旁观者的讲述变成传奇？",
+  "reason": "对照《刷子李》和《泥人张》的结尾，看看谁在故意等一个最合适的亮相时刻。",
+  "contents": [
+    "刷子李",
+    "泥人张",
+    "苏七块"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 俗世奇人",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BF%97%E4%B8%96%E5%A5%87%E4%BA%BA%22+au%3A%22%E5%86%AF%E9%AA%A5%E6%89%8D%22",
+      "detail": "系列短篇集，列举代表作。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ai-qing-guang",
+  "title": "光的赞歌",
+  "authorId": "ai-qing",
+  "form": "poetry",
+  "subform": "新诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1978",
+  "topics": [
+    "希望",
+    "历史",
+    "科学"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗人从昼夜和万物的生长写起，回望人类取得火种、寻找知识的漫长过程。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "光既让人看见世界，也使人有勇气面对被遮蔽的事实。",
+  "reason": "区分诗里的自然光、灯火与精神之光，看诗人如何从感官经验走向历史判断。",
+  "contents": [
+    "昼夜",
+    "火种",
+    "认识世界"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "馆藏检索 · 艾青诗选",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%89%BE%E9%9D%92%E8%AF%97%E9%80%89%22+au%3A%22%E8%89%BE%E9%9D%92%22",
+      "detail": "长诗《光的赞歌》，按诗选篇目查阅。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

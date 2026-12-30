@@ -1,0 +1,56 @@
+{
+  "id": "eca-de-queiros-the-maias",
+  "title": "马亚一家",
+  "authorId": "eca-de-queiros",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十九世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1888",
+  "topics": [
+    "家族",
+    "城市",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卡洛斯从祖父照拂下的医学教育走入里斯本上流社会，情人玛丽亚同他家的早年往事有未察觉的联系。",
+  "idea": "家族内的避讳能稳住两三代人的体面，也会使年轻人看不见自己的来处。",
+  "reason": "在追寻亲缘之外，留心几场饭局中的吹嘘和静默，城市与家族有相似的戒律。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "祖孙与旧宅",
+    "城市交游",
+    "认出亲人"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Os Maias",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Os+Maias%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Maias",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Maias%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "The Maias / Dedalus Books, 2007，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Os Maias",
+  "aliases": [
+    "马亚家族",
+    "The Maias"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "The Maias / Dedalus Books, 2007"
+}

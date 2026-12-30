@@ -1,0 +1,54 @@
+{
+  "id": "jose-eduardo-agualusa-the-book-of-chameleons",
+  "title": "贩卖过去的人",
+  "authorId": "jose-eduardo-agualusa",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十一世纪",
+  "country": "安哥拉",
+  "yearLabel": "2004",
+  "topics": [
+    "历史",
+    "荒诞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "制造家谱的商人接到一位要求格外认真的顾客。",
+  "idea": "编造的过去也可能约束购买者。",
+  "reason": "讲述这一切的是住在屋里的壁虎，旁观者也有一段前世。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "家谱",
+    "访客",
+    "照片"
+  ],
+  "originalTitle": "O Vendedor de Passados",
+  "aliases": [
+    "The Book of Chameleons"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · O Vendedor de Passados",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Vendedor+de+Passados%22+au%3A%22Jos%C3%A9+Eduardo+Agualusa%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Book of Chameleons",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Book+of+Chameleons%22+au%3A%22Daniel+Hahn%22",
+      "detail": "The Book of Chameleons",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Daniel Hahn",
+  "englishEdition": "The Book of Chameleons",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

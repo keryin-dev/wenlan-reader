@@ -1,0 +1,54 @@
+{
+  "id": "tahar-ben-jelloun-the-sand-child",
+  "title": "沙之子",
+  "authorId": "tahar-ben-jelloun",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "二十世纪",
+  "country": "摩洛哥",
+  "yearLabel": "1985",
+  "topics": [
+    "女性",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "父亲把第八个女儿当成儿子抚养，广场上说书人争讲其结局。",
+  "idea": "被别人指定的人生怎样重新获得声音。",
+  "reason": "听众接过故事后竟产生数种互不兼容的结尾。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "命名",
+    "日记",
+    "广场"
+  ],
+  "originalTitle": "L’Enfant de sable",
+  "aliases": [
+    "The Sand Child"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · L’Enfant de sable",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22L%E2%80%99Enfant+de+sable%22+au%3A%22Tahar+Ben+Jelloun%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Sand Child",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Sand+Child%22+au%3A%22Alan+Sheridan%22",
+      "detail": "The Sand Child",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Alan Sheridan",
+  "englishEdition": "The Sand Child",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

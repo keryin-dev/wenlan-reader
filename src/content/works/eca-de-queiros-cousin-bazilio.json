@@ -1,0 +1,55 @@
+{
+  "id": "eca-de-queiros-cousin-bazilio",
+  "title": "表兄巴西利奥",
+  "authorId": "eca-de-queiros",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "十九世纪",
+  "country": "葡萄牙",
+  "yearLabel": "1878",
+  "topics": [
+    "婚姻",
+    "阶层",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "丈夫暂离里斯本，路易莎重逢昔日恋人表兄；女仆朱莉安娜得到了两人的信件。",
+  "idea": "能在家里行动的人比能发号施令的人知道得更多，秘密一旦有了凭据便会移转力量。",
+  "reason": "观察女仆什么时候开始谈条件，原本被放在背景的家务劳动从此支配篇章节奏。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "独处时的来客",
+    "信件易手",
+    "家内秩序反转"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · O Primo Basílio",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22O+Primo+Bas%C3%ADlio%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Cousin Bazilio",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cousin+Bazilio%22+au%3A%22E%C3%A7a+de+Queir%C3%B3s%22",
+      "detail": "Cousin Bazilio / Dedalus Books, 2003，Margaret Jull Costa 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "O Primo Basílio",
+  "aliases": [
+    "Cousin Bazilio"
+  ],
+  "englishTranslator": "Margaret Jull Costa",
+  "englishEdition": "Cousin Bazilio / Dedalus Books, 2003"
+}

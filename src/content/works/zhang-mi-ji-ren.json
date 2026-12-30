@@ -1,0 +1,65 @@
+{
+  "id": "zhang-mi-ji-ren",
+  "title": "寄人二首·其一",
+  "authorId": "zhang-mi",
+  "form": "poetry",
+  "subform": "七言绝句",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "唐末五代",
+  "yearLabel": "唐末五代",
+  "topics": [
+    "相思",
+    "月色"
+  ],
+  "mood": "still",
+  "mode": "full",
+  "summary": "梦里又走过旧日回廊，醒来唯有庭前明月依旧照着落花。",
+  "reason": "曲廊仍是旧日位置，景物的连续反衬梦醒后再也回不去的相会。",
+  "lines": [
+    "别梦依依到谢家，",
+    "小廊回合曲阑斜。",
+    "多情只有春庭月，",
+    "犹为离人照落花。"
+  ],
+  "translation": [
+    "离别后，旧梦依依回到你的家，",
+    "小廊回环，曲折的栏杆斜伸。",
+    "只有春庭的明月还有情意，",
+    "依然替离人照着纷纷落花。"
+  ],
+  "notes": [
+    {
+      "id": "zhang-mi-ji-ren-note-1",
+      "line": 0,
+      "quote": "谢家",
+      "text": "唐诗中常用来指心上人住处。"
+    },
+    {
+      "id": "zhang-mi-ji-ren-note-2",
+      "line": 1,
+      "quote": "回合",
+      "text": "形容回廊曲折环绕。"
+    },
+    {
+      "id": "zhang-mi-ji-ren-note-3",
+      "line": 1,
+      "quote": "曲阑",
+      "text": "曲折的栏杆。",
+      "reading": "qū lán"
+    }
+  ],
+  "translationCredit": "文澜选读白话译写",
+  "sources": [
+    {
+      "label": "《唐诗三百首》电子选本",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "detail": "張泌 · 寄人 一。据所列电子底本录入全篇，转为简体并按句分行。"
+    }
+  ],
+  "rights": {
+    "text": "古典诗词原作，按所列底本整理。",
+    "translation": "白话译写由文澜选读编写。"
+  }
+}

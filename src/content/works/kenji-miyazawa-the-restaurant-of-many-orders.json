@@ -1,0 +1,55 @@
+{
+  "id": "kenji-miyazawa-the-restaurant-of-many-orders",
+  "title": "要求特别多的餐厅",
+  "authorId": "kenji-miyazawa",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1924",
+  "topics": [
+    "自然",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "迷路的猎人走进森林餐厅，照门牌上的要求逐项准备。",
+  "idea": "人会把陌生指令解释成符合自己利益的意思。",
+  "reason": "房门一重重开启，同一措辞的主语在悄悄交换。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "森林",
+    "逐扇房门",
+    "犬吠"
+  ],
+  "originalTitle": "注文の多い料理店",
+  "aliases": [
+    "The Restaurant of Many Orders"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 注文の多い料理店",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B3%A8%E6%96%87%E3%81%AE%E5%A4%9A%E3%81%84%E6%96%99%E7%90%86%E5%BA%97%22+au%3A%22Kenji+Miyazawa%22",
+      "detail": "原作题名与作者馆藏检索。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Restaurant of Many Orders",
+      "url": "https://ci.nii.ac.jp/ncid/BA51294966?l=en",
+      "detail": "The Restaurant of Many Orders and Other Stories, Kodansha International, 2001",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "John Bester",
+  "englishEdition": "The Restaurant of Many Orders and Other Stories, Kodansha International, 2001"
+}

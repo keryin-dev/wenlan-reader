@@ -1,0 +1,52 @@
+{
+  "id": "georg-buchner-woyzeck",
+  "title": "沃伊采克",
+  "authorId": "georg-buchner",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "约1836",
+  "topics": [
+    "贫困",
+    "医学",
+    "罪疚"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "士兵沃伊采克为补生计给军官剃须并参加医生实验，和伴侣的矛盾在监视、嘲弄和幻听中发展。",
+  "idea": "同一个人既在社会压迫下受苦，也可能把无法处理的痛苦转给比自己更脆弱的人。",
+  "reason": "逐场标出谁拥有问话权，再比较短景中鼓点、口令和重复词怎样让窄小生活越来越急促。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "军官和医生",
+    "集市与伴侣",
+    "池边"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Woyzeck",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Woyzeck%22+au%3A%22Georg+B%C3%BCchner%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Danton’s Death, Leonce and Lena, Woyzeck",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Danton%E2%80%99s+Death%2C+Leonce+and+Lena%2C+Woyzeck%22+au%3A%22Georg+B%C3%BCchner%22",
+      "detail": "Woyzeck, in Danton’s Death, Leonce and Lena, Woyzeck / Oxford World’s Classics, 1993，Victor Price 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Woyzeck",
+  "englishTranslator": "Victor Price",
+  "englishEdition": "Woyzeck, in Danton’s Death, Leonce and Lena, Woyzeck / Oxford World’s Classics, 1993"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lao-she-877b191cdf",
+  "title": "牛天赐传",
+  "authorId": "lao-she",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1934",
+  "topics": [
+    "成长",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "弃婴被牛家收养，众人争着把他培养成体面人。",
+  "idea": "教育也会教人服从偏见。",
+  "reason": "看孩子怎样在模仿大人时揭穿大人的规矩。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "命名",
+    "家规",
+    "入学"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 牛天赐传",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%89%9B%E5%A4%A9%E8%B5%90%E4%BC%A0%22+au%3A%22%E8%80%81%E8%88%8D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

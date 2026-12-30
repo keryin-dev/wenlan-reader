@@ -1,0 +1,55 @@
+{
+  "id": "higuchi-ichiyo-the-thirteenth-night",
+  "title": "十三夜",
+  "authorId": "higuchi-ichiyo",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "十九世纪",
+  "country": "日本",
+  "yearLabel": "1895",
+  "topics": [
+    "婚姻",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "阿关夜归娘家，告诉父母自己想离开丈夫。",
+  "idea": "回家也未必能获得重新开始的条件。",
+  "reason": "和父亲长谈之后，路上的车夫把另一回错过带回眼前。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "娘家",
+    "商量",
+    "夜车"
+  ],
+  "aliases": [
+    "The Thirteenth Night"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 十三夜",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8D%81%E4%B8%89%E5%A4%9C%22+au%3A%22Higuchi+Ichiy%C5%8D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Thirteenth Night",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Thirteenth+Night%22+au%3A%22Robert+Lyons+Danly%22",
+      "detail": "In the Shade of Spring Leaves, Yale University Press",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Robert Lyons Danly",
+  "englishEdition": "In the Shade of Spring Leaves, Yale University Press",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "originalTitle": "十三夜"
+}

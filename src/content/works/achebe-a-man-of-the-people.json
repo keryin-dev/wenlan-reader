@@ -1,0 +1,42 @@
+{
+  "id": "achebe-a-man-of-the-people",
+  "title": "A Man of the People",
+  "authorId": "achebe",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "尼日利亚",
+  "yearLabel": "1966",
+  "topics": [
+    "权力",
+    "讽刺"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "教师和自己昔日崇拜的部长竞选。",
+  "idea": "公共义愤也会夹带私怨。",
+  "reason": "观察叙述者怎样说起两人的情感纠葛。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "迎宾",
+    "竞选"
+  ],
+  "chineseTitle": "人民公仆",
+  "sources": [
+    {
+      "label": "WorldCat · A Man of the People",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Man+of+the+People%22+au%3A%22Chinua+Achebe%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

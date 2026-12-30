@@ -1,0 +1,46 @@
+{
+  "id": "tsitsi-dangarembga-nervous-conditions",
+  "title": "Nervous Conditions",
+  "authorId": "tsitsi-dangarembga",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "津巴布韦",
+  "yearLabel": "1988",
+  "topics": [
+    "教育",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "哥哥死后，坦布获得去教会学校读书的机会。",
+  "idea": "上升通道也会让亲人彼此陌生。",
+  "reason": "开头一句坦率得近乎残忍，读完两位女孩的不同道路才知其重量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "玉米地",
+    "教会学校",
+    "表姐妹"
+  ],
+  "chineseTitle": "神经质的状态",
+  "aliases": [
+    "神经症"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Nervous Conditions",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nervous+Conditions%22+au%3A%22Tsitsi+Dangarembga%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

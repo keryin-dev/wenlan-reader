@@ -1,0 +1,56 @@
+{
+  "id": "hermann-hesse-narcissus-goldmund",
+  "title": "纳尔齐斯与歌尔德蒙",
+  "authorId": "hermann-hesse",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "德国",
+  "yearLabel": "1930",
+  "topics": [
+    "友情",
+    "创作",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "修道院里思想严谨的纳尔齐斯送好友离开，歌尔德蒙经历流浪后成为雕刻家，两人又多次遇见。",
+  "idea": "凭观察、触摸和手艺得来的理解，同依靠推理得到的生活有相异的所得与局限。",
+  "reason": "对照雕像上的面容从哪些记忆而来，再看友人的名字如何在离散中一再重现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "修院里的相识",
+    "漂泊与雕刻",
+    "朋友重逢"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Narziß und Goldmund",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Narzi%C3%9F+und+Goldmund%22+au%3A%22Hermann+Hesse%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Narcissus and Goldmund",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Narcissus+and+Goldmund%22+au%3A%22Hermann+Hesse%22",
+      "detail": "Narcissus and Goldmund / Picador, 2003，Leila Vennewitz 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Narziß und Goldmund",
+  "aliases": [
+    "纳尔齐斯与戈德蒙",
+    "Narcissus and Goldmund"
+  ],
+  "englishTranslator": "Leila Vennewitz",
+  "englishEdition": "Narcissus and Goldmund / Picador, 2003"
+}

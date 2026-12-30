@@ -1,0 +1,50 @@
+{
+  "id": "galeano-open-veins",
+  "title": "拉丁美洲被切开的血管",
+  "authorId": "eduardo-galeano",
+  "form": "essay",
+  "subform": "历史随笔",
+  "language": "zh",
+  "originalLanguage": "es",
+  "country": "乌拉圭",
+  "era": "二十世纪",
+  "yearLabel": "1971",
+  "topics": [
+    "殖民",
+    "经济思想"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "拉丁美洲被切开的血管以从矿产、土地和贸易写拉丁美洲的殖民经济史为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "经济结构如何进入普通人的身体和日常生活？",
+  "reason": "先从按白银、糖和香蕉三种商品追踪历史入手，再看作品如何把从矿产、土地和贸易写拉丁美洲的殖民经济史写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "从矿产、土地和贸易写拉丁美洲的殖民经济史",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · Las venas abiertas de América Latina",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Las+venas+abiertas+de+Am%C3%A9rica+Latina%22+au%3A%22Eduardo+Galeano%22",
+      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "both"
+  },
+  "originalTitle": "Las venas abiertas de América Latina",
+  "aliases": [
+    "Las venas abiertas de América Latina"
+  ],
+  "englishTranslator": "Edith Grossman",
+  "englishEdition": "Modern Spanish and Latin American Fiction"
+}

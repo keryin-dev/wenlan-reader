@@ -1,0 +1,54 @@
+{
+  "id": "halldor-laxness-independent-people",
+  "title": "独立的人们",
+  "authorId": "halldor-laxness",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "is",
+  "era": "二十世纪",
+  "country": "冰岛",
+  "yearLabel": "1934–1935",
+  "topics": [
+    "土地",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "牧羊人苦心经营自己的荒地，拒绝依靠别人。",
+  "idea": "独立的代价究竟由谁支付？",
+  "reason": "歌谣中的怪物和真实债务并存，读者可以比较两种恐惧。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "牧场",
+    "出走",
+    "债务"
+  ],
+  "originalTitle": "Sjálfstætt fólk",
+  "aliases": [
+    "Independent People"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Sjálfstætt fólk",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sj%C3%A1lfst%C3%A6tt+f%C3%B3lk%22+au%3A%22Halld%C3%B3r+Laxness%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Independent People",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Independent+People%22+au%3A%22J.+A.+Thompson%22",
+      "detail": "Independent People",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "J. A. Thompson",
+  "englishEdition": "Independent People",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

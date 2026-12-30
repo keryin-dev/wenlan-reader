@@ -1,0 +1,45 @@
+{
+  "id": "ji-kang-jue-jiao",
+  "title": "与山巨源绝交书",
+  "authorId": "ji-kang",
+  "form": "essay",
+  "subform": "书信",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "曹魏",
+  "yearLabel": "曹魏",
+  "topics": [
+    "自由",
+    "选择",
+    "品格"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "嵇康列举自己的性情、习惯和不能为官之处，向山涛解释拒绝出仕并非一时任性。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "个人如何用一封信划定与权力和友谊的边界？",
+  "reason": "数出“七不堪”“二不可”的自述，再看它们怎样把抽象的隐逸变成身体和日常。",
+  "contents": [
+    "七不堪",
+    "二不可",
+    "山林与仕途",
+    "绝交的语气"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 与山巨源绝交书",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%8E%E5%B1%B1%E5%B7%A8%E6%BA%90%E7%BB%9D%E4%BA%A4%E4%B9%A6%22+au%3A%22%E5%B5%87%E5%BA%B7%22",
+      "detail": "《昭明文选》卷四十三《与山巨源绝交书》。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

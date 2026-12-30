@@ -1,0 +1,51 @@
+{
+  "id": "sigrid-undset-kristin-lavransdatter",
+  "title": "克里斯汀·拉夫朗斯达特",
+  "authorId": "sigrid-undset",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "no",
+  "era": "二十世纪",
+  "country": "挪威",
+  "yearLabel": "1920–1922",
+  "topics": [
+    "女性",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "庄园主的女儿坚持自己的婚约，随后承担家庭和领地责任。",
+  "idea": "自由选择在漫长岁月里不断提出新要求。",
+  "reason": "三卷把求爱、经营与老年置于同一生命尺度。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "花环",
+    "女主人",
+    "十字架"
+  ],
+  "originalTitle": "Kristin Lavransdatter",
+  "sources": [
+    {
+      "label": "WorldCat · Kristin Lavransdatter",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kristin+Lavransdatter%22+au%3A%22Sigrid+Undset%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Kristin Lavransdatter",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kristin+Lavransdatter%22+au%3A%22Tiina+Nunnally%22",
+      "detail": "Penguin Classics, Kristin Lavransdatter",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Tiina Nunnally",
+  "englishEdition": "Penguin Classics, Kristin Lavransdatter",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

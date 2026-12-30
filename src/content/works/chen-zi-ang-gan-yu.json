@@ -1,0 +1,49 @@
+{
+  "id": "chen-zi-ang-gan-yu",
+  "title": "感遇",
+  "authorId": "chen-zi-ang",
+  "form": "poetry",
+  "subform": "组诗",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "唐",
+  "country": "中国",
+  "yearLabel": "唐",
+  "topics": [
+    "品格",
+    "怀古",
+    "家国"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "诗人借兰若、翡翠鸟、历史人物和边地见闻，反复追问才华与处境的关系。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "感遇诗三十八首"
+  ],
+  "idea": "被欣赏是一种际遇，何时也会成为危险？",
+  "reason": "从兰若的独芳读到翡翠的翠羽，比较两种美好事物遭遇的不同命运。",
+  "contents": [
+    "兰若生春夏",
+    "翡翠巢南海",
+    "丁亥岁云暮"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "维基文库 · 感遇",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%85%A8%E5%94%90%E8%A9%A9/%E5%8D%B7083",
+      "detail": "《全唐诗》卷八十三陈子昂《感遇诗三十八首》，据起句定位。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《全唐诗》卷八十三陈子昂《感遇诗三十八首》，据起句定位。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

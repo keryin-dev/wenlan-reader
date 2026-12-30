@@ -1,0 +1,44 @@
+{
+  "id": "zong-pu-ziteng",
+  "title": "紫藤萝瀑布",
+  "authorId": "zh-ef1da1f02c",
+  "form": "essay",
+  "subform": "写景散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "现当代",
+  "topics": [
+    "自然",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "紫藤萝瀑布以一树紫藤让作者从个人创伤回到生命的持续与更新为中心，展现作者对人物、社会与时代的观察。",
+  "idea": "自然景物如何承接个人记忆并打开新的时间尺度？",
+  "reason": "先从比较花的盛衰和人的停滞、前行入手，再看作品如何把一树紫藤让作者从个人创伤回到生命的持续与更新写成具体的人与事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "一树紫藤让作者从个人创伤回到生命的持续与更新",
+    "人物关系",
+    "时代背景",
+    "叙事方法"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat 书目检索 · 紫藤萝瀑布",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%B4%AB%E8%97%A4%E8%90%9D%E7%80%91%E5%B8%83%22+au%3A%22%E5%AE%97%E7%92%9E%22",
+      "detail": "按作者与题名检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
+    "pending": "original"
+  }
+}

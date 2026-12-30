@@ -1,0 +1,43 @@
+{
+  "id": "mai-jia-ansuan",
+  "title": "暗算",
+  "authorId": "mai-jia",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "2003",
+  "topics": [
+    "悬疑",
+    "孤独",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "听风、看风、捕风三部分分别写身怀异能者和隐秘工作中的无名人物。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "idea": "敏锐的感官和判断力为何也会成为与日常生活的隔膜？",
+  "reason": "比较讲述人能接近每位主人公到什么程度，职业秘密和私人秘密有时难以分开。",
+  "contents": [
+    "听风",
+    "看风",
+    "捕风"
+  ],
+  "tocLabel": "篇目",
+  "sources": [
+    {
+      "label": "WorldCat · 暗算",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9A%97%E7%AE%97%22+au%3A%22%E9%BA%A6%E5%AE%B6%22",
+      "detail": "麦家小说，获第七届茅盾文学奖。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

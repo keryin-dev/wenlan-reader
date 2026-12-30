@@ -1,0 +1,54 @@
+{
+  "id": "zuo-qiu-ming-guo-yu",
+  "title": "国语",
+  "authorId": "zuo-qiu-ming",
+  "form": "essay",
+  "subform": "国别史",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "春秋",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "历史",
+    "语言",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "周、鲁、齐、晋等国的记言各自成篇，朝会、出使和家门内部的进谏构成叙事。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "aliases": [
+    "春秋外传"
+  ],
+  "idea": "向掌权者说话的人怎样选择证据、语气和时机？",
+  "reason": "挑一件《左传》也记载的事，比较两书从何处落笔、让谁拥有最后一句话。",
+  "contents": [
+    "周语",
+    "鲁语",
+    "齐语",
+    "晋语",
+    "郑语",
+    "楚语",
+    "吴语",
+    "越语"
+  ],
+  "tocLabel": "篇目",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #23911 · 国语",
+      "url": "https://www.gutenberg.org/ebooks/23911",
+      "detail": "《国语》八国二十一卷，旧题左丘明，宜按国别和篇次检阅。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "《国语》八国二十一卷，旧题左丘明，宜按国别和篇次检阅。"
+  },
+  "rights": {
+    "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
+  }
+}

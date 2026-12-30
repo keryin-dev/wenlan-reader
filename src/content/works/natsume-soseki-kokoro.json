@@ -1,0 +1,54 @@
+{
+  "id": "natsume-soseki-kokoro",
+  "title": "心",
+  "authorId": "natsume-soseki",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1914",
+  "topics": [
+    "罪疚",
+    "友情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "学生拜访一位性情疏淡的先生，后来收到长信。",
+  "idea": "真正的托付有时只能在关系结束之后到达。",
+  "reason": "前半部亲昵的称谓在遗书里有了另一种分量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "海边",
+    "故乡",
+    "遗书"
+  ],
+  "originalTitle": "こゝろ",
+  "aliases": [
+    "Kokoro"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · こゝろ",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E3%81%93%E3%82%9D%E3%82%8D%22+au%3A%22Natsume+S%C5%8Dseki%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Kokoro",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Kokoro%22+au%3A%22Edwin+McClellan%22",
+      "detail": "Kokoro, Regnery, 1957",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Edwin McClellan",
+  "englishEdition": "Kokoro, Regnery, 1957",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

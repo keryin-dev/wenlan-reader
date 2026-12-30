@@ -1,0 +1,56 @@
+{
+  "id": "carmen-laforet-nada",
+  "title": "Nada",
+  "authorId": "carmen-laforet",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "西班牙",
+  "yearLabel": "1945",
+  "topics": [
+    "成长",
+    "家庭",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "安德烈娅带着求学愿望到巴塞罗那，寄住在曾经风光的亲戚家，交的新朋友逐步撕开家人的往事。",
+  "idea": "败落之家聚拢着被战争改变的人，摆脱这里需要先能看清他们怎样把伤害递给彼此。",
+  "reason": "留意初到时暗处的家具和后来去朋友家看到的房间，同一城市因进的是哪道门而改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "深夜进城",
+    "亲友间的两条生活线",
+    "另一次离开"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Nada",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nada%22+au%3A%22Carmen+Laforet%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Nada",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nada%22+au%3A%22Carmen+Laforet%22",
+      "detail": "Nada / Modern Library, 2007，Edith Grossman 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Nada",
+  "chineseTitle": "无",
+  "aliases": [
+    "虚无"
+  ],
+  "englishTranslator": "Edith Grossman",
+  "englishEdition": "Nada / Modern Library, 2007"
+}

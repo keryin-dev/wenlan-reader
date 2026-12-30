@@ -1,0 +1,45 @@
+{
+  "id": "shakespeare-the-winters-tale",
+  "title": "The Winter’s Tale",
+  "authorId": "shakespeare",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "文艺复兴时期",
+  "country": "United Kingdom",
+  "yearLabel": "约1609–1611",
+  "topics": [
+    "罪疚",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "西西里国王突然怀疑王后的忠诚，放任家人与旧友离散。",
+  "idea": "漫长时间会为悔悟留下怎样的机会？",
+  "reason": "牧羊人的生活接过宫廷悲剧，石像一幕再把时间带回现场。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "审判",
+    "牧地",
+    "石像"
+  ],
+  "chineseTitle": "冬天的故事",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Winter’s Tale",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/the-winters-tale",
+      "detail": "按电子版题名查阅《冬天的故事》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

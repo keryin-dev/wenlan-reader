@@ -1,0 +1,44 @@
+{
+  "id": "sarah-orne-jewett-a-white-heron",
+  "title": "A White Heron",
+  "authorId": "sarah-orne-jewett",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1886",
+  "topics": [
+    "自然",
+    "童真"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "女孩知道猎鸟者寻找的巢在哪里，独自爬上高树。",
+  "idea": "保护所爱有时需要放弃被人赞许。",
+  "reason": "树顶视角让此前按价格计算的鸟重新成为会飞的生命。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "母牛",
+    "松树",
+    "沉默"
+  ],
+  "chineseTitle": "白鹭",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · A White Heron and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+White+Heron+and+Other+Stories%22+au%3A%22Sarah+Orne+Jewett%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

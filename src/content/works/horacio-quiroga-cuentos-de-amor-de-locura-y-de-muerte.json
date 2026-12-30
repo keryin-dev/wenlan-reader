@@ -1,0 +1,55 @@
+{
+  "id": "horacio-quiroga-cuentos-de-amor-de-locura-y-de-muerte",
+  "title": "爱情、疯狂和死亡的故事",
+  "authorId": "horacio-quiroga",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "乌拉圭",
+  "yearLabel": "1917",
+  "topics": [
+    "自然",
+    "死亡"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "新婚夫妇、拓荒者和孤身赶路者遭遇潜伏的危险。",
+  "idea": "人的判断常慢于环境的变化。",
+  "reason": "几篇结尾的冷静解释比最初的异象更令人不安。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "羽毛枕头",
+    "漂流",
+    "日照"
+  ],
+  "originalTitle": "Cuentos de amor de locura y de muerte",
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · Cuentos de amor de locura y de muerte",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Cuentos+de+amor+de+locura+y+de+muerte%22+au%3A%22Horacio+Quiroga%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Decapitated Chicken and Other Stories",
+      "url": "https://isfdb.org/cgi-bin/pl.cgi?327189+c",
+      "detail": "The Decapitated Chicken and Other Stories, University of Texas Press, 1976（选译）",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Margaret Sayers Peden",
+  "englishEdition": "The Decapitated Chicken and Other Stories, University of Texas Press, 1976（选译）",
+  "aliases": [
+    "The Decapitated Chicken and Other Stories"
+  ]
+}

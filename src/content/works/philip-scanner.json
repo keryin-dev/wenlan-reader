@@ -1,0 +1,45 @@
+{
+  "id": "philip-scanner",
+  "title": "A Scanner Darkly",
+  "authorId": "philip-k-dick",
+  "form": "novel",
+  "subform": "科幻小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1977",
+  "topics": [
+    "社会",
+    "悬疑",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卧底警员的工作和成瘾使真实姓名与监视身份逐渐无法区分。",
+  "idea": "制度监视和成瘾如何把人的身份拆成彼此冲突的角色？",
+  "reason": "先从undercover work入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "undercover work",
+    "surveillance",
+    "addiction",
+    "identity"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · A Scanner Darkly",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Scanner+Darkly%22+au%3A%22Philip+K.+Dick%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

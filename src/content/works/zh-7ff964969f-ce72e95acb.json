@@ -1,0 +1,43 @@
+{
+  "id": "zh-7ff964969f-ce72e95acb",
+  "title": "孩子王",
+  "authorId": "zh-7ff964969f",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1985",
+  "topics": [
+    "教育",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "知青接替乡村教师，决定从一本字典教起。",
+  "idea": "识字怎样成为说自己事情的能力。",
+  "reason": "王福抄字典的速度让人重新衡量课堂时间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "课本",
+    "字典",
+    "作文"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 孩子王",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AD%A9%E5%AD%90%E7%8E%8B%22+au%3A%22%E9%98%BF%E5%9F%8E%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

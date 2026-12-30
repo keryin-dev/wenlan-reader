@@ -1,0 +1,55 @@
+{
+  "id": "cervantes-persiles",
+  "title": "佩尔西莱斯与西希斯蒙达历险记",
+  "authorId": "cervantes",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "文艺复兴时期",
+  "country": "西班牙",
+  "yearLabel": "1617",
+  "topics": [
+    "航海",
+    "爱情",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一对青年以兄妹的身份动身，从北方水域到南欧各地，最后到达罗马。",
+  "idea": "朝圣的方向看似确定，沿路说故事的人却不断改变读者对两位旅者的判断。",
+  "reason": "留意群岛海难中的突转与后半部陆路行程，两种空间各自允许人物讲述怎样的过去。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "北方群岛",
+    "结伴人的自述",
+    "罗马辨认"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Los trabajos de Persiles y Sigismunda",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Los+trabajos+de+Persiles+y+Sigismunda%22+au%3A%22Miguel+de+Cervantes%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Trials of Persiles and Sigismunda",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Trials+of+Persiles+and+Sigismunda%22+au%3A%22Miguel+de+Cervantes%22",
+      "detail": "The Trials of Persiles and Sigismunda / University of California Press, 1989，Celia Richmond Weller、Clark A. Colahan 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Los trabajos de Persiles y Sigismunda",
+  "aliases": [
+    "The Trials of Persiles and Sigismunda"
+  ],
+  "englishTranslator": "Celia Richmond Weller、Clark A. Colahan",
+  "englishEdition": "The Trials of Persiles and Sigismunda / University of California Press, 1989"
+}

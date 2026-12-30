@@ -1,0 +1,62 @@
+{
+  "id": "li-yu-feng-hui",
+  "title": "虞美人·风回小院庭芜绿",
+  "authorId": "li-yu",
+  "form": "poetry",
+  "subform": "词",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "南唐",
+  "country": "中国",
+  "yearLabel": "五代末宋初",
+  "topics": [
+    "春日",
+    "回忆",
+    "失落"
+  ],
+  "mood": "wind",
+  "mode": "full",
+  "summary": "小院转绿，听笙的人想起去年的旧恨，醒来对着残雪独立。",
+  "lines": [
+    "风回小院庭芜绿，柳眼春相续。",
+    "凭阑半日独无言，依旧竹声新月似当年。",
+    "",
+    "笙歌未散尊罍在，池面冰初解。",
+    "烛明香暗画堂深，满鬓清霜残雪思难任。"
+  ],
+  "translation": [
+    "春风又回到小院，荒草转绿，一点点柳芽接着报春。",
+    "独自靠栏半日无言，竹声依旧，一弯新月也像当年。",
+    "",
+    "笙歌未散，酒器还在，池面的冰才刚化开。",
+    "画堂深处烛光明亮，幽香隐约，两鬓尽是霜雪，愁思难承。"
+  ],
+  "notes": [
+    {
+      "id": "li-yu-feng-hui-note-1",
+      "line": 0,
+      "quote": "庭芜",
+      "text": "院中杂草。"
+    },
+    {
+      "id": "li-yu-feng-hui-note-2",
+      "line": 3,
+      "quote": "尊罍",
+      "text": "盛酒的器具。",
+      "reading": "zūn léi"
+    }
+  ],
+  "reason": "把两首《虞美人》中的月亮并看，想想圆月与新月各自照见了什么。",
+  "translationCredit": "文澜选读译写",
+  "sources": [
+    {
+      "label": "维基文库 · 虞美人·风回小院庭芜绿",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%99%9E%E7%BE%8E%E4%BA%BA_(%E9%A2%A8%E5%9B%9E%E5%B0%8F%E9%99%A2%E5%BA%AD%E8%95%AA%E7%B6%A0)",
+      "detail": "李煜《虞美人》另一阕，见《南唐二主词》。"
+    }
+  ],
+  "rights": {
+    "text": "古典原文属公版，标点和注释由文澜选读整理。",
+    "translation": "文澜选读据原文独立译写。"
+  }
+}

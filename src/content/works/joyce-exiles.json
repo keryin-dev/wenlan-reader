@@ -1,0 +1,45 @@
+{
+  "id": "joyce-exiles",
+  "title": "Exiles",
+  "authorId": "joyce",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1918",
+  "topics": [
+    "爱情",
+    "自由"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家携伴侣回到都柏林，与朋友试探彼此允诺的自由。",
+  "idea": "信任能否在没有确证的条件下存在？",
+  "reason": "戏剧把亲密关系中最难证明的事交给停顿和重问。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "归来",
+    "约会",
+    "清晨"
+  ],
+  "chineseTitle": "流亡者",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Exiles",
+      "url": "https://standardebooks.org/ebooks/james-joyce/exiles",
+      "detail": "按电子版题名查阅《流亡者》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

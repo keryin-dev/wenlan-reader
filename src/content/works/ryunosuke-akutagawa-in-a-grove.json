@@ -1,0 +1,55 @@
+{
+  "id": "ryunosuke-akutagawa-in-a-grove",
+  "title": "竹林中",
+  "authorId": "ryunosuke-akutagawa",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "二十世纪",
+  "country": "日本",
+  "yearLabel": "1922",
+  "topics": [
+    "悬疑",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "采樵人、盗贼和武士一家先后留下彼此不容的证言。",
+  "idea": "自尊也会改写记忆里的事实。",
+  "reason": "另列每一份证词都承认的事，剩下的空白正是短篇的结构。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "证词顺序",
+    "刀与箭",
+    "巫女"
+  ],
+  "originalTitle": "藪の中",
+  "aliases": [
+    "In a Grove"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 藪の中",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%97%AA%E3%81%AE%E4%B8%AD%22+au%3A%22Ry%C5%ABnosuke+Akutagawa%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · In a Grove",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22In+a+Grove%22+au%3A%22Jay+Rubin%22",
+      "detail": "Rashōmon and Seventeen Other Stories, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Jay Rubin",
+  "englishEdition": "Rashōmon and Seventeen Other Stories, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "mario-benedetti-the-truce",
+  "title": "休战",
+  "authorId": "mario-benedetti",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "乌拉圭",
+  "yearLabel": "1960",
+  "topics": [
+    "时间",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "临近退休的鳏夫在日记里写进新来的年轻同事。",
+  "idea": "习惯了空虚的人也会害怕幸福。",
+  "reason": "日记日期间的空隙比抒情段落更能说明生活变化。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "退休倒数",
+    "办公室",
+    "日记空白"
+  ],
+  "originalTitle": "La tregua",
+  "aliases": [
+    "The Truce"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · La tregua",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22La+tregua%22+au%3A%22Mario+Benedetti%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Truce",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Truce%22+au%3A%22Harry+Morales%22",
+      "detail": "Penguin, The Truce",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Harry Morales",
+  "englishEdition": "Penguin, The Truce",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

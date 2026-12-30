@@ -1,0 +1,54 @@
+{
+  "id": "joao-guimaraes-rosa-the-devil-to-pay-in-the-backlands",
+  "title": "大腹地：条条小径",
+  "authorId": "joao-guimaraes-rosa",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "pt",
+  "era": "二十世纪",
+  "country": "巴西",
+  "yearLabel": "1956",
+  "topics": [
+    "语言",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "老枪手向一位城里来客回忆流浪岁月、挚友和一场可疑的交易。",
+  "idea": "命运的解释随讲述发生变化。",
+  "reason": "从来客一直没有直接出现的答话里辨认独白的方向。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "渡河",
+    "迪亚多林",
+    "十字路口"
+  ],
+  "originalTitle": "Grande Sertão: Veredas",
+  "aliases": [
+    "The Devil to Pay in the Backlands"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Grande Sertão: Veredas",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Grande+Sert%C3%A3o%3A+Veredas%22+au%3A%22Jo%C3%A3o+Guimar%C3%A3es+Rosa%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Devil to Pay in the Backlands",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Devil+to+Pay+in+the+Backlands%22+au%3A%22Jo%C3%A3o+Guimar%C3%A3es+Rosa%22",
+      "detail": "The Devil to Pay in the Backlands",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "James L. Taylor、Harriet de Onís",
+  "englishEdition": "The Devil to Pay in the Backlands",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

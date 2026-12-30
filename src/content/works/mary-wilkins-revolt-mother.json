@@ -1,0 +1,45 @@
+{
+  "id": "mary-wilkins-revolt-mother",
+  "title": "The Revolt of “Mother”",
+  "authorId": "mary-eleanor-wilkins-freeman",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "十九世纪",
+  "yearLabel": "1890",
+  "topics": [
+    "家庭",
+    "劳动",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "母亲面对丈夫修建谷仓却迟迟不安排住宅，最终以行动重组家庭空间。",
+  "idea": "家务劳动和财产安排如何让母亲作出公开反抗？",
+  "reason": "先从barn入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "barn",
+    "house",
+    "family labor",
+    "confrontation"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · The Revolt of “Mother”",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Revolt+of+%E2%80%9CMother%E2%80%9D%22+au%3A%22Mary+Eleanor+Wilkins+Freeman%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

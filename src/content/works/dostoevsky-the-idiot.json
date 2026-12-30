@@ -1,0 +1,48 @@
+{
+  "id": "dostoevsky-the-idiot",
+  "title": "The Idiot",
+  "authorId": "dostoevsky",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1868–1869",
+  "topics": [
+    "伦理",
+    "爱情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "梅什金公爵回到俄国，卷进纳斯塔霞和罗果仁的纠葛。",
+  "idea": "同情能替别人决定如何获救吗？",
+  "reason": "晚会上众声喧哗的谈话不断改写同一人的名声。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "列车",
+    "晚会",
+    "再访"
+  ],
+  "originalTitle": "Идиот",
+  "englishTranslator": "Eva Martin",
+  "englishEdition": "Project Gutenberg #2638 · The Idiot",
+  "chineseTitle": "白痴",
+  "sources": [
+    {
+      "label": "Project Gutenberg #2638 · The Idiot",
+      "url": "https://www.gutenberg.org/ebooks/2638",
+      "detail": "按电子版题名查阅《白痴》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

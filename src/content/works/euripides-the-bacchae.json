@@ -1,0 +1,51 @@
+{
+  "id": "euripides-the-bacchae",
+  "title": "The Bacchae",
+  "authorId": "euripides",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "grc",
+  "era": "古希腊",
+  "country": "古希腊",
+  "yearLabel": "约前405",
+  "topics": [
+    "信仰",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "忒拜国王禁止酒神崇拜，却禁不住想窥看仪式。",
+  "idea": "控制他人的欲望也受好奇支配。",
+  "reason": "国王换装时，舞台调度本身完成了猎人与猎物的互换。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "陌客",
+    "换装",
+    "山中"
+  ],
+  "originalTitle": "Βάκχαι",
+  "aliases": [
+    "酒神女信徒"
+  ],
+  "englishTranslator": "Gilbert Murray",
+  "englishEdition": "Project Gutenberg #35173 · The Bacchae of Euripides",
+  "chineseTitle": "酒神的伴侣",
+  "sources": [
+    {
+      "label": "Project Gutenberg #35173 · The Bacchae of Euripides",
+      "url": "https://www.gutenberg.org/ebooks/35173",
+      "detail": "按电子版题名查阅《酒神的伴侣》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

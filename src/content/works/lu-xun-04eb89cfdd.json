@@ -1,0 +1,48 @@
+{
+  "id": "lu-xun-04eb89cfdd",
+  "title": "阿长与《山海经》",
+  "authorId": "lu-xun",
+  "form": "essay",
+  "subform": "随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1926",
+  "topics": [
+    "童真",
+    "阅读"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "长妈妈的规矩使孩子厌烦，她却买回孩子渴求的绘图本。",
+  "idea": "记忆能修正早年对照料者的轻慢。",
+  "reason": "称呼从阿长到长妈妈的转换标明了感情的曲折。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "规矩",
+    "长毛",
+    "绘图本"
+  ],
+  "aliases": [
+    "阿长与山海经"
+  ],
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Project Gutenberg #25271 · 朝花夕拾",
+      "url": "https://www.gutenberg.org/ebooks/25271",
+      "detail": "按电子版题名查阅《阿长与《山海经》》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

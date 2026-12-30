@@ -1,0 +1,48 @@
+{
+  "id": "ibsen-an-enemy-of-the-people",
+  "title": "An Enemy of the People",
+  "authorId": "ibsen",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "no",
+  "era": "十九世纪",
+  "country": "挪威",
+  "yearLabel": "1882",
+  "topics": [
+    "社会",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "医生发现浴场污染，起初声援他的报纸突然改口。",
+  "idea": "公众利益由谁定义？",
+  "reason": "听一场大会如何用程序取消真正的议题。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "报告",
+    "报馆",
+    "大会"
+  ],
+  "originalTitle": "En folkefiende",
+  "englishTranslator": "R. Farquharson Sharp",
+  "englishEdition": "Project Gutenberg #2446 · An Enemy of the People",
+  "chineseTitle": "人民公敌",
+  "sources": [
+    {
+      "label": "Project Gutenberg #2446 · An Enemy of the People",
+      "url": "https://www.gutenberg.org/ebooks/2446",
+      "detail": "按电子版题名查阅《人民公敌》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "edgar-allan-poe-the-purloined-letter",
+  "title": "The Purloined Letter",
+  "authorId": "edgar-allan-poe",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1844",
+  "topics": [
+    "悬疑",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "警方彻查房间仍找不到信件，杜宾另想办法。",
+  "idea": "搜寻方法预先决定了什么会被看见。",
+  "reason": "孩子猜单双的插话是对整桩案件的微型演示。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "搜查",
+    "游戏",
+    "名片架"
+  ],
+  "chineseTitle": "失窃的信",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Purloined Letter",
+      "url": "https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction",
+      "detail": "按电子版题名查阅《失窃的信》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

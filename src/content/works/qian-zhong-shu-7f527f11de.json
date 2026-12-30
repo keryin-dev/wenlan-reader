@@ -1,0 +1,43 @@
+{
+  "id": "qian-zhong-shu-7f527f11de",
+  "title": "人·兽·鬼",
+  "authorId": "qian-zhong-shu",
+  "form": "story",
+  "subform": "短篇小说集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1946",
+  "topics": [
+    "讽刺",
+    "身份"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "四个短篇分别从夫妻、孩子、文人和鬼魂处写人的自负。",
+  "idea": "自尊最容易在自以为诚实的时候露出破绽。",
+  "reason": "比较《猫》和《灵感》怎样让知识人的虚荣自己开口。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "上帝的梦",
+    "猫",
+    "灵感"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 人·兽·鬼",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BA%BA%C2%B7%E5%85%BD%C2%B7%E9%AC%BC%22+au%3A%22%E9%92%B1%E9%94%BA%E4%B9%A6%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

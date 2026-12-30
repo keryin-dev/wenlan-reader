@@ -1,0 +1,45 @@
+{
+  "id": "tennessee-summer-smoke",
+  "title": "Summer and Smoke",
+  "authorId": "tennessee-williams",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "en",
+  "originalLanguage": "en",
+  "country": "United States",
+  "era": "二十世纪",
+  "yearLabel": "1948",
+  "topics": [
+    "欲望",
+    "信仰",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "南方小镇的礼仪、信仰和身体观念分裂两个旧友的生活道路。",
+  "idea": "礼仪如何成为两人靠近或拒绝的舞台动作？",
+  "reason": "先从Alma入手，再看作品如何把人物与时代写成具体的经验。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "Alma",
+    "John",
+    "town square",
+    "transformation"
+  ],
+  "tocLabel": "Reading guide",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat bibliography · Summer and Smoke",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Summer+and+Smoke%22+au%3A%22Tennessee+Williams%22",
+      "detail": "Search editions and holdings by author and title.",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "This entry contains an original guide and bibliographic reference, not the work text.",
+    "pending": "original"
+  }
+}

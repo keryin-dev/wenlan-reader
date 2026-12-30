@@ -1,0 +1,43 @@
+{
+  "id": "mo-yan-5b1c6556f7",
+  "title": "透明的红萝卜",
+  "authorId": "mo-yan",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1985",
+  "topics": [
+    "童真",
+    "感官"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "黑孩在工地拉风箱，目光被铁砧上的萝卜吸引。",
+  "idea": "儿童的感官怎样抵挡粗粝生活。",
+  "reason": "声音、温度和光在几乎不说话的孩子身上互相转换。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "桥洞",
+    "铁匠",
+    "萝卜地"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 透明的红萝卜",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%80%8F%E6%98%8E%E7%9A%84%E7%BA%A2%E8%90%9D%E5%8D%9C%22+au%3A%22%E8%8E%AB%E8%A8%80%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

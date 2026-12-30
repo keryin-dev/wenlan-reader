@@ -1,0 +1,55 @@
+{
+  "id": "higuchi-ichiyo-childs-play",
+  "title": "青梅竹马",
+  "authorId": "higuchi-ichiyo",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "ja",
+  "era": "十九世纪",
+  "country": "日本",
+  "yearLabel": "1895–1896",
+  "topics": [
+    "成长",
+    "城市"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "吉原附近的孩子在节庆、吵架和上学中渐渐分开。",
+  "idea": "成年的职业安排已潜入儿童游戏。",
+  "reason": "留意墙外递来的纸花和开头喧闹的街景隔了多远。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "祭日",
+    "孩子的帮派",
+    "纸花"
+  ],
+  "originalTitle": "たけくらべ",
+  "aliases": [
+    "Child’s Play"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · たけくらべ",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E3%81%9F%E3%81%91%E3%81%8F%E3%82%89%E3%81%B9%22+au%3A%22Higuchi+Ichiy%C5%8D%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · Child’s Play",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Child%E2%80%99s+Play%22+au%3A%22Robert+Lyons+Danly%22",
+      "detail": "In the Shade of Spring Leaves, Yale University Press",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Robert Lyons Danly",
+  "englishEdition": "In the Shade of Spring Leaves, Yale University Press",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

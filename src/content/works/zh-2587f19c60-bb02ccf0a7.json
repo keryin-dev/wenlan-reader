@@ -1,0 +1,43 @@
+{
+  "id": "zh-2587f19c60-bb02ccf0a7",
+  "title": "妻妾成群",
+  "authorId": "zh-2587f19c60",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1989",
+  "topics": [
+    "女性",
+    "居所"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "颂莲进入陈家，在深宅里学习彼此防备的规则。",
+  "idea": "同处困境的人如何被迫参与维持秩序？",
+  "reason": "院里的井几乎没有动作，却在每次被提及时改变故事气氛。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "入门",
+    "花园",
+    "井"
+  ],
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · 妻妾成群",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%A6%BB%E5%A6%BE%E6%88%90%E7%BE%A4%22+au%3A%22%E8%8B%8F%E7%AB%A5%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

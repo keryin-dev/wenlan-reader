@@ -1,0 +1,55 @@
+{
+  "id": "julio-cortazar-casa-tomada",
+  "title": "被占的宅子",
+  "authorId": "julio-cortazar",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "es",
+  "era": "二十世纪",
+  "country": "阿根廷",
+  "yearLabel": "1946",
+  "topics": [
+    "居所",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "兄妹听见响动，逐间放弃世代居住的老宅。",
+  "idea": "退让能在缺乏解释时变成生活准则。",
+  "reason": "画下每扇门的位置，能看见恐怖如何由空间收缩生成。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "编织与集邮",
+    "过道里的响动",
+    "钥匙的去处"
+  ],
+  "originalTitle": "Casa tomada",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · Bestiario",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Bestiario%22+au%3A%22Julio+Cort%C3%A1zar%22",
+      "detail": "按题名和作者检索馆藏。单篇见所列作品集。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · House Taken Over",
+      "url": "https://elibrary.mel.org/record=b24896983",
+      "detail": "End of the Game and Other Stories, Pantheon, 1967 · House Taken Over",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  },
+  "englishTranslator": "Paul Blackburn",
+  "englishEdition": "End of the Game and Other Stories, Pantheon, 1967 · House Taken Over",
+  "aliases": [
+    "House Taken Over"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "zh-4ce03d1781-795c089160",
+  "title": "酒徒",
+  "authorId": "zh-4ce03d1781",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1963",
+  "topics": [
+    "城市",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作家在严肃写作和按日交稿的生计间辗转，以饮酒拖延决定。",
+  "idea": "文学劳动怎样被市场的速度塑形？",
+  "reason": "广告、歌词和文坛争论不经解释就闯入内心独白。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "稿费",
+    "酒吧",
+    "旧梦"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 酒徒",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%85%92%E5%BE%92%22+au%3A%22%E5%88%98%E4%BB%A5%E9%AC%AF%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

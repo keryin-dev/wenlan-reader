@@ -1,0 +1,56 @@
+{
+  "id": "tagore-the-postmaster",
+  "title": "邮差",
+  "authorId": "tagore",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "bn",
+  "era": "十九世纪",
+  "country": "印度",
+  "yearLabel": "1891",
+  "topics": [
+    "孤独",
+    "离别"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "乡间邮局的青年教孤女识字，又想调回城市。",
+  "idea": "短暂相伴给双方留下的分量不同。",
+  "reason": "离船与岸上等待构成两种告别。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "识字",
+    "生病",
+    "河岸"
+  ],
+  "originalTitle": "পোস্টমাস্টার",
+  "aliases": [
+    "邮政局长",
+    "The Postmaster"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · পোস্টমাস্টার",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E0%A6%AA%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%22+au%3A%22Rabindranath+Tagore%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Postmaster",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Postmaster%22+au%3A%22William+Radice%22",
+      "detail": "Selected Short Stories, Penguin Classics",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "William Radice",
+  "englishEdition": "Selected Short Stories, Penguin Classics",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

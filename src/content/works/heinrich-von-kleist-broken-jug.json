@@ -1,0 +1,56 @@
+{
+  "id": "heinrich-von-kleist-broken-jug",
+  "title": "破瓮记",
+  "authorId": "heinrich-von-kleist",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1808",
+  "topics": [
+    "讽刺",
+    "正义",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "上级到村里查验法庭，村官同时主持一个碎水罐案件，证人说出他自己最希望略过的事实。",
+  "idea": "主持审理的人若又控制提问和证词出现方式，连人人看得见的破绽也能迟迟无人公开指认。",
+  "reason": "注意开庭前胡乱解释的伤痕与案中各次对时间的追问，喜剧在微小语词里留下证物。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "上级突然到来",
+    "碎罐争执入庭",
+    "证人渐能说完"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · Der zerbrochne Krug",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Der+zerbrochne+Krug%22+au%3A%22Heinrich+von+Kleist%22",
+      "detail": "按原题和作者查询馆藏版本。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Broken Jug",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Broken+Jug%22+au%3A%22Heinrich+von+Kleist%22",
+      "detail": "The Broken Jug / New Directions, 2005，Joel Agee 译。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站编写导读，书目资料链接供检索。",
+    "pending": "both"
+  },
+  "originalTitle": "Der zerbrochne Krug",
+  "aliases": [
+    "打破的罐子",
+    "The Broken Jug"
+  ],
+  "englishTranslator": "Joel Agee",
+  "englishEdition": "The Broken Jug / New Directions, 2005"
+}

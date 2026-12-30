@@ -1,0 +1,44 @@
+{
+  "id": "ted-chiang-the-lifecycle-of-software-objects",
+  "title": "The Lifecycle of Software Objects",
+  "authorId": "ted-chiang",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "United States",
+  "yearLabel": "2010",
+  "topics": [
+    "技术",
+    "亲情"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "训练员和设计师陪伴虚拟生物长大，平台却面临淘汰。",
+  "idea": "照料义务是否随产品停止更新而终止？",
+  "reason": "跨越多年的版本更迭使养育所需的时间变得具体。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "训练",
+    "平台迁移",
+    "自主"
+  ],
+  "chineseTitle": "软件体的生命周期",
+  "catalogReason": "novella",
+  "sources": [
+    {
+      "label": "WorldCat · The Lifecycle of Software Objects",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Lifecycle+of+Software+Objects%22+au%3A%22Ted+Chiang%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

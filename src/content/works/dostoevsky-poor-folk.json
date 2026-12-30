@@ -1,0 +1,49 @@
+{
+  "id": "dostoevsky-poor-folk",
+  "title": "Poor Folk",
+  "authorId": "dostoevsky",
+  "form": "story",
+  "subform": "中篇小说",
+  "language": "en",
+  "originalLanguage": "ru",
+  "era": "十九世纪",
+  "country": "俄国",
+  "yearLabel": "1846",
+  "topics": [
+    "贫困",
+    "阅读"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "抄写员和年轻姑娘隔院通信，谈房钱、书和日常。",
+  "idea": "尊严来自选择怎样讲自己的生活。",
+  "reason": "他们读果戈理时的反应让贫困者也成了评论自己处境的读者。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "来信",
+    "赠书",
+    "离别"
+  ],
+  "originalTitle": "Бедные люди",
+  "catalogReason": "novella",
+  "englishTranslator": "C. J. Hogarth",
+  "englishEdition": "Standard Ebooks · Poor Folk",
+  "chineseTitle": "穷人",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Poor Folk",
+      "url": "https://standardebooks.org/ebooks/fyodor-dostoevsky/poor-folk/c-j-hogarth",
+      "detail": "按电子版题名查阅《穷人》。"
+    }
+  ],
+  "rights": {
+    "text": "本站提供自编导读及外部阅读入口，底本权利说明见来源页。"
+  },
+  "edition": {
+    "type": "partial",
+    "scope": "可打开所列外部版本阅读。"
+  }
+}

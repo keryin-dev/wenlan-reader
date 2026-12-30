@@ -1,0 +1,43 @@
+{
+  "id": "mao-dun-3879d4d856",
+  "title": "春蚕",
+  "authorId": "mao-dun",
+  "form": "story",
+  "subform": "短篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现代",
+  "country": "中国",
+  "yearLabel": "1932",
+  "topics": [
+    "劳动",
+    "土地"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "老通宝一家借款养蚕，盼着一季丰收翻身。",
+  "idea": "产量与收益可能背道而驰。",
+  "reason": "蚕房里密集的劳作同收购时的寂静形成反差。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "借贷",
+    "上山",
+    "卖茧"
+  ],
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 春蚕",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%98%A5%E8%9A%95%22+au%3A%22%E8%8C%85%E7%9B%BE%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

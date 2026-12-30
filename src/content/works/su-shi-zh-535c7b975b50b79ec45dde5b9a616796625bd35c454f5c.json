@@ -1,0 +1,44 @@
+{
+  "id": "su-shi-zh-535c7b975b50b79ec45dde5b9a616796625bd35c454f5c",
+  "title": "卜算子·黄州定慧院寓居作",
+  "authorId": "su-shi",
+  "form": "poetry",
+  "subform": "诗集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "北宋",
+  "country": "中国",
+  "yearLabel": "北宋",
+  "topics": [
+    "文学",
+    "审美",
+    "时间"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "苏轼在《卜算子·黄州定慧院寓居作》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
+  "idea": "《卜算子·黄州定慧院寓居作》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
+  "reason": "从《卜算子·黄州定慧院寓居作》的叙述视角、结构节奏和具体意象入手，可以看见苏轼写作中不同于代表作的另一条线索。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "作品背景与形式",
+    "人物、意象或论题",
+    "语言与叙事的回声"
+  ],
+  "catalogReason": "collection",
+  "sources": [
+    {
+      "label": "WorldCat · 卜算子·黄州定慧院寓居作",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8D%9C%E7%AE%97%E5%AD%90%C2%B7%E9%BB%84%E5%B7%9E%E5%AE%9A%E6%85%A7%E9%99%A2%E5%AF%93%E5%B1%85%E4%BD%9C%22+au%3A%22%E8%8B%8F%E8%BD%BC%22",
+      "detail": "按作品题名与作者检索版本和馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
+    "pending": "original"
+  }
+}

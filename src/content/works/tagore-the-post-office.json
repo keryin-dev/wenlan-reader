@@ -1,0 +1,54 @@
+{
+  "id": "tagore-the-post-office",
+  "title": "邮政局",
+  "authorId": "tagore",
+  "form": "drama",
+  "subform": "戏剧",
+  "language": "zh",
+  "originalLanguage": "bn",
+  "era": "二十世纪",
+  "country": "印度",
+  "yearLabel": "1912",
+  "topics": [
+    "童真",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "病童守在窗边等国王的信。",
+  "idea": "想象让受限的人参与远方生活。",
+  "reason": "路过窗口的每个职业都打开一条虚构的路。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "窗口",
+    "邮差",
+    "来信"
+  ],
+  "originalTitle": "ডাকঘর",
+  "aliases": [
+    "The Post Office"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · ডাকঘর",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A6%98%E0%A6%B0%22+au%3A%22Rabindranath+Tagore%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    },
+    {
+      "label": "英译书目 · The Post Office",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Post+Office%22+au%3A%22Devabrata+Mukerjea%22",
+      "detail": "The Post Office, Macmillan",
+      "type": "reference"
+    }
+  ],
+  "englishTranslator": "Devabrata Mukerjea",
+  "englishEdition": "The Post Office, Macmillan",
+  "rights": {
+    "pending": "both",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ba-jin-ac72b86b0a",
+  "title": "春",
+  "authorId": "ba-jin",
+  "form": "novel",
+  "subform": "长篇小说",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1938",
+  "topics": [
+    "家庭",
+    "女性"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "高家姐妹围绕蕙的婚事奔走，淑英开始筹划离家。",
+  "idea": "姐妹的互助能否把悲剧改写一次？",
+  "reason": "同《家》对照，注意行动重心如何从兄弟移到姐妹。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "tocLabel": "阅读线索（本站编写）",
+  "contents": [
+    "蕙的婚事",
+    "淑英",
+    "出路"
+  ],
+  "sources": [
+    {
+      "label": "WorldCat · 春",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%98%A5%22+au%3A%22%E5%B7%B4%E9%87%91%22",
+      "detail": "按题名和作者检索馆藏。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "pending": "original",
+    "text": "本站提供自行撰写的导读与馆藏查询入口。"
+  }
+}
