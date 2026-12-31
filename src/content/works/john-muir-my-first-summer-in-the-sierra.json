@@ -1,0 +1,68 @@
+{
+  "id": "john-muir-my-first-summer-in-the-sierra",
+  "title": "My First Summer in the Sierra",
+  "authorId": "john-muir",
+  "form": "essay",
+  "subform": "自然随笔",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九至二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1911",
+  "topics": [
+    "山林",
+    "自然",
+    "行旅"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "穆尔于1869年进入加州内华达山脉，在羊群牧养、攀登和营地生活中观察冰川地貌、草甸、松林与瀑布。",
+  "idea": "准确记录岩石、植物和天气并不妨碍抒情，反而使自然书写建立在长期观看和步行经验上。",
+  "reason": "留意作者如何交代地点、高度和天气，再读他用声音、动作和光影写同一处山地的段落。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "山麓与默塞德河支流",
+    "优胜美地及周边高山",
+    "花季、风暴与牧羊人的日常"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Standard Ebooks · My First Summer in the Sierra",
+      "url": "https://standardebooks.org/ebooks/john-muir/my-first-summer-in-the-sierra",
+      "detail": "在线阅读采用1911年初版。"
+    },
+    {
+      "label": "Project Gutenberg #32540 · My First Summer in the Sierra",
+      "url": "https://www.gutenberg.org/ebooks/32540"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "john-muir_my-first-summer-in-the-sierra",
+    "chapters": [
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  },
+  "chineseTitle": "我在内华达山脉的第一个夏天",
+  "aliases": [
+    "山间夏日",
+    "我在塞拉山脉的第一个夏天"
+  ]
+}

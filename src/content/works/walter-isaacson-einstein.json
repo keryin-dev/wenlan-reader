@@ -1,0 +1,45 @@
+{
+  "id": "walter-isaacson-einstein",
+  "title": "爱因斯坦传",
+  "originalTitle": "Einstein: His Life and Universe",
+  "authorId": "walter-isaacson",
+  "form": "essay",
+  "subform": "人物传记",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "2007",
+  "topics": [
+    "科学",
+    "创造",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "艾萨克森从爱因斯坦少年求学写到相对论、学界交往、流亡与公共发言，穿插家书和同行通信。",
+  "idea": "科学想象力既需要松动旧概念，也依赖同行批评、测量和可检验的推导。",
+  "reason": "把 1905 年专利局时期与 1919 年日食观测连起来读，看理论提出和经验检验在传记中各占什么位置。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "专利局生活与 1905 年论文",
+    "广义相对论与日食观测",
+    "流亡、公共发言与晚年研究"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780743264747",
+      "detail": "Simon & Schuster 2007 年英文版，ISBN 9780743264747。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

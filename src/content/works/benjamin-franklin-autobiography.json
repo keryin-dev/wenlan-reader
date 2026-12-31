@@ -1,0 +1,74 @@
+{
+  "id": "benjamin-franklin-autobiography",
+  "title": "The Autobiography of Benjamin Franklin",
+  "chineseTitle": "富兰克林自传",
+  "authorId": "benjamin-franklin",
+  "form": "essay",
+  "subform": "自传",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十八世纪",
+  "country": "United States",
+  "yearLabel": "1791 年起陆续出版",
+  "topics": [
+    "成长",
+    "学习",
+    "修身"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "富兰克林先写给儿子回顾家世和学徒经历，后续手稿转向品行记录、印刷事业以及费城公共事务。",
+  "idea": "作者反复把习惯变成可以观察和记录的行动，同时也在塑造日后读者认识的富兰克林。",
+  "reason": "把第九章的德行计划和他早年离开波士顿的叙述并读，观察自传如何处理失败、好运与事后的总结。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "早年家世与印刷学徒",
+    "在费城创业",
+    "德行记录与费城公共事业",
+    "电学实验及外事工作"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Autobiography of Benjamin Franklin",
+      "url": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin",
+      "detail": "英文原文按该版书脊顺序联网读取。"
+    },
+    {
+      "label": "Project Gutenberg #20203 · The Autobiography of Benjamin Franklin",
+      "url": "https://www.gutenberg.org/ebooks/20203"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "benjamin-franklin_the-autobiography-of-benjamin-franklin",
+    "chapters": [
+      "introduction",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15",
+      "chapter-16",
+      "chapter-17",
+      "chapter-18",
+      "chapter-19"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

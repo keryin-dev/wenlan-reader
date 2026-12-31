@@ -1,0 +1,45 @@
+{
+  "id": "walter-isaacson-steve-jobs",
+  "title": "史蒂夫·乔布斯传",
+  "originalTitle": "Steve Jobs",
+  "authorId": "walter-isaacson",
+  "form": "essay",
+  "subform": "人物传记",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "2011",
+  "topics": [
+    "技术",
+    "创作",
+    "人物"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者访谈乔布斯及其家人、同事和对手，叙述苹果创立、离开苹果、皮克斯时期和再次回归。",
+  "idea": "产品取舍牵涉设计判断、技术协作和组织权力，书中人物对同一件事也会给出不同解释。",
+  "reason": "对照早期 Macintosh 与后期 iPhone 的开发故事，留意不同角色各自承担的判断和代价。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "早期个人电脑与苹果公司",
+    "离开苹果与皮克斯",
+    "回归后的产品与团队"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9781451648539",
+      "detail": "Simon & Schuster 2011 年英文版，ISBN 9781451648539。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

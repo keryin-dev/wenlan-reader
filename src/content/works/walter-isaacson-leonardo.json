@@ -1,0 +1,45 @@
+{
+  "id": "walter-isaacson-leonardo",
+  "title": "达·芬奇传",
+  "originalTitle": "Leonardo da Vinci",
+  "authorId": "walter-isaacson",
+  "form": "essay",
+  "subform": "人物传记",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "2017",
+  "topics": [
+    "科学",
+    "审美",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "传记从手稿、绘画和委托记录着手，跟随达·芬奇在佛罗伦萨、米兰等地工作，讨论他怎样画水、光、身体和表情。",
+  "idea": "绘画与自然观察彼此推进，未完成的作品和反复改动的手稿同样能说明探索的过程。",
+  "reason": "把解剖手稿和肖像放在一起看，追踪一次细小观察怎样影响笔下的动作和表情。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "画室与委托人",
+    "人体、光线和水流的手稿",
+    "《最后的晚餐》与《蒙娜丽莎》"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9781501139154",
+      "detail": "Simon & Schuster 2017 年英文版，ISBN 9781501139154。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

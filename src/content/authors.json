@@ -19205,5 +19205,343 @@
         "url": "https://www.britannica.com/biography/Edgar-Snow"
       }
     ]
+  },
+  {
+    "id": "benjamin-franklin",
+    "name": "Benjamin Franklin",
+    "chineseName": "本杰明·富兰克林",
+    "country": "United States",
+    "era": "十八世纪",
+    "years": "1706–1790",
+    "summary": "北美印刷商、科学实验者和外交家，参与美国建国。",
+    "bio": [
+      "富兰克林从学徒和印刷商做起，在费城组织公共图书馆并参与城市公共事务。他关于电的实验、旅法期间的外交和晚年撰写自传的经历，分别留下不同类型的文字。"
+    ],
+    "timeline": [
+      {
+        "year": "1723",
+        "text": "离开波士顿，来到费城。"
+      },
+      {
+        "year": "1776",
+        "text": "参与美国《独立宣言》的起草工作。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://www.britannica.com/biography/Benjamin-Franklin"
+      }
+    ]
+  },
+  {
+    "id": "helen-keller",
+    "name": "Helen Keller",
+    "chineseName": "海伦·凯勒",
+    "country": "United States",
+    "era": "二十世纪",
+    "years": "1880–1968",
+    "summary": "美国作家和社会活动家，童年失去听觉和视觉。",
+    "bio": [
+      "老师安妮·沙利文通过掌心拼写等方法帮助她学习语言。凯勒后来就读于拉德克利夫学院，在自述之外持续参与残障者权利和公共教育活动。"
+    ],
+    "timeline": [
+      {
+        "year": "1887",
+        "text": "安妮·沙利文来到凯勒家任教。"
+      },
+      {
+        "year": "1903",
+        "text": "出版《我的一生》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://www.britannica.com/biography/Helen-Keller"
+      }
+    ]
+  },
+  {
+    "id": "charles-darwin",
+    "name": "Charles Darwin",
+    "chineseName": "查尔斯·达尔文",
+    "country": "United Kingdom",
+    "era": "维多利亚时代",
+    "years": "1809–1882",
+    "summary": "英国博物学家，通过自然选择解释物种演变。",
+    "bio": [
+      "达尔文以博物学考察者的身份随小猎犬号航行，采集标本并记录地质与生物分布。返英后，他长期比较野外资料、育种经验和同行观察。"
+    ],
+    "timeline": [
+      {
+        "year": "1831",
+        "text": "随小猎犬号开始航行考察。"
+      },
+      {
+        "year": "1859",
+        "text": "出版《物种起源》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://www.britannica.com/biography/Charles-Darwin"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "frederick-douglass",
+    "name": "Frederick Douglass",
+    "chineseName": "弗雷德里克·道格拉斯",
+    "country": "United States",
+    "era": "十九世纪",
+    "years": "约 1818–1895",
+    "summary": "美国废奴主义者、演说家和作家。",
+    "bio": [
+      "道格拉斯出生时身处美国奴隶制度之下。逃离奴役后，他通过演讲、报纸和数版自传为废奴与平等权利发声。"
+    ],
+    "timeline": [
+      {
+        "year": "1838",
+        "text": "逃亡后在美国北部定居。"
+      },
+      {
+        "year": "1845",
+        "text": "出版第一部自传。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://www.britannica.com/biography/Frederick-Douglass"
+      }
+    ]
+  },
+  {
+    "id": "booker-t-washington",
+    "name": "Booker T. Washington",
+    "chineseName": "布克·T. 华盛顿",
+    "country": "United States",
+    "era": "十九至二十世纪",
+    "years": "1856–1915",
+    "summary": "美国教育家、演说家，领导塔斯基吉学校。",
+    "bio": [
+      "华盛顿出生于奴隶制家庭，解放后曾从事体力劳动，后进入汉普顿学院学习。他在阿拉巴马州参与创办并管理一所面向非裔美国人的学校。"
+    ],
+    "timeline": [
+      {
+        "year": "1881",
+        "text": "出任塔斯基吉学校负责人。"
+      },
+      {
+        "year": "1901",
+        "text": "出版《走出奴役》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://www.britannica.com/biography/Booker-T-Washington"
+      }
+    ]
+  },
+  {
+    "id": "nelson-mandela",
+    "name": "Nelson Mandela",
+    "chineseName": "纳尔逊·曼德拉",
+    "country": "南非",
+    "era": "二十世纪",
+    "years": "1918–2013",
+    "summary": "南非反种族隔离政治人物，1994 年当选总统。",
+    "bio": [
+      "曼德拉学习法律，参与非洲人国民大会，在种族隔离制度下经历长期监禁。出狱后参与政治谈判，并与德克勒克共同获诺贝尔和平奖。"
+    ],
+    "timeline": [
+      {
+        "year": "1990",
+        "text": "结束长期监禁。"
+      },
+      {
+        "year": "1993",
+        "text": "与德克勒克共同获诺贝尔和平奖。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "诺贝尔奖官网 · 纳尔逊·曼德拉",
+        "url": "https://www.nobelprize.org/prizes/peace/1993/mandela/facts/"
+      }
+    ]
+  },
+  {
+    "id": "maya-angelou",
+    "name": "Maya Angelou",
+    "chineseName": "玛雅·安吉洛",
+    "country": "United States",
+    "era": "二十世纪",
+    "years": "1928–2014",
+    "summary": "美国诗人、舞台表演者和自传作家。",
+    "bio": [
+      "安吉洛童年往返于南方小镇和城市，后来以歌舞、口述表演及写作为业。她在连续多部自传中处理记忆、家庭和种族经验。"
+    ],
+    "timeline": [
+      {
+        "year": "1969",
+        "text": "出版第一部自传。"
+      },
+      {
+        "year": "1993",
+        "text": "在美国总统就职典礼朗诵《在清晨的脉搏上》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Poetry Foundation · 玛雅·安吉洛",
+        "url": "https://www.poetryfoundation.org/poets/maya-angelou"
+      }
+    ]
+  },
+  {
+    "id": "paul-kalanithi",
+    "name": "Paul Kalanithi",
+    "chineseName": "保罗·卡拉尼什",
+    "country": "United States",
+    "era": "二十一世纪",
+    "years": "1977–2015",
+    "summary": "美国神经外科医生，著有《当呼吸化为空气》。",
+    "bio": [
+      "卡拉尼什在学习医学前研读文学和科学史，曾在斯坦福接受神经外科训练。患癌后，他用回忆和临床片段记录从医生成为患者的经历。"
+    ],
+    "timeline": [
+      {
+        "year": "2007",
+        "text": "从耶鲁大学医学院毕业。"
+      },
+      {
+        "year": "2016",
+        "text": "遗作《当呼吸化为空气》出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Medicine · 保罗·卡拉尼什",
+        "url": "https://med.stanford.edu/news/all-news/2015/03/paul-kalanithi-neurosurgeon-and-writer-dies-at-37.html"
+      }
+    ]
+  },
+  {
+    "id": "walter-isaacson",
+    "name": "Walter Isaacson",
+    "chineseName": "沃尔特·艾萨克森",
+    "country": "United States",
+    "era": "当代",
+    "years": "1952–",
+    "summary": "美国记者、编辑及传记作家。",
+    "bio": [
+      "艾萨克森曾任《时代》杂志总编辑，也经营过新闻与教育机构。他的人物传记常利用书信、访问和档案重构科学、艺术或技术实践。"
+    ],
+    "timeline": [
+      {
+        "year": "2007",
+        "text": "出版《爱因斯坦传》。"
+      },
+      {
+        "year": "2017",
+        "text": "出版《达·芬奇传》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aspen Institute · 沃尔特·艾萨克森",
+        "url": "https://www.aspeninstitute.org/our-people/walter-isaacson/"
+      }
+    ]
+  },
+  {
+    "id": "david-mccullough",
+    "name": "David McCullough",
+    "chineseName": "戴维·麦卡洛",
+    "country": "United States",
+    "era": "当代",
+    "years": "1933–2022",
+    "summary": "美国历史作家，以人物传记和工程史著作知名。",
+    "bio": [
+      "麦卡洛写过约翰·亚当斯、杜鲁门等人的传记，也追踪大桥、运河和早期飞机如何从规划进入施工及试验。"
+    ],
+    "timeline": [
+      {
+        "year": "1993",
+        "text": "《杜鲁门传》获普利策传记奖。"
+      },
+      {
+        "year": "2015",
+        "text": "出版《莱特兄弟》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://www.britannica.com/biography/David-McCullough"
+      }
+    ]
+  },
+  {
+    "id": "john-muir",
+    "name": "John Muir",
+    "chineseName": "约翰·穆尔",
+    "country": "United Kingdom",
+    "era": "十九至二十世纪",
+    "years": "1838–1914",
+    "summary": "苏格兰裔美国自然写作者和保护运动者，长期记录美国西部的地形与森林。",
+    "bio": [
+      "穆尔出生于苏格兰，十一岁随家人迁居威斯康星。自 1868 年起，他多次进入优胜美地和内华达山脉步行、观察和写作，倡议保护荒野。"
+    ],
+    "timeline": [
+      {
+        "year": "1868",
+        "text": "进入加利福尼亚开始考察内华达山脉。"
+      },
+      {
+        "year": "1892",
+        "text": "参与创立塞拉俱乐部。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "美国国家公园管理局 · 约翰·穆尔",
+        "url": "https://www.nps.gov/articles/000/john-muir.htm"
+      }
+    ],
+    "region": "Scotland"
+  },
+  {
+    "id": "web-du-bois",
+    "name": "W. E. B. Du Bois",
+    "chineseName": "W. E. B. 杜波依斯",
+    "country": "United States",
+    "era": "十九至二十世纪",
+    "years": "1868–1963",
+    "summary": "美国社会学家、历史学家与民权活动者。",
+    "bio": [
+      "杜波依斯就读菲斯克大学和哈佛大学，后赴德国研究。他的社会调查、教学和公共写作交织在一起，并组织了长期的民权行动。"
+    ],
+    "timeline": [
+      {
+        "year": "1896",
+        "text": "在费城开展第七区黑人社区调查。"
+      },
+      {
+        "year": "1903",
+        "text": "出版《黑人的灵魂》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://www.britannica.com/biography/W-E-B-Du-Bois"
+      }
+    ]
   }
 ]

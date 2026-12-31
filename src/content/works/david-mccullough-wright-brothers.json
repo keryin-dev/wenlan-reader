@@ -1,0 +1,45 @@
+{
+  "id": "david-mccullough-wright-brothers",
+  "title": "莱特兄弟",
+  "originalTitle": "The Wright Brothers",
+  "authorId": "david-mccullough",
+  "form": "essay",
+  "subform": "人物传记",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "2015",
+  "topics": [
+    "科学",
+    "技术",
+    "坚持"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "麦卡洛依家庭书信和历史档案写兄弟二人从自行车店转向飞行研究，经过滑翔、风洞测试及试飞。",
+  "idea": "关键改进来自可重复比较的试验、对控制问题的持续关注，以及家庭成员的协力。",
+  "reason": "比较滑翔试验和风洞实验两段，看看他们发现旧数据不合用后，如何改变量测方法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "自行车店与机械经验",
+    "基蒂霍克的滑翔试验",
+    "风洞、动力飞行和公开展示"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9781476728759",
+      "detail": "Simon & Schuster 2015 年英文版，ISBN 9781476728759。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

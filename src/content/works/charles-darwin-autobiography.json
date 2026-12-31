@@ -1,0 +1,54 @@
+{
+  "id": "charles-darwin-autobiography",
+  "title": "达尔文自传",
+  "originalTitle": "The Autobiography of Charles Darwin",
+  "authorId": "charles-darwin",
+  "form": "essay",
+  "subform": "自传",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "维多利亚时代",
+  "country": "United Kingdom",
+  "yearLabel": "1887 年初刊",
+  "topics": [
+    "科学",
+    "回忆",
+    "学习"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "达尔文为家人记录自己的求学、航海和研究经历，回顾观察、记笔记和处理反证的习惯。",
+  "idea": "回忆录提供了理论形成者的自我观察，也给读者留下和早期书信、实验记录互证的空间。",
+  "reason": "留意他怎样处理与假说相反的材料，再与《物种起源》里公开列出的理论困难对读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "求学与职业选择",
+    "小猎犬号之行",
+    "长期工作的习惯",
+    "晚年的自我评估"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #2010 · The Autobiography of Charles Darwin",
+      "url": "https://www.gutenberg.org/ebooks/2010",
+      "detail": "弗朗西斯·达尔文编辑的早期英文版本。"
+    },
+    {
+      "label": "Standard Ebooks · The Autobiography of Charles Darwin",
+      "url": "https://standardebooks.org/ebooks/charles-darwin/the-autobiography-of-charles-darwin",
+      "detail": "版本项目页；本站另链可读的 Gutenberg 电子本。",
+      "type": "reference"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "链接为弗朗西斯·达尔文编辑的早期英文版，部分段落在后来据原稿整理的版本中恢复。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

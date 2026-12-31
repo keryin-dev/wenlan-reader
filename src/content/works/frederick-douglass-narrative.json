@@ -1,0 +1,68 @@
+{
+  "id": "frederick-douglass-narrative",
+  "title": "Narrative of the Life of Frederick Douglass",
+  "chineseTitle": "弗雷德里克·道格拉斯自传",
+  "authorId": "frederick-douglass",
+  "form": "essay",
+  "subform": "自传",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九世纪",
+  "country": "United States",
+  "yearLabel": "1845",
+  "topics": [
+    "自由",
+    "教育",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "道格拉斯写自己在马里兰遭受奴役、学习读写和逃亡的经历，书后另有他对宗教问题的说明。",
+  "idea": "读写让作者得以理解并公开述说自身遭遇，能否接触文字本身也是制度施加控制的方式。",
+  "reason": "从第六、七章并读学习读写与被禁止学习的场面，再看作者决定保留哪些逃亡细节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "序与书信",
+    "马里兰的童年及辗转",
+    "识字与争取自由",
+    "附录中的宗教批评"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Narrative of the Life of Frederick Douglass",
+      "url": "https://standardebooks.org/ebooks/frederick-douglass/narrative-of-the-life-of-frederick-douglass",
+      "detail": "英文原文按该版书脊顺序联网读取。"
+    },
+    {
+      "label": "Project Gutenberg #23 · Narrative of the Life of Frederick Douglass",
+      "url": "https://www.gutenberg.org/ebooks/23"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "frederick-douglass_narrative-of-the-life-of-frederick-douglass",
+    "chapters": [
+      "preface",
+      "letter-from-wendell-phillips-esq",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "appendix"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

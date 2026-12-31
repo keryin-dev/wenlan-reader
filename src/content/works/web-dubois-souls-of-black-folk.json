@@ -1,0 +1,73 @@
+{
+  "id": "web-dubois-souls-of-black-folk",
+  "title": "The Souls of Black Folk",
+  "authorId": "web-du-bois",
+  "form": "essay",
+  "subform": "思想散文",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九至二十世纪",
+  "country": "United States",
+  "yearLabel": "1903",
+  "topics": [
+    "族群",
+    "社会",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "杜波依斯从社会调查、历史叙述、亲历与音乐记述出发，讨论美国种族隔离、教育、劳动和公民权。",
+  "idea": "作者尝试同时保留统计观察、个人声音和文化记忆，呈现制度问题如何进入日常生活。",
+  "reason": "并读开篇“面纱”的社会隐喻与塔斯基吉教育争论，看抽象结构和具体教育选择如何互相照亮。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "“面纱”与双重意识",
+    "华盛顿的教育主张与民权",
+    "劳工、乡土社区和黑人音乐"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Souls of Black Folk",
+      "url": "https://standardebooks.org/ebooks/w-e-b-du-bois/the-souls-of-black-folk",
+      "detail": "卷首序、十四篇及卷末短文；英文逐章阅读。"
+    },
+    {
+      "label": "Project Gutenberg #408 · The Souls of Black Folk",
+      "url": "https://www.gutenberg.org/ebooks/408"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "w-e-b-du-bois_the-souls-of-black-folk",
+    "chapters": [
+      "the-forethought",
+      "of-our-spiritual-strivings",
+      "of-the-dawn-of-freedom",
+      "of-mr-booker-t-washington-and-others",
+      "of-the-meaning-of-progress",
+      "of-the-wings-of-atalanta",
+      "of-the-training-of-black-men",
+      "of-the-black-belt",
+      "of-the-quest-of-the-golden-fleece",
+      "of-the-sons-of-master-and-man",
+      "of-the-faith-of-the-fathers",
+      "of-the-passing-of-the-first-born",
+      "of-alexander-crummell",
+      "of-the-coming-of-john",
+      "the-sorrow-songs",
+      "the-afterthought"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  },
+  "chineseTitle": "黑人的灵魂",
+  "aliases": [
+    "黑人民族的灵魂",
+    "黑人的灵魂深处"
+  ]
+}

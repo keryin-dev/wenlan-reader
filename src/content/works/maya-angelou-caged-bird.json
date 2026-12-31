@@ -1,0 +1,45 @@
+{
+  "id": "maya-angelou-caged-bird",
+  "title": "我知道笼中鸟为何歌唱",
+  "originalTitle": "I Know Why the Caged Bird Sings",
+  "authorId": "maya-angelou",
+  "form": "essay",
+  "subform": "自传",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1969",
+  "topics": [
+    "成长",
+    "族群",
+    "语言"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "第一部自传从阿肯色州童年写起，通过几次搬家、亲友关系、创伤和重新开口的经验写一个女孩成年。",
+  "idea": "第一人称叙事把种族隔离制度写进学校、店铺和家庭中的日常细节，也保留女孩当时理解世界的方式。",
+  "reason": "从阅读与重新开口的段落入手，再读毕业典礼，看私人记忆怎样接上群体共享的声音。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "南方小镇与祖母的商店",
+    "创伤之后的沉默与阅读",
+    "学校毕业典礼与离开故乡"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Penguin Random House · 出版社书目",
+      "url": "https://www.penguinrandomhouse.com/books/3924/i-know-why-the-caged-bird-sings-by-maya-angelou/",
+      "detail": "Random House 英文重印本",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

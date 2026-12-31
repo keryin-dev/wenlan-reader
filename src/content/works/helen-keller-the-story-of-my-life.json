@@ -1,0 +1,92 @@
+{
+  "id": "helen-keller-the-story-of-my-life",
+  "title": "The Story of My Life",
+  "chineseTitle": "我的一生",
+  "aliases": [
+    "我的生活故事",
+    "假如给我三天光明·我的一生"
+  ],
+  "authorId": "helen-keller",
+  "form": "essay",
+  "subform": "自传",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1903",
+  "topics": [
+    "教育",
+    "语言",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "凯勒叙述童年失去视听之后怎样学习沟通，怎样读书、入学，并附书信及编者关于她受教育过程的记述。",
+  "idea": "触觉、文字和教师的细致反馈，让具体经验逐渐可以命名和交流。",
+  "reason": "先读水泵旁学习词语一节，再读书信和编者记述，留意同一段教育经历由不同的人写出时侧重点如何变化。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "第一部 · 自传",
+    "第二部 · 1887 至 1901 年书信",
+    "第三部 · 约翰·梅西编写的补充材料"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Standard Ebooks · The Story of My Life",
+      "url": "https://standardebooks.org/ebooks/helen-keller/the-story-of-my-life",
+      "detail": "英文原文按该版书脊顺序联网读取。"
+    },
+    {
+      "label": "Project Gutenberg #2397 · The Story of My Life",
+      "url": "https://www.gutenberg.org/ebooks/2397"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "helen-keller_the-story-of-my-life",
+    "chapters": [
+      "introduction",
+      "part-1",
+      "chapter-1-1",
+      "chapter-1-2",
+      "chapter-1-3",
+      "chapter-1-4",
+      "chapter-1-5",
+      "chapter-1-6",
+      "chapter-1-7",
+      "chapter-1-8",
+      "chapter-1-9",
+      "chapter-1-10",
+      "chapter-1-11",
+      "chapter-1-12",
+      "chapter-1-13",
+      "chapter-1-14",
+      "chapter-1-15",
+      "chapter-1-16",
+      "chapter-1-17",
+      "chapter-1-18",
+      "chapter-1-19",
+      "chapter-1-20",
+      "chapter-1-21",
+      "chapter-1-22",
+      "chapter-1-23",
+      "part-2",
+      "letters-introduction",
+      "letters",
+      "part-3",
+      "chapter-3-1",
+      "chapter-3-2",
+      "chapter-3-3",
+      "chapter-3-4",
+      "chapter-3-5"
+    ],
+    "scope": "含凯勒自传、书信和约翰·梅西的补充材料。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

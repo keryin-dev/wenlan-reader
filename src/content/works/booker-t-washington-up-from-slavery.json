@@ -1,0 +1,76 @@
+{
+  "id": "booker-t-washington-up-from-slavery",
+  "title": "Up from Slavery",
+  "chineseTitle": "超越奴役",
+  "aliases": [
+    "从奴隶到教授",
+    "走出奴役"
+  ],
+  "authorId": "booker-t-washington",
+  "form": "essay",
+  "subform": "自传",
+  "language": "en",
+  "originalLanguage": "en",
+  "era": "十九至二十世纪",
+  "country": "United States",
+  "yearLabel": "1901",
+  "topics": [
+    "教育",
+    "劳动",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "华盛顿回忆从奴隶制下的童年到求学、任教与筹建塔斯基吉学校的经历，并记下演讲及筹款活动。",
+  "idea": "作者将职业教育与经济自立相联系，这一主张在十九世纪末的美国曾引起广泛讨论。",
+  "reason": "读塔斯基吉早年师生共建校舍的章节，再读亚特兰大演说，区分日常办学经验与公开演说中的政治取舍。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "从童年到汉普顿学院",
+    "塔斯基吉的建校实践",
+    "亚特兰大演说及各方回应"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Standard Ebooks · Up from Slavery",
+      "url": "https://standardebooks.org/ebooks/booker-t-washington/up-from-slavery",
+      "detail": "英文原文按该版书脊顺序联网读取。"
+    },
+    {
+      "label": "Project Gutenberg #2376 · Up from Slavery",
+      "url": "https://www.gutenberg.org/ebooks/2376"
+    }
+  ],
+  "edition": {
+    "type": "standard",
+    "repo": "booker-t-washington_up-from-slavery",
+    "chapters": [
+      "preface",
+      "introduction",
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7",
+      "chapter-8",
+      "chapter-9",
+      "chapter-10",
+      "chapter-11",
+      "chapter-12",
+      "chapter-13",
+      "chapter-14",
+      "chapter-15",
+      "chapter-16",
+      "chapter-17"
+    ]
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

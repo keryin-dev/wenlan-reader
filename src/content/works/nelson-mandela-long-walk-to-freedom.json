@@ -1,0 +1,45 @@
+{
+  "id": "nelson-mandela-long-walk-to-freedom",
+  "title": "漫漫自由路",
+  "originalTitle": "Long Walk to Freedom",
+  "authorId": "nelson-mandela",
+  "form": "essay",
+  "subform": "自传",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "南非",
+  "yearLabel": "1994",
+  "topics": [
+    "自由",
+    "逆境",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "曼德拉从童年写到律师工作、反种族隔离组织、长期监禁和释放后的谈判。",
+  "idea": "政治立场的形成经过个人选择、组织内部争论和制度压迫，作品以当事人的晚年回望为线索。",
+  "reason": "将监狱章节与释放后的谈判连读，观察作者在两处怎样理解耐心、协作和公开承诺。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "乡村童年与城市法律工作",
+    "狱中生活及争取权利",
+    "从监禁到政治谈判"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Hachette · 出版社书目",
+      "url": "https://www.hachettebookgroup.com/titles/nelson-mandela/long-walk-to-freedom/9780316548182/",
+      "detail": "Little, Brown and Company 英文版",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

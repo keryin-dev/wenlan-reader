@@ -1,0 +1,48 @@
+{
+  "id": "paul-kalanithi-when-breath-becomes-air",
+  "title": "当呼吸化为空气",
+  "originalTitle": "When Breath Becomes Air",
+  "aliases": [
+    "保罗·卡拉尼蒂回忆录"
+  ],
+  "authorId": "paul-kalanithi",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十一世纪",
+  "country": "United States",
+  "yearLabel": "2016",
+  "topics": [
+    "医学",
+    "疾病",
+    "生命"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "一名神经外科医生写自己的临床训练、患癌后的诊疗和家庭生活，书末由露西·卡拉尼什补写后记。",
+  "idea": "医生与病人角色在同一个人身上重叠，熟悉预后数字仍无法替他决定时间该如何度过。",
+  "reason": "先读两部分的角色转变，再看露西在后记中补写什么，体会两位叙述者如何理解同一段日常。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "医生的训练与责任",
+    "诊断之后的生活与家庭",
+    "露西·卡拉尼什的后记"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780812988406",
+      "detail": "Random House 2016 年英文版，ISBN 9780812988406。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}
