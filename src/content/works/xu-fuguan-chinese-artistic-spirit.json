@@ -1,0 +1,44 @@
+{
+  "id": "xu-fuguan-chinese-artistic-spirit",
+  "title": "中国艺术精神",
+  "authorId": "xu-fu-guan",
+  "form": "essay",
+  "subform": "美学论著",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1966",
+  "topics": [
+    "审美",
+    "哲思",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从儒家礼乐与庄子思想写到绘画实践，观察山水画、文人画与生活修养怎样相连。",
+  "idea": "艺术经验在这里同时涉及观看和人的精神活动。哲学话语能否解释画史，要借作品和文献逐步判断。",
+  "reason": "读作者解释庄子的一节，再读论山水画的段落，分别找出原典、画论和作者自己的理解。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "先秦思想与艺术体验",
+    "庄子与精神自由",
+    "山水画与文人传统"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 中国艺术精神版本书目",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%AD%E5%9B%BD%E8%89%BA%E6%9C%AF%E7%B2%BE%E7%A5%9E%22+au%3A%22%E5%BE%90%E5%A4%8D%E8%A7%82%22",
+      "detail": "1966 年初版，重印本信息见馆藏检索。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

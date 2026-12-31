@@ -1,0 +1,54 @@
+{
+  "id": "michel-de-montaigne-essays",
+  "title": "蒙田随笔",
+  "originalTitle": "Essais",
+  "aliases": [
+    "蒙田随笔集",
+    "论人生·蒙田"
+  ],
+  "authorId": "michel-de-montaigne",
+  "form": "essay",
+  "subform": "随笔集",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "文艺复兴",
+  "country": "法国",
+  "yearLabel": "1580 年初刊",
+  "topics": [
+    "人生",
+    "哲思",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "蒙田以阅读、疾病、旅途、公共事件和个人经历试探自己的判断。书在多个版本之间不断有新增的语句和长短不一的篇章。",
+  "idea": "对事物的意见会随身体、经历和时日而改变；随笔给作者保留承认改变、重审成见的空间。",
+  "reason": "可从《论教育》《论友谊》和《论经验》挑三篇间隔着读，辨别名言、旧事和蒙田当下的犹疑各起什么作用。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "论教育",
+    "论友谊",
+    "论习惯",
+    "论经验"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "Charles Cotton",
+  "englishEdition": "Essays of Michel de Montaigne / W. Carew Hazlitt 编订，1877",
+  "sources": [
+    {
+      "label": "Project Gutenberg #3600 · Essays of Michel de Montaigne",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "detail": "Charles Cotton 英译本，W. Carew Hazlitt 编校。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "外链为蒙田《随笔集》英译本，本站目录列出阅读线索。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

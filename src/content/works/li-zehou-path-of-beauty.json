@@ -1,0 +1,44 @@
+{
+  "id": "li-zehou-path-of-beauty",
+  "title": "美的历程",
+  "authorId": "li-ze-hou",
+  "form": "essay",
+  "subform": "美学随笔",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1981",
+  "topics": [
+    "审美",
+    "历史",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "依时段考察青铜器、早期诗歌、魏晋艺术、书法、绘画和明清文学，连接艺术形式、社会情感与生活经验。",
+  "idea": "一种审美趣味形成于特定条件，流传后又能成为后来创作者可以利用、改写的形式。",
+  "reason": "抽一章与博物馆藏品或原始图版对照，标出作者从作品细节走向时代概括的论证过程。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "青铜器与礼制",
+    "魏晋风度与唐代气象",
+    "宋元山水和明清文艺"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 美的历程版本书目",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BE%8E%E7%9A%84%E5%8E%86%E7%A8%8B%22+au%3A%22%E6%9D%8E%E6%B3%BD%E5%8E%9A%22",
+      "detail": "文物出版社 1981 年初版，另有多种重印。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

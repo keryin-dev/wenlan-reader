@@ -1,0 +1,47 @@
+{
+  "id": "jostein-gaarder-sophies-world",
+  "title": "苏菲的世界",
+  "originalTitle": "Sofies verden",
+  "authorId": "jostein-gaarder",
+  "form": "novel",
+  "subform": "哲学小说",
+  "language": "zh",
+  "originalLanguage": "no",
+  "era": "当代",
+  "country": "挪威",
+  "yearLabel": "1991",
+  "topics": [
+    "哲思",
+    "教育",
+    "想象"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "少女苏菲收到来历不明的问题和哲学课程，课程从古希腊延及近现代，故事中的线索也不断使她追问自己的处境。",
+  "idea": "历史上的哲学问题与小说中的身份之谜交织，读者可以从“我是谁”和“我知道什么”进入不同学派。",
+  "reason": "挑两个学派，分别把它们能回答和仍留下的问题写下来。追读小说时，再看苏菲怎样用相似的问题审视自己的世界。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "陌生的来信",
+    "古希腊哲学与中世纪",
+    "近代思想与小说里的谜题"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "englishTranslator": "Paulette Møller",
+  "englishEdition": "Sophie’s World / Farrar, Straus and Giroux, 1994",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780374530716",
+      "detail": "Farrar, Straus and Giroux 英语版，ISBN 9780374530716。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "both"
+  }
+}

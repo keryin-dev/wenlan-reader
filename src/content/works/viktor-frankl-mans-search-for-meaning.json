@@ -1,0 +1,51 @@
+{
+  "id": "viktor-frankl-mans-search-for-meaning",
+  "title": "活出生命的意义",
+  "originalTitle": "… trotzdem Ja zum Leben sagen: Ein Psychologe erlebt das Konzentrationslager",
+  "aliases": [
+    "追寻生命的意义",
+    "活出意义来"
+  ],
+  "authorId": "viktor-frankl",
+  "form": "essay",
+  "subform": "回忆与心理论著",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1946 年德文初版",
+  "topics": [
+    "生命",
+    "逆境",
+    "心理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "前半从集中营记忆观察人在极端环境中的心理反应，后半介绍作者以意义为中心的心理治疗。",
+  "idea": "个人可以尝试对眼下处境作出回应，这一讨论来自具体经历，也是作者整理临床问题的出发点。",
+  "reason": "先读集中营回忆，再读理论部分，留意回忆里的个别经验、历史处境和可推广的临床判断之间的界限。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "被拘押期间的生活",
+    "身份与处境的变化",
+    "意义治疗的说明"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "englishTranslator": "Ilse Lasch（集中营回忆部分）",
+  "englishEdition": "Man’s Search for Meaning / Beacon Press 英文版",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780807014271",
+      "detail": "Beacon Press 英语版，ISBN 9780807014271。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "both"
+  }
+}

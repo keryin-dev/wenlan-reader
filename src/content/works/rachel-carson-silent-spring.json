@@ -1,0 +1,45 @@
+{
+  "id": "rachel-carson-silent-spring",
+  "title": "寂静的春天",
+  "originalTitle": "Silent Spring",
+  "authorId": "rachel-carson",
+  "form": "essay",
+  "subform": "自然写作",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1962",
+  "topics": [
+    "自然",
+    "科学",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卡森从合成农药的广泛使用谈到非靶标生物、食物关系与社会如何评估环境代价。",
+  "idea": "一种只为解决眼前问题的处理，可能通过水、土壤和动物传播到更远的地方，产生难以及时察觉的后果。",
+  "reason": "从开头的虚构小镇转到后面的一项调查，区分作者为读者创设的图景、可核实的数据和政策建议。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "无声春天的寓言",
+    "不同生态环境中的观察",
+    "公共选择与后续影响"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780618249060",
+      "detail": "Houghton Mifflin 英文重印本，ISBN 9780618249060。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

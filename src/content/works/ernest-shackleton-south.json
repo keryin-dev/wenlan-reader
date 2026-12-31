@@ -1,0 +1,52 @@
+{
+  "id": "ernest-shackleton-south",
+  "title": "南极探险记",
+  "originalTitle": "South! The Story of Shackleton’s Last Expedition 1914–1917",
+  "aliases": [
+    "南方！",
+    "南极探险记·沙克尔顿",
+    "沙克尔顿最后一次探险"
+  ],
+  "authorId": "ernest-shackleton",
+  "form": "essay",
+  "subform": "探险回忆录",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "爱尔兰",
+  "yearLabel": "1919",
+  "topics": [
+    "行旅",
+    "自然",
+    "坚韧"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "沙克尔顿自述 1914 至 1917 年远征，写坚忍号受困、海冰营地、象岛撤离和南乔治亚求援，也记录罗斯海支队。",
+  "idea": "一支队伍如何在预期任务无法继续时重新设定目标，受到食物、天气、通信与分队处境的共同约束。",
+  "reason": "先对照路线图读计划，再跟着航海和救援时间线重读，观察回忆者如何交代哪些决定依赖运气和他人的协助。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "远征规划与海冰",
+    "船只沉没后的营地生活",
+    "象岛、求援与罗斯海支队"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #5199 · South! The Story of Shackleton’s Last Expedition 1914–1917",
+      "url": "https://www.gutenberg.org/ebooks/5199",
+      "detail": "公开英文电子版。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "外链为 1919 年英文原作，本站列出主题阅读线索。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

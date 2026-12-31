@@ -19650,5 +19650,752 @@
         "url": "https://www.britannica.com/biography/Wang-Yangming"
       }
     ]
+  },
+  {
+    "id": "marcus-aurelius",
+    "name": "Marcus Aurelius",
+    "chineseName": "马可·奥勒留",
+    "country": "古罗马",
+    "era": "古罗马帝国",
+    "years": "121–180",
+    "summary": "罗马皇帝，斯多葛哲学写作者。",
+    "bio": [
+      "他接受希腊文和修辞教育，执政后长时间处理边境和内政。传世的《沉思录》以希腊文写成，多为自我提醒。"
+    ],
+    "timeline": [
+      {
+        "year": "161",
+        "text": "与卢基乌斯·维鲁斯共同继位。"
+      },
+      {
+        "year": "180",
+        "text": "卒于执政期间。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+      }
+    ]
+  },
+  {
+    "id": "arthur-schopenhauer",
+    "name": "Arthur Schopenhauer",
+    "chineseName": "阿图尔·叔本华",
+    "country": "德国",
+    "era": "十九世纪",
+    "years": "1788–1860",
+    "summary": "德国哲学家，著有《作为意志和表象的世界》。",
+    "bio": [
+      "叔本华青年时学习哲学与自然科学，长期独立写作。晚年时，《附录与补遗》中的随笔帮助他的著作获得更多读者。"
+    ],
+    "timeline": [
+      {
+        "year": "1818",
+        "text": "《作为意志和表象的世界》第一版问世。"
+      },
+      {
+        "year": "1851",
+        "text": "出版《附录与补遗》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer"
+      }
+    ]
+  },
+  {
+    "id": "michel-de-montaigne",
+    "name": "Michel de Montaigne",
+    "chineseName": "米歇尔·德·蒙田",
+    "country": "法国",
+    "era": "文艺复兴",
+    "years": "1533–1592",
+    "summary": "法国文艺复兴时期思想家，随笔文体的代表作家。",
+    "bio": [
+      "蒙田做过地方官和波尔多市长，也曾退居家中读书写作。《随笔集》在他生前数次增补。"
+    ],
+    "timeline": [
+      {
+        "year": "1580",
+        "text": "刊行《随笔集》前两卷。"
+      },
+      {
+        "year": "1588",
+        "text": "刊行增订三卷本。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Michel_de_Montaigne"
+      }
+    ]
+  },
+  {
+    "id": "jostein-gaarder",
+    "name": "Jostein Gaarder",
+    "chineseName": "乔斯坦·贾德",
+    "country": "挪威",
+    "era": "当代",
+    "years": "1952–",
+    "summary": "挪威作家，曾任哲学和宗教课程教师。",
+    "bio": [
+      "贾德把哲学思想放进面向青少年的叙事。他的小说常以人物对自身处境的疑问开启故事。"
+    ],
+    "timeline": [
+      {
+        "year": "1991",
+        "text": "《苏菲的世界》在挪威出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Jostein_Gaarder"
+      }
+    ]
+  },
+  {
+    "id": "daniel-kahneman",
+    "name": "Daniel Kahneman",
+    "chineseName": "丹尼尔·卡尼曼",
+    "country": "以色列",
+    "era": "当代",
+    "years": "1934–2024",
+    "summary": "心理学家，研究判断、风险与决策。",
+    "bio": [
+      "卡尼曼长期与阿莫斯·特沃斯基合作，考察人们怎样估计概率和比较得失。晚年用一本面向大众的书回顾这些实验。"
+    ],
+    "timeline": [
+      {
+        "year": "1979",
+        "text": "与特沃斯基发表前景理论论文。"
+      },
+      {
+        "year": "2002",
+        "text": "获诺贝尔经济学奖。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+      }
+    ]
+  },
+  {
+    "id": "neil-browne-stuart-keeley",
+    "name": "M. Neil Browne & Stuart M. Keeley",
+    "chineseName": "尼尔·布朗、斯图尔特·基利",
+    "country": "United States",
+    "era": "当代",
+    "years": "布朗与基利合著",
+    "summary": "两位美国大学教师，合著《学会提问》。",
+    "bio": [
+      "布朗的背景是经济学，基利的背景是心理学。该书源于他们在本科教学中对证据、假设和推理练习的整理。"
+    ],
+    "timeline": [
+      {
+        "year": "1981",
+        "text": "《学会提问》第一版出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Asking_the_Right_Questions_%28book%29"
+      }
+    ]
+  },
+  {
+    "id": "charles-munger",
+    "name": "Charles T. Munger",
+    "chineseName": "查理·芒格",
+    "country": "United States",
+    "era": "当代",
+    "years": "1924–2023",
+    "summary": "美国投资人，曾任伯克希尔·哈撒韦副董事长。",
+    "bio": [
+      "芒格先从事律师工作，随后进入投资业。他常在演讲、问答和股东会上以不同领域的例子讨论判断。"
+    ],
+    "timeline": [
+      {
+        "year": "1978",
+        "text": "开始担任伯克希尔·哈撒韦副董事长。"
+      },
+      {
+        "year": "2005",
+        "text": "演讲与相关材料结集为《穷查理宝典》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Charles_T._Munger"
+      }
+    ]
+  },
+  {
+    "id": "jean-henri-fabre",
+    "name": "Jean-Henri Fabre",
+    "chineseName": "让-亨利·法布尔",
+    "country": "法国",
+    "era": "十九至二十世纪",
+    "years": "1823–1915",
+    "summary": "法国博物学家和科普作家，以昆虫习性观察知名。",
+    "bio": [
+      "法布尔做过教师，长期观察昆虫的行为，并设计简单实验比较不同情形。晚年在塞里尼昂继续写作并整理观察日记。"
+    ],
+    "timeline": [
+      {
+        "year": "1879",
+        "text": "《昆虫记》第一辑出版。"
+      },
+      {
+        "year": "1907",
+        "text": "第十辑出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Jean-Henri_Fabre"
+      }
+    ]
+  },
+  {
+    "id": "rachel-carson",
+    "name": "Rachel Carson",
+    "chineseName": "蕾切尔·卡森",
+    "country": "United States",
+    "era": "二十世纪",
+    "years": "1907–1964",
+    "summary": "美国海洋生物学家与自然作家。",
+    "bio": [
+      "卡森曾为美国鱼类及野生动物管理部门撰写科学材料。她的海洋作品和《寂静的春天》以公众可以读懂的方式介绍生态关系和环境证据。"
+    ],
+    "timeline": [
+      {
+        "year": "1951",
+        "text": "出版《我们周围的海洋》。"
+      },
+      {
+        "year": "1962",
+        "text": "出版《寂静的春天》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Rachel_Carson"
+      }
+    ]
+  },
+  {
+    "id": "carl-sagan",
+    "name": "Carl Sagan",
+    "chineseName": "卡尔·萨根",
+    "country": "United States",
+    "era": "二十世纪",
+    "years": "1934–1996",
+    "summary": "美国天文学家和科普作家，参与行星研究。",
+    "bio": [
+      "萨根曾在康奈尔大学任教，并参与多项太空探测工作。他在电视节目与书籍中写天文学和科学史。"
+    ],
+    "timeline": [
+      {
+        "year": "1977",
+        "text": "参与旅行者号金唱片项目。"
+      },
+      {
+        "year": "1980",
+        "text": "电视节目及同名图书《宇宙》问世。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Carl_Sagan"
+      }
+    ]
+  },
+  {
+    "id": "stephen-hawking",
+    "name": "Stephen Hawking",
+    "chineseName": "斯蒂芬·霍金",
+    "country": "United Kingdom",
+    "era": "二十至二十一世纪",
+    "years": "1942–2018",
+    "summary": "英国理论物理学家，主要研究宇宙学与黑洞。",
+    "bio": [
+      "霍金在剑桥开展研究，讨论广义相对论、宇宙的起源和黑洞的量子效应。他也为非专业读者撰写科学读物。"
+    ],
+    "timeline": [
+      {
+        "year": "1974",
+        "text": "发表黑洞辐射相关研究。"
+      },
+      {
+        "year": "1988",
+        "text": "出版《时间简史》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Hawking"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "hendrik-van-loon",
+    "name": "Hendrik Willem van Loon",
+    "chineseName": "亨德里克·威廉·房龙",
+    "country": "荷兰",
+    "era": "二十世纪",
+    "years": "1882–1944",
+    "summary": "出生于荷兰的历史普及作家、记者和插画家。",
+    "bio": [
+      "房龙成年后主要在美国学习、写作和教学。他为年轻读者编写的文明史以简洁叙事和手绘地图见长。"
+    ],
+    "timeline": [
+      {
+        "year": "1921",
+        "text": "出版《人类的故事》。"
+      },
+      {
+        "year": "1922",
+        "text": "获首届纽伯瑞儿童文学奖章。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Hendrik_Willem_van_Loon"
+      }
+    ]
+  },
+  {
+    "id": "l-s-stavrianos",
+    "name": "L. S. Stavrianos",
+    "chineseName": "斯塔夫里阿诺斯",
+    "country": "加拿大",
+    "era": "二十世纪",
+    "years": "1913–2004",
+    "summary": "加拿大出生的历史学家，长期在美国任教。",
+    "bio": [
+      "他从巴尔干地区的历史研究渐转向全球史，关注贸易、技术迁移和帝国怎样联结原本分散的地区。"
+    ],
+    "timeline": [
+      {
+        "year": "1970",
+        "text": "《全球通史》的主要英文版本陆续问世。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Leften_Stavros_Stavrianos"
+      }
+    ]
+  },
+  {
+    "id": "huang-ren-yu",
+    "name": "黄仁宇",
+    "country": "中国",
+    "era": "当代",
+    "years": "1918–2000",
+    "summary": "中国历史学家，以明代制度史研究知名。",
+    "bio": [
+      "黄仁宇早年在中国工作，后赴美国研究历史。他将明代财政制度与官员的具体境遇放在一起考察。"
+    ],
+    "timeline": [
+      {
+        "year": "1974",
+        "text": "出版明代财政与税收研究专著。"
+      },
+      {
+        "year": "1981",
+        "text": "《万历十五年》的英文初版出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E4%BB%81%E5%AE%87"
+      }
+    ]
+  },
+  {
+    "id": "jared-diamond",
+    "name": "Jared Diamond",
+    "chineseName": "贾雷德·戴蒙德",
+    "country": "United States",
+    "era": "当代",
+    "years": "1937–",
+    "summary": "美国学者和科普作者，研究生理学、生物地理和社会历史。",
+    "bio": [
+      "戴蒙德横跨生理学与地理学，也曾做新几内亚鸟类研究。通俗著作常以跨地区比较提出长时段问题。"
+    ],
+    "timeline": [
+      {
+        "year": "1997",
+        "text": "出版《枪炮、病菌与钢铁》。"
+      },
+      {
+        "year": "1998",
+        "text": "作品获普利策一般非虚构奖。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Jared_Diamond"
+      }
+    ]
+  },
+  {
+    "id": "gregory-mankiw",
+    "name": "N. Gregory Mankiw",
+    "chineseName": "格里高利·曼昆",
+    "country": "United States",
+    "era": "当代",
+    "years": "1958–",
+    "summary": "美国经济学家，研究宏观经济与公共政策。",
+    "bio": [
+      "曼昆长期在哈佛大学任教，也曾参与美国政府经济政策咨询。他面向初学者编写的教材介绍微观和宏观经济的基本模型。"
+    ],
+    "timeline": [
+      {
+        "year": "1998",
+        "text": "《经济学原理》第一版出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/N._Gregory_Mankiw"
+      }
+    ]
+  },
+  {
+    "id": "karl-marx",
+    "name": "Karl Marx",
+    "chineseName": "卡尔·马克思",
+    "country": "德国",
+    "era": "十九世纪",
+    "years": "1818–1883",
+    "summary": "德国思想家、政治经济学批评者。",
+    "bio": [
+      "马克思从事哲学和新闻写作，后在伦敦长期研究经济学。生前出版《资本论》第一卷，余卷由恩格斯据手稿编辑。"
+    ],
+    "timeline": [
+      {
+        "year": "1867",
+        "text": "《资本论》第一卷德文版出版。"
+      },
+      {
+        "year": "1885",
+        "text": "恩格斯编辑的第二卷出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Karl_Marx"
+      }
+    ]
+  },
+  {
+    "id": "peter-thiel-blake-masters",
+    "name": "Peter Thiel & Blake Masters",
+    "chineseName": "彼得·蒂尔、布莱克·马斯特斯",
+    "country": "United States",
+    "era": "当代",
+    "years": "蒂尔与马斯特斯合著",
+    "summary": "美国投资人彼得·蒂尔与布莱克·马斯特斯合著《从零到一》。",
+    "bio": [
+      "蒂尔从事技术创业和风险投资，马斯特斯将蒂尔在斯坦福的创业课笔记整理为公开文章，后来两人合写本书。"
+    ],
+    "timeline": [
+      {
+        "year": "2012",
+        "text": "斯坦福创业课及笔记问世。"
+      },
+      {
+        "year": "2014",
+        "text": "《从零到一》出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Zero_to_One"
+      }
+    ]
+  },
+  {
+    "id": "ernst-gombrich",
+    "name": "E. H. Gombrich",
+    "chineseName": "恩斯特·贡布里希",
+    "country": "United Kingdom",
+    "era": "二十世纪",
+    "years": "1909–2001",
+    "summary": "生于维也纳的英国艺术史家，以艺术史入门著作知名。",
+    "bio": [
+      "贡布里希在维也纳受训，后来在英国瓦尔堡研究院任职。他在通识写作和研究著作中兼顾图像细读、传统和观看经验。"
+    ],
+    "timeline": [
+      {
+        "year": "1950",
+        "text": "《艺术的故事》初版出版。"
+      },
+      {
+        "year": "1960",
+        "text": "出版《艺术与错觉》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Ernst_Gombrich"
+      }
+    ],
+    "region": "England"
+  },
+  {
+    "id": "li-ze-hou",
+    "name": "李泽厚",
+    "country": "中国",
+    "era": "当代",
+    "years": "1930–2021",
+    "summary": "中国哲学与美学研究者，著有《美的历程》。",
+    "bio": [
+      "李泽厚研究近代思想、美学与中国艺术史。他把不同时期的器物、诗文、书法和绘画放在长期的社会生活变迁中讨论。"
+    ],
+    "timeline": [
+      {
+        "year": "1981",
+        "text": "《美的历程》出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%B3%BD%E5%8E%9A"
+      }
+    ]
+  },
+  {
+    "id": "xu-fu-guan",
+    "name": "徐复观",
+    "country": "中国",
+    "era": "现当代",
+    "years": "1904–1982",
+    "summary": "中国思想史和艺术思想研究者。",
+    "bio": [
+      "徐复观晚年长期从事中国思想史研究。他在《中国艺术精神》中讨论先秦哲学、文人画与艺术经验。"
+    ],
+    "timeline": [
+      {
+        "year": "1966",
+        "text": "《中国艺术精神》初版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BE%90%E5%BE%A9%E8%A7%80"
+      }
+    ]
+  },
+  {
+    "id": "viktor-frankl",
+    "name": "Viktor E. Frankl",
+    "chineseName": "维克多·弗兰克尔",
+    "country": "奥地利",
+    "era": "二十世纪",
+    "years": "1905–1997",
+    "summary": "奥地利神经科医生和心理治疗师。",
+    "bio": [
+      "弗兰克尔在维也纳从事临床工作，二战期间被关押在纳粹集中营。战后写下相关见闻，并继续发展以意义为中心的治疗思路。"
+    ],
+    "timeline": [
+      {
+        "year": "1946",
+        "text": "出版记述集中营经历的德文著作。"
+      },
+      {
+        "year": "1959",
+        "text": "首个英文版本出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      }
+    ]
+  },
+  {
+    "id": "m-scott-peck",
+    "name": "M. Scott Peck",
+    "chineseName": "斯科特·派克",
+    "country": "United States",
+    "era": "二十世纪",
+    "years": "1936–2005",
+    "summary": "美国精神科医生、通俗心理学作者。",
+    "bio": [
+      "派克曾在美国军队医疗系统工作，随后从事临床诊疗。他的第一部通俗著作使用病例和叙述讨论自律与亲密关系。"
+    ],
+    "timeline": [
+      {
+        "year": "1978",
+        "text": "出版《少有人走的路》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/M._Scott_Peck"
+      }
+    ]
+  },
+  {
+    "id": "lori-gottlieb",
+    "name": "Lori Gottlieb",
+    "chineseName": "洛莉·戈特利布",
+    "country": "United States",
+    "era": "当代",
+    "years": "1966–",
+    "summary": "美国心理治疗师与非虚构作者。",
+    "bio": [
+      "戈特利布从事临床工作和杂志写作，在回忆中交替讲述接诊、同行讨论以及自己接受治疗的经历。"
+    ],
+    "timeline": [
+      {
+        "year": "2019",
+        "text": "出版《也许你该找个人聊聊》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Lori_Gottlieb"
+      }
+    ]
+  },
+  {
+    "id": "mortimer-adler-charles-van-doren",
+    "name": "Mortimer J. Adler & Charles Van Doren",
+    "chineseName": "莫提默·艾德勒、查尔斯·范多伦",
+    "country": "United States",
+    "era": "二十世纪",
+    "years": "艾德勒与范多伦合著",
+    "summary": "两位美国作家和教育工作者，合作修订《如何阅读一本书》。",
+    "bio": [
+      "艾德勒长期推动通识阅读。范多伦参与百科编辑；两人修订的版本扩展了阅读层次、书籍分类和比较阅读。"
+    ],
+    "timeline": [
+      {
+        "year": "1940",
+        "text": "艾德勒出版初版。"
+      },
+      {
+        "year": "1972",
+        "text": "与范多伦合写的修订版出版。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/How_to_Read_a_Book"
+      }
+    ]
+  },
+  {
+    "id": "barbara-oakley",
+    "name": "Barbara Oakley",
+    "chineseName": "芭芭拉·奥克利",
+    "country": "United States",
+    "era": "当代",
+    "years": "1955–",
+    "summary": "美国工程教育工作者，面向公众讲授学习方法。",
+    "bio": [
+      "奥克利先学习语言，后来转向工程与科学教育。她以自身跨领域求学经验串联练习、回忆和拖延等学习问题。"
+    ],
+    "timeline": [
+      {
+        "year": "2014",
+        "text": "出版《学习之道》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Barbara_Oakley"
+      }
+    ]
+  },
+  {
+    "id": "marco-polo",
+    "name": "Marco Polo",
+    "chineseName": "马可·波罗",
+    "country": "意大利",
+    "era": "中世纪",
+    "years": "1254–1324",
+    "summary": "威尼斯商人及旅行记述者。",
+    "bio": [
+      "传世游记通常与马可·波罗和鲁斯蒂谦合作成书有关，其手稿存在不同版本。《游记》在欧洲对亚洲地理想象影响深远。"
+    ],
+    "timeline": [
+      {
+        "year": "1290 年代",
+        "text": "返抵威尼斯，旅行叙述随后成书。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Marco_Polo"
+      }
+    ]
+  },
+  {
+    "id": "ernest-shackleton",
+    "name": "Ernest Shackleton",
+    "chineseName": "欧内斯特·沙克尔顿",
+    "country": "爱尔兰",
+    "era": "二十世纪",
+    "years": "1874–1922",
+    "summary": "生于爱尔兰的极地探险者，领导坚忍号远征。",
+    "bio": [
+      "沙克尔顿早年在商船工作，并参加南极考察。他所领导的远征因坚忍号受冰挤压沉没而改变目标，后来写下远征经过。"
+    ],
+    "timeline": [
+      {
+        "year": "1914",
+        "text": "坚忍号启航。"
+      },
+      {
+        "year": "1916",
+        "text": "远征队在象岛的成员获救。"
+      },
+      {
+        "year": "1919",
+        "text": "出版《南极探险记》。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "人物资料",
+        "url": "https://en.wikipedia.org/wiki/Ernest_Shackleton"
+      }
+    ]
   }
 ]

@@ -1,0 +1,48 @@
+{
+  "id": "ls-stavrianos-global-history",
+  "title": "全球通史",
+  "originalTitle": "A Global History: From Prehistory to the Present",
+  "aliases": [
+    "从史前史到二十一世纪"
+  ],
+  "authorId": "l-s-stavrianos",
+  "form": "essay",
+  "subform": "世界史论著",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "加拿大",
+  "yearLabel": "二十世纪后半叶",
+  "topics": [
+    "历史",
+    "社会",
+    "贸易"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "全书按长时段讲述人类社会的发展，强调区域之间的迁移、贸易、战争和技术交换。",
+  "idea": "同一变化放入不同地区时有不同起点与节奏，世界史也可以从连接方式的变化来组织。",
+  "reason": "选一个区域并沿贸易或技术传播的线索换到第二个区域，再问两种叙述的主角及时间尺度为何不同。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "史前社会和早期文明",
+    "区域间的联系",
+    "近现代全球联系与不均衡"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · A global history版本书目",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+global+history%22+au%3A%22L.+S.+Stavrianos%22",
+      "detail": "英文版本历次修订，中文多卷本的分卷线和题名应随版次核对。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

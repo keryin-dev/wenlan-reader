@@ -1,0 +1,45 @@
+{
+  "id": "daniel-kahneman-thinking-fast-and-slow",
+  "title": "思考，快与慢",
+  "originalTitle": "Thinking, Fast and Slow",
+  "authorId": "daniel-kahneman",
+  "form": "essay",
+  "subform": "心理学论著",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "以色列",
+  "yearLabel": "2011",
+  "topics": [
+    "心理",
+    "判断",
+    "科学"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "卡尼曼从直觉、注意力和概率估计写到风险选择及体验如何被记住，穿插实验问题与判断例子。",
+  "idea": "直觉能迅速应对熟悉的场景，也会在样本小、反馈弱时带来系统偏差。",
+  "reason": "先独立回答基准率或锚定章节的问题，再看实验如何改变题目条件；对关键结论也可查后续研究。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "两种思考方式",
+    "启发式与统计判断",
+    "选择、风险与记忆"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780374533557",
+      "detail": "Farrar, Straus and Giroux 英文平装本，ISBN 9780374533557。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

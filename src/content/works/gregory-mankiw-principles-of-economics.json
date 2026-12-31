@@ -1,0 +1,45 @@
+{
+  "id": "gregory-mankiw-principles-of-economics",
+  "title": "经济学原理",
+  "originalTitle": "Principles of Economics",
+  "authorId": "gregory-mankiw",
+  "form": "essay",
+  "subform": "经济学教材",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "1998 年初版",
+  "topics": [
+    "经济思想",
+    "市场",
+    "学习"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从经济决策基本概念讲到供求、市场结构、公共政策、增长、货币和宏观波动。",
+  "idea": "模型使经济问题的假设和变量变得明确，一个模型能回答什么，取决于它保留了哪些条件。",
+  "reason": "先读供给与需求，再把税收或外部性放回同一框架，比较加上一项假设后还会出现哪些结果。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "经济学基本概念",
+    "市场、税收与外部性",
+    "增长、通货膨胀和短期波动"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780357722718",
+      "detail": "Cengage 英文第 10 版，ISBN 9780357722718。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

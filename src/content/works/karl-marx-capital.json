@@ -1,0 +1,55 @@
+{
+  "id": "karl-marx-capital",
+  "title": "资本论",
+  "originalTitle": "Das Kapital",
+  "authorId": "karl-marx",
+  "form": "essay",
+  "subform": "政治经济论著",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1867 年起",
+  "topics": [
+    "经济思想",
+    "资本",
+    "劳动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "第一卷研究资本的生产过程，第二卷分析流通过程，第三卷讨论资本主义生产的总过程。后两卷由恩格斯据遗稿编辑。",
+  "idea": "作者从商品、价值与劳动的关系展开，借历史资料和概念推演解释生产、积累及其社会后果。",
+  "reason": "第一卷可先读工作日再回读商品一章。分辨工厂报告、历史描述、分析概念各自承担什么作用。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "第一卷 · 资本的生产过程",
+    "第二卷 · 资本的流通过程",
+    "第三卷 · 资本主义生产的总过程"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "Samuel Moore、Edward Aveling（第一卷英译）",
+  "englishEdition": "Capital / Swan Sonnenschein, Lowrey & Co., 1887（第一卷）",
+  "sources": [
+    {
+      "label": "Marxists Internet Archive · Capital, Volume I",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/",
+      "detail": "Samuel Moore 与 Edward Aveling 英译，由 Engels 编订，1887 年初刊。"
+    },
+    {
+      "label": "Marxists Internet Archive · Capital, Volumes II and III",
+      "url": "https://www.marxists.org/archive/marx/works/sw/index.htm",
+      "detail": "英语著作索引，可查第二、三卷的版本和目录。",
+      "type": "reference"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "本站列三卷导读，外部英译入口为第一卷。"
+  },
+  "rights": {
+    "text": "本站编写导读；外部版本的使用条件见来源页。"
+  }
+}

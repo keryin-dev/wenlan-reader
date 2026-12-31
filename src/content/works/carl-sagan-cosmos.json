@@ -1,0 +1,55 @@
+{
+  "id": "carl-sagan-cosmos",
+  "title": "宇宙",
+  "originalTitle": "Cosmos",
+  "aliases": [
+    "卡尔·萨根的宇宙",
+    "宇宙·卡尔·萨根"
+  ],
+  "authorId": "carl-sagan",
+  "form": "essay",
+  "subform": "科学通识",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1980",
+  "topics": [
+    "科学",
+    "时间",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "与同名电视节目呼应，从古代天文学、地球上的生命写到行星探索、恒星和人类寻找宇宙中的位置。",
+  "idea": "宇宙尺度之下，人类认识的变化可以追溯到具体的观测、计算和对旧观念的修订。",
+  "reason": "先读埃拉托色尼测量地球，再读行星探索章节，对比两段跨越时代的推理依赖哪些测量手段。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "从地球认识尺度",
+    "行星、恒星与生命",
+    "观测与科学史"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780345539434",
+      "detail": "Ballantine Books 英文版，ISBN 9780345539434。",
+      "type": "reference"
+    },
+    {
+      "label": "Penguin Random House · Cosmos",
+      "url": "https://www.penguinrandomhouse.com/books/159730/cosmos-by-carl-sagan/",
+      "detail": "英文书目。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

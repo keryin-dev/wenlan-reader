@@ -1,0 +1,45 @@
+{
+  "id": "charles-munger-poor-charlies-almanack",
+  "title": "穷查理宝典",
+  "originalTitle": "Poor Charlie’s Almanack",
+  "authorId": "charles-munger",
+  "form": "essay",
+  "subform": "演讲与文集",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "2005 年初版",
+  "topics": [
+    "判断",
+    "经济思想",
+    "学习"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "演讲、问答和传记材料围绕投资、职业伦理和人怎样产生错误判断展开。",
+  "idea": "芒格把多个学科的概念带进个案，提醒读者同一选择可能受激励、从众和自身利益共同影响。",
+  "reason": "可把一篇演讲里的几个判断分别和原始案例对照，区分可验证的解释、经验之谈和作者的价值偏好。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "人物与投资经历",
+    "跨学科学习",
+    "误判与激励"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9781953953230",
+      "detail": "Stripe Press 2023 年版，Peter D. Kaufman 编，ISBN 9781953953230。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

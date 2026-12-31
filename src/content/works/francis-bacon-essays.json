@@ -1,0 +1,52 @@
+{
+  "id": "francis-bacon-essays",
+  "title": "论人生",
+  "originalTitle": "The Essays or Counsels, Civil and Moral",
+  "aliases": [
+    "培根随笔",
+    "培根论说文集"
+  ],
+  "authorId": "francis-bacon",
+  "form": "essay",
+  "subform": "随笔集",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "Early modern",
+  "country": "United Kingdom",
+  "yearLabel": "1625 年增订本",
+  "topics": [
+    "人生",
+    "伦理",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "培根在短篇随笔里讨论真理、读书、友谊、野心、家庭与政治处境。1625 年版是他生前最后一次增订的随笔集。",
+  "idea": "随笔从寻常经验和历史事例出发，常把两种看起来都合理的处事原则放在同一段衡量。",
+  "reason": "可以先读站内《论读书》，再读随笔集中的《论友谊》和《论真理》，比较句子的格言式表达与紧随其后的限定。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "论真理",
+    "论读书",
+    "论友谊",
+    "论婚姻与独身"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #575 · The Essays or Counsels, Civil and Moral",
+      "url": "https://www.gutenberg.org/ebooks/575",
+      "detail": "培根随笔英文版。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "外链为英文增订本，所列为阅读线索。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "stephen-hawking-brief-history-of-time",
+  "title": "时间简史",
+  "originalTitle": "A Brief History of Time",
+  "authorId": "stephen-hawking",
+  "form": "essay",
+  "subform": "科学通识",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十至二十一世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1988",
+  "topics": [
+    "科学",
+    "时间",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "从人类对宇宙的不同图像讲到时空、膨胀、黑洞和统一理论问题，用有限的公式介绍物理概念。",
+  "idea": "观察能够筛掉一些解释，理论还要回答在极端条件下原有概念如何失效。",
+  "reason": "先读时间之箭一章，再回读开篇几幅宇宙图像，分别写下作者依赖的观察与仍需作出的假设。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "宇宙图像与时空",
+    "膨胀与黑洞",
+    "时间之箭和统一理论"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780553380163",
+      "detail": "Bantam 英文增订版，ISBN 9780553380163。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "arthur-schopenhauer-wisdom-of-life",
+  "title": "人生的智慧",
+  "originalTitle": "Aphorismen zur Lebensweisheit",
+  "authorId": "arthur-schopenhauer",
+  "form": "essay",
+  "subform": "哲学随笔",
+  "language": "zh",
+  "originalLanguage": "de",
+  "era": "十九世纪",
+  "country": "德国",
+  "yearLabel": "1851",
+  "topics": [
+    "人生",
+    "哲思",
+    "独处"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "《附录与补遗》中的长篇随笔，把人的处境分为自身是什么、拥有什么、在他人眼里是什么三部分。",
+  "idea": "健康、能力和精神生活与财富、名声的作用不同，作品由此讨论何种幸福较为持久。",
+  "reason": "把“自身是什么”与“在别人眼里是什么”并读，观察前者与声名的关系如何随处境变化；联系十九世纪的社会背景理解其中的偏见。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "人的自身",
+    "所拥有的财物",
+    "名望与他人的意见"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "T. Bailey Saunders",
+  "englishEdition": "The Wisdom of Life / Swan Sonnenschein & Co., 1890",
+  "sources": [
+    {
+      "label": "Project Gutenberg #10741 · The Wisdom of Life",
+      "url": "https://www.gutenberg.org/ebooks/10741",
+      "detail": "T. Bailey Saunders 英译。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "外链为该篇早期英译，本站提供主题导读。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

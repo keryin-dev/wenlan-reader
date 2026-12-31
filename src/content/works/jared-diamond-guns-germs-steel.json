@@ -1,0 +1,45 @@
+{
+  "id": "jared-diamond-guns-germs-steel",
+  "title": "枪炮、病菌与钢铁",
+  "originalTitle": "Guns, Germs, and Steel: The Fates of Human Societies",
+  "authorId": "jared-diamond",
+  "form": "essay",
+  "subform": "文明史论著",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "1997",
+  "topics": [
+    "历史",
+    "自然",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "戴蒙德比较不同大陆的食物生产、传播条件、病原接触和社会组织，追问世界发展不均衡的历史原因。",
+  "idea": "书中尝试把地理和可传播的生物资源作为长期解释，这种尺度也需要与区域史材料互相校正。",
+  "reason": "挑一处作者比较两个地区的段落，分别列出证据和推理，再找区域史看看同一材料能否支持别的解释。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "食物生产的兴起",
+    "技术和病原的传播",
+    "各大陆案例的比较"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780393317558",
+      "detail": "W. W. Norton 英文平装本，ISBN 9780393317558。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

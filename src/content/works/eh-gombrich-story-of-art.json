@@ -1,0 +1,45 @@
+{
+  "id": "eh-gombrich-story-of-art",
+  "title": "艺术的故事",
+  "originalTitle": "The Story of Art",
+  "authorId": "ernst-gombrich",
+  "form": "essay",
+  "subform": "艺术史通识",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United Kingdom",
+  "yearLabel": "1950 年初版",
+  "topics": [
+    "审美",
+    "历史",
+    "创作"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "以图像为中心介绍各时期的绘画、雕塑和建筑，考察社会委托、技艺和观众眼光的变化。",
+  "idea": "艺术家在已有题材和行业惯例中解决具体表现难题，变化可以从画面和材料本身看出来。",
+  "reason": "读相邻两章时选取题材相似的两件作品，从构图、视线和委托情况判断其共同与变化之处。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "早期图像与建筑",
+    "文艺复兴的空间和人物",
+    "革命、学院与现代艺术"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780714832470",
+      "detail": "Phaidon 英文第 16 版，ISBN 9780714832470。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

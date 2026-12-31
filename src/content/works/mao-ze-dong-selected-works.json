@@ -23,10 +23,22 @@
   "translation": [],
   "notes": [],
   "contents": [
-    "第一卷 · 两次国内革命战争时期",
-    "第二卷 · 抗日战争时期（上）",
-    "第三卷 · 抗日战争时期（下）",
-    "第四卷 · 第三次国内革命战争时期"
+    {
+      "label": "第一卷 · 两次国内革命战争时期",
+      "href": "https://www.marxists.org/chinese/maozedong/index.htm#0"
+    },
+    {
+      "label": "第二卷 · 抗日战争时期（上）",
+      "href": "https://www.marxists.org/chinese/maozedong/index.htm#2"
+    },
+    {
+      "label": "第三卷 · 抗日战争时期（下）",
+      "href": "https://www.marxists.org/chinese/maozedong/index.htm#3"
+    },
+    {
+      "label": "第四卷 · 第三次国内革命战争时期",
+      "href": "https://www.marxists.org/chinese/maozedong/index.htm#4"
+    }
   ],
   "tocLabel": "分卷目录（人民出版社 1991 年第 2 版）",
   "catalogReason": "book",

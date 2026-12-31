@@ -1,0 +1,45 @@
+{
+  "id": "peter-thiel-blake-masters-zero-to-one",
+  "title": "从零到一",
+  "originalTitle": "Zero to One",
+  "authorId": "peter-thiel-blake-masters",
+  "form": "essay",
+  "subform": "商业论著",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "2014",
+  "topics": [
+    "创造",
+    "经济思想",
+    "市场"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "由创业课程整理而来，讨论企业寻找新市场、建设团队、形成差异和把产品带给用户。",
+  "idea": "作品用技术创业的例子主张增加全新的供给，并指出企业竞争位置会影响其长期选择。",
+  "reason": "并读竞争、新市场和销售渠道几节，试着以一个具体行业检验，作者的哪些条件适用于它。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "创新与早期市场",
+    "竞争和差异化",
+    "团队、销售与长期选择"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780804139298",
+      "detail": "Crown Business 英文版，ISBN 9780804139298。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

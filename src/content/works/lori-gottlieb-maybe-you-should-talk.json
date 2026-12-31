@@ -1,0 +1,45 @@
+{
+  "id": "lori-gottlieb-maybe-you-should-talk",
+  "title": "也许你该找个人聊聊",
+  "originalTitle": "Maybe You Should Talk to Someone",
+  "authorId": "lori-gottlieb",
+  "form": "essay",
+  "subform": "心理回忆录",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "2019",
+  "topics": [
+    "心理",
+    "生命",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "心理治疗师交错讲述几位来访者的故事及自己寻求协助的经历，记录治疗关系中的提问、沉默和误会。",
+  "idea": "人们在讲述过去时也在组织自己对未来的期待。咨询室提供重新观察故事里遗漏之处的机会。",
+  "reason": "对读作者作为治疗师和来访者的两类场面，留意她何时理解得更快，何时需要别人追问。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "作为治疗师的日常",
+    "作为来访者的经历",
+    "不同故事怎样重新讲述"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9781328662057",
+      "detail": "Houghton Mifflin Harcourt 2019 年版，ISBN 9781328662057。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

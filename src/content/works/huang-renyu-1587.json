@@ -1,0 +1,51 @@
+{
+  "id": "huang-renyu-1587",
+  "title": "万历十五年",
+  "originalTitle": "1587, a Year of No Significance: The Ming Dynasty in Decline",
+  "authorId": "huang-ren-yu",
+  "form": "essay",
+  "subform": "历史叙事",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "中国",
+  "yearLabel": "1981 年英文初版",
+  "topics": [
+    "历史",
+    "政治",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "以明万历十五年为切口，分写皇帝、首辅、边将、清官和思想家的处境，回看制度日常怎样限制行动。",
+  "idea": "平常年份的行政摩擦可以显示制度层面的变化。人物志向和个人品格只能解释部分结果。",
+  "reason": "对读海瑞和张居正两章，把作者列举的制度障碍和人物自己的取舍分别记下，再比较两者怎样互相作用。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "万历皇帝及首辅",
+    "海瑞与戚继光",
+    "李贽及制度之外的声音"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "中华书局 · 中文版书目",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%87%E5%8E%86%E5%8D%81%E4%BA%94%E5%B9%B4%22",
+      "detail": "黄仁宇《万历十五年》，中华书局 1982 年版。",
+      "type": "reference"
+    },
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780300028843",
+      "detail": "Yale University Press 英文版，ISBN 9780300028843。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

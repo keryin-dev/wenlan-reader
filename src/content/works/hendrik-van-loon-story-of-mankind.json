@@ -1,0 +1,47 @@
+{
+  "id": "hendrik-van-loon-story-of-mankind",
+  "title": "人类的故事",
+  "originalTitle": "The Story of Mankind",
+  "authorId": "hendrik-van-loon",
+  "form": "essay",
+  "subform": "世界史通识",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "荷兰",
+  "yearLabel": "1921",
+  "topics": [
+    "历史",
+    "教育",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "房龙用短章和手绘示意图为年轻读者串起远古文明、中世纪欧洲、工业化和第一次世界大战等大段历史。",
+  "idea": "通史的叙述范围与取舍也透露写作者所处的年代。地图、时代切分和人物选择都值得与后来的通史对读。",
+  "reason": "把一张作者手绘图与现代地图对照，再重读相应章节，看看叙述将哪些地区视为中心，哪些仅从旁掠过。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "地理与早期文明",
+    "中世纪到近代欧洲",
+    "工业化与世界大战"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "Project Gutenberg #754 · The Story of Mankind",
+      "url": "https://www.gutenberg.org/ebooks/754",
+      "detail": "1921 年英文原作。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "外链为英文公开电子版，本站列出主题导览。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "jean-henri-fabre-insect-studies",
+  "title": "昆虫记",
+  "originalTitle": "Souvenirs entomologiques",
+  "aliases": [
+    "昆虫物语"
+  ],
+  "authorId": "jean-henri-fabre",
+  "form": "essay",
+  "subform": "博物随笔",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "era": "十九至二十世纪",
+  "country": "法国",
+  "yearLabel": "1879–1907",
+  "topics": [
+    "自然",
+    "科学",
+    "学习"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "十辑随笔以长期观察和小型试验描写昆虫的觅食、营巢、亲代行为与生存环境。",
+  "idea": "作者常在同一行为重复出现时更换条件，借失败和反常情形修正最初的解释。",
+  "reason": "从蜣螂或蜘蛛的几章读起，把每次处理和所见结果记在同一张表上，体会自然写作怎样保留实验细节。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "蜣螂的工作",
+    "膜翅目昆虫的营巢与捕食",
+    "蜘蛛的网与行为"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "Alexander Teixeira de Mattos",
+  "englishEdition": "The Life of the Spider / Dodd, Mead and Company, 1913（蜘蛛专题英译选编）",
+  "sources": [
+    {
+      "label": "法语维基文库 · Souvenirs entomologiques",
+      "url": "https://fr.wikisource.org/wiki/Souvenirs_entomologiques",
+      "detail": "法文原编十辑。"
+    },
+    {
+      "label": "Project Gutenberg #18350 · The Life of the Spider",
+      "url": "https://www.gutenberg.org/ebooks/18350",
+      "detail": "部分材料的英语选编，Alexander Teixeira de Mattos 译。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "法文原辑与英语分题选本并列，所列英译只覆盖部分篇目。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

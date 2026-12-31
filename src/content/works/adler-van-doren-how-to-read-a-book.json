@@ -1,0 +1,45 @@
+{
+  "id": "adler-van-doren-how-to-read-a-book",
+  "title": "如何阅读一本书",
+  "originalTitle": "How to Read a Book",
+  "authorId": "mortimer-adler-charles-van-doren",
+  "form": "essay",
+  "subform": "阅读方法",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1972 年修订本",
+  "topics": [
+    "阅读",
+    "学习",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "区分基础、检视、分析和主题阅读，介绍识别结构、判断论证及比较多部书的具体读法。",
+  "idea": "主动阅读可以先厘清作者回答什么问题，理解其论证后再评价，并按阅读目的调整精力。",
+  "reason": "拿正在读的一本书试做检视阅读，记下各章问题，再选择其中一章练习分析阅读。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "阅读的四个层次",
+    "分析阅读的提问",
+    "主题阅读与不同体裁"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780671212094",
+      "detail": "Simon & Schuster 1972 年修订本，ISBN 9780671212094。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

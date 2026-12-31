@@ -1,0 +1,45 @@
+{
+  "id": "browne-keeley-asking-right-questions",
+  "title": "学会提问",
+  "originalTitle": "Asking the Right Questions: A Guide to Critical Thinking",
+  "authorId": "neil-browne-stuart-keeley",
+  "form": "essay",
+  "subform": "思辨读物",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "当代",
+  "country": "United States",
+  "yearLabel": "1981 年初版",
+  "topics": [
+    "学习",
+    "判断",
+    "阅读"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "通过短文和实际讨论，练习辨认结论、理由、模糊词、隐含假设、证据质量及其他可能原因。",
+  "idea": "一段话听着有道理时，仍可追问推论靠什么成立，以及改变哪些条件会得出不同结论。",
+  "reason": "找一则社论，逐项写下结论、证据和未说出的假设，再找一条可能改变结论的信息。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "辨认结论与理由",
+    "词义与价值假设",
+    "证据可信度和其他解释"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780134431994",
+      "detail": "Pearson 第 12 版，ISBN 9780134431994。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

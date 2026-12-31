@@ -1,0 +1,45 @@
+{
+  "id": "m-scott-peck-road-less-traveled",
+  "title": "少有人走的路",
+  "originalTitle": "The Road Less Traveled",
+  "authorId": "m-scott-peck",
+  "form": "essay",
+  "subform": "心理随笔",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1978",
+  "topics": [
+    "心理",
+    "成长",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "通过病例与生活故事讨论自律、爱、信仰和成长。篇章由心理实践逐渐延伸到作者的宗教思考。",
+  "idea": "心理变化有赖于持续承受和理解难处。书中的治疗经验与个人信仰从两个层面提供解释。",
+  "reason": "从延迟满足与亲密关系的例子入手。读到作者解释原因处，可将病例能支持的观察和更广的推论分开记。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "自律及其成本",
+    "爱与边界",
+    "信仰、恩典与成长"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Open Library · 版本书目",
+      "url": "https://openlibrary.org/isbn/9780743243155",
+      "detail": "Touchstone 英文版，ISBN 9780743243155。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}
