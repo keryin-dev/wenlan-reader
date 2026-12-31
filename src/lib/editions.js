@@ -32,24 +32,55 @@ export function chapterUrl(work, index) {
   return `https://zh.wikisource.org/w/api.php?${params}`
 }
 
+function prepareWikisource(content) {
+  content.querySelectorAll('#navigationHeader, #navigationFooter, table:not(.wikitable), .navbox, .sistersitebox, .mw-empty-elt, .mw-collapsible').forEach(node => node.remove())
+  // Transcluded pages can leave bare paragraphs between block elements.
+  for (const page of content.querySelectorAll('.prp-pages-output')) {
+    for (const node of [...page.childNodes]) {
+      if (node.nodeType === Node.TEXT_NODE && node.textContent.trim()) {
+        const paragraph = document.createElement('p')
+        node.replaceWith(paragraph)
+        paragraph.append(node)
+      }
+    }
+  }
+  // Keep an introductory line before a nested list without repeating its items.
+  for (const list of content.querySelectorAll('dd > dl:last-child'))
+    list.parentNode.after(list)
+}
+
+const blockSelector = 'h1, h2, h3, h4, h5, h6, p, dd, dt, li, tr, caption, pre, .center, .poem, .ws-poem, .wst-juben-stage, .prp-pages-output > div:not([class]), blockquote > cite, footer > cite, footer > b'
+const wikiNavigation = /^(?:(?:原著第[一二三四五六七八九十百]+回|(?:高续)?[上下]一[章节回卷篇本]|回目录|回目錄|返回目录)\s*)+$/
+
+function blockText(block) {
+  if (block.localName === 'tr') {
+    const cells = Array.from(block.cells, cell => cell.textContent.trim())
+    return cells.some(Boolean) ? cells.join(' | ') : ''
+  }
+  if (block.closest('tr') || block.querySelector(blockSelector))
+    return ''
+  return block.textContent
+}
+
 function chapterParagraphs(markup, standard) {
   const template = document.createElement('template')
   template.innerHTML = markup
   const content = template.content
   content.querySelectorAll('script, style, link, title, nav, svg, figure, iframe, .mw-editsection, .ws-noexport, .variant-tooltip, .licenseContainer, .licensetpl, .toc, .reference, .references, .reflist, .noprint, .ws-summary, #headerContainer, .ws-header, .ws-footer, [role="navigation"], [role="doc-noteref"]').forEach(node => node.remove())
-  if (!standard)
-    content.querySelectorAll('#navigationHeader, #navigationFooter, table, .navbox, .sistersitebox, .mw-empty-elt, .mw-collapsible').forEach(node => node.remove())
+  if (standard)
+    content.querySelectorAll('a[epub\\:type~="noteref"]').forEach(node => node.remove())
+  else
+    prepareWikisource(content)
   for (const breakNode of content.querySelectorAll('br'))
     breakNode.replaceWith('\n')
-  const blocks = content.querySelectorAll('h1, h2, h3, h4, h5, h6, p, dd, dt, li, td, th, pre, .center, .poem')
   const paragraphs = []
-  for (const block of blocks) {
-    if (block.querySelector('p, h1, h2, h3, h4, h5, h6, dd, dt, li, td, th, pre'))
+  for (const block of content.querySelectorAll(blockSelector)) {
+    const text = blockText(block).replaceAll('\u200B', '').trim()
+    if (!text)
       continue
-    const text = block.textContent.replaceAll('\u200B', '').trim()
-    if (!text || /^(?:回目录|回目錄|上一[章节回卷]|下一[章节回卷]|返回目录)(?:\s|$)/.test(text) || (!standard && /^(?:注释|校勘记|目录)$/.test(text)))
+    if (!standard && (wikiNavigation.test(text) || /^(?:注释|注疏|校勘记|目录)$/.test(text)))
       continue
-    paragraphs.push(text)
+    paragraphs.push(standard ? text.replace(/[ \t]*\n[ \t\n]*/g, '\n') : text)
   }
   if (!paragraphs.length)
     throw new Error('章节中未找到正文')

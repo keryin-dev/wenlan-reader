@@ -72,6 +72,20 @@ test('chapter selection respects edition boundaries and refuses pending rights',
   assert.deepEqual(byId.get('the-tell-tale-heart').edition.chapters, ['the-telltale-heart'])
 })
 
+test('Wikisource chapter URLs preserve the edition and exact page names', () => {
+  const page = (id, index) => new URL(chapterUrl(byId.get(id), index)).searchParams.get('page')
+  assert.equal(page('cha-guan', 0), '茶馆/人物表')
+  assert.equal(page('luo-tuo-xiang-zi', 0), '駱駝祥子 (1950)/序')
+  assert.equal(page('luo-tuo-xiang-zi', 24), '駱駝祥子 (1950)/24')
+  assert.equal(page('ye-cao', 1), '秋夜 (魯迅)')
+  assert.equal(page('ye-cao', 8), '雪 (鲁迅)')
+  assert.equal(page('ye-cao', 13), '狗的駁詰')
+  assert.equal(page('zhao-hua-xi-shi', 1), '狗·猫·鼠')
+  assert.equal(page('zhao-hua-xi-shi', 5), '无常')
+  assert.equal(page('zhao-hua-xi-shi', 7), '父亲的病')
+  assert.equal(page('zhao-hua-xi-shi', 8), '琐记')
+})
+
 test('local drama retains the cast, three acts and closing stage direction', () => {
   const play = byId.get('long-xu-gou')
   assert.equal(play.edition.type, 'local')
