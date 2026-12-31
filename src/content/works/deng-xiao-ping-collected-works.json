@@ -32,7 +32,7 @@
   "sources": [
     {
       "label": "WorldCat · 邓小平文选版本书目",
-      "url": "https://search.worldcat.org/search?q=ti%3A%E9%82%93%E5%B0%8F%E5%B9%B3%E6%96%87%E9%80%89",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%82%93%E5%B0%8F%E5%B9%B3%E6%96%87%E9%80%89%22+au%3A%22%E9%82%93%E5%B0%8F%E5%B9%B3%22",
       "detail": "人民出版社三卷本",
       "type": "reference"
     }

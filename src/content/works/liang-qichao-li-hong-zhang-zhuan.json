@@ -8,7 +8,7 @@
   "originalLanguage": "zh",
   "country": "中国",
   "era": "清末民初",
-  "yearLabel": "2012 年版",
+  "yearLabel": "1901 年成书，所列为 2012 年版",
   "topics": [
     "历史",
     "政治",
@@ -42,5 +42,9 @@
   "rights": {
     "text": "本站提供独立撰写的导读和书目资料。",
     "pending": "original"
-  }
+  },
+  "aliases": [
+    "中国四十年来大事记",
+    "中国四十年来大事记·一名李鸿章"
+  ]
 }

@@ -4,7 +4,8 @@
   "originalTitle": "Τὰ εἰς ἑαυτόν",
   "aliases": [
     "自省录",
-    "自我沉思录"
+    "自我沉思录",
+    "Meditations"
   ],
   "authorId": "marcus-aurelius",
   "form": "essay",
@@ -22,7 +23,7 @@
   "mood": "still",
   "mode": "catalog",
   "summary": "十二卷希腊文札记，反复写到职责、情绪、死亡、与人共同生活及如何面对超出控制的事。",
-  "idea": "作者反复检察自己的判断和反应。札记的重复本身显示，这些做法需要在日常情境中一再练习。",
+  "idea": "马可·奥勒留反复审视自己的判断和反应。札记一次次回到相同的难题，留下了他在日常生活中练习自制的痕迹。",
   "reason": "先读第一卷对亲友的回顾，再读第二卷对一天将遇到之人的自我提醒，看感恩如何转化为具体的待人方式。",
   "lines": [],
   "translation": [],
@@ -34,26 +35,25 @@
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "book",
-  "englishTranslator": "George Long",
-  "englishEdition": "The Thoughts of the Emperor M. Aurelius Antoninus / Bell and Daldy, 1862",
+  "englishTranslator": "Meric Casaubon",
+  "englishEdition": "Meditations / Project Gutenberg #2680（据 1634、1635 年版校订）",
   "sources": [
     {
       "label": "Project Gutenberg #2680 · Meditations",
       "url": "https://www.gutenberg.org/ebooks/2680",
-      "detail": "George Long 英译。"
+      "detail": "Meric Casaubon 英译，十二卷。卷末 Notes 说明编者对校了 1634、1635 年两版，删去译者原注。"
     },
     {
       "label": "Perseus Digital Library · 希腊文版本",
       "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0641",
-      "detail": "希腊文原典。",
-      "type": "reference"
+      "detail": "希腊文原典。"
     }
   ],
   "edition": {
     "type": "partial",
-    "scope": "外链为乔治·朗英译全本，本站列出入门阅读线索。"
+    "scope": "外链提供 Meric Casaubon 的十二卷英译本和希腊文原典。本站提供导读和阅读线索。"
   },
   "rights": {
-    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+    "text": "本站编写导读和阅读线索。外部版本的收录范围、署名与使用条件见来源页。"
   }
 }

@@ -32,7 +32,7 @@
   "sources": [
     {
       "label": "WorldCat · 孙中山全集版本书目",
-      "url": "https://search.worldcat.org/search?q=ti%3A%E5%AD%99%E4%B8%AD%E5%B1%B1%E5%85%A8%E9%9B%86",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AD%99%E4%B8%AD%E5%B1%B1%E5%85%A8%E9%9B%86%22+au%3A%22%E5%AD%99%E4%B8%AD%E5%B1%B1%22",
       "detail": "中华书局十一卷本",
       "type": "reference"
     }

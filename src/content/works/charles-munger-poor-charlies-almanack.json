@@ -32,6 +32,12 @@
   "catalogReason": "reference",
   "sources": [
     {
+      "label": "Stripe Press · Poor Charlie’s Almanack",
+      "url": "https://press.stripe.com/poor-charlies-almanack",
+      "detail": "Peter D. Kaufman 编，2023 年版。收录查理·芒格的演讲与相关材料。",
+      "type": "reference"
+    },
+    {
       "label": "Open Library · 版本书目",
       "url": "https://openlibrary.org/isbn/9781953953230",
       "detail": "Stripe Press 2023 年版，Peter D. Kaufman 编，ISBN 9781953953230。",
