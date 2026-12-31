@@ -2,7 +2,7 @@
   "id": "cesar-ghosts",
   "title": "幽灵",
   "authorId": "cesar-aira",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "es",
@@ -15,26 +15,31 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "幽灵以一家人在新年夜参观尚未完工的公寓，幽灵与建筑同时出现为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "除夕，工地看守一家准备聚餐，未完工的公寓里出没着幽灵。",
   "idea": "家庭生活如何在未完成的空间里制造幻觉？",
-  "reason": "先从比较建筑平面、节庆和幽灵的视线入手，再看作品如何把一家人在新年夜参观尚未完工的公寓，幽灵与建筑同时出现写成具体的人与事。",
+  "reason": "未砌好的墙给人和幽灵留下了怎样不同的通道？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "一家人在新年夜参观尚未完工的公寓，幽灵与建筑同时出现",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "工地",
+    "除夕",
+    "幽灵"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · Los fantasmas",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Los+fantasmas%22+au%3A%22C%C3%A9sar+Aira%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Ghosts",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Ghosts%22+au%3A%22Chris+Andrews%22",
+      "detail": "Ghosts, New Directions, 2008"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Los fantasmas"
   ],
-  "englishTranslator": "Edith Grossman",
-  "englishEdition": "Modern Spanish and Latin American Fiction"
+  "englishTranslator": "Chris Andrews",
+  "englishEdition": "Ghosts, New Directions, 2008"
 }

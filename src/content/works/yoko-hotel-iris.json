@@ -2,7 +2,7 @@
   "id": "yoko-hotel-iris",
   "title": "Hotel Iris",
   "authorId": "yoko-ogawa",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "ja",
@@ -18,18 +18,17 @@
   "mode": "catalog",
   "summary": "海边旅馆少女与年长翻译者之间的关系在依赖、控制和语言中摇摆。",
   "idea": "语言和年龄差如何掩盖亲密关系中的权力差距？",
-  "reason": "先从hotel入手，再看作品如何把人物和时代写成具体的经验。",
+  "reason": "玛丽最早听见的那句命令怎样改变她对陌生人的想象？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "hotel",
-    "translator",
-    "desire",
-    "control"
+    "旅馆",
+    "声音",
+    "海岛"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 版本检索 · ホテル・アイリス",

@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "蟒蛇以热带森林中的动物、工人和疾病互相追逐，生命随时转向危险为中心，展现作者对人物、社会与时代的观察。",
-  "idea": "自然并非背景，而是具有自身意志的叙述者？",
-  "reason": "先从比较动物故事和人的冒险故事入手，再看作品如何把热带森林中的动物、工人和疾病互相追逐，生命随时转向危险写成具体的人与事。",
+  "summary": "同名篇中蛇群商议如何应付人类捕蛇、采毒的威胁。",
+  "idea": "当动物成为讲述者，人的科学活动在它们眼中意味着什么？",
+  "reason": "同名篇借蛇群的争论，让人从猎物一边重新看捕蛇人。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "热带森林中的动物、工人和疾病互相追逐，生命随时转向危险",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "蛇群",
+    "实验室",
+    "森林"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Anaconda",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Anaconda%22+au%3A%22Horacio+Quiroga%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Decapitated Chicken and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Decapitated+Chicken+and+Other+Stories%22+au%3A%22J.+David+Danielson%22",
+      "detail": "The Decapitated Chicken and Other Stories, University of Texas Press（选篇）"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Anaconda"
   ],
-  "englishTranslator": "Edith Grossman",
-  "englishEdition": "Modern Spanish and Latin American Fiction"
+  "englishTranslator": "J. David Danielson",
+  "englishEdition": "The Decapitated Chicken and Other Stories, University of Texas Press（选篇）"
 }

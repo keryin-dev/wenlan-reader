@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "社会毒瘤以菲律宾青年回国后面对教会、殖民官僚和家族旧怨为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "菲律宾青年回国后面对教会、殖民官僚和家族旧怨。",
   "idea": "个人归乡如何揭出殖民社会的层级？",
-  "reason": "先从沿家庭、学校和教会三条线索读入手，再看作品如何把菲律宾青年回国后面对教会、殖民官僚和家族旧怨写成具体的人与事。",
+  "reason": "围绕建校计划，看殖民地几种权力如何在同一件事上相遇。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "菲律宾青年回国后面对教会、殖民官僚和家族旧怨",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "归国",
+    "学校",
+    "教会"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Noli Me Tángere",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Noli+Me+T%C3%A1ngere%22+au%3A%22Jos%C3%A9+Rizal%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Noli Me Tangere",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Noli+Me+Tangere%22+au%3A%22Harold+Augenbraum%22",
+      "detail": "Noli Me Tangere, Penguin Classics, 2006"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Noli Me Tángere"
   ],
-  "englishTranslator": "Edith Grossman",
-  "englishEdition": "Modern Spanish and Latin American Fiction"
+  "englishTranslator": "Harold Augenbraum",
+  "englishEdition": "Noli Me Tangere, Penguin Classics, 2006"
 }

@@ -2,8 +2,8 @@
   "id": "lu-wenfu-meishijia",
   "title": "美食家",
   "authorId": "zh-61aac5c567",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "zh",
   "country": "中国",
@@ -11,21 +11,20 @@
   "yearLabel": "当代",
   "topics": [
     "饮食",
-    "城市"
+    "阶层"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "美食家以扬州饮食、人物性情和地方社会围绕一位美食家展开为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "苏州人朱自冶讲究吃食，和后来经营菜馆的高小庭几经冲突。",
   "idea": "味觉如何成为地方记忆与阶层关系的隐秘语言？",
-  "reason": "先从把宴席、家常菜和人物选择并读入手，再看作品如何把扬州饮食、人物性情和地方社会围绕一位美食家展开写成具体的人与事。",
+  "reason": "同一碗苏州面在朱自冶与高小庭眼里值多少钱？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "扬州饮食、人物性情和地方社会围绕一位美食家展开",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "晨面",
+    "菜馆",
+    "旧味"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",

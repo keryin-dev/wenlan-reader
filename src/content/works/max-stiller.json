@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "施蒂勒以一个男人否认自己的身份，周围人却不断用记忆把他召回为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "一个男人否认自己的身份，周围人却不断用记忆把他召回。",
   "idea": "身份是自我叙述还是他人证词共同制造的？",
-  "reason": "先从比较“我不是斯蒂勒”和他人回忆的冲突入手，再看作品如何把一个男人否认自己的身份，周围人却不断用记忆把他召回写成具体的人与事。",
+  "reason": "将自称怀特的人的笔记与检察官的后记对读。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "一个男人否认自己的身份，周围人却不断用记忆把他召回",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "护照",
+    "笔记",
+    "证词"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Stiller",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Stiller%22+au%3A%22Max+Frisch%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为de，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · I’m Not Stiller",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22I%E2%80%99m+Not+Stiller%22+au%3A%22Michael+Bullock%22",
+      "detail": "I’m Not Stiller, 1958"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Stiller"
   ],
-  "englishTranslator": "John E. Woods",
-  "englishEdition": "Modern German Fiction"
+  "englishTranslator": "Michael Bullock",
+  "englishEdition": "I’m Not Stiller, 1958"
 }

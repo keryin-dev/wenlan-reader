@@ -2,7 +2,7 @@
   "id": "bombal-last-fog",
   "title": "最后的雾",
   "authorId": "maria-luisa-bombal",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "es",
@@ -15,26 +15,31 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "最后的雾以婚姻中的女人在雾、梦和一次难以证实的相遇中寻找自己的欲望为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "婚姻中的女人在雾、梦和一次难以证实的相遇中寻找自己的欲望。",
   "idea": "记忆与想象能否成为女性抵抗现实的形式？",
-  "reason": "先从分辨雨夜、旅馆和白马的真实程度入手，再看作品如何把婚姻中的女人在雾、梦和一次难以证实的相遇中寻找自己的欲望写成具体的人与事。",
+  "reason": "重读雾中相遇，找出哪些细节有第二个人可以证实。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "婚姻中的女人在雾、梦和一次难以证实的相遇中寻找自己的欲望",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "婚姻",
+    "雾夜",
+    "求证"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · La última niebla",
       "url": "https://search.worldcat.org/search?q=ti%3A%22La+%C3%BAltima+niebla%22+au%3A%22Mar%C3%ADa+Luisa+Bombal%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · New Islands and Other Stories",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22New+Islands+and+Other+Stories%22+au%3A%22Richard+Cunningham%22",
+      "detail": "New Islands and Other Stories, University of Texas Press, 1982（收 The Final Mist）"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "La última niebla"
   ],
-  "englishTranslator": "Edith Grossman",
-  "englishEdition": "Modern Spanish and Latin American Fiction"
+  "englishTranslator": "Richard Cunningham、Lucía Guerra",
+  "englishEdition": "New Islands and Other Stories, University of Texas Press, 1982（收 The Final Mist）"
 }

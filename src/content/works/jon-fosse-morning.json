@@ -2,10 +2,10 @@
   "id": "jon-fosse-morning",
   "title": "早晨与夜晚",
   "authorId": "jon-fosse",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
-  "originalLanguage": "no",
+  "originalLanguage": "nn",
   "country": "挪威",
   "era": "二十世纪",
   "yearLabel": "2000",
@@ -15,26 +15,31 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "早晨与夜晚以一个人的出生与死亡被压缩成两段极简而反复的意识流为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "一个人的出生与死亡被压缩成两段极简而反复的意识流。",
   "idea": "时间如何在生命的开端与终点失去直线形状？",
-  "reason": "先从注意重复句式和声音的渐变入手，再看作品如何把一个人的出生与死亡被压缩成两段极简而反复的意识流写成具体的人与事。",
+  "reason": "相同的名字在开头和末尾分别由谁叫出？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "一个人的出生与死亡被压缩成两段极简而反复的意识流",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "诞生",
+    "出海",
+    "告别"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · Morgon og kveld",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Morgon+og+kveld%22+au%3A%22Jon+Fosse%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为no，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Morning and Evening",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Morning+and+Evening%22+au%3A%22Damion+Searls%22",
+      "detail": "Morning and Evening, Dalkey Archive Press, 2015"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Morgon og kveld"
   ],
-  "englishTranslator": "Tiina Nunnally",
-  "englishEdition": "Modern Norwegian Fiction"
+  "englishTranslator": "Damion Searls",
+  "englishEdition": "Morning and Evening, Dalkey Archive Press, 2015"
 }

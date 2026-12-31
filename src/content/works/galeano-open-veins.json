@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "拉丁美洲被切开的血管以从矿产、土地和贸易写拉丁美洲的殖民经济史为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "加莱亚诺循着矿产、种植园和贸易路线讲述拉丁美洲的经济史。",
   "idea": "经济结构如何进入普通人的身体和日常生活？",
-  "reason": "先从按白银、糖和香蕉三种商品追踪历史入手，再看作品如何把从矿产、土地和贸易写拉丁美洲的殖民经济史写成具体的人与事。",
+  "reason": "任选一种商品，画出产地、港口和利润最终流向的地方。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "从矿产、土地和贸易写拉丁美洲的殖民经济史",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "白银",
+    "蔗糖",
+    "香蕉"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Las venas abiertas de América Latina",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Las+venas+abiertas+de+Am%C3%A9rica+Latina%22+au%3A%22Eduardo+Galeano%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Open Veins of Latin America",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Open+Veins+of+Latin+America%22+au%3A%22Cedric+Belfrage%22",
+      "detail": "Open Veins of Latin America, Monthly Review Press"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Las venas abiertas de América Latina"
   ],
-  "englishTranslator": "Edith Grossman",
-  "englishEdition": "Modern Spanish and Latin American Fiction"
+  "englishTranslator": "Cedric Belfrage",
+  "englishEdition": "Open Veins of Latin America, Monthly Review Press"
 }

@@ -18,17 +18,16 @@
   "mode": "catalog",
   "summary": "梦境能够改写现实后，治疗者的社会蓝图与梦者的非预期后果冲突。",
   "idea": "谁有权决定一个更好的世界应当是什么样？",
-  "reason": "先从dreams入手，再看作品如何把人物与时代写成具体的经验。",
+  "reason": "每次治疗后列出一个被解决的问题和一个新的损失。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "dreams",
-    "therapy",
-    "utopia",
-    "reality"
+    "睡眠",
+    "治疗",
+    "现实"
   ],
-  "tocLabel": "Reading guide",
+  "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
   "sources": [
     {

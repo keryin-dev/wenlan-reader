@@ -2,7 +2,7 @@
   "id": "aceng-shuwang",
   "title": "树王",
   "authorId": "zh-7ff964969f",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "zh",
@@ -15,20 +15,19 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "树王以林区伐木、古树和人的命运形成冲突为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "知青们上山伐木，肖疙瘩执意保护一棵老树。",
   "idea": "自然的时间如何抵抗短期的生产逻辑？",
-  "reason": "先从把古树、山林和人的身体并读入手，再看作品如何把林区伐木、古树和人的命运形成冲突写成具体的人与事。",
+  "reason": "砍树的人怎样用自己的身体感知树木的命运？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "林区伐木、古树和人的命运形成冲突",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "开荒",
+    "古树",
+    "肖疙瘩"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · 树王",

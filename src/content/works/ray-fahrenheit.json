@@ -18,17 +18,16 @@
   "mode": "catalog",
   "summary": "禁书社会以娱乐和屏幕消解独立判断，记忆者试图共同保存文学。",
   "idea": "禁书制度如何让娱乐取代记忆和判断？",
-  "reason": "先从firemen入手，再看作品如何把人物与时代写成具体的经验。",
+  "reason": "比较消防员点燃的火与流亡者围坐的火。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "firemen",
-    "screens",
-    "books",
-    "memory"
+    "焚书",
+    "屏幕",
+    "背诵"
   ],
-  "tocLabel": "Reading guide",
+  "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
   "sources": [
     {

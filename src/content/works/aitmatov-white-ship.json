@@ -2,7 +2,7 @@
   "id": "aitmatov-white-ship",
   "title": "白轮船",
   "authorId": "chinghiz-aitmatov",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "ru",
@@ -18,18 +18,17 @@
   "mode": "catalog",
   "summary": "山林中的男孩依靠鹿母传说、白轮船和祖父的故事理解成人世界。",
   "idea": "神话如何保护孩子，也如何在现实暴力面前破裂？",
-  "reason": "先从鹿母传说入手，再看作品如何把人物与时代写成具体的经验。",
+  "reason": "男孩从望远镜里看见的船，怎样一点点接近祖父的传说？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "鹿母传说",
-    "山林生活",
-    "祖父与男孩",
-    "白轮船"
+    "望远镜",
+    "鹿母",
+    "河流"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · Белый пароход",

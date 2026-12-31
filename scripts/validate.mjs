@@ -64,6 +64,8 @@ for (const work of works) {
     errors.push(`${label}: 需要说明版权状态或可读版本。`)
   if (work.mode !== 'full') {
     const guide = [work.summary, work.idea, work.reason]
+    if (work.contents?.includes('人物、意象或论题') || work.reason?.includes('入手，再看作品如何把'))
+      errors.push(`${label}: 请按具体作品编写阅读线索和推荐理由。`)
     if (!work.subform || guide.some(text => typeof text !== 'string' || !text.trim()) || new Set(guide).size !== guide.length)
       errors.push(`${label}: 推荐及外部版本需要分类、内容梗概、作品主旨和独立的推荐理由。`)
   }
@@ -108,6 +110,8 @@ for (const work of works) {
     errors.push(`${label}: 英文全文条目需要译文署名。`)
   if (!['zh', 'en'].includes(work.originalLanguage) && (!work.englishTranslator?.trim() || !work.englishEdition?.trim()))
     errors.push(`${label}: 非英语原作英译须标明英译者与具体英文版本。`)
+  if (work.englishTranslator === 'Various translators' || work.englishEdition === 'Collected English translation')
+    errors.push(`${label}: 英译资料不能使用批量导入的占位信息。`)
   if (work.mode === 'catalog' && (!Array.isArray(work.contents) || !work.contents.length))
     errors.push(`${label}: 长篇目录必须明确提供目录数组。`)
   if (work.mode === 'catalog' && !work.tocLabel)

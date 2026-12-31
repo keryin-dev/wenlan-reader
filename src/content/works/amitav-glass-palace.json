@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "玻璃宫以缅甸、印度和马来半岛几代人的家族史跨越殖民战争为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "缅甸、印度和马来半岛几代人的家族史跨越殖民战争。",
   "idea": "家族记忆如何承受帝国边界和流亡？",
-  "reason": "先从沿木材、军队和家庭照片的移动读入手，再看作品如何把缅甸、印度和马来半岛几代人的家族史跨越殖民战争写成具体的人与事。",
+  "reason": "沿木材和家庭照片的迁移，辨认战争改变了哪些边界。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "缅甸、印度和马来半岛几代人的家族史跨越殖民战争",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "王宫",
+    "柚木",
+    "流亡"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,7 +32,7 @@
     {
       "label": "WorldCat 书目检索 · The Glass Palace",
       "url": "https://search.worldcat.org/search?q=ti%3A%22The+Glass+Palace%22+au%3A%22Amitav+Ghosh%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为en，英译版本另见作品页。",
+      "detail": "按英文原题与作者查找版本和馆藏。",
       "type": "reference"
     }
   ],
@@ -44,7 +43,5 @@
   "originalTitle": "The Glass Palace",
   "aliases": [
     "The Glass Palace"
-  ],
-  "englishTranslator": "Various translators",
-  "englishEdition": "Collected English translation"
+  ]
 }

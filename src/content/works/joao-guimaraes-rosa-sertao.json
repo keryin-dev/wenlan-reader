@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "大荒地以巴西内地的骑士、契约和爱情以极具创造性的语言展开为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "老枪手里奥巴尔多回忆巴西腹地的征战、爱情和与魔鬼订约的疑云。",
   "idea": "语言实验如何改变关于暴力和命运的叙述？",
-  "reason": "先从把河流、枪和魔鬼三个意象贯穿阅读入手，再看作品如何把巴西内地的骑士、契约和爱情以极具创造性的语言展开写成具体的人与事。",
+  "reason": "里奥巴尔多每次谈及魔鬼时，对当年交易的把握有何变化？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "巴西内地的骑士、契约和爱情以极具创造性的语言展开",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "河流",
+    "契约",
+    "迪亚多林"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Grande Sertão: Veredas",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Grande+Sert%C3%A3o%3A+Veredas%22+au%3A%22Jo%C3%A3o+Guimar%C3%A3es+Rosa%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为pt，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Devil to Pay in the Backlands",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Devil+to+Pay+in+the+Backlands%22+au%3A%22James+L.+Taylor%22",
+      "detail": "The Devil to Pay in the Backlands, Alfred A. Knopf, 1963"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Grande Sertão: Veredas"
   ],
-  "englishTranslator": "Margaret Jull Costa",
-  "englishEdition": "Modern Portuguese Fiction"
+  "englishTranslator": "James L. Taylor、Harriet de Onís",
+  "englishEdition": "The Devil to Pay in the Backlands, Alfred A. Knopf, 1963"
 }

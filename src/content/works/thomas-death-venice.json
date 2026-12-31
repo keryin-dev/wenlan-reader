@@ -2,7 +2,7 @@
   "id": "thomas-death-venice",
   "title": "魂断威尼斯",
   "authorId": "thomas-mann",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "de",
@@ -15,26 +15,31 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "魂断威尼斯以作家在威尼斯旅馆中凝视少年之美，城市与瘟疫逐渐逼近为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "作家阿申巴赫在威尼斯迷恋一位少年，疫病消息传来仍不愿离开。",
   "idea": "审美凝视何时转成失控的欲望？",
-  "reason": "先从比较海滩、旅馆和城市瘟疫的景观入手，再看作品如何把作家在威尼斯旅馆中凝视少年之美，城市与瘟疫逐渐逼近写成具体的人与事。",
+  "reason": "追踪作家从察觉消毒水气味到决定保持沉默的过程。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "作家在威尼斯旅馆中凝视少年之美，城市与瘟疫逐渐逼近",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "海滩",
+    "旅馆",
+    "疫病"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · Der Tod in Venedig",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Der+Tod+in+Venedig%22+au%3A%22Thomas+Mann%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为de，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Death in Venice",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Death+in+Venice%22+au%3A%22Michael+Henry+Heim%22",
+      "detail": "Death in Venice, Ecco, 2004"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Der Tod in Venedig"
   ],
-  "englishTranslator": "John E. Woods",
-  "englishEdition": "Modern German Fiction"
+  "englishTranslator": "Michael Henry Heim",
+  "englishEdition": "Death in Venice, Ecco, 2004"
 }

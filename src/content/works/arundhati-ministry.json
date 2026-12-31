@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "极端快乐的事以克什米尔、德里和边缘群体的命运在多线叙事中相遇为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "从德里墓园到克什米尔山谷，安朱姆与蒂洛的生活因一个弃婴交汇。",
   "idea": "破碎的共同体如何保存照料和抵抗？",
-  "reason": "先从从墓园、城市和战争三个空间入手入手，再看作品如何把克什米尔、德里和边缘群体的命运在多线叙事中相遇写成具体的人与事。",
+  "reason": "为什么一座墓园反而能让无处容身的人安家？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "克什米尔、德里和边缘群体的命运在多线叙事中相遇",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "旧城",
+    "墓园",
+    "克什米尔"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,7 +32,7 @@
     {
       "label": "WorldCat 书目检索 · The Ministry of Utmost Happiness",
       "url": "https://search.worldcat.org/search?q=ti%3A%22The+Ministry+of+Utmost+Happiness%22+au%3A%22Arundhati+Roy%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为en，英译版本另见作品页。",
+      "detail": "按英文原题与作者查找版本和馆藏。",
       "type": "reference"
     }
   ],
@@ -44,7 +43,5 @@
   "originalTitle": "The Ministry of Utmost Happiness",
   "aliases": [
     "The Ministry of Utmost Happiness"
-  ],
-  "englishTranslator": "Various translators",
-  "englishEdition": "Collected English translation"
+  ]
 }

@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "血色花瓣以肯尼亚独立后四个人物在新经济秩序中重新面对旧压迫为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "肯尼亚独立后四个人物在新经济秩序中重新面对旧压迫。",
   "idea": "政治独立为何没有自动带来社会正义？",
-  "reason": "先从沿学校、工厂和村庄的变化读入手，再看作品如何把肯尼亚独立后四个人物在新经济秩序中重新面对旧压迫写成具体的人与事。",
+  "reason": "从开场火案倒查一座村庄如何变成商业中心。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "肯尼亚独立后四个人物在新经济秩序中重新面对旧压迫",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "火灾",
+    "旱灾",
+    "酿酒厂"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,7 +32,7 @@
     {
       "label": "WorldCat 书目检索 · Petals of Blood",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Petals+of+Blood%22+au%3A%22Ng%C5%A9g%C4%A9+wa+Thiong%E2%80%99o%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为en，英译版本另见作品页。",
+      "detail": "按英文原题与作者查找版本和馆藏。",
       "type": "reference"
     }
   ],
@@ -44,7 +43,5 @@
   "originalTitle": "Petals of Blood",
   "aliases": [
     "Petals of Blood"
-  ],
-  "englishTranslator": "Various translators",
-  "englishEdition": "Collected English translation"
+  ]
 }

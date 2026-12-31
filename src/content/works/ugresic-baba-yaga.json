@@ -18,15 +18,14 @@
   "mode": "catalog",
   "summary": "三段故事借巴巴雅加神话重看老年女性身体与照料关系。",
   "idea": "民间神话如何反转对老年女性的恐惧和轻视？",
-  "reason": "先从Baba Yaga入手，再看作品如何把人物和时代写成具体的经验。",
+  "reason": "读过第三部分的注解后，再辨认前两部分的神话痕迹。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "Baba Yaga",
-    "old age",
-    "women",
-    "care"
+    "母女",
+    "温泉",
+    "神话"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -34,8 +33,14 @@
     {
       "label": "WorldCat 版本检索 · Baba Jaga je snijela jaje",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Baba+Jaga+je+snijela+jaje%22+au%3A%22Dubravka+Ugre%C5%A1i%C4%87%22",
-      "detail": "按题名和作者检索版本与馆藏。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Baba Yaga Laid an Egg",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Baba+Yaga+Laid+an+Egg%22+au%3A%22Ellen+Elias-Bursa%C4%87%22",
+      "detail": "Baba Yaga Laid an Egg, Canongate, 2009"
     }
   ],
   "rights": {
@@ -46,6 +51,6 @@
   "aliases": [
     "Baba Jaga je snijela jaje"
   ],
-  "englishTranslator": "Celia Hawkesworth",
-  "englishEdition": "Baba Yaga Laid an Egg, 2009"
+  "englishTranslator": "Ellen Elias-Bursać、Celia Hawkesworth、Mark Thompson",
+  "englishEdition": "Baba Yaga Laid an Egg, Canongate, 2009"
 }

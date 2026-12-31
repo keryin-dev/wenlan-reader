@@ -18,15 +18,14 @@
   "mode": "catalog",
   "summary": "铁皮鼓里的奥斯卡以拒绝长大和不可靠的叙述回望但泽的战争与德国历史。",
   "idea": "荒诞叙述如何面对历史罪责与集体记忆？",
-  "reason": "先从奥斯卡叙述入手，再看作品如何把人物与时代写成具体的经验。",
+  "reason": "每逢奥斯卡坚持自己的说法，找找旁人留下的另一种证据。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "奥斯卡叙述",
-    "但泽城市",
-    "战争记忆",
-    "荒诞身体"
+    "锡鼓",
+    "玻璃",
+    "但泽"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -34,8 +33,14 @@
     {
       "label": "WorldCat 书目检索 · Die Blechtrommel",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Die+Blechtrommel%22+au%3A%22G%C3%BCnter+Grass%22",
-      "detail": "按作者与题名检索版本和馆藏。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Tin Drum",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Tin+Drum%22+au%3A%22Breon+Mitchell%22",
+      "detail": "The Tin Drum, Houghton Mifflin Harcourt, 2009"
     }
   ],
   "rights": {
@@ -46,6 +51,6 @@
   "aliases": [
     "Die Blechtrommel"
   ],
-  "englishTranslator": "John R. Williams",
-  "englishEdition": "The Tin Drum, 1959"
+  "englishTranslator": "Breon Mitchell",
+  "englishEdition": "The Tin Drum, Houghton Mifflin Harcourt, 2009"
 }

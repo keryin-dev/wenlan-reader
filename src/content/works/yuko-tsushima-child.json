@@ -1,6 +1,6 @@
 {
   "id": "yuko-tsushima-child",
-  "title": "寂寞的孩子",
+  "title": "宠儿",
   "authorId": "yuko-tsushima",
   "form": "novel",
   "subform": "长篇小说",
@@ -15,36 +15,41 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "寂寞的孩子以单亲母亲和孩子在城市生活中寻找不稳定的亲密为中心，展现作者对人物、社会与时代的观察。",
-  "idea": "照料关系如何同时带来自由与疲惫？",
-  "reason": "先从把母亲的工作、居所和孩子的游戏并读入手，再看作品如何把单亲母亲和孩子在城市生活中寻找不稳定的亲密写成具体的人与事。",
+  "summary": "独自抚养女儿的钢琴教师怀疑自己再度怀孕，开始重新考虑怎样生活。",
+  "idea": "家人眼里的安稳与母亲自己想要的生活相距多远？",
+  "reason": "听一听女儿对日常安排的意见，母女之间照顾与被照顾的位置不断变化。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "单亲母亲和孩子在城市生活中寻找不稳定的亲密",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "母女",
+    "钢琴课",
+    "怀孕的疑问"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat 书目检索 · 寂しい子ども",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%82%E3%81%97%E3%81%84%E5%AD%90%E3%81%A9%E3%82%82%22+au%3A%22Y%C5%ABko+Tsushima%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "label": "WorldCat · 寵児",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%B5%E5%85%90%22+au%3A%22%E6%B4%A5%E5%B3%B6%E4%BD%91%E5%AD%90%22",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Child of Fortune",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Child+of+Fortune%22+au%3A%22Geraldine+Harcourt%22",
+      "detail": "Child of Fortune, Penguin Modern Classics"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。",
     "pending": "both"
   },
-  "originalTitle": "寂しい子ども",
+  "originalTitle": "寵児",
   "aliases": [
-    "寂しい子ども"
+    "Child of Fortune"
   ],
-  "englishTranslator": "Edward Seidensticker",
-  "englishEdition": "Selected Japanese Fiction"
+  "englishTranslator": "Geraldine Harcourt",
+  "englishEdition": "Child of Fortune, Penguin Modern Classics"
 }

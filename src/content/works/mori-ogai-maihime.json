@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "舞姬以留学生、舞女与归国选择为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "留学柏林的太田丰太郎爱上舞女爱丽丝，仕途转机又把他引向归国之路。",
   "idea": "个人感情如何被国家和职业身份重新安排？",
-  "reason": "先从比较柏林生活与归国后的自我辩解入手，再看作品如何把留学生、舞女与归国选择写成具体的人与事。",
+  "reason": "返航途中的叙述者怎样替当时的自己辩解？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "留学生、舞女与归国选择",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "柏林",
+    "爱丽丝",
+    "归船"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · 舞姫",
       "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%88%9E%E5%A7%AB%22+au%3A%22Mori+%C5%8Cgai%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Dancing Girl",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Dancing+Girl%22+au%3A%22Richard+Bowring%22",
+      "detail": "The Dancing Girl, Monumenta Nipponica, 1975"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "舞姫"
   ],
-  "englishTranslator": "Edward Seidensticker",
-  "englishEdition": "Selected Japanese Fiction"
+  "englishTranslator": "Richard Bowring",
+  "englishEdition": "The Dancing Girl, Monumenta Nipponica, 1975"
 }

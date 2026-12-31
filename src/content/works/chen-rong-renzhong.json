@@ -2,7 +2,7 @@
   "id": "chen-rong-renzhong",
   "title": "人到中年",
   "authorId": "chen-rong",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "zh",
@@ -18,18 +18,17 @@
   "mode": "catalog",
   "summary": "医生陆文婷在工作、家庭和身体压力之间艰难维持生活。",
   "idea": "公共职业和家庭照料如何共同消耗一个人的时间？",
-  "reason": "先从医生职业入手，再看作品如何把人物与时代写成具体的经验。",
+  "reason": "从医生躺上病床的时刻倒推她平日完整的一天。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "医生职业",
-    "家庭照料",
-    "身体压力",
-    "中年困境"
+    "手术",
+    "家务",
+    "病床"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · 人到中年",

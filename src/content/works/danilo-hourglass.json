@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "沙漏以叙述者在碎片化时间里重构父亲、战争和失踪的家族为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "叙述者在碎片化时间里重构父亲、战争和失踪的家族。",
   "idea": "记忆为什么只能以碎片抵达？",
-  "reason": "先从沿钟表、车站和父亲的信件反复回读入手，再看作品如何把叙述者在碎片化时间里重构父亲、战争和失踪的家族写成具体的人与事。",
+  "reason": "读完末尾的信，再回头辨认前面看似互不相干的片段。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "叙述者在碎片化时间里重构父亲、战争和失踪的家族",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "火车",
+    "问答",
+    "家信"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Peščanik",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Pe%C5%A1%C4%8Danik%22+au%3A%22Danilo+Ki%C5%A1%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为sr，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Hourglass",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Hourglass%22+au%3A%22Ralph+Manheim%22",
+      "detail": "Hourglass, Farrar, Straus and Giroux, 1990"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Peščanik"
   ],
-  "englishTranslator": "David H. Low",
-  "englishEdition": "Modern Serbian Fiction"
+  "englishTranslator": "Ralph Manheim",
+  "englishEdition": "Hourglass, Farrar, Straus and Giroux, 1990"
 }

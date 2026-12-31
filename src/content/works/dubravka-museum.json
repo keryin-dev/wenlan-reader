@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "博物馆无条件投降以流亡者在照片、博物馆和日常碎片中保存失去的城市为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "流亡者在照片、博物馆和日常碎片中保存失去的城市。",
   "idea": "离开故乡后，记忆如何变成可携带的展览？",
-  "reason": "先从比较照片、物件和梦的叙述入手，再看作品如何把流亡者在照片、博物馆和日常碎片中保存失去的城市写成具体的人与事。",
+  "reason": "一件失去出处的展品怎样让人想起流亡者的处境？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "流亡者在照片、博物馆和日常碎片中保存失去的城市",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "照片",
+    "旧物",
+    "柏林"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Muzej bezuvjetne predaje",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Muzej+bezuvjetne+predaje%22+au%3A%22Dubravka+Ugre%C5%A1i%C4%87%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为hr，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Museum of Unconditional Surrender",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Museum+of+Unconditional+Surrender%22+au%3A%22Celia+Hawkesworth%22",
+      "detail": "The Museum of Unconditional Surrender, 1998"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Muzej bezuvjetne predaje"
   ],
-  "englishTranslator": "Various translators",
-  "englishEdition": "Collected English translation"
+  "englishTranslator": "Celia Hawkesworth",
+  "englishEdition": "The Museum of Unconditional Surrender, 1998"
 }

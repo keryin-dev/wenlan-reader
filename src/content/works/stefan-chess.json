@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "象棋的故事以船上的棋局让一位流亡者重新面对囚禁时期的心理创伤为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "船上的棋局让一位流亡者重新面对囚禁时期的心理创伤。",
   "idea": "精神抵抗如何同时救人又留下伤口？",
-  "reason": "先从比较棋局、隔离和记忆碎片入手，再看作品如何把船上的棋局让一位流亡者重新面对囚禁时期的心理创伤写成具体的人与事。",
+  "reason": "同一套棋步如何既救人脱困又令他陷入恐惧？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "船上的棋局让一位流亡者重新面对囚禁时期的心理创伤",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "轮船",
+    "禁闭",
+    "复盘"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Schachnovelle",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Schachnovelle%22+au%3A%22Stefan+Zweig%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为de，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Chess Story",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Chess+Story%22+au%3A%22Joel+Rotenberg%22",
+      "detail": "Chess Story, New York Review Books, 2005"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Schachnovelle"
   ],
-  "englishTranslator": "John E. Woods",
-  "englishEdition": "Modern German Fiction"
+  "englishTranslator": "Joel Rotenberg",
+  "englishEdition": "Chess Story, New York Review Books, 2005"
 }

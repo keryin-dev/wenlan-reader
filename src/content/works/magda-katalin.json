@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "卡塔琳街以三户邻居的孩子在战争、占领和多年后的生活中彼此牵连为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "三户邻居的孩子在战争、占领和多年后的生活中彼此牵连。",
   "idea": "历史暴力如何进入童年记忆和邻里关系？",
-  "reason": "先从比较街道、房屋和死者的视角入手，再看作品如何把三户邻居的孩子在战争、占领和多年后的生活中彼此牵连写成具体的人与事。",
+  "reason": "同一条街在生者和死者的眼中分别保留了什么？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "三户邻居的孩子在战争、占领和多年后的生活中彼此牵连",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "邻居",
+    "战时",
+    "亡者"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Katalin utca",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Katalin+utca%22+au%3A%22Magda+Szab%C3%B3%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为hu，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Katalin Street",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Katalin+Street%22+au%3A%22Len+Rix%22",
+      "detail": "Katalin Street, New York Review Books, 2017"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Katalin utca"
   ],
-  "englishTranslator": "Imre Goldstein",
-  "englishEdition": "Modern Hungarian Fiction"
+  "englishTranslator": "Len Rix",
+  "englishEdition": "Katalin Street, New York Review Books, 2017"
 }

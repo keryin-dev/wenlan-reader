@@ -2,7 +2,7 @@
   "id": "takiji-kanikosen",
   "title": "蟹工船",
   "authorId": "takiji-kobayashi",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "ja",
@@ -15,26 +15,31 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "蟹工船以远洋加工船上的工人面对恶劣劳动和集体压迫为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "远洋蟹工船上的工人饱受监工虐待，逐渐联合起来反抗。",
   "idea": "共同劳动如何转化为集体行动？",
-  "reason": "先从从船舱、工资和罢工的空间变化读入手，再看作品如何把远洋加工船上的工人面对恶劣劳动和集体压迫写成具体的人与事。",
+  "reason": "注意叙述何时由一个工人的疼痛转向整船人的决定。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "远洋加工船上的工人面对恶劣劳动和集体压迫",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "船舱",
+    "加工",
+    "罢工"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · 蟹工船",
       "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%9F%B9%E5%B7%A5%E8%88%B9%22+au%3A%22Takiji+Kobayashi%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Crab Cannery Ship and Other Novels of Struggle",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Crab+Cannery+Ship+and+Other+Novels+of+Struggle%22+au%3A%22%C5%BDeljko+Cipri%C5%A1%22",
+      "detail": "The Crab Cannery Ship and Other Novels of Struggle, University of Hawaiʻi Press, 2013"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "蟹工船"
   ],
-  "englishTranslator": "Edward Seidensticker",
-  "englishEdition": "Selected Japanese Fiction"
+  "englishTranslator": "Željko Cipriš",
+  "englishEdition": "The Crab Cannery Ship and Other Novels of Struggle, University of Hawaiʻi Press, 2013"
 }

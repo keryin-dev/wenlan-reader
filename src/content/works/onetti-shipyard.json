@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "造船厂以破败造船厂里的重返者靠一套虚假的经营计划维持希望为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "破败造船厂里的重返者靠一套虚假的经营计划维持希望。",
   "idea": "工作和制度的空壳为何仍能支配人的生活？",
-  "reason": "先从比较账本、废墟和人物自我说服入手，再看作品如何把破败造船厂里的重返者靠一套虚假的经营计划维持希望写成具体的人与事。",
+  "reason": "把账面上的职位与锈蚀的机器逐项对照。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "破败造船厂里的重返者靠一套虚假的经营计划维持希望",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "厂房",
+    "账簿",
+    "薪水"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · El astillero",
       "url": "https://search.worldcat.org/search?q=ti%3A%22El+astillero%22+au%3A%22Juan+Carlos+Onetti%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Shipyard",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Shipyard%22+au%3A%22Nick+Caistor%22",
+      "detail": "The Shipyard, Serpent’s Tail"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "El astillero"
   ],
-  "englishTranslator": "Edith Grossman",
-  "englishEdition": "Modern Spanish and Latin American Fiction"
+  "englishTranslator": "Nick Caistor",
+  "englishEdition": "The Shipyard, Serpent’s Tail"
 }

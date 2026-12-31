@@ -2,7 +2,7 @@
   "id": "sandor-embers",
   "title": "烛烬",
   "authorId": "sandor-marai",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "hu",
@@ -15,26 +15,31 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "烛烬以两位老友在漫长分离后重逢，以一夜谈话追问背叛为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "两位老友在漫长分离后重逢，以一夜谈话追问背叛。",
   "idea": "记忆是否能在真相到来前维持一段关系？",
-  "reason": "先从把宴席、森林和军队往事的时间层次拆开入手，再看作品如何把两位老友在漫长分离后重逢，以一夜谈话追问背叛写成具体的人与事。",
+  "reason": "晚宴上没有出席的那个人怎样左右整夜谈话？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "两位老友在漫长分离后重逢，以一夜谈话追问背叛",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "晚宴",
+    "狩猎",
+    "日记"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · A gyertyák csonkig égnek",
       "url": "https://search.worldcat.org/search?q=ti%3A%22A+gyerty%C3%A1k+csonkig+%C3%A9gnek%22+au%3A%22S%C3%A1ndor+M%C3%A1rai%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为hu，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Embers",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Embers%22+au%3A%22Carol+Brown+Janeway%22",
+      "detail": "Embers, Alfred A. Knopf, 2001（经德译本转译）"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "A gyertyák csonkig égnek"
   ],
-  "englishTranslator": "Imre Goldstein",
-  "englishEdition": "Modern Hungarian Fiction"
+  "englishTranslator": "Carol Brown Janeway",
+  "englishEdition": "Embers, Alfred A. Knopf, 2001（经德译本转译）"
 }

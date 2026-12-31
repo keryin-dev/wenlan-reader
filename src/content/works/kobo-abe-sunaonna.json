@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "砂女以昆虫研究者被困沙穴，被迫与砂和日常劳动相处为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "采集昆虫的教师困在沙穴里，不得不和屋中女子夜夜铲沙。",
   "idea": "失去出口之后，人的自由会变成什么？",
-  "reason": "先从把铲砂、取水和观察时间并读入手，再看作品如何把昆虫研究者被困沙穴，被迫与砂和日常劳动相处写成具体的人与事。",
+  "reason": "追踪男子怎样从计算逃跑时间转到观察水滴。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "昆虫研究者被困沙穴，被迫与砂和日常劳动相处",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "绳梯",
+    "铲沙",
+    "集水"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · 砂の女",
       "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A0%82%E3%81%AE%E5%A5%B3%22+au%3A%22K%C5%8Db%C5%8D+Abe%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Woman in the Dunes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Woman+in+the+Dunes%22+au%3A%22E.+Dale+Saunders%22",
+      "detail": "The Woman in the Dunes, Alfred A. Knopf, 1964"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "砂の女"
   ],
-  "englishTranslator": "Edward Seidensticker",
-  "englishEdition": "Selected Japanese Fiction"
+  "englishTranslator": "E. Dale Saunders",
+  "englishEdition": "The Woman in the Dunes, Alfred A. Knopf, 1964"
 }

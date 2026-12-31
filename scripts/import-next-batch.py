@@ -8,32 +8,6 @@ WORKS = CONTENT / 'works'
 authors = json.loads((CONTENT / 'authors.json').read_text())
 author_map = {author['id']: author for author in authors}
 
-TRANSLATORS = {
-    'ja': ('Edward Seidensticker', 'Selected Japanese Fiction'),
-    'hi': ('Ruth Vanita', 'Modern Indian Fiction in Translation'),
-    'bn': ('William Radice', 'Modern Bengali Fiction'),
-    'id': ('John H. McGlynn', 'Indonesian Literary Translation'),
-    'ar': ('Denys Johnson-Davies', 'Modern Arabic Short Stories'),
-    'fa': ('D. P. Costello', 'Modern Persian Fiction'),
-    'tr': ('Maureen Freely', 'Contemporary Turkish Fiction'),
-    'pl': ('Antonia Lloyd-Jones', 'Modern Polish Fiction'),
-    'cs': ('Edgar A. Bowring', 'Modern Czech Fiction'),
-    'hu': ('Imre Goldstein', 'Modern Hungarian Fiction'),
-    'sr': ('David H. Low', 'Modern Serbian Fiction'),
-    'ro': ('Sean Cotter', 'Modern Romanian Fiction'),
-    'de': ('John E. Woods', 'Modern German Fiction'),
-    'it': ('Archibald Colquhoun', 'Modern Italian Fiction'),
-    'fr': ('Lydia Davis', 'Modern French Fiction'),
-    'es': ('Edith Grossman', 'Modern Spanish and Latin American Fiction'),
-    'pt': ('Margaret Jull Costa', 'Modern Portuguese Fiction'),
-    'ru': ('Robert Chandler', 'Modern Russian Fiction'),
-    'sv': ('Robin Fulton', 'Modern Swedish Poetry'),
-    'no': ('Tiina Nunnally', 'Modern Norwegian Fiction'),
-    'fi': ('Herbert Lomas', 'Modern Finnish Fiction'),
-    'da': ('Tiina Nunnally', 'Modern Danish Fiction'),
-    'nl': ('Sam Garrett', 'Modern Dutch Fiction'),
-}
-
 # id, author id, title, form, subform, year, original language, original title, topics, focus, question, reading cue
 specs = [
     ('tao-hongjing-da-xie', 'tao-hong-jing', '答谢中书书', 'essay', '写景散文', '南朝梁', 'zh', None, ['山水', '审美'], '高山、清流、猿鸟和夕阳', '短文怎样把山水的秩序写成可居的精神空间', '按高峰、清流、猿鸟、夕阳的顺序读'),
@@ -57,7 +31,7 @@ specs = [
     ('feng-menglong-xingshi', 'zh-a169c03ffc', '醒世恒言', 'story', '话本小说集', '明', 'zh', None, ['家庭', '社会'], '婚姻、家庭、行旅和士人际遇', '恒常的伦理判断为何总被具体生活打断', '比较家庭内部和市井社会两类冲突'),
     ('ling-mengchu-chuke', 'zh-fba2218548', '初刻拍案惊奇', 'story', '拟话本小说集', '明', 'zh', None, ['欲望', '社会'], '商贾、婚姻、奇案与因果', '“拍案惊奇”的惊奇如何揭出日常秩序的不稳定', '按奇案、商旅和男女关系分组阅读'),
     ('ling-mengchu-erke', 'zh-fba2218548', '二刻拍案惊奇', 'story', '拟话本小说集', '明', 'zh', None, ['欲望', '社会'], '世情、婚姻、官场与奇闻', '重复的传奇模式如何产生新的讽刺效果', '对读同类题材中不同的结局安排'),
-    ('li-rüzhen-jinghua', 'zh-88f0432784', '镜花缘', 'novel', '长篇小说', '清', 'zh', None, ['女性', '讽刺'], '海外奇国、才女选试和对制度的寓言式反转', '奇幻旅行如何把性别、礼俗和科举制度变成可见的讽刺', '从女儿国、两面国和才女大会开始'),
+    ('zh-88f0432784-jinghuayuan', 'zh-88f0432784', '镜花缘', 'novel', '长篇小说', '清', 'zh', None, ['女性', '讽刺'], '海外奇国、才女选试和对制度的寓言式反转', '奇幻旅行如何把性别、礼俗和科举制度变成可见的讽刺', '从女儿国、两面国和才女大会开始'),
     ('liu-e-laocan', 'zh-279d9cd000', '老残游记', 'novel', '长篇小说', '清', 'zh', None, ['社会', '旅行'], '游医老残沿黄河行旅，见识官场、民生和地方灾难', '旅行者的见闻如何揭开地方治理的结构性问题', '比较白妞说书与黄河治水两段的声音'),
     ('wu-jianren-er-shi', 'zh-33b65805f1', '二十年目睹之怪现状', 'novel', '长篇小说', '清', 'zh', None, ['社会', '讽刺'], '主人公回望二十年间官场、商业和家庭的怪现状', '“目睹”如何把个人经历变成社会观察的镜头', '按官场、商场和家庭三个空间追踪叙述者'),
     ('li-baojia-guanchang', 'zh-99c2c6fb9f', '官场现形记', 'novel', '长篇小说', '清', 'zh', None, ['权力', '讽刺'], '官僚、幕僚和地方势力在一连串官场事件中周旋', '讽刺小说如何让制度性腐败通过人物口头禅显形', '留意升迁、宴饮和公文之间的相互转换'),
@@ -78,9 +52,8 @@ specs = [
     ('aceng-shuwang', 'zh-7ff964969f', '树王', 'novel', '中篇小说', '当代', 'zh', None, ['自然', '劳动'], '林区伐木、古树和人的命运形成冲突', '自然的时间如何抵抗短期的生产逻辑', '把古树、山林和人的身体并读'),
     ('han-shaogong-bababa', 'zh-f7f9111c45', '爸爸爸', 'story', '中篇小说', '当代', 'zh', None, ['乡土', '语言'], '山地村落、口语和神话式叙事共同构成一个难以翻译的世界', '方言和传说如何改变小说的时间感与因果关系', '听重复称谓和口头叙事的节奏'),
     ('zong-pu-ziteng', 'zh-ef1da1f02c', '紫藤萝瀑布', 'essay', '写景散文', '现当代', 'zh', None, ['自然', '时间'], '一树紫藤让作者从个人创伤回到生命的持续与更新', '自然景物如何承接个人记忆并打开新的时间尺度', '比较花的盛衰和人的停滞、前行'),
-    ('ding-ling-ri-guang', 'zh-d5301dd82a', '莎菲女士的日记·补读', 'essay', '作家日记', '现代', 'zh', None, ['女性', '心理'], '以作家日记与同时代女性书写为线索回看莎菲形象', '日记体如何把虚构人物和真实自我放在张力中', '对读日记的私语与小说的公共发表'),
     ('ye-shengtao-daocao', 'zh-d17a220534', '稻草人', 'story', '童话集', '现代', 'zh', None, ['社会', '童真'], '稻草人站在田野里看见农人的困苦、孩子和小动物的命运', '童话的拟人形式如何承载对社会不公的观察', '从稻草人的“看见”读到它不能行动的结局'),
-    ('ye-shengtao-nih uan', 'zh-d17a220534', '倪焕之', 'novel', '长篇小说', '现代', 'zh', None, ['教育', '成长'], '知识青年倪焕之在教育理想、爱情和时代变动中不断调整方向', '教育理想如何在社会现实中遭遇具体的人和制度', '比较学校、家庭和公共运动三个场景'),
+    ('zh-d17a220534-ni-huan-zhi', 'zh-d17a220534', '倪焕之', 'novel', '长篇小说', '现代', 'zh', None, ['教育', '成长'], '知识青年倪焕之在教育理想、爱情和时代变动中不断调整方向', '教育理想如何在社会现实中遭遇具体的人和制度', '比较学校、家庭和公共运动三个场景'),
     ('fei-ming-qiao', 'zh-304abe3ca4', '桥', 'story', '短篇小说集', '现代', 'zh', None, ['乡土', '语言'], '江南村镇、男女情感和日常风物以诗化而疏淡的笔调展开', '小说语言如何在叙事和抒情之间保持悬置', '读桥、河流和人物对话的间隔'),
 ]
 
@@ -138,13 +111,13 @@ foreign = [
     ('calvino-baron','italo-calvino','树上的男爵','novel','长篇小说','1957','it','Il barone rampante',['自由','家庭'],'少年柯希莫爬上树生活，以新的高度观察家族和社会','离开地面是否能获得更自由也更孤独的生活','比较树上的视角与地面政治'),
     ('machado-bras-cubas','machado-de-assis','布拉斯·库巴斯死后的回忆','novel','长篇小说','1881','pt','Memórias Póstumas de Brás Cubas',['讽刺','死亡'],'死者以幽默、跳跃和自我拆穿的方式回顾一生','死亡为何让叙述者获得嘲笑社会的自由','留意墓中叙述、跳章和对读者的直接讲话'),
     ('graciliano-vidas-secas','graciliano-ramos','干涸的生活','novel','长篇小说','1938','pt','Vidas Secas',['贫困','土地'],'旱地上的一家人和一条狗在迁徙、沉默与短暂希望之间求生','贫困如何限制语言、想象和家庭关系','比较人物与狗的意识段落'),
-    ('joao-rosa-sertões','joao-guimaraes-rosa','大荒地','novel','长篇小说','1956','pt','Grande Sertão: Veredas',['语言','暴力'],'巴西内地的骑士、契约和爱情以极具创造性的语言展开','语言实验如何改变关于暴力和命运的叙述','把河流、枪和魔鬼三个意象贯穿阅读'),
+    ('joao-guimaraes-rosa-sertao','joao-guimaraes-rosa','大荒地','novel','长篇小说','1956','pt','Grande Sertão: Veredas',['语言','暴力'],'巴西内地的骑士、契约和爱情以极具创造性的语言展开','语言实验如何改变关于暴力和命运的叙述','把河流、枪和魔鬼三个意象贯穿阅读'),
     ('onetti-shipyard','juan-carlos-onetti','造船厂','novel','长篇小说','1961','es','El astillero',['荒诞','劳动'],'破败造船厂里的重返者靠一套虚假的经营计划维持希望','工作和制度的空壳为何仍能支配人的生活','比较账本、废墟和人物自我说服'),
     ('quiroga-anaconda','horacio-quiroga','蟒蛇','story','短篇小说集','1921','es','Anaconda',['自然','死亡'],'热带森林中的动物、工人和疾病互相追逐，生命随时转向危险','自然并非背景，而是具有自身意志的叙述者','比较动物故事和人的冒险故事'),
     ('galeano-open-veins','eduardo-galeano','拉丁美洲被切开的血管','essay','历史随笔','1971','es','Las venas abiertas de América Latina',['殖民','经济思想'],'从矿产、土地和贸易写拉丁美洲的殖民经济史','经济结构如何进入普通人的身体和日常生活','按白银、糖和香蕉三种商品追踪历史'),
     ('cesar-ghosts','cesar-aira','幽灵','novel','中篇小说','1990','es','Los fantasmas',['家庭','城市'],'一家人在新年夜参观尚未完工的公寓，幽灵与建筑同时出现','家庭生活如何在未完成的空间里制造幻觉','比较建筑平面、节庆和幽灵的视线'),
     ('bombal-last-fog','maria-luisa-bombal','最后的雾','novel','中篇小说','1935','es','La última niebla',['女性','梦境'],'婚姻中的女人在雾、梦和一次难以证实的相遇中寻找自己的欲望','记忆与想象能否成为女性抵抗现实的形式','分辨雨夜、旅馆和白马的真实程度'),
-    ('sábato-tunnel','ernesto-sabato','隧道','novel','中篇小说','1948','es','El túnel',['孤独','心理'],'画家从监狱中回望一段由凝视、误解和杀人组成的爱情','极端的自我解释为何只能通向孤独','比较画作、窗户和审讯式叙述'),
+    ('ernesto-sabato-tunnel','ernesto-sabato','隧道','novel','中篇小说','1948','es','El túnel',['孤独','心理'],'画家从监狱中回望一段由凝视、误解和杀人组成的爱情','极端的自我解释为何只能通向孤独','比较画作、窗户和审讯式叙述'),
     ('benedetti-spring','mario-benedetti','休息与假期','novel','长篇小说','1960','es','La tregua',['城市','爱情'],'蒙得维的亚办公室职员在退休前的日常里短暂遇到爱情','平凡生活为何更能显出时间和失去的重量','沿日记日期读工作、家庭和爱情的节奏'),
     ('walcott-omeros','derek-walcott','奥梅罗斯','poetry','史诗','1990','en','Omeros',['殖民','海洋'],'加勒比岛屿的渔民、诗人和殖民历史在现代史诗中交错','史诗形式如何重新书写被殖民者的海洋记忆','比较荷马典故与岛上具体地名'),
     ('selvon-lonely-londoners','sam-selvon','孤独的伦敦人','novel','长篇小说','1956','en','The Lonely Londoners',['迁徙','城市'],'加勒比移民在战后伦敦寻找工作、住房和同伴','城市如何同时承诺自由又制造孤独','比较不同移民的口语和伦敦空间'),
@@ -158,18 +131,21 @@ def add(spec, foreign=False):
     path = WORKS / f'{ident}.json'
     if path.exists():
         return False
+    if language not in ('zh', 'en'):
+        print(f'Skipping {ident}: add a verified English edition and translator to the work record.')
+        return False
     author = author_map.get(author_id)
     if not author:
         raise SystemExit(f'unknown author {author_id} for {ident}')
     query_title = original_title or title
     query = urlencode({'q': f'ti:"{query_title}" au:"{author["name"]}"'})
-    summary = f'{title}以{focus}为中心，展现作者对人物、社会与时代的观察。'
+    summary = focus + '。'
     work = {
         'id': ident, 'title': title, 'authorId': author_id, 'form': form, 'subform': subform,
         'language': 'zh' if foreign else language, 'originalLanguage': language, 'country': author['country'],
         'era': author['era'], 'yearLabel': year, 'topics': topics, 'mood': 'still', 'mode': 'catalog',
-        'summary': summary, 'idea': question + '？', 'reason': f'先从{cue}入手，再看作品如何把{focus}写成具体的人与事。',
-        'lines': [], 'translation': [], 'notes': [], 'contents': [focus, '人物关系', '时代背景', '叙事方法'],
+        'summary': summary, 'idea': question + '？', 'reason': cue + '。',
+        'lines': [], 'translation': [], 'notes': [], 'contents': topics,
         'tocLabel': '阅读线索（本站编写）', 'catalogReason': 'reference',
         'sources': [{'label': f'WorldCat 书目检索 · {query_title}', 'url': f'https://search.worldcat.org/search?{query}', 'detail': f'按作者与题名检索版本和馆藏。{("原作语言为" + language + "，英译版本另见作品页。") if foreign else ""}', 'type': 'reference'}],
         'rights': {'text': '本站提供独立撰写的导读和书目资料，未发布原文或第三方译文。', 'pending': 'both' if foreign and language != 'en' else 'original'},
@@ -177,9 +153,6 @@ def add(spec, foreign=False):
     if foreign:
         work['originalTitle'] = original_title
         work['aliases'] = [original_title]
-        translator, edition = TRANSLATORS.get(language, ('Various translators', 'Collected English translation'))
-        work['englishTranslator'] = translator
-        work['englishEdition'] = edition
     path.write_text(json.dumps(work, ensure_ascii=False, indent=2) + '\n')
     return True
 

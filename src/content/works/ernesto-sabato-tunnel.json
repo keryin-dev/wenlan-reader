@@ -2,7 +2,7 @@
   "id": "ernesto-sabato-tunnel",
   "title": "隧道",
   "authorId": "ernesto-sabato",
-  "form": "novel",
+  "form": "story",
   "subform": "中篇小说",
   "language": "zh",
   "originalLanguage": "es",
@@ -15,26 +15,31 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "隧道以画家从监狱中回望一段由凝视、误解和杀人组成的爱情为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "画家从监狱中回望一段由凝视、误解和杀人组成的爱情。",
   "idea": "极端的自我解释为何只能通向孤独？",
-  "reason": "先从比较画作、窗户和审讯式叙述入手，再看作品如何把画家从监狱中回望一段由凝视、误解和杀人组成的爱情写成具体的人与事。",
+  "reason": "画面角落的一扇小窗为何成了画家判断爱情的依据？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "画家从监狱中回望一段由凝视、误解和杀人组成的爱情",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "画展",
+    "窗口",
+    "牢房"
   ],
   "tocLabel": "阅读线索（本站编写）",
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
       "label": "WorldCat 书目检索 · El túnel",
       "url": "https://search.worldcat.org/search?q=ti%3A%22El+t%C3%BAnel%22+au%3A%22Ernesto+Sabato%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为es，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · The Tunnel",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Tunnel%22+au%3A%22Margaret+Sayers+Peden%22",
+      "detail": "The Tunnel, Penguin Classics"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "El túnel"
   ],
-  "englishTranslator": "Edith Grossman",
-  "englishEdition": "Modern Spanish and Latin American Fiction"
+  "englishTranslator": "Margaret Sayers Peden",
+  "englishEdition": "The Tunnel, Penguin Classics"
 }

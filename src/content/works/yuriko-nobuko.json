@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "伸子以青年女性在婚姻、写作和社会运动之间寻找自己的生活方式为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "伸子与在美国相识并结婚的伴侣回到日本，婚姻的裂痕日渐显露。",
   "idea": "女性知识分子的公共选择如何进入亲密关系？",
-  "reason": "先从比较家庭谈话与社会行动的语气入手，再看作品如何把青年女性在婚姻、写作和社会运动之间寻找自己的生活方式写成具体的人与事。",
+  "reason": "比较伸子在家庭争论和独自写作时如何描述自己的选择。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "青年女性在婚姻、写作和社会运动之间寻找自己的生活方式",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "旅美",
+    "婚姻",
+    "写作"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · 伸子",
       "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%BC%B8%E5%AD%90%22+au%3A%22Yuriko+Miyamoto%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为ja，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · Nobuko; Translator’s Note",
+      "url": "https://doi.org/10.1080/14672715.1975.10406391",
+      "detail": "Nobuko; Translator’s Note, Bulletin of Concerned Asian Scholars 7 (1975), pp. 44–51（节译）"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "伸子"
   ],
-  "englishTranslator": "Edward Seidensticker",
-  "englishEdition": "Selected Japanese Fiction"
+  "englishTranslator": "Brett Nee",
+  "englishEdition": "Nobuko; Translator’s Note, Bulletin of Concerned Asian Scholars 7 (1975), pp. 44–51（节译）"
 }

@@ -15,17 +15,16 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "我的名字叫红以奥斯曼细密画师在谋杀、爱情和绘画争论中讲述自己的故事为中心，展现作者对人物、社会与时代的观察。",
+  "summary": "奥斯曼细密画师在谋杀、爱情和绘画争论中讲述自己的故事。",
   "idea": "艺术风格的冲突为何会变成身份和权力的冲突？",
-  "reason": "先从按不同叙述者和绘画观念交替阅读入手，再看作品如何把奥斯曼细密画师在谋杀、爱情和绘画争论中讲述自己的故事写成具体的人与事。",
+  "reason": "从谁在说话猜到谁在作画，两次辨认有何相似？",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "奥斯曼细密画师在谋杀、爱情和绘画争论中讲述自己的故事",
-    "人物关系",
-    "时代背景",
-    "叙事方法"
+    "尸体",
+    "细密画",
+    "署名"
   ],
   "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
@@ -33,8 +32,14 @@
     {
       "label": "WorldCat 书目检索 · Benim Adım Kırmızı",
       "url": "https://search.worldcat.org/search?q=ti%3A%22Benim+Ad%C4%B1m+K%C4%B1rm%C4%B1z%C4%B1%22+au%3A%22Orhan+Pamuk%22",
-      "detail": "按作者与题名检索版本和馆藏。原作语言为tr，英译版本另见作品页。",
+      "detail": "按原题与作者查找版本和馆藏。",
       "type": "reference"
+    },
+    {
+      "type": "reference",
+      "label": "英译书目 · My Name Is Red",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22My+Name+Is+Red%22+au%3A%22Erda%C4%9F+M.+G%C3%B6knar%22",
+      "detail": "My Name Is Red, Alfred A. Knopf, 2001"
     }
   ],
   "rights": {
@@ -45,6 +50,6 @@
   "aliases": [
     "Benim Adım Kırmızı"
   ],
-  "englishTranslator": "Maureen Freely",
-  "englishEdition": "Contemporary Turkish Fiction"
+  "englishTranslator": "Erdağ M. Göknar",
+  "englishEdition": "My Name Is Red, Alfred A. Knopf, 2001"
 }
