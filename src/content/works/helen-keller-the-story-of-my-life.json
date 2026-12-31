@@ -4,7 +4,7 @@
   "chineseTitle": "我的一生",
   "aliases": [
     "我的生活故事",
-    "假如给我三天光明·我的一生"
+    "我的人生故事"
   ],
   "authorId": "helen-keller",
   "form": "essay",
@@ -21,7 +21,7 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "凯勒叙述童年失去视听之后怎样学习沟通，怎样读书、入学，并附书信及编者关于她受教育过程的记述。",
+  "summary": "凯勒回忆自己在幼年失去视力和听力后，如何借助手掌上的拼写理解词义，继而求学、进入大学。自述之后是她的书信和约翰·梅西整理的教育记录。",
   "idea": "触觉、文字和教师的细致反馈，让具体经验逐渐可以命名和交流。",
   "reason": "先读水泵旁学习词语一节，再读书信和编者记述，留意同一段教育经历由不同的人写出时侧重点如何变化。",
   "lines": [],
@@ -38,11 +38,18 @@
     {
       "label": "Standard Ebooks · The Story of My Life",
       "url": "https://standardebooks.org/ebooks/helen-keller/the-story-of-my-life",
-      "detail": "英文原文按该版书脊顺序联网读取。"
+      "detail": "1903 年版的三部分，按阅读顺序分章载入，含引言及各部分的扉页。"
     },
     {
       "label": "Project Gutenberg #2397 · The Story of My Life",
-      "url": "https://www.gutenberg.org/ebooks/2397"
+      "url": "https://www.gutenberg.org/ebooks/2397",
+      "detail": "同名自传，附书信、教师安妮·沙利文的报告和通信节选，由 John Albert Macy 整理。"
+    },
+    {
+      "label": "美国盲人基金会 · Three Days to See（1933）",
+      "url": "https://www.afb.org/about-afb/history/helen-keller/books-essays-speeches/senses/three-days-see-published-atlantic",
+      "detail": "另一篇散文《假如给我三天光明》，载于 1933 年 1 月的《大西洋月刊》。",
+      "type": "reference"
     }
   ],
   "edition": {
@@ -84,7 +91,7 @@
       "chapter-3-4",
       "chapter-3-5"
     ],
-    "scope": "含凯勒自传、书信和约翰·梅西的补充材料。"
+    "scope": "本版收录 1903 年出版的自传、1887 至 1901 年的书信和教育资料。《假如给我三天光明》是凯勒于 1933 年另行发表的散文。"
   },
   "rights": {
     "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"

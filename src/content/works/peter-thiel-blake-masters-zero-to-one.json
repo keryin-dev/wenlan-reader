@@ -32,9 +32,9 @@
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "Open Library · 版本书目",
-      "url": "https://openlibrary.org/isbn/9780804139298",
-      "detail": "Crown Business 英文版，ISBN 9780804139298。",
+      "label": "Penguin Random House · Zero to One",
+      "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+      "detail": "Peter Thiel 与 Blake Masters 合著，2014 年英文精装版，ISBN 9780804139298。",
       "type": "reference"
     }
   ],

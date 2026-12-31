@@ -5194,22 +5194,25 @@
     "name": "陈陶",
     "country": "中国",
     "era": "唐",
-    "years": "生卒年不详",
+    "years": "约812–约885",
     "summary": "唐代诗人，传记较简略。传世边塞诗常用极短篇幅对照战争与闺中生活。",
     "bio": [
-      "唐代诗人，传记较简略。传世边塞诗常用极短篇幅对照战争与闺中生活。",
-      "《陇西行》组诗见于《全唐诗》。"
+      "陈陶字嵩伯，晚唐诗人。曾在长安游学，后游历江南、岭南等地，晚年隐居洪州西山。传世作品中以《陇西行》组诗最为人熟知。"
     ],
     "timeline": [
       {
-        "year": "唐代",
-        "text": "《陇西行》组诗见于《全唐诗》。"
+        "year": "晚唐",
+        "text": "游历江南、岭南，晚年隐居洪州西山。"
       }
     ],
     "sources": [
       {
         "label": "人物资料 · 陈陶",
-        "url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E9%99%B6_(%E5%94%90%E6%9C%9D)"
+        "url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E9%99%B6"
+      },
+      {
+        "label": "维基文库 · 陈陶",
+        "url": "https://zh.wikisource.org/wiki/Author:%E9%99%B3%E9%99%B6"
       }
     ]
   },
@@ -5218,11 +5221,10 @@
     "name": "李益",
     "country": "中国",
     "era": "唐",
-    "years": "约748–约829",
+    "years": "约746–829",
     "summary": "中唐诗人，曾在边塞从幕。他的七绝常借声响、月色和口语写戍卒与行人。",
     "bio": [
-      "中唐诗人，曾在边塞从幕。他的七绝常借声响、月色和口语写戍卒与行人。",
-      "大历四年进士，后曾入边地幕府。"
+      "李益字君虞，大历四年中进士，曾在北方边地的幕府任职。他的诗从军中听到的笛声、征人夜里的所见写起，也写江上人家的离别。"
     ],
     "timeline": [
       {
@@ -5233,7 +5235,11 @@
     "sources": [
       {
         "label": "人物资料 · 李益",
-        "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%9B%8A_(%E8%A9%A9%E4%BA%BA)"
+        "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%9B%8A"
+      },
+      {
+        "label": "维基文库 · 李益",
+        "url": "https://zh.wikisource.org/wiki/Author:%E6%9D%8E%E7%9B%8A"
       }
     ]
   },
@@ -6549,7 +6555,7 @@
     "sources": [
       {
         "label": "人物资料 · 奥科特·比特克",
-        "url": "https://en.wikipedia.org/wiki/Okot_p%E2%80%99Bitek"
+        "url": "https://en.wikipedia.org/wiki/Okot_p'Bitek"
       }
     ],
     "chineseName": "奥科特·比特克"
@@ -13970,22 +13976,26 @@
     "years": "1960–1999",
     "summary": "本名马建国，长期在北京昌平记录田地、鸟类和节气。",
     "bio": [
-      "本名马建国，长期在北京昌平记录田地、鸟类和节气。"
+      "苇岸本名马建国，生于北京昌平。散文《大地上的事情》记下他多年来在村庄和田野里的观察，日记与随笔另结为《蔚蓝色天空的黄金》。"
     ],
     "timeline": [
       {
         "year": "1960",
-        "text": "出生。"
+        "text": "生于北京昌平。"
       },
       {
-        "year": "当代",
-        "text": "《大地上的事情》。"
+        "year": "1999",
+        "text": "病逝于北京。"
       }
     ],
     "sources": [
       {
-        "label": "人物资料 · 苇岸",
-        "url": "https://zh.wikipedia.org/wiki/%E8%8B%87%E5%B2%B8"
+        "label": "Open Library · 苇岸",
+        "url": "https://openlibrary.org/authors/OL15255656A/%E8%8B%87%E5%B2%B8"
+      },
+      {
+        "label": "WorldCat · 苇岸著作",
+        "url": "https://search.worldcat.org/search?q=au%3A%22%E8%8B%87%E5%B2%B8%22%20ti%3A%22%E5%A4%A7%E5%9C%B0%E4%B8%8A%E7%9A%84%E4%BA%8B%E6%83%85%22"
       }
     ]
   },
@@ -14540,7 +14550,7 @@
     "sources": [
       {
         "label": "人物资料 · 西西",
-        "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%A5%BF_(%E4%BD%9C%E5%AE%B6)"
+        "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%A5%BF"
       }
     ],
     "region": "香港"
@@ -15450,19 +15460,18 @@
     "years": "1914–1996",
     "summary": "河北蠡县人，长篇小说家。",
     "bio": [
-      "河北蠡县人，长篇小说家。",
-      "《红旗谱》系列以冀中平原的乡村冲突写几代农民的命运。"
+      "梁斌本名梁维周，生于河北蠡县。《红旗谱》《播火记》《烽烟图》以冀中平原为背景，写几代农民的遭遇和乡村的变迁。"
     ],
     "timeline": [
       {
         "year": "1957",
-        "text": "《红旗谱》。"
+        "text": "长篇小说《红旗谱》出版。"
       }
     ],
     "sources": [
       {
         "label": "人物资料 · 梁斌",
-        "url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E6%96%8C_(%E4%BD%9C%E5%AE%B6)"
+        "url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E6%96%8C_(1914%E5%B9%B4)"
       }
     ]
   },
@@ -16889,7 +16898,8 @@
         "url": "https://zh.wikipedia.org/wiki/G%C3%BCnter%20Grass"
       }
     ],
-    "originalName": "Günter Grass"
+    "originalName": "Günter Grass",
+    "chineseName": "君特·格拉斯"
   },
   {
     "id": "mikhail-bulgakov",
@@ -16921,7 +16931,8 @@
         "url": "https://zh.wikipedia.org/wiki/Mikhail%20Bulgakov"
       }
     ],
-    "originalName": "Михаил Булгаков"
+    "originalName": "Михаил Булгаков",
+    "chineseName": "米哈伊尔·布尔加科夫"
   },
   {
     "id": "boris-pasternak",
@@ -16929,7 +16940,7 @@
     "country": "俄国",
     "era": "二十世纪",
     "years": "1890–1960",
-    "summary": "Boris Pasternak以《日瓦戈医生》写革命年代的爱情、诗歌和个人生存。",
+    "summary": "俄国诗人、小说家和翻译家，著有诗集《生活，我的姐妹》和长篇小说《日瓦戈医生》。",
     "bio": [
       "他在诗歌、翻译和小说之间工作，日瓦戈的诗篇成为历史洪流中的私人见证。"
     ],
@@ -16944,16 +16955,17 @@
       },
       {
         "year": "1958",
-        "text": "获诺贝尔文学奖，拒绝赴瑞典领奖。"
+        "text": "获诺贝尔文学奖，在苏联当局的压力下被迫辞奖。"
       }
     ],
     "sources": [
       {
-        "label": "人物资料 · Boris Pasternak",
-        "url": "https://zh.wikipedia.org/wiki/Boris%20Pasternak"
+        "label": "人物资料 · 鲍里斯·帕斯捷尔纳克",
+        "url": "https://en.wikipedia.org/wiki/Boris_Pasternak"
       }
     ],
-    "originalName": "Борис Пастернак"
+    "originalName": "Борис Пастернак",
+    "chineseName": "鲍里斯·帕斯捷尔纳克"
   },
   {
     "id": "umberto-eco",
@@ -16986,7 +16998,8 @@
         "url": "https://zh.wikipedia.org/wiki/Umberto%20Eco"
       }
     ],
-    "originalName": "Umberto Eco"
+    "originalName": "Umberto Eco",
+    "chineseName": "翁贝托·埃科"
   },
   {
     "id": "marguerite-duras",
@@ -17015,11 +17028,12 @@
     ],
     "sources": [
       {
-        "label": "人物资料 · Marguerite Duras",
-        "url": "https://zh.wikipedia.org/wiki/Marguerite%20Duras"
+        "label": "人物资料 · 玛格丽特·杜拉斯",
+        "url": "https://en.wikipedia.org/wiki/Marguerite_Duras"
       }
     ],
-    "originalName": "Marguerite Duras"
+    "originalName": "Marguerite Duras",
+    "chineseName": "玛格丽特·杜拉斯"
   },
   {
     "id": "chinghiz-aitmatov",
@@ -17048,11 +17062,12 @@
     ],
     "sources": [
       {
-        "label": "人物资料 · Chingiz Aitmatov",
-        "url": "https://zh.wikipedia.org/wiki/Chingiz%20Aitmatov"
+        "label": "人物资料 · 钦吉斯·艾特玛托夫",
+        "url": "https://en.wikipedia.org/wiki/Chinghiz_Aitmatov"
       }
     ],
-    "originalName": "Чингиз Айтматов"
+    "originalName": "Чингиз Айтматов",
+    "chineseName": "钦吉斯·艾特玛托夫"
   },
   {
     "id": "anonymous-spanish-picaresque",
@@ -19199,8 +19214,8 @@
     ],
     "sources": [
       {
-        "label": "大英百科全书 · 埃德加·斯诺",
-        "url": "https://www.britannica.com/biography/Edgar-Snow"
+        "label": "人物资料 · 埃德加·斯诺",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Snow"
       }
     ]
   },
@@ -19227,8 +19242,8 @@
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://www.britannica.com/biography/Benjamin-Franklin"
+        "label": "人物资料 · 本杰明·富兰克林",
+        "url": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
       }
     ]
   },
@@ -19250,13 +19265,29 @@
       },
       {
         "year": "1903",
-        "text": "出版《我的一生》。"
+        "text": "出版自传《我的一生》。"
+      },
+      {
+        "year": "1904",
+        "text": "从拉德克利夫学院毕业。"
+      },
+      {
+        "year": "1933",
+        "text": "在《大西洋月刊》一月号发表散文《假如给我三天光明》。"
       }
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://www.britannica.com/biography/Helen-Keller"
+        "label": "美国盲人基金会 · 凯勒生平",
+        "url": "https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology/biography"
+      },
+      {
+        "label": "美国盲人基金会 · 凯勒年表",
+        "url": "https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology/chronology"
+      },
+      {
+        "label": "美国盲人基金会 · 《假如给我三天光明》初刊",
+        "url": "https://www.afb.org/about-afb/history/helen-keller/books-essays-speeches/senses/three-days-see-published-atlantic"
       }
     ]
   },
@@ -19283,8 +19314,8 @@
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://www.britannica.com/biography/Charles-Darwin"
+        "label": "人物资料 · 查尔斯·达尔文",
+        "url": "https://en.wikipedia.org/wiki/Charles_Darwin"
       }
     ],
     "region": "England"
@@ -19312,8 +19343,8 @@
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://www.britannica.com/biography/Frederick-Douglass"
+        "label": "人物资料 · 弗雷德里克·道格拉斯",
+        "url": "https://en.wikipedia.org/wiki/Frederick_Douglass"
       }
     ]
   },
@@ -19326,7 +19357,7 @@
     "years": "1856–1915",
     "summary": "美国教育家、演说家，领导塔斯基吉学校。",
     "bio": [
-      "华盛顿出生于奴隶制家庭，解放后曾从事体力劳动，后进入汉普顿学院学习。他在阿拉巴马州参与创办并管理一所面向非裔美国人的学校。"
+      "华盛顿生于弗吉尼亚州的种植园，幼年身为奴隶。获自由后，他做过盐场工人和矿工，后来进入汉普顿学院学习。他在阿拉巴马州主持塔斯基吉学校，倡导职业教育。"
     ],
     "timeline": [
       {
@@ -19335,13 +19366,13 @@
       },
       {
         "year": "1901",
-        "text": "出版《走出奴役》。"
+        "text": "自传《超越奴役》出版。"
       }
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://www.britannica.com/biography/Booker-T-Washington"
+        "label": "人物资料 · 布克·T. 华盛顿",
+        "url": "https://en.wikipedia.org/wiki/Booker_T._Washington"
       }
     ]
   },
@@ -19396,8 +19427,8 @@
     ],
     "sources": [
       {
-        "label": "Poetry Foundation · 玛雅·安吉洛",
-        "url": "https://www.poetryfoundation.org/poets/maya-angelou"
+        "label": "人物资料 · 玛雅·安吉洛",
+        "url": "https://en.wikipedia.org/wiki/Maya_Angelou"
       }
     ]
   },
@@ -19424,8 +19455,8 @@
     ],
     "sources": [
       {
-        "label": "Stanford Medicine · 保罗·卡拉尼什",
-        "url": "https://med.stanford.edu/news/all-news/2015/03/paul-kalanithi-neurosurgeon-and-writer-dies-at-37.html"
+        "label": "斯坦福医学院 · 保罗·卡拉尼什生平",
+        "url": "https://med.stanford.edu/news/all-news/2015/03/stanford-neurosurgeon-writer-paul-kalanithi-dies-at-37.html"
       }
     ]
   },
@@ -19452,8 +19483,8 @@
     ],
     "sources": [
       {
-        "label": "Aspen Institute · 沃尔特·艾萨克森",
-        "url": "https://www.aspeninstitute.org/our-people/walter-isaacson/"
+        "label": "人物资料 · 沃尔特·艾萨克森",
+        "url": "https://en.wikipedia.org/wiki/Walter_Isaacson"
       }
     ]
   },
@@ -19480,8 +19511,8 @@
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://www.britannica.com/biography/David-McCullough"
+        "label": "人物资料 · 戴维·麦卡洛",
+        "url": "https://en.wikipedia.org/wiki/David_McCullough"
       }
     ]
   },
@@ -19489,7 +19520,7 @@
     "id": "john-muir",
     "name": "John Muir",
     "chineseName": "约翰·穆尔",
-    "country": "United Kingdom",
+    "country": "United States",
     "era": "十九至二十世纪",
     "years": "1838–1914",
     "summary": "苏格兰裔美国自然写作者和保护运动者，长期记录美国西部的地形与森林。",
@@ -19509,10 +19540,9 @@
     "sources": [
       {
         "label": "美国国家公园管理局 · 约翰·穆尔",
-        "url": "https://www.nps.gov/articles/000/john-muir.htm"
+        "url": "https://www.nps.gov/jomu/learn/historyculture/who-was-john-muir.htm"
       }
-    ],
-    "region": "Scotland"
+    ]
   },
   {
     "id": "web-du-bois",
@@ -19537,8 +19567,8 @@
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://www.britannica.com/biography/W-E-B-Du-Bois"
+        "label": "人物资料 · W. E. B. 杜波依斯",
+        "url": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois"
       }
     ]
   },
@@ -19547,7 +19577,7 @@
     "name": "《礼记》编者",
     "country": "中国",
     "era": "先秦至西汉",
-    "years": "篇章形成与结集年代不一",
+    "years": "编者生卒年不详",
     "summary": "《礼记》由不同来历的儒家礼学篇章结集而成，西汉戴圣传本对后世影响深远。",
     "bio": [
       "全书涉及礼仪、学习、家庭与政治。篇章在先秦至汉初陆续形成，部分作品的传统作者说和实际成篇年代仍可讨论。"
@@ -19566,6 +19596,10 @@
       {
         "label": "中国哲学书电子化计划 · 礼记",
         "url": "https://ctext.org/liji/zh"
+      },
+      {
+        "label": "维基文库 · 礼记篇目",
+        "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98"
       }
     ],
     "readingList": []
@@ -19646,8 +19680,8 @@
     ],
     "sources": [
       {
-        "label": "大英百科全书 · 王阳明",
-        "url": "https://www.britannica.com/biography/Wang-Yangming"
+        "label": "人物资料 · 王守仁",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%88%E4%BB%81"
       }
     ]
   },
@@ -19793,21 +19827,41 @@
     "chineseName": "尼尔·布朗、斯图尔特·基利",
     "country": "United States",
     "era": "当代",
-    "years": "布朗与基利合著",
+    "years": "布朗 1944年生，基利 1941年生",
     "summary": "两位美国大学教师，合著《学会提问》。",
     "bio": [
-      "布朗的背景是经济学，基利的背景是心理学。该书源于他们在本科教学中对证据、假设和推理练习的整理。"
+      "布朗在鲍灵格林州立大学教授经济学，基利在该校教授心理学。两人把教室里的讨论整理成一连串追问，引导学生辨认一段论证的前提、证据和结论。"
     ],
     "timeline": [
       {
+        "year": "1941",
+        "text": "斯图尔特·基利出生。"
+      },
+      {
+        "year": "1944",
+        "text": "尼尔·布朗出生。"
+      },
+      {
         "year": "1981",
-        "text": "《学会提问》第一版出版。"
+        "text": "两人合著的《学会提问》初版。"
       }
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://en.wikipedia.org/wiki/Asking_the_Right_Questions_%28book%29"
+        "label": "Open Library · M. Neil Browne",
+        "url": "https://openlibrary.org/authors/OL392893A/M._Neil_Browne"
+      },
+      {
+        "label": "Open Library · Stuart M. Keeley",
+        "url": "https://openlibrary.org/authors/OL585082A/Stuart_M._Keeley"
+      },
+      {
+        "label": "美国国会图书馆 · 布朗姓名规范记录",
+        "url": "https://id.loc.gov/authorities/names/n82033398.json"
+      },
+      {
+        "label": "美国国会图书馆 · 基利姓名规范记录",
+        "url": "https://id.loc.gov/authorities/names/n80105684.json"
       }
     ]
   },
@@ -20117,7 +20171,7 @@
     "chineseName": "彼得·蒂尔、布莱克·马斯特斯",
     "country": "United States",
     "era": "当代",
-    "years": "蒂尔与马斯特斯合著",
+    "years": "蒂尔 1967年生，马斯特斯 1986年生",
     "summary": "美国投资人彼得·蒂尔与布莱克·马斯特斯合著《从零到一》。",
     "bio": [
       "蒂尔从事技术创业和风险投资，马斯特斯将蒂尔在斯坦福的创业课笔记整理为公开文章，后来两人合写本书。"
@@ -20125,7 +20179,7 @@
     "timeline": [
       {
         "year": "2012",
-        "text": "斯坦福创业课及笔记问世。"
+        "text": "蒂尔在斯坦福大学开设创业课，马斯特斯整理并公开课程笔记。"
       },
       {
         "year": "2014",
@@ -20134,8 +20188,16 @@
     ],
     "sources": [
       {
-        "label": "人物资料",
-        "url": "https://en.wikipedia.org/wiki/Zero_to_One"
+        "label": "人物资料 · Peter Thiel",
+        "url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+      },
+      {
+        "label": "人物资料 · Blake Masters",
+        "url": "https://en.wikipedia.org/wiki/Blake_Masters"
+      },
+      {
+        "label": "Penguin Random House · 合著者介绍",
+        "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/"
       }
     ]
   },
@@ -20296,7 +20358,7 @@
     "chineseName": "莫提默·艾德勒、查尔斯·范多伦",
     "country": "United States",
     "era": "二十世纪",
-    "years": "艾德勒与范多伦合著",
+    "years": "艾德勒 1902–2001，范多伦 1926–2019",
     "summary": "两位美国作家和教育工作者，合作修订《如何阅读一本书》。",
     "bio": [
       "艾德勒长期推动通识阅读。范多伦参与百科编辑；两人修订的版本扩展了阅读层次、书籍分类和比较阅读。"
@@ -20308,12 +20370,20 @@
       },
       {
         "year": "1972",
-        "text": "与范多伦合写的修订版出版。"
+        "text": "艾德勒和范多伦合作修订的《如何阅读一本书》出版。"
       }
     ],
     "sources": [
       {
-        "label": "人物资料",
+        "label": "人物资料 · Mortimer J. Adler",
+        "url": "https://en.wikipedia.org/wiki/Mortimer_J._Adler"
+      },
+      {
+        "label": "人物资料 · Charles Van Doren",
+        "url": "https://en.wikipedia.org/wiki/Charles_Van_Doren"
+      },
+      {
+        "label": "版本沿革 · How to Read a Book",
         "url": "https://en.wikipedia.org/wiki/How_to_Read_a_Book"
       }
     ]
