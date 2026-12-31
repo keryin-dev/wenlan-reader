@@ -1,0 +1,46 @@
+{
+  "id": "li-ji-zhong-yong",
+  "title": "中庸",
+  "authorId": "li-ji-compilers",
+  "form": "essay",
+  "subform": "哲理散文",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦至西汉",
+  "country": "中国",
+  "yearLabel": "先秦至西汉",
+  "topics": [
+    "哲思",
+    "伦理",
+    "修身"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "《礼记》中的篇章，传统多归于子思。后来朱熹将它编入四书，形成常见的分章方式。全文讨论中和、诚及人的修养。",
+  "idea": "处事难以凭一个固定分寸处理所有场合。“中和”与“诚”的讨论将判断、情感和实际行动连在一起。",
+  "reason": "读开篇“喜怒哀乐”与后文讨论博学慎思的部分，比较作者如何从内心的持守讲到学习方法。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "开篇的中与和",
+    "诚与诚之",
+    "学习、审问、慎思与笃行"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "维基文库 · 禮記/中庸",
+      "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+      "detail": "《礼记》篇本，可与朱熹《中庸章句》对照。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "外链为《礼记》篇本；所列条目是本站阅读线索。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

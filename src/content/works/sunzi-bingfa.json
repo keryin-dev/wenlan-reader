@@ -1,0 +1,51 @@
+{
+  "id": "sunzi-bingfa",
+  "title": "孙子兵法",
+  "aliases": [
+    "孙子",
+    "孙武兵法"
+  ],
+  "authorId": "sun-wu",
+  "form": "essay",
+  "subform": "兵学典籍",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "春秋",
+  "country": "中国",
+  "yearLabel": "先秦",
+  "topics": [
+    "历史",
+    "判断",
+    "哲思"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "传世十三篇讨论古代兵事的判断、代价与诸多变化条件，也保留了当时政治和经济对战争的制约。",
+  "idea": "文本屡次提醒读者估算代价、区分形势和意愿，把“不战”与减少损耗纳入判断。",
+  "reason": "当作历史思想读，可从《计》到《作战》对照作者判断形势与计算代价的方式，并讨论哪些类比适用于今天的公共决策。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "计与作战",
+    "谋攻与形势判断",
+    "地形与九地",
+    "全书十三篇的编排"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "维基文库 · 孫子兵法",
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95",
+      "detail": "维基文库传世十三篇本。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "所列阅读线索为选篇，来源页提供十三篇目录。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "li-ji",
+  "title": "礼记",
+  "authorId": "li-ji-compilers",
+  "form": "essay",
+  "subform": "礼学典籍",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦至西汉",
+  "country": "中国",
+  "yearLabel": "先秦至西汉",
+  "topics": [
+    "教育",
+    "礼俗",
+    "伦理"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "传世四十九篇涵盖冠婚丧祭、日用礼仪、学习和政事。《大学》《中庸》《学记》《礼运》等原是其篇章。",
+  "idea": "礼在这里涉及动作、关系、情感和制度，阅读不同篇章会发现这些问题并无一套单一的答案。",
+  "reason": "先从《学记》读教学关系，再读《礼运》的大同论。对照具体规则与篇中设想的社会秩序，留意两者如何衔接。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "曲礼与日常行止",
+    "礼运与大同",
+    "学记与教学",
+    "大学和中庸"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "维基文库 · 禮記",
+      "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98",
+      "detail": "据维基文库传本的四十九篇目录与原文。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "所列阅读线索为选篇，来源页提供传本目录。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

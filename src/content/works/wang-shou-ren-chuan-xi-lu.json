@@ -1,0 +1,49 @@
+{
+  "id": "wang-shou-ren-chuan-xi-lu",
+  "title": "传习录",
+  "aliases": [
+    "阳明传习录"
+  ],
+  "authorId": "wang-shou-ren",
+  "form": "essay",
+  "subform": "哲学语录",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "明",
+  "country": "中国",
+  "yearLabel": "明",
+  "topics": [
+    "哲思",
+    "修身",
+    "行动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "语录与书信收集师生关于知行、良知、读书和生活实践的争辩，经历数次增补。",
+  "idea": "许多问答把抽象的“知道”放回一件真正在做的事，要求读者检点行为、动机和习惯。",
+  "reason": "从徐爱所录知行问答读起，然后对照《答顾东桥书》，看面对不同提问者时同一判断如何展开。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "上卷 · 徐爱等所录问答",
+    "中卷 · 书信与辨析",
+    "下卷 · 晚期讲学记录"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "维基文库 · 傳習錄",
+      "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84",
+      "detail": "维基文库上、中、下卷传本。"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "所列阅读线索对应三卷，来源页提供原书目录。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}

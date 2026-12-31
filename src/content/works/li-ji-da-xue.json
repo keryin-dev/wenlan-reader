@@ -1,0 +1,50 @@
+{
+  "id": "li-ji-da-xue",
+  "title": "大学",
+  "authorId": "li-ji-compilers",
+  "form": "essay",
+  "subform": "修身论著",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "先秦至西汉",
+  "country": "中国",
+  "yearLabel": "先秦至西汉",
+  "topics": [
+    "修身",
+    "学习",
+    "政治"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "《礼记》传本中的一篇，由明明德、亲民与止于至善说起，推展到格物、致知、诚意、正心、修身、齐家与治理。",
+  "idea": "作品把个人判断、行事习惯与公共责任放在同一序列中，同时反复以日常关系检验这些抽象名目。",
+  "reason": "先读篇首，再读诚意和齐家的段落，体会“慎独”怎样落到一个人在无人旁观时所作的选择。用《大学章句》对照，还可以看到传本和后世次序的差别。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "开篇与三纲领",
+    "格物、致知与诚意",
+    "由修身到齐家与治理"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "维基文库 · 禮記/大學",
+      "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+      "detail": "《礼记》篇本，可与朱熹《大学章句》对照。"
+    },
+    {
+      "label": "中国哲学书电子化计划 · 大学",
+      "url": "https://ctext.org/liji/da-xue/zh"
+    }
+  ],
+  "edition": {
+    "type": "partial",
+    "scope": "外链为《礼记》篇本；所列条目是本站阅读线索。"
+  },
+  "rights": {
+    "text": "本站编写导读。在线原文从所列底本载入，版本与使用条件见来源页。"
+  }
+}
