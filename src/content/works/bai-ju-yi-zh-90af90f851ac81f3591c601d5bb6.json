@@ -3,37 +3,36 @@
   "title": "邯郸冬至夜思家",
   "authorId": "bai-ju-yi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "思乡",
+    "旅夜"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "白居易在《邯郸冬至夜思家》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《邯郸冬至夜思家》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《邯郸冬至夜思家》的叙述视角、结构节奏和具体意象入手，可以看见白居易写作中不同于代表作的另一条线索。",
+  "summary": "冬至独坐驿舍，想象家人正说起自己。",
+  "idea": "思念在两地同时生出。",
+  "reason": "从灯下孤影读到故乡围坐。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "客舍",
+    "抱膝",
+    "夜话"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 邯郸冬至夜思家",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%82%AF%E9%83%B8%E5%86%AC%E8%87%B3%E5%A4%9C%E6%80%9D%E5%AE%B6%22+au%3A%22%E7%99%BD%E5%B1%85%E6%98%93%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 白居易集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BD%E5%B1%85%E6%98%93%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

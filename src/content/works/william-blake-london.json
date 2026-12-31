@@ -1,44 +1,44 @@
 {
   "id": "william-blake-london",
-  "title": "London（伦敦）",
+  "title": "London",
   "authorId": "william-blake",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "城市",
+    "贫困"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Blake在《London（伦敦）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《London（伦敦）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《London（伦敦）》的叙述视角、结构节奏和具体意象入手，可以看见William Blake写作中不同于代表作的另一条线索。",
+  "summary": "行人沿伦敦街巷和河岸听见儿童、士兵与女子的声音。",
+  "idea": "城市制度的束缚也刻进人的意识。",
+  "reason": "试把听到的每一种声音标在它所指向的建筑旁。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "街巷",
+    "教堂",
+    "宫墙"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · London（伦敦）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22London%EF%BC%88%E4%BC%A6%E6%95%A6%EF%BC%89%22+au%3A%22William%20Blake%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Songs of Innocence and of Experience",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Songs+of+Innocence+and+of+Experience%22+au%3A%22William+Blake%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "伦敦"
 }

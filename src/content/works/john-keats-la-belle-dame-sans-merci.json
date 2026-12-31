@@ -1,44 +1,44 @@
 {
   "id": "john-keats-la-belle-dame-sans-merci",
-  "title": "La Belle Dame sans Merci（无情的美人）",
+  "title": "La Belle Dame sans Merci",
   "authorId": "john-keats",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "叙事诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "梦境",
+    "失落"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "John Keats在《La Belle Dame sans Merci（无情的美人）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《La Belle Dame sans Merci（无情的美人）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《La Belle Dame sans Merci（无情的美人）》的叙述视角、结构节奏和具体意象入手，可以看见John Keats写作中不同于代表作的另一条线索。",
+  "summary": "骑士讲述与神秘女子相遇、入梦和独醒的经历。",
+  "idea": "诱惑的甜美与荒原的枯寂彼此映照。",
+  "reason": "回到开篇，辨认骑士为何仍停在原地。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "湖畔",
+    "仙女",
+    "梦警"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · La Belle Dame sans Merci（无情的美人）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22La%20Belle%20Dame%20sans%20Merci%EF%BC%88%E6%97%A0%E6%83%85%E7%9A%84%E7%BE%8E%E4%BA%BA%EF%BC%89%22+au%3A%22John%20Keats%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · John Keats · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22John+Keats%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "无情的美人"
 }

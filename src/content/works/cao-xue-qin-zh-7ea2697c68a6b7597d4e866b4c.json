@@ -2,38 +2,37 @@
   "id": "cao-xue-qin-zh-7ea2697c68a6b7597d4e866b4c",
   "title": "红楼梦·好了歌",
   "authorId": "cao-xue-qin",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "poetry",
+  "subform": "诗歌",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "清",
   "country": "中国",
   "yearLabel": "清",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "讽刺",
+    "人生"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "曹雪芹在《红楼梦·好了歌》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《红楼梦·好了歌》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《红楼梦·好了歌》的叙述视角、结构节奏和具体意象入手，可以看见曹雪芹写作中不同于代表作的另一条线索。",
+  "summary": "跛足道人唱出世人对功名金银和亲眷的执念。",
+  "idea": "人以为能长守的东西终将散去。",
+  "reason": "好与了在甄士隐的解注中另有回响。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "功名",
+    "金银",
+    "亲眷"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 红楼梦·好了歌",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E5%A5%BD%E4%BA%86%E6%AD%8C%22+au%3A%22%E6%9B%B9%E9%9B%AA%E8%8A%B9%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 红楼梦",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BA%A2%E6%A5%BC%E6%A2%A6%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

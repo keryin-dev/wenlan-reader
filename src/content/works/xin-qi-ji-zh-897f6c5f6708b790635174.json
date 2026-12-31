@@ -3,37 +3,36 @@
   "title": "西江月·遣兴",
   "authorId": "xin-qi-ji",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "词",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "南宋",
   "country": "中国",
   "yearLabel": "南宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "饮酒",
+    "幽默"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "辛弃疾在《西江月·遣兴》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《西江月·遣兴》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《西江月·遣兴》的叙述视角、结构节奏和具体意象入手，可以看见辛弃疾写作中不同于代表作的另一条线索。",
+  "summary": "词人醉后读书，又与松树争辩是否需要搀扶。",
+  "idea": "逞强的醉态藏着对古人和自身的怀疑。",
+  "reason": "最后是谁先动了一下？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "读书",
+    "问松",
+    "推松"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 西江月·遣兴",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%A5%BF%E6%B1%9F%E6%9C%88%C2%B7%E9%81%A3%E5%85%B4%22+au%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 辛弃疾全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

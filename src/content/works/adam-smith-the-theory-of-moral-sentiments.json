@@ -1,44 +1,44 @@
 {
   "id": "adam-smith-the-theory-of-moral-sentiments",
-  "title": "The Theory of Moral Sentiments（道德情操论）",
+  "title": "The Theory of Moral Sentiments",
   "authorId": "adam-smith",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "哲学论著",
   "language": "en",
   "originalLanguage": "en",
   "era": "Scottish Enlightenment",
   "country": "United Kingdom",
   "yearLabel": "Scottish Enlightenment",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "伦理",
+    "判断"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Adam Smith在《The Theory of Moral Sentiments（道德情操论）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Theory of Moral Sentiments（道德情操论）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Theory of Moral Sentiments（道德情操论）》的叙述视角、结构节奏和具体意象入手，可以看见Adam Smith写作中不同于代表作的另一条线索。",
+  "summary": "斯密从旁观悲喜谈到审视自己。",
+  "idea": "道德判断有赖于公正的旁观者。",
+  "reason": "同情与赞许在哪些例子里分开？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "同情",
+    "合宜",
+    "自制"
   ],
-  "catalogReason": "reference",
+  "catalogReason": "book",
   "sources": [
     {
-      "label": "WorldCat · The Theory of Moral Sentiments（道德情操论）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Theory%20of%20Moral%20Sentiments%EF%BC%88%E9%81%93%E5%BE%B7%E6%83%85%E6%93%8D%E8%AE%BA%EF%BC%89%22+au%3A%22Adam%20Smith%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Theory of Moral Sentiments",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Theory+of+Moral+Sentiments%22+au%3A%22Adam+Smith%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "道德情操论"
 }

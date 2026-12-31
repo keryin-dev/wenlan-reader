@@ -1,6 +1,6 @@
 {
   "id": "dickens-nicholas-nickleby",
-  "title": "Nicholas Nickleby（尼古拉斯·尼克贝）",
+  "title": "Nicholas Nickleby",
   "authorId": "dickens",
   "form": "novel",
   "subform": "长篇小说",
@@ -10,35 +10,34 @@
   "country": "United Kingdom",
   "yearLabel": "维多利亚时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "教育",
+    "贫困"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Charles Dickens在《Nicholas Nickleby（尼古拉斯·尼克贝）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Nicholas Nickleby（尼古拉斯·尼克贝）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Nicholas Nickleby（尼古拉斯·尼克贝）》的叙述视角、结构节奏和具体意象入手，可以看见Charles Dickens写作中不同于代表作的另一条线索。",
+  "summary": "父死家贫，尼古拉斯赴寄宿学校任职并保护受虐学生。",
+  "idea": "经济依附让亲族和校长有机可乘。",
+  "reason": "看戏班怎样给落难青年另一种家。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "学校",
+    "出走",
+    "戏班"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Nicholas Nickleby（尼古拉斯·尼克贝）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Nicholas%20Nickleby%EF%BC%88%E5%B0%BC%E5%8F%A4%E6%8B%89%E6%96%AF%C2%B7%E5%B0%BC%E5%85%8B%E8%B4%9D%EF%BC%89%22+au%3A%22Charles%20Dickens%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Nicholas Nickleby",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Nicholas+Nickleby%22+au%3A%22Charles+Dickens%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "尼古拉斯·尼克贝"
 }

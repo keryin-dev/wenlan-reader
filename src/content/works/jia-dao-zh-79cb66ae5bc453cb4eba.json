@@ -3,37 +3,36 @@
   "title": "秋暮寄友人",
   "authorId": "jia-dao",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "秋日",
+    "友情"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "贾岛在《秋暮寄友人》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《秋暮寄友人》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《秋暮寄友人》的叙述视角、结构节奏和具体意象入手，可以看见贾岛写作中不同于代表作的另一条线索。",
+  "summary": "暮色里霜风压低树叶，远日沉到峰西，诗人想起与友人夜谈白阁的往事。",
+  "idea": "向往山居的人至今漂泊无家，辜负了当年的心愿。",
+  "reason": "从一日将尽读到十年已过，末联把秋暮拉成一段人生。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "关河",
+    "寒日",
+    "白阁"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 秋暮寄友人",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A7%8B%E6%9A%AE%E5%AF%84%E5%8F%8B%E4%BA%BA%22+au%3A%22%E8%B4%BE%E5%B2%9B%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "维基文库 · 《全唐诗》卷五百七十三",
+      "url": "https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E8%A9%A9/%E5%8D%B7573%23%E7%A7%8B%E6%9A%AE%E5%AF%84%E5%8F%8B%E4%BA%BA",
+      "detail": "贾岛《秋暮寄友人》，起句为“寥落关河暮”。",
       "type": "reference"
     }
   ],

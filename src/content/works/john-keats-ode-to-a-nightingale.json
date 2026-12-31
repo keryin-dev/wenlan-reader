@@ -1,44 +1,44 @@
 {
   "id": "john-keats-ode-to-a-nightingale",
-  "title": "Ode to a Nightingale（夜莺颂）",
+  "title": "Ode to a Nightingale",
   "authorId": "john-keats",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "颂诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "音乐",
+    "死亡"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "John Keats在《Ode to a Nightingale（夜莺颂）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Ode to a Nightingale（夜莺颂）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Ode to a Nightingale（夜莺颂）》的叙述视角、结构节奏和具体意象入手，可以看见John Keats写作中不同于代表作的另一条线索。",
+  "summary": "夜莺歌声引人离开病痛世界，最终消失在远处。",
+  "idea": "想象能短暂越过生命的限制。",
+  "reason": "顺着歌声找出诗人何时又意识到自己。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "林荫",
+    "飞翔",
+    "梦醒"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Ode to a Nightingale（夜莺颂）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Ode%20to%20a%20Nightingale%EF%BC%88%E5%A4%9C%E8%8E%BA%E9%A2%82%EF%BC%89%22+au%3A%22John%20Keats%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · John Keats · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22John+Keats%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "夜莺颂"
 }

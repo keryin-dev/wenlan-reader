@@ -3,37 +3,36 @@
   "title": "岁暮归南山",
   "authorId": "meng-hao-ran",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "归隐",
+    "失落"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "孟浩然在《岁暮归南山》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《岁暮归南山》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《岁暮归南山》的叙述视角、结构节奏和具体意象入手，可以看见孟浩然写作中不同于代表作的另一条线索。",
+  "summary": "岁末回南山，诗人反思求仕失意与衰病。",
+  "idea": "退隐的决定并未平息求用的心情。",
+  "reason": "看自责与怨意如何同处一联。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "北阙",
+    "白发",
+    "松月"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 岁暮归南山",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B2%81%E6%9A%AE%E5%BD%92%E5%8D%97%E5%B1%B1%22+au%3A%22%E5%AD%9F%E6%B5%A9%E7%84%B6%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

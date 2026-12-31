@@ -27,6 +27,7 @@ export const languageLabels = {
   it: '意大利语',
   ja: '日语',
   ko: '韩语',
+  la: '拉丁语',
   lt: '立陶宛语',
   lv: '拉脱维亚语',
   nl: '荷兰语',

@@ -3,37 +3,36 @@
   "title": "终南山",
   "authorId": "wang-wei",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "山水",
+    "行旅"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "王维在《终南山》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《终南山》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《终南山》的叙述视角、结构节奏和具体意象入手，可以看见王维写作中不同于代表作的另一条线索。",
+  "summary": "远望终南连天，入山后云气不断开合。",
+  "idea": "脚步移动使同一座山呈现多种尺度。",
+  "reason": "最后隔水问路的一声把大山拉回人间。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "远峰",
+    "白云",
+    "樵夫"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 终南山",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BB%88%E5%8D%97%E5%B1%B1%22+au%3A%22%E7%8E%8B%E7%BB%B4%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 王维集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%8E%8B%E7%BB%B4%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

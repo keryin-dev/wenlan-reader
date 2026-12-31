@@ -2,38 +2,37 @@
   "id": "luo-bin-wang-zh-900190d15c115e9c51658fbd51718d4b4fa05ba28fdc4ece620e",
   "title": "送郑少府入辽共赋侠客远从戎",
   "authorId": "luo-bin-wang",
-  "form": "essay",
-  "subform": "思想随笔",
+  "form": "poetry",
+  "subform": "五言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "送别",
+    "侠义"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "骆宾王在《送郑少府入辽共赋侠客远从戎》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《送郑少府入辽共赋侠客远从戎》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《送郑少府入辽共赋侠客远从戎》的叙述视角、结构节奏和具体意象入手，可以看见骆宾王写作中不同于代表作的另一条线索。",
+  "summary": "送郑少府远赴辽地，借侠客典故写投军气概。",
+  "idea": "私人意气在边事中转为报国之志。",
+  "reason": "对照少年游侠与军前立功两种身份。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "燕赵",
+    "从军",
+    "功名"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 送郑少府入辽共赋侠客远从戎",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%80%81%E9%83%91%E5%B0%91%E5%BA%9C%E5%85%A5%E8%BE%BD%E5%85%B1%E8%B5%8B%E4%BE%A0%E5%AE%A2%E8%BF%9C%E4%BB%8E%E6%88%8E%22+au%3A%22%E9%AA%86%E5%AE%BE%E7%8E%8B%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

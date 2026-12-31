@@ -3,37 +3,36 @@
   "title": "题宣州开元寺水阁阁下宛溪夹溪居人",
   "authorId": "du-mu",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "怀古",
+    "秋日"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "杜牧在《题宣州开元寺水阁阁下宛溪夹溪居人》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《题宣州开元寺水阁阁下宛溪夹溪居人》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《题宣州开元寺水阁阁下宛溪夹溪居人》的叙述视角、结构节奏和具体意象入手，可以看见杜牧写作中不同于代表作的另一条线索。",
+  "summary": "水阁俯临宛溪，六朝遗迹与人家灯火同在。",
+  "idea": "人间朝暮延续着已散尽的繁华。",
+  "reason": "读出雨中千家与夕阳一笛的疏密。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "六朝",
+    "暮雨",
+    "笛声"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 题宣州开元寺水阁阁下宛溪夹溪居人",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A2%98%E5%AE%A3%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA%E6%B0%B4%E9%98%81%E9%98%81%E4%B8%8B%E5%AE%9B%E6%BA%AA%E5%A4%B9%E6%BA%AA%E5%B1%85%E4%BA%BA%22+au%3A%22%E6%9D%9C%E7%89%A7%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 樊川文集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%A8%8A%E5%B7%9D%E6%96%87%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

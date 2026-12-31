@@ -1,44 +1,44 @@
 {
   "id": "walt-whitman-i-hear-america-singing",
-  "title": "I Hear America Singing（我听见美国在歌唱）",
+  "title": "I Hear America Singing",
   "authorId": "walt-whitman",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "19th century",
   "country": "United States",
   "yearLabel": "19th century",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "劳动",
+    "音乐"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Walt Whitman在《I Hear America Singing（我听见美国在歌唱）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《I Hear America Singing（我听见美国在歌唱）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《I Hear America Singing（我听见美国在歌唱）》的叙述视角、结构节奏和具体意象入手，可以看见Walt Whitman写作中不同于代表作的另一条线索。",
+  "summary": "木匠、船工和缝衣者各唱自己的歌。",
+  "idea": "共同的声音由不同劳动节奏组成。",
+  "reason": "逐项读职业与动作怎样配对。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "工具",
+    "歌声",
+    "夜聚"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · I Hear America Singing（我听见美国在歌唱）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22I%20Hear%20America%20Singing%EF%BC%88%E6%88%91%E5%90%AC%E8%A7%81%E7%BE%8E%E5%9B%BD%E5%9C%A8%E6%AD%8C%E5%94%B1%EF%BC%89%22+au%3A%22Walt%20Whitman%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Leaves of Grass",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Leaves+of+Grass%22+au%3A%22Walt+Whitman%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "我听见美国在歌唱"
 }

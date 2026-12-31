@@ -3,37 +3,36 @@
   "title": "清平乐·独宿博山王氏庵",
   "authorId": "xin-qi-ji",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "词",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "南宋",
   "country": "中国",
   "yearLabel": "南宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "旅夜",
+    "回忆"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "辛弃疾在《清平乐·独宿博山王氏庵》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《清平乐·独宿博山王氏庵》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《清平乐·独宿博山王氏庵》的叙述视角、结构节奏和具体意象入手，可以看见辛弃疾写作中不同于代表作的另一条线索。",
+  "summary": "独宿破庵，饥鼠蝙蝠出没，松声送入旧梦。",
+  "idea": "半生奔波在荒凉一夜中涌回耳边。",
+  "reason": "从屋里窸窣小响读到窗外万壑声。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "饥鼠",
+    "破窗",
+    "松风"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 清平乐·独宿博山王氏庵",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B8%85%E5%B9%B3%E4%B9%90%C2%B7%E7%8B%AC%E5%AE%BF%E5%8D%9A%E5%B1%B1%E7%8E%8B%E6%B0%8F%E5%BA%B5%22+au%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 辛弃疾全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

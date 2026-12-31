@@ -3,37 +3,36 @@
   "title": "营州歌",
   "authorId": "gao-shi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "饮酒",
+    "人物"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "高适在《营州歌》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《营州歌》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《营州歌》的叙述视角、结构节奏和具体意象入手，可以看见高适写作中不同于代表作的另一条线索。",
+  "summary": "营州少年披裘出猎，饮酒骑马如常。",
+  "idea": "短短几笔写出边地少年的豪健。",
+  "reason": "最后报出年龄，前面的动作更显惊人。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "狐裘",
+    "猎骑",
+    "少年"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 营州歌",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%90%A5%E5%B7%9E%E6%AD%8C%22+au%3A%22%E9%AB%98%E9%80%82%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

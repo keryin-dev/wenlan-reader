@@ -1,44 +1,43 @@
 {
   "id": "jane-austen-lady-susan",
-  "title": "Lady Susan（苏珊夫人）",
+  "title": "Lady Susan",
   "authorId": "jane-austen",
   "form": "novel",
-  "subform": "长篇小说",
+  "subform": "书信体小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "Regency era",
   "country": "United Kingdom",
   "yearLabel": "Regency era",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "婚姻",
+    "讽刺"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Jane Austen在《Lady Susan（苏珊夫人）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Lady Susan（苏珊夫人）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Lady Susan（苏珊夫人）》的叙述视角、结构节奏和具体意象入手，可以看见Jane Austen写作中不同于代表作的另一条线索。",
+  "summary": "苏珊夫人周旋于亲友之间，替自己和女儿安排婚事。",
+  "idea": "信件暴露了得体言辞背后的盘算。",
+  "reason": "把同一件事写给不同收信人的版本对读。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "到访",
+    "求婚",
+    "揭露"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Lady Susan（苏珊夫人）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Lady%20Susan%EF%BC%88%E8%8B%8F%E7%8F%8A%E5%A4%AB%E4%BA%BA%EF%BC%89%22+au%3A%22Jane%20Austen%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Lady Susan",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Lady+Susan%22+au%3A%22Jane+Austen%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "苏珊夫人"
 }

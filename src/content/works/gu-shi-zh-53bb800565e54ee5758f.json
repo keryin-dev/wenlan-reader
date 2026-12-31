@@ -3,37 +3,36 @@
   "title": "去者日以疏",
   "authorId": "gu-shi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言古诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "东汉",
   "country": "中国",
   "yearLabel": "东汉",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "死亡",
+    "思乡"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "古诗十九首·佚名在《去者日以疏》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《去者日以疏》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《去者日以疏》的叙述视角、结构节奏和具体意象入手，可以看见古诗十九首·佚名写作中不同于代表作的另一条线索。",
+  "summary": "出城见古墓被犁成田，松柏被砍作柴。",
+  "idea": "死者的遗迹也会消失，生者因此更想还乡。",
+  "reason": "从墓地的改变读到末尾被阻的归程。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "古墓",
+    "薪柴",
+    "故里"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 去者日以疏",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8E%BB%E8%80%85%E6%97%A5%E4%BB%A5%E7%96%8F%22+au%3A%22%E5%8F%A4%E8%AF%97%E5%8D%81%E4%B9%9D%E9%A6%96%C2%B7%E4%BD%9A%E5%90%8D%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 古诗十九首",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8F%A4%E8%AF%97%E5%8D%81%E4%B9%9D%E9%A6%96%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

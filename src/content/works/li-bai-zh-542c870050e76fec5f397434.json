@@ -3,37 +3,36 @@
   "title": "听蜀僧濬弹琴",
   "authorId": "li-bai",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "音乐",
+    "山林"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "李白在《听蜀僧濬弹琴》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《听蜀僧濬弹琴》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《听蜀僧濬弹琴》的叙述视角、结构节奏和具体意象入手，可以看见李白写作中不同于代表作的另一条线索。",
+  "summary": "蜀僧挥手弹琴，听者恍如置身万壑松间。",
+  "idea": "琴声使人忘记山色已晚。",
+  "reason": "分清哪些声响出自琴弦，哪些来自想象。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "松涛",
+    "流水",
+    "暮钟"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 听蜀僧濬弹琴",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%90%AC%E8%9C%80%E5%83%A7%E6%BF%AC%E5%BC%B9%E7%90%B4%22+au%3A%22%E6%9D%8E%E7%99%BD%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 李太白全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9D%8E%E5%A4%AA%E7%99%BD%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

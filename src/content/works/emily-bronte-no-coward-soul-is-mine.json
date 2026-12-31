@@ -1,44 +1,44 @@
 {
   "id": "emily-bronte-no-coward-soul-is-mine",
-  "title": "No Coward Soul Is Mine（我没有怯懦的灵魂）",
+  "title": "No Coward Soul Is Mine",
   "authorId": "emily-bronte",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "poetry",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "维多利亚时期",
   "country": "United Kingdom",
   "yearLabel": "维多利亚时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "信仰",
+    "永恒"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Emily Brontë在《No Coward Soul Is Mine（我没有怯懦的灵魂）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《No Coward Soul Is Mine（我没有怯懦的灵魂）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《No Coward Soul Is Mine（我没有怯懦的灵魂）》的叙述视角、结构节奏和具体意象入手，可以看见Emily Brontë写作中不同于代表作的另一条线索。",
+  "summary": "抒情者在变动的世界里向永生的力量倾诉。",
+  "idea": "内在信念使死亡失去最后裁决权。",
+  "reason": "寻找从个人勇气走向宇宙万物的转折。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "灵魂",
+    "信念",
+    "永生"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · No Coward Soul Is Mine（我没有怯懦的灵魂）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22No%20Coward%20Soul%20Is%20Mine%EF%BC%88%E6%88%91%E6%B2%A1%E6%9C%89%E6%80%AF%E6%87%A6%E7%9A%84%E7%81%B5%E9%AD%82%EF%BC%89%22+au%3A%22Emily%20Bront%C3%AB%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Emily Brontë · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22Emily+Bront%C3%AB%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "我没有怯懦的灵魂"
 }

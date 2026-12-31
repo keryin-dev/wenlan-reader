@@ -3,37 +3,36 @@
   "title": "陇头歌辞",
   "authorId": "bei-chao",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "乐府",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "南北朝",
   "country": "中国",
   "yearLabel": "南北朝",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "寒江",
+    "思乡"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "北朝民歌·佚名在《陇头歌辞》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《陇头歌辞》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《陇头歌辞》的叙述视角、结构节奏和具体意象入手，可以看见北朝民歌·佚名写作中不同于代表作的另一条线索。",
+  "summary": "陇头水流四下，行人夜宿高寒之地。",
+  "idea": "流水无定犹如游子漂泊。",
+  "reason": "三段里水与人的去向相互映照。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "流水",
+    "寒夜",
+    "秦川"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 陇头歌辞",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%99%87%E5%A4%B4%E6%AD%8C%E8%BE%9E%22+au%3A%22%E5%8C%97%E6%9C%9D%E6%B0%91%E6%AD%8C%C2%B7%E4%BD%9A%E5%90%8D%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 乐府诗集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B9%90%E5%BA%9C%E8%AF%97%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

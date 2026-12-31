@@ -3,37 +3,36 @@
   "title": "金陵酒肆留别",
   "authorId": "li-bai",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言古诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "送别",
+    "饮酒"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "李白在《金陵酒肆留别》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《金陵酒肆留别》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《金陵酒肆留别》的叙述视角、结构节奏和具体意象入手，可以看见李白写作中不同于代表作的另一条线索。",
+  "summary": "柳絮飞入酒肆，金陵少年相送劝酒。",
+  "idea": "临行者借江水丈量离情。",
+  "reason": "留意要走与留下的人如何共饮。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "柳花",
+    "压酒",
+    "东流水"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 金陵酒肆留别",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%87%91%E9%99%B5%E9%85%92%E8%82%86%E7%95%99%E5%88%AB%22+au%3A%22%E6%9D%8E%E7%99%BD%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 李太白全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9D%8E%E5%A4%AA%E7%99%BD%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

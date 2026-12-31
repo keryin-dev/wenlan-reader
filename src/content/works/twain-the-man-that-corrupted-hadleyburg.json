@@ -1,44 +1,44 @@
 {
   "id": "twain-the-man-that-corrupted-hadleyburg",
-  "title": "The Man That Corrupted Hadleyburg（败坏了赫德莱堡的人）",
+  "title": "The Man That Corrupted Hadleyburg",
   "authorId": "twain",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "中篇小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九世纪",
   "country": "United States",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "讽刺",
+    "财富"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Mark Twain在《The Man That Corrupted Hadleyburg（败坏了赫德莱堡的人）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Man That Corrupted Hadleyburg（败坏了赫德莱堡的人）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Man That Corrupted Hadleyburg（败坏了赫德莱堡的人）》的叙述视角、结构节奏和具体意象入手，可以看见Mark Twain写作中不同于代表作的另一条线索。",
+  "summary": "陌生人留下金袋和认领条件，考验以诚实自豪的小镇。",
+  "idea": "未经诱惑的美德很难经得住公开竞逐。",
+  "reason": "留意一段相同的答词为何会有许多主人。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "金袋",
+    "密信",
+    "集会"
   ],
-  "catalogReason": "reference",
+  "catalogReason": "novella",
   "sources": [
     {
-      "label": "WorldCat · The Man That Corrupted Hadleyburg（败坏了赫德莱堡的人）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Man%20That%20Corrupted%20Hadleyburg%EF%BC%88%E8%B4%A5%E5%9D%8F%E4%BA%86%E8%B5%AB%E5%BE%B7%E8%8E%B1%E5%A0%A1%E7%9A%84%E4%BA%BA%EF%BC%89%22+au%3A%22Mark%20Twain%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Man That Corrupted Hadleyburg",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Man+That+Corrupted+Hadleyburg%22+au%3A%22Mark+Twain%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "败坏了赫德莱堡的人"
 }

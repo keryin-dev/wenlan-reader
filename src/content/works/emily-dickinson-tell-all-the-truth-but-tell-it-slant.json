@@ -1,44 +1,44 @@
 {
   "id": "emily-dickinson-tell-all-the-truth-but-tell-it-slant",
-  "title": "Tell all the truth but tell it slant（说出全部真相，却要迂回）",
+  "title": "Tell all the truth but tell it slant",
   "authorId": "emily-dickinson",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "哲理诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "19th century",
   "country": "United States",
   "yearLabel": "19th century",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "真理",
+    "修辞"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Emily Dickinson在《Tell all the truth but tell it slant（说出全部真相，却要迂回）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Tell all the truth but tell it slant（说出全部真相，却要迂回）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Tell all the truth but tell it slant（说出全部真相，却要迂回）》的叙述视角、结构节奏和具体意象入手，可以看见Emily Dickinson写作中不同于代表作的另一条线索。",
+  "summary": "诗人借闪电和孩子说明讲述真相的方式。",
+  "idea": "理解需要眼睛逐渐适应强光。",
+  "reason": "留意诗本身怎样绕道比喻抵达结论。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "迂回",
+    "闪电",
+    "适应"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Tell all the truth but tell it slant（说出全部真相，却要迂回）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Tell%20all%20the%20truth%20but%20tell%20it%20slant%EF%BC%88%E8%AF%B4%E5%87%BA%E5%85%A8%E9%83%A8%E7%9C%9F%E7%9B%B8%EF%BC%8C%E5%8D%B4%E8%A6%81%E8%BF%82%E5%9B%9E%EF%BC%89%22+au%3A%22Emily%20Dickinson%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Emily Dickinson · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22Emily+Dickinson%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "说出全部真相，却要迂回"
 }

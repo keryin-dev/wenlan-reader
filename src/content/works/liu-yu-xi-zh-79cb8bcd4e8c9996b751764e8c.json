@@ -3,37 +3,36 @@
   "title": "秋词二首·其二",
   "authorId": "liu-yu-xi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "秋日",
+    "登高"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "刘禹锡在《秋词二首·其二》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《秋词二首·其二》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《秋词二首·其二》的叙述视角、结构节奏和具体意象入手，可以看见刘禹锡写作中不同于代表作的另一条线索。",
+  "summary": "山明水净，霜叶有红有黄，诗人邀人登楼。",
+  "idea": "清寒可以使心境澄澈。",
+  "reason": "末句的春色为何反而令人沉醉不醒？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "霜树",
+    "高楼",
+    "春色"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 秋词二首·其二",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%A7%8B%E8%AF%8D%E4%BA%8C%E9%A6%96%C2%B7%E5%85%B6%E4%BA%8C%22+au%3A%22%E5%88%98%E7%A6%B9%E9%94%A1%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 刘禹锡集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%88%98%E7%A6%B9%E9%94%A1%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

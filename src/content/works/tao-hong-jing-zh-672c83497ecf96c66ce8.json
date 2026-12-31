@@ -3,37 +3,36 @@
   "title": "本草经集注",
   "authorId": "tao-hong-jing",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "医学著作",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "南朝梁",
   "country": "中国",
   "yearLabel": "南朝梁",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "医学",
+    "自然"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "陶弘景在《本草经集注》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《本草经集注》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《本草经集注》的叙述视角、结构节奏和具体意象入手，可以看见陶弘景写作中不同于代表作的另一条线索。",
+  "summary": "陶弘景汇辑早期本草，分门记述药物产地与形态。",
+  "idea": "分类和校注让异代药物知识可以相互参照。",
+  "reason": "阅读辑本时分清经文、别录与注文。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "分类",
+    "产地",
+    "注文"
   ],
-  "catalogReason": "reference",
+  "catalogReason": "book",
   "sources": [
     {
       "label": "WorldCat · 本草经集注",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9C%AC%E8%8D%89%E7%BB%8F%E9%9B%86%E6%B3%A8%22+au%3A%22%E9%99%B6%E5%BC%98%E6%99%AF%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9C%AC%E8%8D%89%E7%BB%8F%E9%9B%86%E6%B3%A8%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],

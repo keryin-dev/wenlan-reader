@@ -3,37 +3,36 @@
   "title": "遣怀",
   "authorId": "du-mu",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "饮酒",
+    "回忆"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "杜牧在《遣怀》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《遣怀》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《遣怀》的叙述视角、结构节奏和具体意象入手，可以看见杜牧写作中不同于代表作的另一条线索。",
+  "summary": "诗人回顾扬州酒楼岁月和身后薄名。",
+  "idea": "十年欢游在梦醒时只剩自嘲。",
+  "reason": "算一算十年与一觉的落差。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "载酒",
+    "旧梦",
+    "薄名"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 遣怀",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%81%A3%E6%80%80%22+au%3A%22%E6%9D%9C%E7%89%A7%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 樊川文集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%A8%8A%E5%B7%9D%E6%96%87%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

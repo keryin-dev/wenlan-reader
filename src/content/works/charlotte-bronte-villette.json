@@ -1,6 +1,6 @@
 {
   "id": "charlotte-bronte-villette",
-  "title": "Villette（维莱特）",
+  "title": "Villette",
   "authorId": "charlotte-bronte",
   "form": "novel",
   "subform": "长篇小说",
@@ -10,35 +10,34 @@
   "country": "United Kingdom",
   "yearLabel": "维多利亚时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "孤独",
+    "身份"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Charlotte Brontë在《Villette（维莱特）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Villette（维莱特）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Villette（维莱特）》的叙述视角、结构节奏和具体意象入手，可以看见Charlotte Brontë写作中不同于代表作的另一条线索。",
+  "summary": "露西独赴异乡，在女校任教并守住心事。",
+  "idea": "第一人称叙述也可以刻意隐瞒。",
+  "reason": "追踪她何时认出熟人，又何时告诉读者。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "女校",
+    "幽灵",
+    "海上风暴"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Villette（维莱特）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Villette%EF%BC%88%E7%BB%B4%E8%8E%B1%E7%89%B9%EF%BC%89%22+au%3A%22Charlotte%20Bront%C3%AB%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Villette",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Villette%22+au%3A%22Charlotte+Bront%C3%AB%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "维莱特"
 }

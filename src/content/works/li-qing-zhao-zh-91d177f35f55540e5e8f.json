@@ -2,38 +2,37 @@
   "id": "li-qing-zhao-zh-91d177f35f55540e5e8f",
   "title": "金石录后序",
   "authorId": "li-qing-zhao",
-  "form": "poetry",
-  "subform": "诗集",
+  "form": "essay",
+  "subform": "书序",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋—南宋",
   "country": "中国",
   "yearLabel": "北宋—南宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "家庭",
+    "战乱"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "李清照在《金石录后序》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《金石录后序》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《金石录后序》的叙述视角、结构节奏和具体意象入手，可以看见李清照写作中不同于代表作的另一条线索。",
+  "summary": "李清照追述与赵明诚搜集金石书画及藏品散失的经过。",
+  "idea": "物的聚散保存了婚姻与乱世的双重记忆。",
+  "reason": "对照早年赌茶的笑声与南渡清点的数目。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "搜访",
+    "校勘",
+    "流离"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 金石录后序",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%87%91%E7%9F%B3%E5%BD%95%E5%90%8E%E5%BA%8F%22+au%3A%22%E6%9D%8E%E6%B8%85%E7%85%A7%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 李清照集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9D%8E%E6%B8%85%E7%85%A7%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

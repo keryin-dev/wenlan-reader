@@ -1,44 +1,44 @@
 {
   "id": "william-blake-auguries-of-innocence",
-  "title": "Auguries of Innocence（天真的预兆）",
+  "title": "Auguries of Innocence",
   "authorId": "william-blake",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "哲理诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "自然",
+    "伦理"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Blake在《Auguries of Innocence（天真的预兆）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Auguries of Innocence（天真的预兆）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Auguries of Innocence（天真的预兆）》的叙述视角、结构节奏和具体意象入手，可以看见William Blake写作中不同于代表作的另一条线索。",
+  "summary": "从微小事物中看见广阔世界，短句接连写出人对动物的伤害。",
+  "idea": "细小的残酷预示更大的社会失序。",
+  "reason": "观察每对诗行如何把近处动作推向远处后果。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "微物",
+    "囚鸟",
+    "善恶"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Auguries of Innocence（天真的预兆）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Auguries%20of%20Innocence%EF%BC%88%E5%A4%A9%E7%9C%9F%E7%9A%84%E9%A2%84%E5%85%86%EF%BC%89%22+au%3A%22William%20Blake%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · William Blake · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22William+Blake%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "天真的预兆"
 }

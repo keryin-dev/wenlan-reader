@@ -3,37 +3,36 @@
   "title": "咏荆轲",
   "authorId": "tao-yuan-ming",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言古诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "东晋",
   "country": "中国",
   "yearLabel": "东晋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "侠义",
+    "怀古"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "陶渊明在《咏荆轲》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《咏荆轲》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《咏荆轲》的叙述视角、结构节奏和具体意象入手，可以看见陶渊明写作中不同于代表作的另一条线索。",
+  "summary": "从燕丹养士到图穷事败，诗人重述荆轲刺秦。",
+  "idea": "成败无法抹去赴死者的气概。",
+  "reason": "送行的乐声为何占了这样长的篇幅？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "易水",
+    "入秦",
+    "遗情"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 咏荆轲",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%92%8F%E8%8D%86%E8%BD%B2%22+au%3A%22%E9%99%B6%E6%B8%8A%E6%98%8E%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 陶渊明集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%99%B6%E6%B8%8A%E6%98%8E%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

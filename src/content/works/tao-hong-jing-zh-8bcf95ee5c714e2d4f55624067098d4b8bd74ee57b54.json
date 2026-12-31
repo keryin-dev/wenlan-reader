@@ -2,38 +2,37 @@
   "id": "tao-hong-jing-zh-8bcf95ee5c714e2d4f55624067098d4b8bd74ee57b54",
   "title": "诏问山中何所有赋诗以答",
   "authorId": "tao-hong-jing",
-  "form": "essay",
-  "subform": "思想随笔",
+  "form": "poetry",
+  "subform": "五言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "南朝梁",
   "country": "中国",
   "yearLabel": "南朝梁",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "山林",
+    "自由"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "陶弘景在《诏问山中何所有赋诗以答》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《诏问山中何所有赋诗以答》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《诏问山中何所有赋诗以答》的叙述视角、结构节奏和具体意象入手，可以看见陶弘景写作中不同于代表作的另一条线索。",
+  "summary": "诏问山中所有，隐者答以岭上白云。",
+  "idea": "自得的山居之乐无法装赠他人。",
+  "reason": "回答先说多，最后却说不可持赠。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "诏问",
+    "白云",
+    "自悦"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 诏问山中何所有赋诗以答",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%AF%8F%E9%97%AE%E5%B1%B1%E4%B8%AD%E4%BD%95%E6%89%80%E6%9C%89%E8%B5%8B%E8%AF%97%E4%BB%A5%E7%AD%94%22+au%3A%22%E9%99%B6%E5%BC%98%E6%99%AF%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 先秦汉魏晋南北朝诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%88%E7%A7%A6%E6%B1%89%E9%AD%8F%E6%99%8B%E5%8D%97%E5%8C%97%E6%9C%9D%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

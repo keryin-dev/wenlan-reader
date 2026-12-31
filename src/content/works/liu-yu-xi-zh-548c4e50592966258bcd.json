@@ -3,37 +3,36 @@
   "title": "和乐天春词",
   "authorId": "liu-yu-xi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "春日",
+    "女性"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "刘禹锡在《和乐天春词》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《和乐天春词》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《和乐天春词》的叙述视角、结构节奏和具体意象入手，可以看见刘禹锡写作中不同于代表作的另一条线索。",
+  "summary": "女子新妆下楼，数到庭花，蜻蜓飞上玉簪。",
+  "idea": "春光越生动，独自无聊的姿态越分明。",
+  "reason": "蜻蜓为何能停在人的发间？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "新妆",
+    "庭花",
+    "蜻蜓"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 和乐天春词",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%92%8C%E4%B9%90%E5%A4%A9%E6%98%A5%E8%AF%8D%22+au%3A%22%E5%88%98%E7%A6%B9%E9%94%A1%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 刘禹锡集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%88%98%E7%A6%B9%E9%94%A1%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

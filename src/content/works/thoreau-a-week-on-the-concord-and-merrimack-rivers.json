@@ -3,42 +3,42 @@
   "title": "A Week on the Concord and Merrimack Rivers",
   "authorId": "thoreau",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "游记",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九世纪",
   "country": "United States",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "行舟",
+    "回忆"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Henry David Thoreau在《A Week on the Concord and Merrimack Rivers》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《A Week on the Concord and Merrimack Rivers》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《A Week on the Concord and Merrimack Rivers》的叙述视角、结构节奏和具体意象入手，可以看见Henry David Thoreau写作中不同于代表作的另一条线索。",
+  "summary": "梭罗回忆与兄长溯河航行的一周，穿插诗歌和地方史。",
+  "idea": "河道把共同经历与漫长的阅读联想接在一起。",
+  "reason": "按星期读，看看思想比小船走得远多少。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "出发",
+    "溯流",
+    "返航"
   ],
   "catalogReason": "reference",
   "sources": [
     {
       "label": "WorldCat · A Week on the Concord and Merrimack Rivers",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22A%20Week%20on%20the%20Concord%20and%20Merrimack%20Rivers%22+au%3A%22Henry%20David%20Thoreau%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Week+on+the+Concord+and+Merrimack+Rivers%22+au%3A%22Henry+David+Thoreau%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "康科德河与梅里马克河上一周"
 }

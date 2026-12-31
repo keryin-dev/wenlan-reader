@@ -3,37 +3,36 @@
   "title": "寄扬州韩绰判官",
   "authorId": "du-mu",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "月夜",
+    "友情"
   ],
-  "mood": "still",
+  "mood": "moon",
   "mode": "catalog",
-  "summary": "杜牧在《寄扬州韩绰判官》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《寄扬州韩绰判官》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《寄扬州韩绰判官》的叙述视角、结构节奏和具体意象入手，可以看见杜牧写作中不同于代表作的另一条线索。",
+  "summary": "诗人遥想扬州月下，打趣友人在何处教人吹箫。",
+  "idea": "旧游之思藏在轻快的问候里。",
+  "reason": "从远山流水走到一座具体的桥。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "秋景",
+    "明月",
+    "箫声"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 寄扬州韩绰判官",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%AF%84%E6%89%AC%E5%B7%9E%E9%9F%A9%E7%BB%B0%E5%88%A4%E5%AE%98%22+au%3A%22%E6%9D%9C%E7%89%A7%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 樊川文集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%A8%8A%E5%B7%9D%E6%96%87%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

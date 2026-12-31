@@ -1,44 +1,44 @@
 {
   "id": "o-henry-the-romance-of-a-busy-broker",
-  "title": "The Romance of a Busy Broker（忙碌经纪人的浪漫史）",
+  "title": "The Romance of a Busy Broker",
   "authorId": "o-henry",
-  "form": "essay",
-  "subform": "思想随笔",
+  "form": "story",
+  "subform": "短篇小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "Early 20th century",
   "country": "United States",
   "yearLabel": "Early 20th century",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "幽默",
+    "婚姻"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "O. Henry在《The Romance of a Busy Broker（忙碌经纪人的浪漫史）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Romance of a Busy Broker（忙碌经纪人的浪漫史）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Romance of a Busy Broker（忙碌经纪人的浪漫史）》的叙述视角、结构节奏和具体意象入手，可以看见O. Henry写作中不同于代表作的另一条线索。",
+  "summary": "经纪人在交易间隙匆匆向女秘书求婚。",
+  "idea": "工作狂热挤掉了他对私人生活的记忆。",
+  "reason": "读完最后一句再看秘书早晨的神态。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "行情",
+    "求婚",
+    "提醒"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Romance of a Busy Broker（忙碌经纪人的浪漫史）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Romance%20of%20a%20Busy%20Broker%EF%BC%88%E5%BF%99%E7%A2%8C%E7%BB%8F%E7%BA%AA%E4%BA%BA%E7%9A%84%E6%B5%AA%E6%BC%AB%E5%8F%B2%EF%BC%89%22+au%3A%22O.%20Henry%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Four Million",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Four+Million%22+au%3A%22O.+Henry%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "忙碌经纪人的浪漫史"
 }

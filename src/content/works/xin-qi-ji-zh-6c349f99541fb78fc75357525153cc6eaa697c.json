@@ -3,37 +3,36 @@
   "title": "水龙吟·过南剑双溪楼",
   "authorId": "xin-qi-ji",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "词",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "南宋",
   "country": "中国",
   "yearLabel": "南宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "登高",
+    "怀古"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "辛弃疾在《水龙吟·过南剑双溪楼》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《水龙吟·过南剑双溪楼》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《水龙吟·过南剑双溪楼》的叙述视角、结构节奏和具体意象入手，可以看见辛弃疾写作中不同于代表作的另一条线索。",
+  "summary": "登双溪楼望群山奔涌，词人想起延平津宝剑的传说。",
+  "idea": "山川的动势激起未平的英雄意气。",
+  "reason": "读山势怎样由奔马化为欲飞的剑气。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "双溪",
+    "宝剑",
+    "斜阳"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 水龙吟·过南剑双溪楼",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B0%B4%E9%BE%99%E5%90%9F%C2%B7%E8%BF%87%E5%8D%97%E5%89%91%E5%8F%8C%E6%BA%AA%E6%A5%BC%22+au%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 辛弃疾全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

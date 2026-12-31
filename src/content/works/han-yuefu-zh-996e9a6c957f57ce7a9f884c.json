@@ -3,37 +3,36 @@
   "title": "饮马长城窟行",
   "authorId": "han-yuefu",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "乐府",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "汉",
   "country": "中国",
   "yearLabel": "汉",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "相思",
+    "行旅"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "汉乐府·佚名在《饮马长城窟行》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《饮马长城窟行》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《饮马长城窟行》的叙述视角、结构节奏和具体意象入手，可以看见汉乐府·佚名写作中不同于代表作的另一条线索。",
+  "summary": "梦中相会之后，远客带来藏在双鲤中的书信。",
+  "idea": "简短叮咛抵过漫长阻隔。",
+  "reason": "把梦里的人和信里的声音并读。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "远道",
+    "双鲤",
+    "尺素"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 饮马长城窟行",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A5%AE%E9%A9%AC%E9%95%BF%E5%9F%8E%E7%AA%9F%E8%A1%8C%22+au%3A%22%E6%B1%89%E4%B9%90%E5%BA%9C%C2%B7%E4%BD%9A%E5%90%8D%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 乐府诗集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B9%90%E5%BA%9C%E8%AF%97%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

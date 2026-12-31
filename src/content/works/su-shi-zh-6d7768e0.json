@@ -3,37 +3,36 @@
   "title": "海棠",
   "authorId": "su-shi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋",
   "country": "中国",
   "yearLabel": "北宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "春夜",
+    "惜春"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "苏轼在《海棠》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《海棠》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《海棠》的叙述视角、结构节奏和具体意象入手，可以看见苏轼写作中不同于代表作的另一条线索。",
+  "summary": "海棠香雾中月移廊下，诗人燃烛照花。",
+  "idea": "怜花使人不愿让美景在夜里独自消逝。",
+  "reason": "看一个怕字怎样把点灯写成照顾睡美人。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "东风",
+    "月影",
+    "红烛"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 海棠",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B5%B7%E6%A3%A0%22+au%3A%22%E8%8B%8F%E8%BD%BC%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 苏轼全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8B%8F%E8%BD%BC%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "melville-typee",
-  "title": "Typee（泰比）",
+  "title": "Typee",
   "authorId": "melville",
   "form": "novel",
   "subform": "长篇小说",
@@ -10,35 +10,34 @@
   "country": "United States",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "航海",
+    "族群"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Herman Melville在《Typee（泰比）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Typee（泰比）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Typee（泰比）》的叙述视角、结构节奏和具体意象入手，可以看见Herman Melville写作中不同于代表作的另一条线索。",
+  "summary": "离船的水手在马克萨斯群岛山谷中受人款待又渴望逃走。",
+  "idea": "对陌生文化的向往和恐惧并存。",
+  "reason": "留意叙述者何时亲见，何时只在猜测。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "逃船",
+    "山谷",
+    "离开"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Typee（泰比）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Typee%EF%BC%88%E6%B3%B0%E6%AF%94%EF%BC%89%22+au%3A%22Herman%20Melville%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Typee",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Typee%22+au%3A%22Herman+Melville%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "泰比"
 }

@@ -3,37 +3,36 @@
   "title": "太极图说",
   "authorId": "zhou-dun-yi",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "哲理散文",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋",
   "country": "中国",
   "yearLabel": "北宋",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "哲思",
+    "修身"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "周敦颐在《太极图说》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《太极图说》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《太极图说》的叙述视角、结构节奏和具体意象入手，可以看见周敦颐写作中不同于代表作的另一条线索。",
+  "summary": "周敦颐从太极动静、阴阳五行推演到人伦秩序。",
+  "idea": "宇宙生成的解释最终落到人的道德实践。",
+  "reason": "找到图说由万物转向人的那一步。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "动静",
+    "五行",
+    "人极"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 太极图说",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%A4%AA%E6%9E%81%E5%9B%BE%E8%AF%B4%22+au%3A%22%E5%91%A8%E6%95%A6%E9%A2%90%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 周敦颐集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%91%A8%E6%95%A6%E9%A2%90%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

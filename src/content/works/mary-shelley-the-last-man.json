@@ -1,44 +1,43 @@
 {
   "id": "mary-shelley-the-last-man",
-  "title": "The Last Man（最后的人）",
+  "title": "The Last Man",
   "authorId": "mary-shelley",
   "form": "novel",
-  "subform": "长篇小说",
+  "subform": "科幻小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "浪漫主义时期",
   "country": "United Kingdom",
   "yearLabel": "浪漫主义时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "疾病",
+    "孤独"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Mary Shelley在《The Last Man（最后的人）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Last Man（最后的人）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Last Man（最后的人）》的叙述视角、结构节奏和具体意象入手，可以看见Mary Shelley写作中不同于代表作的另一条线索。",
+  "summary": "未来世界疫病蔓延，莱昂内尔陆续失去亲友。",
+  "idea": "当共同生活消散，幸存者仍要寻找读者。",
+  "reason": "末尾的写作行为怎样回应开头的残简？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "预言",
+    "瘟疫",
+    "罗马"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Last Man（最后的人）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Last%20Man%EF%BC%88%E6%9C%80%E5%90%8E%E7%9A%84%E4%BA%BA%EF%BC%89%22+au%3A%22Mary%20Shelley%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Last Man",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Last+Man%22+au%3A%22Mary+Shelley%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "最后的人"
 }

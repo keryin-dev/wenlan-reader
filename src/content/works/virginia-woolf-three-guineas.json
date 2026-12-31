@@ -16,19 +16,18 @@
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "女性教育、职业排斥和战争之间的制度联系通过三封募捐来信逐层展开。",
+  "summary": "伍尔夫把反战、女子学院和女性就业的三份请求放在一起，逐一讨论捐款的条件。",
   "idea": "女性教育与职业排斥如何共同构成战争社会的权力结构？",
-  "reason": "先从education入手，再看作品如何把人物与时代写成具体的经验。",
+  "reason": "跟着三枚金币各自的去向，看一间教室和一张办公桌如何进入反战讨论。",
   "lines": [],
   "translation": [],
   "notes": [],
   "contents": [
-    "education",
-    "professions",
-    "patriarchy",
-    "war"
+    "女子学院的经费",
+    "进入职业的机会",
+    "局外人如何反战"
   ],
-  "tocLabel": "Reading guide",
+  "tocLabel": "阅读线索（本站编写）",
   "catalogReason": "reference",
   "sources": [
     {
@@ -41,5 +40,6 @@
   "rights": {
     "text": "This entry contains an original guide and bibliographic reference, not the work text.",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "三枚金币"
 }

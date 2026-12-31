@@ -1,44 +1,44 @@
 {
   "id": "william-wordsworth-tintern-abbey",
-  "title": "Tintern Abbey（丁登寺）",
+  "title": "Tintern Abbey",
   "authorId": "william-wordsworth",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "山水",
+    "回忆"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Wordsworth在《Tintern Abbey（丁登寺）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Tintern Abbey（丁登寺）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Tintern Abbey（丁登寺）》的叙述视角、结构节奏和具体意象入手，可以看见William Wordsworth写作中不同于代表作的另一条线索。",
+  "summary": "五年后重返怀河岸边，诗人向妹妹讲述景物给自己的陪伴。",
+  "idea": "同一片自然随着观看者成长而改变。",
+  "reason": "从早年的感官欢喜读到对妹妹未来的祝愿。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "重游",
+    "城市回忆",
+    "妹妹"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Tintern Abbey（丁登寺）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Tintern%20Abbey%EF%BC%88%E4%B8%81%E7%99%BB%E5%AF%BA%EF%BC%89%22+au%3A%22William%20Wordsworth%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · William Wordsworth · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22William+Wordsworth%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "丁登寺"
 }

@@ -3,37 +3,36 @@
   "title": "隆中对（《三国志》所载）",
   "authorId": "zhuge-liang",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "语录",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "三国",
   "country": "中国",
   "yearLabel": "三国",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "政治",
+    "家国"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "诸葛亮在《隆中对（《三国志》所载）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《隆中对（《三国志》所载）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《隆中对（《三国志》所载）》的叙述视角、结构节奏和具体意象入手，可以看见诸葛亮写作中不同于代表作的另一条线索。",
+  "summary": "《三国志》记刘备问计，诸葛亮分析曹操、孙权和荆益形势。",
+  "idea": "联盟、根据地与出兵时机共同决定战略。",
+  "reason": "画出荆益两路，再找出计划赖以成立的条件。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "天下形势",
+    "联吴",
+    "两路进军"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 隆中对（《三国志》所载）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%9A%86%E4%B8%AD%E5%AF%B9%EF%BC%88%E3%80%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E3%80%8B%E6%89%80%E8%BD%BD%EF%BC%89%22+au%3A%22%E8%AF%B8%E8%91%9B%E4%BA%AE%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 三国志",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%89%E5%9B%BD%E5%BF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

@@ -3,37 +3,42 @@
   "title": "清明日宴梅道士房",
   "authorId": "meng-hao-ran",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "饮酒",
+    "山林"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "孟浩然在《清明日宴梅道士房》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《清明日宴梅道士房》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《清明日宴梅道士房》的叙述视角、结构节奏和具体意象入手，可以看见孟浩然写作中不同于代表作的另一条线索。",
+  "summary": "诗人正愁春尽，忽接邀约，在梅道士房中见丹灶新火和仙桃落花。",
+  "idea": "山居清趣与节日烟火相融。",
+  "reason": "青鸟传信、赤松设宴，清明聚饮怎样变作神仙故事？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "青鸟",
+    "丹灶",
+    "流霞"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 清明日宴梅道士房",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B8%85%E6%98%8E%E6%97%A5%E5%AE%B4%E6%A2%85%E9%81%93%E5%A3%AB%E6%88%BF%22+au%3A%22%E5%AD%9F%E6%B5%A9%E7%84%B6%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
+      "type": "reference"
+    },
+    {
+      "label": "维基文库 · 清明日宴梅道士房",
+      "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E6%98%8E%E6%97%A5%E5%AE%B4%E6%A2%85%E9%81%93%E5%A3%AB%E6%88%BF",
+      "detail": "核对题名和诗句。",
       "type": "reference"
     }
   ],

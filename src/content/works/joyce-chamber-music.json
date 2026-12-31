@@ -1,44 +1,44 @@
 {
   "id": "joyce-chamber-music",
-  "title": "Chamber Music（室内乐）",
+  "title": "Chamber Music",
   "authorId": "joyce",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "poetry",
+  "subform": "诗集",
   "language": "en",
   "originalLanguage": "en",
   "era": "二十世纪",
   "country": "爱尔兰",
   "yearLabel": "二十世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "爱情",
+    "音乐"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "James Joyce在《Chamber Music（室内乐）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Chamber Music（室内乐）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Chamber Music（室内乐）》的叙述视角、结构节奏和具体意象入手，可以看见James Joyce写作中不同于代表作的另一条线索。",
+  "summary": "短诗从室内弦声展开，经过相悦、疏离与独处。",
+  "idea": "爱情的变化藏在声调和节拍里。",
+  "reason": "开篇的轻音乐与结尾的喧响相距多远？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "琴弦",
+    "幽会",
+    "别离"
   ],
-  "catalogReason": "reference",
+  "catalogReason": "collection",
   "sources": [
     {
-      "label": "WorldCat · Chamber Music（室内乐）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Chamber%20Music%EF%BC%88%E5%AE%A4%E5%86%85%E4%B9%90%EF%BC%89%22+au%3A%22James%20Joyce%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Chamber Music",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Chamber+Music%22+au%3A%22James+Joyce%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "室内乐"
 }

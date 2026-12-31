@@ -1,6 +1,6 @@
 {
   "id": "dickens-david-copperfield",
-  "title": "David Copperfield（大卫·科波菲尔）",
+  "title": "David Copperfield",
   "authorId": "dickens",
   "form": "novel",
   "subform": "长篇小说",
@@ -10,35 +10,34 @@
   "country": "United Kingdom",
   "yearLabel": "维多利亚时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "成长",
+    "创作"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Charles Dickens在《David Copperfield（大卫·科波菲尔）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《David Copperfield（大卫·科波菲尔）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《David Copperfield（大卫·科波菲尔）》的叙述视角、结构节奏和具体意象入手，可以看见Charles Dickens写作中不同于代表作的另一条线索。",
+  "summary": "大卫从童工、学生走到作家，回顾亲友和婚姻。",
+  "idea": "成年人的回忆重新衡量童年的恐惧与爱。",
+  "reason": "留意开篇关于谁是主人公的疑问。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "工厂",
+    "求学",
+    "写作"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · David Copperfield（大卫·科波菲尔）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22David%20Copperfield%EF%BC%88%E5%A4%A7%E5%8D%AB%C2%B7%E7%A7%91%E6%B3%A2%E8%8F%B2%E5%B0%94%EF%BC%89%22+au%3A%22Charles%20Dickens%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · David Copperfield",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22David+Copperfield%22+au%3A%22Charles+Dickens%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "大卫·科波菲尔"
 }

@@ -1,44 +1,44 @@
 {
   "id": "walt-whitman-crossing-brooklyn-ferry",
-  "title": "Crossing Brooklyn Ferry（过布鲁克林渡口）",
+  "title": "Crossing Brooklyn Ferry",
   "authorId": "walt-whitman",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "19th century",
   "country": "United States",
   "yearLabel": "19th century",
   "topics": [
-    "文学",
-    "审美",
+    "行舟",
     "时间"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Walt Whitman在《Crossing Brooklyn Ferry（过布鲁克林渡口）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Crossing Brooklyn Ferry（过布鲁克林渡口）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Crossing Brooklyn Ferry（过布鲁克林渡口）》的叙述视角、结构节奏和具体意象入手，可以看见Walt Whitman写作中不同于代表作的另一条线索。",
+  "summary": "渡客看潮水和人群，想象未来同乘渡轮的陌生人。",
+  "idea": "重复的通勤可以跨越世代形成亲近。",
+  "reason": "留意第二人称何时把正在阅读的人也带上船。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "潮汐",
+    "渡客",
+    "后来人"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Crossing Brooklyn Ferry（过布鲁克林渡口）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Crossing%20Brooklyn%20Ferry%EF%BC%88%E8%BF%87%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%E6%B8%A1%E5%8F%A3%EF%BC%89%22+au%3A%22Walt%20Whitman%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Leaves of Grass",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Leaves+of+Grass%22+au%3A%22Walt+Whitman%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "过布鲁克林渡口"
 }

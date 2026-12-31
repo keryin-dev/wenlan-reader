@@ -2,38 +2,37 @@
   "id": "wang-bo-zh-6c5f4ead591c67089001522b4e8c9996",
   "title": "江亭夜月送别二首",
   "authorId": "wang-bo",
-  "form": "essay",
-  "subform": "思想随笔",
+  "form": "poetry",
+  "subform": "组诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "月夜",
+    "送别"
   ],
-  "mood": "still",
+  "mood": "moon",
   "mode": "catalog",
-  "summary": "王勃在《江亭夜月送别二首》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《江亭夜月送别二首》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《江亭夜月送别二首》的叙述视角、结构节奏和具体意象入手，可以看见王勃写作中不同于代表作的另一条线索。",
+  "summary": "巴南送客，江亭空寂，秋月照着山川。",
+  "idea": "离人走后景物接过了送行者的情绪。",
+  "reason": "比较两首中江水与明月各留下什么。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "江亭",
+    "津口",
+    "空山"
   ],
-  "catalogReason": "reference",
+  "catalogReason": "collection",
   "sources": [
     {
-      "label": "WorldCat · 江亭夜月送别二首",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B1%9F%E4%BA%AD%E5%A4%9C%E6%9C%88%E9%80%81%E5%88%AB%E4%BA%8C%E9%A6%96%22+au%3A%22%E7%8E%8B%E5%8B%83%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

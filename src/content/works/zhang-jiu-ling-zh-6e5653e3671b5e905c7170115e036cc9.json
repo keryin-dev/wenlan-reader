@@ -3,37 +3,36 @@
   "title": "湖口望庐山瀑布泉",
   "authorId": "zhang-jiu-ling",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "瀑布",
+    "山水"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "张九龄在《湖口望庐山瀑布泉》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《湖口望庐山瀑布泉》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《湖口望庐山瀑布泉》的叙述视角、结构节奏和具体意象入手，可以看见张九龄写作中不同于代表作的另一条线索。",
+  "summary": "湖口遥望庐山飞瀑，水雾在日光中化成虹霓。",
+  "idea": "远距离让水流呈现出变幻的形态。",
+  "reason": "从白云般的颜色听到远处雷声。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "飞泉",
+    "虹霓",
+    "雷鸣"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 湖口望庐山瀑布泉",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B9%96%E5%8F%A3%E6%9C%9B%E5%BA%90%E5%B1%B1%E7%80%91%E5%B8%83%E6%B3%89%22+au%3A%22%E5%BC%A0%E4%B9%9D%E9%BE%84%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

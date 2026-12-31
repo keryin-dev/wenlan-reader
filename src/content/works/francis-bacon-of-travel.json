@@ -1,44 +1,44 @@
 {
   "id": "francis-bacon-of-travel",
-  "title": "Of Travel（论旅行）",
+  "title": "Of Travel",
   "authorId": "francis-bacon",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "随笔",
   "language": "en",
   "originalLanguage": "en",
   "era": "Early modern",
   "country": "United Kingdom",
   "yearLabel": "Early modern",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "行旅",
+    "学习"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Francis Bacon在《Of Travel（论旅行）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Of Travel（论旅行）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Of Travel（论旅行）》的叙述视角、结构节奏和具体意象入手，可以看见Francis Bacon写作中不同于代表作的另一条线索。",
+  "summary": "培根为出门游历的人列出观察与记录办法。",
+  "idea": "旅行所得有赖于事前准备和归后消化。",
+  "reason": "对照出发时带的地图与回程带回的习惯。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "语言",
+    "日记",
+    "归来"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Of Travel（论旅行）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Of%20Travel%EF%BC%88%E8%AE%BA%E6%97%85%E8%A1%8C%EF%BC%89%22+au%3A%22Francis%20Bacon%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Essays of Francis Bacon",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Essays+of+Francis+Bacon%22+au%3A%22Francis+Bacon%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "论旅行"
 }

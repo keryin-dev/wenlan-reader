@@ -2,38 +2,36 @@
   "id": "fan-zhong-yan-zh-6c5f4e0a6e148005",
   "title": "江上渔者",
   "authorId": "fan-zhong-yan",
-  "form": "essay",
-  "subform": "思想随笔",
+  "form": "poetry",
+  "subform": "五言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋",
   "country": "中国",
   "yearLabel": "北宋",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "劳动",
+    "行舟"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "范仲淹在《江上渔者》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《江上渔者》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《江上渔者》的叙述视角、结构节奏和具体意象入手，可以看见范仲淹写作中不同于代表作的另一条线索。",
+  "summary": "江边人爱吃鲈鱼，捕鱼的小船却出没风浪。",
+  "idea": "口腹之乐有常被忽略的代价。",
+  "reason": "从岸上人的舌尖望向水中小舟。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "鲈鱼",
+    "风波"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 江上渔者",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B1%9F%E4%B8%8A%E6%B8%94%E8%80%85%22+au%3A%22%E8%8C%83%E4%BB%B2%E6%B7%B9%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 范文正公集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8C%83%E6%96%87%E6%AD%A3%E5%85%AC%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

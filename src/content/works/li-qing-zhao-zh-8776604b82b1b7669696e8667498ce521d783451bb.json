@@ -3,37 +3,36 @@
   "title": "蝶恋花·暖雨晴风初破冻",
   "authorId": "li-qing-zhao",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "词",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋—南宋",
   "country": "中国",
   "yearLabel": "北宋—南宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "春日",
+    "离愁"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "李清照在《蝶恋花·暖雨晴风初破冻》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《蝶恋花·暖雨晴风初破冻》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《蝶恋花·暖雨晴风初破冻》的叙述视角、结构节奏和具体意象入手，可以看见李清照写作中不同于代表作的另一条线索。",
+  "summary": "暖雨催开柳梅，孤居者试衣饮酒，夜深难眠。",
+  "idea": "明媚春意反衬无人可诉的心事。",
+  "reason": "留意从白日试衫到夜剪灯花的变化。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "解冻",
+    "酒醒",
+    "灯花"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 蝶恋花·暖雨晴风初破冻",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%9D%B6%E6%81%8B%E8%8A%B1%C2%B7%E6%9A%96%E9%9B%A8%E6%99%B4%E9%A3%8E%E5%88%9D%E7%A0%B4%E5%86%BB%22+au%3A%22%E6%9D%8E%E6%B8%85%E7%85%A7%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 李清照集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9D%8E%E6%B8%85%E7%85%A7%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

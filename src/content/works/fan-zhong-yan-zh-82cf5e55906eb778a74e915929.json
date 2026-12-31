@@ -2,38 +2,37 @@
   "id": "fan-zhong-yan-zh-82cf5e55906eb778a74e915929",
   "title": "苏幕遮·碧云天",
   "authorId": "fan-zhong-yan",
-  "form": "essay",
-  "subform": "思想随笔",
+  "form": "poetry",
+  "subform": "词",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋",
   "country": "中国",
   "yearLabel": "北宋",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "秋日",
+    "思乡"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "范仲淹在《苏幕遮·碧云天》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《苏幕遮·碧云天》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《苏幕遮·碧云天》的叙述视角、结构节奏和具体意象入手，可以看见范仲淹写作中不同于代表作的另一条线索。",
+  "summary": "碧云黄叶连到远水，夜里乡思难排。",
+  "idea": "开阔秋色容纳了无边离情。",
+  "reason": "看酒怎样从解愁之物变成眼泪。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "秋色",
+    "乡梦",
+    "独倚"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 苏幕遮·碧云天",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8B%8F%E5%B9%95%E9%81%AE%C2%B7%E7%A2%A7%E4%BA%91%E5%A4%A9%22+au%3A%22%E8%8C%83%E4%BB%B2%E6%B7%B9%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 范文正公集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8C%83%E6%96%87%E6%AD%A3%E5%85%AC%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

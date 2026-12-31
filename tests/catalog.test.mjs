@@ -19,7 +19,10 @@ test('reading lists and unconfirmed attributions stay out of the initial catalog
   assert.equal(search('关山月')[0].title, '关山月')
   assert.deepEqual(search('梦游天姥吟留别'), [])
   assert.ok(works.some(work => work.authorId === 'li-bai' && work.title === '梦游天姥吟留别' && work.mode === 'full'))
-  assert.equal(search('普通读者')[0].id, 'virginia-woolf')
+  for (const title of ['普通读者', '三枚金币']) {
+    assert.deepEqual(search(title, { language: 'all' }), [])
+    assert.equal(catalog.works.filter(work => work.authorId === 'virginia-woolf' && work.chineseTitle === title).length, 1)
+  }
   assert.deepEqual(search('达洛维夫人'), [])
   assert.ok(catalog.works.some(work => work.authorId === 'virginia-woolf' && work.chineseTitle === '达洛维夫人'))
   assert.equal(search('自信人生二百年')[0].section, 'pending')

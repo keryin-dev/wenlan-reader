@@ -3,37 +3,36 @@
   "title": "题诗后",
   "authorId": "jia-dao",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "创作",
+    "友情"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "贾岛在《题诗后》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《题诗后》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《题诗后》的叙述视角、结构节奏和具体意象入手，可以看见贾岛写作中不同于代表作的另一条线索。",
+  "summary": "诗人为两句诗耗费三年，吟罢流泪。",
+  "idea": "苦吟之后仍要等待知音。",
+  "reason": "把两句与三年并排读，体会数字的轻重。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "苦吟",
+    "知音",
+    "归山"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 题诗后",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A2%98%E8%AF%97%E5%90%8E%22+au%3A%22%E8%B4%BE%E5%B2%9B%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

@@ -3,37 +3,36 @@
   "title": "北征",
   "authorId": "du-fu",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言古诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "战乱",
+    "亲情"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "杜甫在《北征》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《北征》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《北征》的叙述视角、结构节奏和具体意象入手，可以看见杜甫写作中不同于代表作的另一条线索。",
+  "summary": "杜甫离开朝廷北行探家，沿途目击创伤。",
+  "idea": "一家人的衣食与国家安危紧密相连。",
+  "reason": "孩子试妆的片刻夹在怎样的政局中？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "归途",
+    "团聚",
+    "战局"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 北征",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8C%97%E5%BE%81%22+au%3A%22%E6%9D%9C%E7%94%AB%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 杜诗详注",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9D%9C%E8%AF%97%E8%AF%A6%E6%B3%A8%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

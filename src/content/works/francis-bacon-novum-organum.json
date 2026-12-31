@@ -1,44 +1,47 @@
 {
   "id": "francis-bacon-novum-organum",
-  "title": "Novum Organum（新工具）",
+  "title": "The New Organon",
   "authorId": "francis-bacon",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "哲学论著",
   "language": "en",
-  "originalLanguage": "en",
+  "originalLanguage": "la",
   "era": "Early modern",
   "country": "United Kingdom",
   "yearLabel": "Early modern",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "科学",
+    "判断"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Francis Bacon在《Novum Organum（新工具）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Novum Organum（新工具）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Novum Organum（新工具）》的叙述视角、结构节奏和具体意象入手，可以看见Francis Bacon写作中不同于代表作的另一条线索。",
+  "summary": "培根分析妨碍认识的假象，借热的例子演示归纳。",
+  "idea": "认识自然须系统排除误导判断的习惯。",
+  "reason": "沿三张表追踪一个解释如何被筛选。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "假象",
+    "归纳",
+    "热"
   ],
-  "catalogReason": "reference",
+  "catalogReason": "book",
   "sources": [
     {
-      "label": "WorldCat · Novum Organum（新工具）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Novum%20Organum%EF%BC%88%E6%96%B0%E5%B7%A5%E5%85%B7%EF%BC%89%22+au%3A%22Francis%20Bacon%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The New Organon",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+New+Organon%22+au%3A%22Francis+Bacon%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
-    "pending": "original"
-  }
+    "pending": "both"
+  },
+  "chineseTitle": "新工具",
+  "englishTranslator": "Lisa Jardine、Michael Silverthorne",
+  "englishEdition": "The New Organon, Cambridge University Press, 2000",
+  "originalTitle": "Novum Organum"
 }

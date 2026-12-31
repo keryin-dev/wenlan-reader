@@ -1,44 +1,44 @@
 {
   "id": "wilde-the-ballad-of-reading-gaol",
-  "title": "The Ballad of Reading Gaol（雷丁监狱之歌）",
+  "title": "The Ballad of Reading Gaol",
   "authorId": "wilde",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "poetry",
+  "subform": "叙事长诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九世纪",
   "country": "爱尔兰",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "死亡",
+    "正义"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Oscar Wilde在《The Ballad of Reading Gaol（雷丁监狱之歌）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Ballad of Reading Gaol（雷丁监狱之歌）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Ballad of Reading Gaol（雷丁监狱之歌）》的叙述视角、结构节奏和具体意象入手，可以看见Oscar Wilde写作中不同于代表作的另一条线索。",
+  "summary": "囚犯们等待一名狱友被处决，日常劳作笼上恐惧。",
+  "idea": "共同的软弱让旁观者无法置身判决之外。",
+  "reason": "反复出现的天空在行刑前后有何变化？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "放风",
+    "等待",
+    "墓地"
   ],
-  "catalogReason": "reference",
+  "catalogReason": "epic",
   "sources": [
     {
-      "label": "WorldCat · The Ballad of Reading Gaol（雷丁监狱之歌）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Ballad%20of%20Reading%20Gaol%EF%BC%88%E9%9B%B7%E4%B8%81%E7%9B%91%E7%8B%B1%E4%B9%8B%E6%AD%8C%EF%BC%89%22+au%3A%22Oscar%20Wilde%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Ballad of Reading Gaol",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Ballad+of+Reading+Gaol%22+au%3A%22Oscar+Wilde%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "雷丁监狱之歌"
 }

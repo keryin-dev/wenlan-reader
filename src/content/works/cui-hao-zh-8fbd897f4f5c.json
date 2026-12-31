@@ -3,37 +3,42 @@
   "title": "辽西作",
   "authorId": "cui-hao",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言古诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "战争",
+    "思乡"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "崔颢在《辽西作》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《辽西作》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《辽西作》的叙述视角、结构节奏和具体意象入手，可以看见崔颢写作中不同于代表作的另一条线索。",
+  "summary": "辽阳春水初生，将士却还在征战。",
+  "idea": "边地换季更觉家人远隔。",
+  "reason": "一句谁来制春衣，让征兵场面落到一人身上。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "残雪",
+    "征兵",
+    "春衣"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 辽西作",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%BE%BD%E8%A5%BF%E4%BD%9C%22+au%3A%22%E5%B4%94%E9%A2%A2%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
+      "type": "reference"
+    },
+    {
+      "label": "维基文库 · 辽西作",
+      "url": "https://zh.wikisource.org/wiki/%E9%81%BC%E8%A5%BF%E4%BD%9C",
+      "detail": "核对题名和诗句。",
       "type": "reference"
     }
   ],

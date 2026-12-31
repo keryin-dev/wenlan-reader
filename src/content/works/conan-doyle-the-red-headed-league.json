@@ -1,44 +1,44 @@
 {
   "id": "conan-doyle-the-red-headed-league",
-  "title": "The Red-Headed League（红发会）",
+  "title": "The Red-Headed League",
   "authorId": "conan-doyle",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "短篇小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九至二十世纪",
   "country": "United Kingdom",
   "yearLabel": "十九至二十世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "幽默",
+    "悬疑"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Arthur Conan Doyle在《The Red-Headed League（红发会）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Red-Headed League（红发会）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Red-Headed League（红发会）》的叙述视角、结构节奏和具体意象入手，可以看见Arthur Conan Doyle写作中不同于代表作的另一条线索。",
+  "summary": "红发当铺老板受雇抄写百科全书，雇主忽然消失。",
+  "idea": "荒唐差事恰好遮住精确安排。",
+  "reason": "计算这份工作让老板每天离店多久。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "招聘",
+    "抄书",
+    "地道"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Red-Headed League（红发会）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Red-Headed%20League%EF%BC%88%E7%BA%A2%E5%8F%91%E4%BC%9A%EF%BC%89%22+au%3A%22Arthur%20Conan%20Doyle%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Adventures of Sherlock Holmes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Adventures+of+Sherlock+Holmes%22+au%3A%22Arthur+Conan+Doyle%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "红发会"
 }

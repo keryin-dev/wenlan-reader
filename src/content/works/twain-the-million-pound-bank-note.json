@@ -1,44 +1,44 @@
 {
   "id": "twain-the-million-pound-bank-note",
-  "title": "The Million Pound Bank Note（百万英镑）",
+  "title": "The Million Pound Bank Note",
   "authorId": "twain",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "短篇小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九世纪",
   "country": "United States",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "货币",
+    "讽刺"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Mark Twain在《The Million Pound Bank Note（百万英镑）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Million Pound Bank Note（百万英镑）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Million Pound Bank Note（百万英镑）》的叙述视角、结构节奏和具体意象入手，可以看见Mark Twain写作中不同于代表作的另一条线索。",
+  "summary": "两兄弟把巨额钞票交给身无分文的美国人做试验。",
+  "idea": "旁人相信的财富本身就能换来信用。",
+  "reason": "逐笔看主人公如何消费却不用找零。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "赠钞",
+    "赊账",
+    "赌约"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Million Pound Bank Note（百万英镑）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Million%20Pound%20Bank%20Note%EF%BC%88%E7%99%BE%E4%B8%87%E8%8B%B1%E9%95%91%EF%BC%89%22+au%3A%22Mark%20Twain%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Million Pound Bank Note",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Million+Pound+Bank+Note%22+au%3A%22Mark+Twain%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "百万英镑"
 }

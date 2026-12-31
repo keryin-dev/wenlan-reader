@@ -3,37 +3,42 @@
   "title": "郡斋三月下旬作",
   "authorId": "cui-hu",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言古诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "春日",
+    "惜春"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "崔护在《郡斋三月下旬作》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《郡斋三月下旬作》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《郡斋三月下旬作》的叙述视角、结构节奏和具体意象入手，可以看见崔护写作中不同于代表作的另一条线索。",
+  "summary": "郡斋池塘边残花落下，新叶深浅相间，诗人忽觉初夏将至。",
+  "idea": "官舍清闲让人察觉春光消退。",
+  "reason": "从俯看落红到回顾新阴，脚步之间季节已经更换。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "池塘",
+    "新阴",
+    "初夏"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 郡斋三月下旬作",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%83%A1%E6%96%8B%E4%B8%89%E6%9C%88%E4%B8%8B%E6%97%AC%E4%BD%9C%22+au%3A%22%E5%B4%94%E6%8A%A4%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
+      "type": "reference"
+    },
+    {
+      "label": "维基文库 · 郡斋三月下旬作",
+      "url": "https://zh.wikisource.org/wiki/%E9%83%A1%E9%BD%8B%E4%B8%89%E6%9C%88%E4%B8%8B%E6%97%AC%E4%BD%9C",
+      "detail": "核对题名和诗句。",
       "type": "reference"
     }
   ],

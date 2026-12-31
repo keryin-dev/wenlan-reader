@@ -2,38 +2,37 @@
   "id": "su-shi-zh-65874e0e53ef753b7b7c7b5c8c3750437af98bb0",
   "title": "文与可画筼筜谷偃竹记",
   "authorId": "su-shi",
-  "form": "poetry",
-  "subform": "诗集",
+  "form": "essay",
+  "subform": "记",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋",
   "country": "中国",
   "yearLabel": "北宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "创作",
+    "友情"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "苏轼在《文与可画筼筜谷偃竹记》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《文与可画筼筜谷偃竹记》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《文与可画筼筜谷偃竹记》的叙述视角、结构节奏和具体意象入手，可以看见苏轼写作中不同于代表作的另一条线索。",
+  "summary": "苏轼追述文同画竹的方法、书信和旧日玩笑。",
+  "idea": "熟练的笔法与失去朋友的伤痛同在一幅画中。",
+  "reason": "从胸中成竹读到展卷痛哭。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "画竹",
+    "尺书",
+    "遗墨"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 文与可画筼筜谷偃竹记",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%96%87%E4%B8%8E%E5%8F%AF%E7%94%BB%E7%AD%BC%E7%AD%9C%E8%B0%B7%E5%81%83%E7%AB%B9%E8%AE%B0%22+au%3A%22%E8%8B%8F%E8%BD%BC%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 苏轼全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8B%8F%E8%BD%BC%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

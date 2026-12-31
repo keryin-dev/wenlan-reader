@@ -3,37 +3,36 @@
   "title": "芙蓉楼送辛渐二首·其二",
   "authorId": "wang-chang-ling",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "七言绝句",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "友情",
+    "月夜"
   ],
-  "mood": "still",
+  "mood": "moon",
   "mode": "catalog",
-  "summary": "王昌龄在《芙蓉楼送辛渐二首·其二》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《芙蓉楼送辛渐二首·其二》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《芙蓉楼送辛渐二首·其二》的叙述视角、结构节奏和具体意象入手，可以看见王昌龄写作中不同于代表作的另一条线索。",
+  "summary": "江楼秋夜，诗人临水送客，举杯遥对明月。",
+  "idea": "清寒的江景托出送别时的寂寞。",
+  "reason": "从南北两岸读到高楼独处。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "丹阳",
+    "江楼",
+    "明月"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 芙蓉楼送辛渐二首·其二",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8A%99%E8%93%89%E6%A5%BC%E9%80%81%E8%BE%9B%E6%B8%90%E4%BA%8C%E9%A6%96%C2%B7%E5%85%B6%E4%BA%8C%22+au%3A%22%E7%8E%8B%E6%98%8C%E9%BE%84%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

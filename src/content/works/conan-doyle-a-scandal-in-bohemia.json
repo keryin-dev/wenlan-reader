@@ -1,44 +1,44 @@
 {
   "id": "conan-doyle-a-scandal-in-bohemia",
-  "title": "A Scandal in Bohemia（波希米亚丑闻）",
+  "title": "A Scandal in Bohemia",
   "authorId": "conan-doyle",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "短篇小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九至二十世纪",
   "country": "United Kingdom",
   "yearLabel": "十九至二十世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "悬疑",
+    "判断"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Arthur Conan Doyle在《A Scandal in Bohemia（波希米亚丑闻）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《A Scandal in Bohemia（波希米亚丑闻）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《A Scandal in Bohemia（波希米亚丑闻）》的叙述视角、结构节奏和具体意象入手，可以看见Arthur Conan Doyle写作中不同于代表作的另一条线索。",
+  "summary": "国王请福尔摩斯取回照片，艾琳识破布局。",
+  "idea": "侦探的成见给对手留下反击机会。",
+  "reason": "对照两次变装各骗过了谁。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "照片",
+    "火警",
+    "来信"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · A Scandal in Bohemia（波希米亚丑闻）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22A%20Scandal%20in%20Bohemia%EF%BC%88%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A%E4%B8%91%E9%97%BB%EF%BC%89%22+au%3A%22Arthur%20Conan%20Doyle%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Adventures of Sherlock Holmes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Adventures+of+Sherlock+Holmes%22+au%3A%22Arthur+Conan+Doyle%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "波希米亚丑闻"
 }

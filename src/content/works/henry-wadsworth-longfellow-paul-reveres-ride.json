@@ -1,44 +1,44 @@
 {
   "id": "henry-wadsworth-longfellow-paul-reveres-ride",
-  "title": "Paul Revere’s Ride（保罗·里维尔夜行）",
+  "title": "Paul Revere’s Ride",
   "authorId": "henry-wadsworth-longfellow",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "叙事诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "19th century",
   "country": "United States",
   "yearLabel": "19th century",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "战争",
+    "行旅"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Henry Wadsworth Longfellow在《Paul Revere’s Ride（保罗·里维尔夜行）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Paul Revere’s Ride（保罗·里维尔夜行）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Paul Revere’s Ride（保罗·里维尔夜行）》的叙述视角、结构节奏和具体意象入手，可以看见Henry Wadsworth Longfellow写作中不同于代表作的另一条线索。",
+  "summary": "信使等候教堂灯号，连夜骑马传警。",
+  "idea": "夜行的节奏把个人行动写成集体记忆。",
+  "reason": "留意每次报时怎样推进马蹄声。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "灯号",
+    "渡河",
+    "传警"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Paul Revere’s Ride（保罗·里维尔夜行）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Paul%20Revere%E2%80%99s%20Ride%EF%BC%88%E4%BF%9D%E7%BD%97%C2%B7%E9%87%8C%E7%BB%B4%E5%B0%94%E5%A4%9C%E8%A1%8C%EF%BC%89%22+au%3A%22Henry%20Wadsworth%20Longfellow%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Henry Wadsworth Longfellow · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22Henry+Wadsworth+Longfellow%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "保罗·里维尔夜行"
 }

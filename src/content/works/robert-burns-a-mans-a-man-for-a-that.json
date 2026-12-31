@@ -1,44 +1,44 @@
 {
   "id": "robert-burns-a-mans-a-man-for-a-that",
-  "title": "A Man’s a Man for A’ That（不管那一套）",
+  "title": "A Man’s a Man for A’ That",
   "authorId": "robert-burns",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "哲理诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "18th century",
   "country": "United Kingdom",
   "yearLabel": "18th century",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "阶层",
+    "品格"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Robert Burns在《A Man’s a Man for A’ That（不管那一套）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《A Man’s a Man for A’ That（不管那一套）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《A Man’s a Man for A’ That（不管那一套）》的叙述视角、结构节奏和具体意象入手，可以看见Robert Burns写作中不同于代表作的另一条线索。",
+  "summary": "歌者把粗衣淡饭与贵族头衔并置。",
+  "idea": "人的价值取决于品格。",
+  "reason": "反复的副歌怎样把个人自信唱成众人平等？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "衣食",
+    "爵位",
+    "平等"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · A Man’s a Man for A’ That（不管那一套）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22A%20Man%E2%80%99s%20a%20Man%20for%20A%E2%80%99%20That%EF%BC%88%E4%B8%8D%E7%AE%A1%E9%82%A3%E4%B8%80%E5%A5%97%EF%BC%89%22+au%3A%22Robert%20Burns%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Robert Burns · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22Robert+Burns%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "不管那一套"
 }

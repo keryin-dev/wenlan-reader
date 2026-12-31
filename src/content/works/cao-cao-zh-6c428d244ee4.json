@@ -2,38 +2,37 @@
   "id": "cao-cao-zh-6c428d244ee4",
   "title": "求贤令",
   "authorId": "cao-cao",
-  "form": "poetry",
-  "subform": "诗集",
+  "form": "essay",
+  "subform": "政令",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "东汉",
   "country": "中国",
   "yearLabel": "东汉",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "政治",
+    "人物"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "曹操在《求贤令》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《求贤令》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《求贤令》的叙述视角、结构节奏和具体意象入手，可以看见曹操写作中不同于代表作的另一条线索。",
+  "summary": "曹操要求属下访求被埋没的人才。",
+  "idea": "乱世用人尤须识别才干。",
+  "reason": "反问怎样挑战选人的成见？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "访贤",
+    "旧例",
+    "唯才是举"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 求贤令",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B1%82%E8%B4%A4%E4%BB%A4%22+au%3A%22%E6%9B%B9%E6%93%8D%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 曹操集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9B%B9%E6%93%8D%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

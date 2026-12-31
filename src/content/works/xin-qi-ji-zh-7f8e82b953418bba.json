@@ -2,38 +2,37 @@
   "id": "xin-qi-ji-zh-7f8e82b953418bba",
   "title": "美芹十论",
   "authorId": "xin-qi-ji",
-  "form": "poetry",
-  "subform": "诗集",
+  "form": "essay",
+  "subform": "政论文组篇",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "南宋",
   "country": "中国",
   "yearLabel": "南宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "战争",
+    "家国"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "辛弃疾在《美芹十论》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《美芹十论》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《美芹十论》的叙述视角、结构节奏和具体意象入手，可以看见辛弃疾写作中不同于代表作的另一条线索。",
+  "summary": "十篇奏论由审察敌情推进到守备与进取。",
+  "idea": "恢复失地的主张建立在对形势的具体估量。",
+  "reason": "留意前面怎样判断虚实，后面怎样选择战场。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "审势",
+    "自治",
+    "进取"
   ],
   "catalogReason": "collection",
   "sources": [
     {
-      "label": "WorldCat · 美芹十论",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%BE%8E%E8%8A%B9%E5%8D%81%E8%AE%BA%22+au%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 辛弃疾全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

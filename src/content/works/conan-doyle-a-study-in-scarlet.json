@@ -1,44 +1,43 @@
 {
   "id": "conan-doyle-a-study-in-scarlet",
-  "title": "A Study in Scarlet（血字的研究）",
+  "title": "A Study in Scarlet",
   "authorId": "conan-doyle",
   "form": "novel",
-  "subform": "长篇小说",
+  "subform": "推理小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九至二十世纪",
   "country": "United Kingdom",
   "yearLabel": "十九至二十世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "复仇",
+    "悬疑"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Arthur Conan Doyle在《A Study in Scarlet（血字的研究）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《A Study in Scarlet（血字的研究）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《A Study in Scarlet（血字的研究）》的叙述视角、结构节奏和具体意象入手，可以看见Arthur Conan Doyle写作中不同于代表作的另一条线索。",
+  "summary": "华生结识福尔摩斯，空屋命案牵出美国往事。",
+  "idea": "破案解释手段，回忆解释动机。",
+  "reason": "注意叙事转到犹他时读者已经知道了什么。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "合住",
+    "血字",
+    "追索"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · A Study in Scarlet（血字的研究）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22A%20Study%20in%20Scarlet%EF%BC%88%E8%A1%80%E5%AD%97%E7%9A%84%E7%A0%94%E7%A9%B6%EF%BC%89%22+au%3A%22Arthur%20Conan%20Doyle%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · A Study in Scarlet",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+Study+in+Scarlet%22+au%3A%22Arthur+Conan+Doyle%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "血字的研究"
 }

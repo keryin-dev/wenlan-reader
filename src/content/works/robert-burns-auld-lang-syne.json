@@ -1,44 +1,44 @@
 {
   "id": "robert-burns-auld-lang-syne",
-  "title": "Auld Lang Syne（友谊地久天长）",
+  "title": "Auld Lang Syne",
   "authorId": "robert-burns",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "18th century",
   "country": "United Kingdom",
   "yearLabel": "18th century",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "友情",
+    "回忆"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Robert Burns在《Auld Lang Syne（友谊地久天长）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Auld Lang Syne（友谊地久天长）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Auld Lang Syne（友谊地久天长）》的叙述视角、结构节奏和具体意象入手，可以看见Robert Burns写作中不同于代表作的另一条线索。",
+  "summary": "老友举杯，忆起童年奔跑和涉水的日子。",
+  "idea": "重逢的动作延续了被远行打断的情谊。",
+  "reason": "沿两人走过的水路读到最后的握手。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "旧日",
+    "远隔",
+    "重聚"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Auld Lang Syne（友谊地久天长）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Auld%20Lang%20Syne%EF%BC%88%E5%8F%8B%E8%B0%8A%E5%9C%B0%E4%B9%85%E5%A4%A9%E9%95%BF%EF%BC%89%22+au%3A%22Robert%20Burns%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Robert Burns · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22Robert+Burns%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "友谊地久天长"
 }

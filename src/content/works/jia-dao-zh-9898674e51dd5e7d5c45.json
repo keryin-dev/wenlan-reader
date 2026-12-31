@@ -3,37 +3,36 @@
   "title": "题李凝幽居",
   "authorId": "jia-dao",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言律诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "月夜",
+    "幽静"
   ],
-  "mood": "still",
+  "mood": "moon",
   "mode": "catalog",
-  "summary": "贾岛在《题李凝幽居》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《题李凝幽居》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《题李凝幽居》的叙述视角、结构节奏和具体意象入手，可以看见贾岛写作中不同于代表作的另一条线索。",
+  "summary": "访客月下敲门，穿过荒园与小桥。",
+  "idea": "幽居的清寂让人萌生归隐之约。",
+  "reason": "试将敲门声放回鸟宿池边的寂静中。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "荒园",
+    "月门",
+    "归期"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 题李凝幽居",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%A2%98%E6%9D%8E%E5%87%9D%E5%B9%BD%E5%B1%85%22+au%3A%22%E8%B4%BE%E5%B2%9B%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 全唐诗",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%A8%E5%94%90%E8%AF%97%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

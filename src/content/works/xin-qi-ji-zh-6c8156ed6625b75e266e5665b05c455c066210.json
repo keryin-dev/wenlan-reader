@@ -3,37 +3,36 @@
   "title": "沁园春·带湖新居将成",
   "authorId": "xin-qi-ji",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "词",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "南宋",
   "country": "中国",
   "yearLabel": "南宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "居所",
+    "归隐"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "辛弃疾在《沁园春·带湖新居将成》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《沁园春·带湖新居将成》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《沁园春·带湖新居将成》的叙述视角、结构节奏和具体意象入手，可以看见辛弃疾写作中不同于代表作的另一条线索。",
+  "summary": "带湖新居即将落成，词人盘算松竹、田园与来往之路。",
+  "idea": "安居的详细筹划里仍有难以退下的心事。",
+  "reason": "末尾究竟是谁在催主人归来？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "筑室",
+    "栽种",
+    "归期"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 沁园春·带湖新居将成",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B2%81%E5%9B%AD%E6%98%A5%C2%B7%E5%B8%A6%E6%B9%96%E6%96%B0%E5%B1%85%E5%B0%86%E6%88%90%22+au%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 辛弃疾全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%BE%9B%E5%BC%83%E7%96%BE%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

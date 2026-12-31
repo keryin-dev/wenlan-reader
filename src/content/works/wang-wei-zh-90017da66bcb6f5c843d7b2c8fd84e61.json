@@ -3,37 +3,36 @@
   "title": "送綦毋潜落第还乡",
   "authorId": "wang-wei",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言古诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "送别",
+    "逆境"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "王维在《送綦毋潜落第还乡》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《送綦毋潜落第还乡》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《送綦毋潜落第还乡》的叙述视角、结构节奏和具体意象入手，可以看见王维写作中不同于代表作的另一条线索。",
+  "summary": "朋友落第还乡，诗人送行并遥想江南归途。",
+  "idea": "一次失意无法决定一个人的才华。",
+  "reason": "末尾的劝慰怎样照应开头的用世之心？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "落第",
+    "归舟",
+    "知音"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 送綦毋潜落第还乡",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E9%80%81%E7%B6%A6%E6%AF%8B%E6%BD%9C%E8%90%BD%E7%AC%AC%E8%BF%98%E4%B9%A1%22+au%3A%22%E7%8E%8B%E7%BB%B4%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 王维集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%8E%8B%E7%BB%B4%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

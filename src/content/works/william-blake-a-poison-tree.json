@@ -1,44 +1,44 @@
 {
   "id": "william-blake-a-poison-tree",
-  "title": "A Poison Tree（毒树）",
+  "title": "A Poison Tree",
   "authorId": "william-blake",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "寓言",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "心理",
+    "复仇"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Blake在《A Poison Tree（毒树）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《A Poison Tree（毒树）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《A Poison Tree（毒树）》的叙述视角、结构节奏和具体意象入手，可以看见William Blake写作中不同于代表作的另一条线索。",
+  "summary": "说话人隐瞒怒意，精心浇灌出一棵结果的树。",
+  "idea": "不愿说出的愤怒逐渐变成有意伤害。",
+  "reason": "比较对朋友和敌人的两种说法。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "怒气",
+    "灌溉",
+    "果实"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · A Poison Tree（毒树）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22A%20Poison%20Tree%EF%BC%88%E6%AF%92%E6%A0%91%EF%BC%89%22+au%3A%22William%20Blake%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Songs of Innocence and of Experience",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Songs+of+Innocence+and+of+Experience%22+au%3A%22William+Blake%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "毒树"
 }

@@ -1,6 +1,6 @@
 {
   "id": "li-shen-zh-67428bd7ff08300a516855108bd7300b62405f554e005377ff09",
-  "title": "杂诗（《全唐诗》所录一卷）",
+  "title": "杂诗（李绅）",
   "authorId": "li-shen",
   "form": "poetry",
   "subform": "诗集",
@@ -10,30 +10,35 @@
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "友情",
+    "行旅"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "李绅在《杂诗（《全唐诗》所录一卷）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《杂诗（《全唐诗》所录一卷）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《杂诗（《全唐诗》所录一卷）》的叙述视角、结构节奏和具体意象入手，可以看见李绅写作中不同于代表作的另一条线索。",
+  "summary": "《全唐诗》卷四百八十三载李绅寄家、酬答、写景等诗。",
+  "idea": "不同场合的赠答留下诗人的交游踪迹。",
+  "reason": "将暮春寄家与立秋酬乐天并读，辨别收信人和时令。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "江南寄家",
+    "酬乐天",
+    "山出云"
   ],
   "catalogReason": "collection",
   "sources": [
     {
-      "label": "WorldCat · 杂诗（《全唐诗》所录一卷）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9D%82%E8%AF%97%EF%BC%88%E3%80%8A%E5%85%A8%E5%94%90%E8%AF%97%E3%80%8B%E6%89%80%E5%BD%95%E4%B8%80%E5%8D%B7%EF%BC%89%22+au%3A%22%E6%9D%8E%E7%BB%85%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "维基文库 · 《全唐诗》卷四百八十",
+      "url": "https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E8%A9%A9/%E5%8D%B7480",
+      "detail": "卷首李绅小传记《追昔游诗》三卷、《杂诗》一卷，合编为四卷。",
+      "type": "reference"
+    },
+    {
+      "label": "维基文库 · 《全唐诗》卷四百八十三",
+      "url": "https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E8%A9%A9/%E5%8D%B7483",
+      "detail": "参看《江南暮春寄家》《奉酬乐天立秋夕有怀见寄》等篇。",
       "type": "reference"
     }
   ],

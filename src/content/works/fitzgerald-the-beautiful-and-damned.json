@@ -1,6 +1,6 @@
 {
   "id": "fitzgerald-the-beautiful-and-damned",
-  "title": "The Beautiful and Damned（美丽与毁灭）",
+  "title": "The Beautiful and Damned",
   "authorId": "fitzgerald",
   "form": "novel",
   "subform": "长篇小说",
@@ -10,35 +10,34 @@
   "country": "United States",
   "yearLabel": "二十世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "婚姻",
+    "财富"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "F. Scott Fitzgerald在《The Beautiful and Damned（美丽与毁灭）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Beautiful and Damned（美丽与毁灭）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Beautiful and Damned（美丽与毁灭）》的叙述视角、结构节奏和具体意象入手，可以看见F. Scott Fitzgerald写作中不同于代表作的另一条线索。",
+  "summary": "安东尼和格洛丽亚等待继承遗产，婚姻逐渐耗损。",
+  "idea": "对未来金钱的依赖掏空了当下的生活。",
+  "reason": "核算每次庆祝之后两人还剩下什么。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "求爱",
+    "挥霍",
+    "诉讼"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Beautiful and Damned（美丽与毁灭）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Beautiful%20and%20Damned%EF%BC%88%E7%BE%8E%E4%B8%BD%E4%B8%8E%E6%AF%81%E7%81%AD%EF%BC%89%22+au%3A%22F.%20Scott%20Fitzgerald%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Beautiful and Damned",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Beautiful+and+Damned%22+au%3A%22F.+Scott+Fitzgerald%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "美丽与毁灭"
 }

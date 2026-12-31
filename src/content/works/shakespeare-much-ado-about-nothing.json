@@ -1,44 +1,43 @@
 {
   "id": "shakespeare-much-ado-about-nothing",
-  "title": "Much Ado About Nothing（无事生非）",
+  "title": "Much Ado About Nothing",
   "authorId": "shakespeare",
-  "form": "poetry",
-  "subform": "诗集",
+  "form": "drama",
+  "subform": "喜剧",
   "language": "en",
   "originalLanguage": "en",
   "era": "文艺复兴时期",
   "country": "United Kingdom",
   "yearLabel": "文艺复兴时期",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "爱情",
+    "语言"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Shakespeare在《Much Ado About Nothing（无事生非）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Much Ado About Nothing（无事生非）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Much Ado About Nothing（无事生非）》的叙述视角、结构节奏和具体意象入手，可以看见William Shakespeare写作中不同于代表作的另一条线索。",
+  "summary": "两场偷听促成一对恋人，一次假见证却毁掉婚礼。",
+  "idea": "轻信传闻既能成全也能伤害爱人。",
+  "reason": "对照花园的玩笑与窗前的骗局。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "斗嘴",
+    "偷听",
+    "婚礼"
   ],
-  "catalogReason": "collection",
   "sources": [
     {
-      "label": "WorldCat · Much Ado About Nothing（无事生非）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Much%20Ado%20About%20Nothing%EF%BC%88%E6%97%A0%E4%BA%8B%E7%94%9F%E9%9D%9E%EF%BC%89%22+au%3A%22William%20Shakespeare%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Much Ado About Nothing",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Much+Ado+About+Nothing%22+au%3A%22William+Shakespeare%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "无事生非"
 }

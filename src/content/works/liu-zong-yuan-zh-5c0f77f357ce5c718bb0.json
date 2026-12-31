@@ -3,37 +3,36 @@
   "title": "小石城山记",
   "authorId": "liu-zong-yuan",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "游记",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "山水",
+    "哲思"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "柳宗元在《小石城山记》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《小石城山记》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《小石城山记》的叙述视角、结构节奏和具体意象入手，可以看见柳宗元写作中不同于代表作的另一条线索。",
+  "summary": "荒僻山头的岩石像城垣，有洞穴和奇树。",
+  "idea": "无人赏识的奇景引出造物是否有意的疑问。",
+  "reason": "哪些地方像人工，哪些地方又出乎人意？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "石城",
+    "洞穴",
+    "造物"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 小石城山记",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%B0%8F%E7%9F%B3%E5%9F%8E%E5%B1%B1%E8%AE%B0%22+au%3A%22%E6%9F%B3%E5%AE%97%E5%85%83%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 柳宗元集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%9F%B3%E5%AE%97%E5%85%83%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

@@ -1,44 +1,44 @@
 {
   "id": "william-blake-the-sick-rose",
-  "title": "The Sick Rose（病玫瑰）",
+  "title": "The Sick Rose",
   "authorId": "william-blake",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "咏物",
+    "生命"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Blake在《The Sick Rose（病玫瑰）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Sick Rose（病玫瑰）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Sick Rose（病玫瑰）》的叙述视角、结构节奏和具体意象入手，可以看见William Blake写作中不同于代表作的另一条线索。",
+  "summary": "暴风雨夜里看不见的虫侵入玫瑰花心。",
+  "idea": "隐秘的破坏与鲜艳的生命共处。",
+  "reason": "短短两节中哪些东西可见，哪些只能推知？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "玫瑰",
+    "暗虫",
+    "风雨"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Sick Rose（病玫瑰）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Sick%20Rose%EF%BC%88%E7%97%85%E7%8E%AB%E7%91%B0%EF%BC%89%22+au%3A%22William%20Blake%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Songs of Innocence and of Experience",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Songs+of+Innocence+and+of+Experience%22+au%3A%22William+Blake%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "病玫瑰"
 }

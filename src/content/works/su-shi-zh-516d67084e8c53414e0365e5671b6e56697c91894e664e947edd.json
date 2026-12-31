@@ -3,37 +3,36 @@
   "title": "六月二十七日望湖楼醉书五绝",
   "authorId": "su-shi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "组诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋",
   "country": "中国",
   "yearLabel": "北宋",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "西湖",
+    "游兴"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "苏轼在《六月二十七日望湖楼醉书五绝》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《六月二十七日望湖楼醉书五绝》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《六月二十七日望湖楼醉书五绝》的叙述视角、结构节奏和具体意象入手，可以看见苏轼写作中不同于代表作的另一条线索。",
+  "summary": "骤雨、水上生物与湖边风物串起一日游兴。",
+  "idea": "五个片刻拼出西湖多变的面貌。",
+  "reason": "雨过天晴后再读其余四首，湖面还有哪些生计？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "骤雨",
+    "鱼鳖",
+    "菱芡"
   ],
   "catalogReason": "collection",
   "sources": [
     {
-      "label": "WorldCat · 六月二十七日望湖楼醉书五绝",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%85%AD%E6%9C%88%E4%BA%8C%E5%8D%81%E4%B8%83%E6%97%A5%E6%9C%9B%E6%B9%96%E6%A5%BC%E9%86%89%E4%B9%A6%E4%BA%94%E7%BB%9D%22+au%3A%22%E8%8B%8F%E8%BD%BC%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 苏轼全集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8B%8F%E8%BD%BC%E5%85%A8%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

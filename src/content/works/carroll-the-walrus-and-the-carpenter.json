@@ -1,44 +1,44 @@
 {
   "id": "carroll-the-walrus-and-the-carpenter",
-  "title": "The Walrus and the Carpenter（海象与木匠）",
+  "title": "The Walrus and the Carpenter",
   "authorId": "carroll",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "poetry",
+  "subform": "叙事诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "维多利亚时期",
   "country": "United Kingdom",
   "yearLabel": "维多利亚时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "讽刺",
+    "欲望"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Lewis Carroll在《The Walrus and the Carpenter（海象与木匠）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Walrus and the Carpenter（海象与木匠）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Walrus and the Carpenter（海象与木匠）》的叙述视角、结构节奏和具体意象入手，可以看见Lewis Carroll写作中不同于代表作的另一条线索。",
+  "summary": "海象和木匠引小牡蛎散步，随后吃掉它们。",
+  "idea": "动听的同情可以和残酷的食欲共存。",
+  "reason": "比较海象擦泪与木匠要面包的时机。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "邀请",
+    "闲谈",
+    "盛宴"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Walrus and the Carpenter（海象与木匠）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Walrus%20and%20the%20Carpenter%EF%BC%88%E6%B5%B7%E8%B1%A1%E4%B8%8E%E6%9C%A8%E5%8C%A0%EF%BC%89%22+au%3A%22Lewis%20Carroll%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Through the Looking-Glass",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Through+the+Looking-Glass%22+au%3A%22Lewis+Carroll%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "海象与木匠"
 }

@@ -1,6 +1,6 @@
 {
   "id": "jane-austen-mansfield-park",
-  "title": "Mansfield Park（曼斯菲尔德庄园）",
+  "title": "Mansfield Park",
   "authorId": "jane-austen",
   "form": "novel",
   "subform": "长篇小说",
@@ -10,35 +10,34 @@
   "country": "United Kingdom",
   "yearLabel": "Regency era",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "阶层",
+    "判断"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Jane Austen在《Mansfield Park（曼斯菲尔德庄园）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Mansfield Park（曼斯菲尔德庄园）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Mansfield Park（曼斯菲尔德庄园）》的叙述视角、结构节奏和具体意象入手，可以看见Jane Austen写作中不同于代表作的另一条线索。",
+  "summary": "范妮寄居富裕姨家，在排戏和求婚中坚持己见。",
+  "idea": "依附他人的人也有拒绝的权利。",
+  "reason": "比较排戏选角与现实婚配中的压力。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "寄居",
+    "排演",
+    "拒婚"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Mansfield Park（曼斯菲尔德庄园）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Mansfield%20Park%EF%BC%88%E6%9B%BC%E6%96%AF%E8%8F%B2%E5%B0%94%E5%BE%B7%E5%BA%84%E5%9B%AD%EF%BC%89%22+au%3A%22Jane%20Austen%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Mansfield Park",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Mansfield+Park%22+au%3A%22Jane+Austen%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "曼斯菲尔德庄园"
 }

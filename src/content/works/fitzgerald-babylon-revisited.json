@@ -1,44 +1,44 @@
 {
   "id": "fitzgerald-babylon-revisited",
-  "title": "Babylon Revisited（重访巴比伦）",
+  "title": "Babylon Revisited",
   "authorId": "fitzgerald",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "短篇小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "二十世纪",
   "country": "United States",
   "yearLabel": "二十世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "家庭",
+    "罪疚"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "F. Scott Fitzgerald在《Babylon Revisited（重访巴比伦）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Babylon Revisited（重访巴比伦）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Babylon Revisited（重访巴比伦）》的叙述视角、结构节奏和具体意象入手，可以看见F. Scott Fitzgerald写作中不同于代表作的另一条线索。",
+  "summary": "查理重返巴黎，想从亲戚家接回女儿。",
+  "idea": "昔日挥霍留下的后果比财富更难挽回。",
+  "reason": "追踪旧友怎样得到他的地址。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "酒吧",
+    "监护",
+    "来客"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Babylon Revisited（重访巴比伦）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Babylon%20Revisited%EF%BC%88%E9%87%8D%E8%AE%BF%E5%B7%B4%E6%AF%94%E4%BC%A6%EF%BC%89%22+au%3A%22F.%20Scott%20Fitzgerald%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Taps at Reveille",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Taps+at+Reveille%22+au%3A%22F.+Scott+Fitzgerald%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "重访巴比伦"
 }

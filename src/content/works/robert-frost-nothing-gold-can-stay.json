@@ -1,44 +1,44 @@
 {
   "id": "robert-frost-nothing-gold-can-stay",
-  "title": "Nothing Gold Can Stay（美景难留）",
+  "title": "Nothing Gold Can Stay",
   "authorId": "robert-frost",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "哲理诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "二十世纪",
   "country": "United States",
   "yearLabel": "二十世纪",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "时间",
+    "自然"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Robert Frost在《Nothing Gold Can Stay（美景难留）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Nothing Gold Can Stay（美景难留）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Nothing Gold Can Stay（美景难留）》的叙述视角、结构节奏和具体意象入手，可以看见Robert Frost写作中不同于代表作的另一条线索。",
+  "summary": "嫩叶由金转绿，清晨让位给白昼。",
+  "idea": "最初的光彩恰因短暂而珍贵。",
+  "reason": "从一片叶子到伊甸园，时间忽然扩大。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "萌芽",
+    "乐园",
+    "黎明"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Nothing Gold Can Stay（美景难留）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Nothing%20Gold%20Can%20Stay%EF%BC%88%E7%BE%8E%E6%99%AF%E9%9A%BE%E7%95%99%EF%BC%89%22+au%3A%22Robert%20Frost%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Robert Frost · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22Robert+Frost%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "美景难留"
 }

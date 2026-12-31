@@ -3,37 +3,36 @@
   "title": "严先生祠堂记",
   "authorId": "fan-zhong-yan",
   "form": "essay",
-  "subform": "思想随笔",
+  "subform": "记",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "北宋",
   "country": "中国",
   "yearLabel": "北宋",
   "topics": [
-    "社会",
-    "人生",
-    "历史"
+    "隐逸",
+    "品格"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "范仲淹在《严先生祠堂记》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《严先生祠堂记》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《严先生祠堂记》的叙述视角、结构节奏和具体意象入手，可以看见范仲淹写作中不同于代表作的另一条线索。",
+  "summary": "范仲淹记严光拒仕与光武帝礼待故人的故事。",
+  "idea": "隐者的独立也显出君主的器量。",
+  "reason": "结尾歌辞怎样把人品写成山水？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "故交",
+    "辞官",
+    "建祠"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 严先生祠堂记",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E4%B8%A5%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%AE%B0%22+au%3A%22%E8%8C%83%E4%BB%B2%E6%B7%B9%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 范文正公集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E8%8C%83%E6%96%87%E6%AD%A3%E5%85%AC%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

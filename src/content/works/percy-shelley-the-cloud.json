@@ -1,44 +1,44 @@
 {
   "id": "percy-shelley-the-cloud",
-  "title": "The Cloud（云）",
+  "title": "The Cloud",
   "authorId": "percy-shelley",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "自然",
+    "生命"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Percy Bysshe Shelley在《The Cloud（云）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Cloud（云）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Cloud（云）》的叙述视角、结构节奏和具体意象入手，可以看见Percy Bysshe Shelley写作中不同于代表作的另一条线索。",
+  "summary": "云自述降雨、遮阳、雷电与消散重生的过程。",
+  "idea": "变化形态让自然的循环有了说话者。",
+  "reason": "顺着第一人称辨认水的几种形态。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "阵雨",
+    "闪电",
+    "再生"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Cloud（云）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Cloud%EF%BC%88%E4%BA%91%EF%BC%89%22+au%3A%22Percy%20Bysshe%20Shelley%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Percy Bysshe Shelley · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22Percy+Bysshe+Shelley%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "云"
 }

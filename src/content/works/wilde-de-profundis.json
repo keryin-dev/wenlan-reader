@@ -1,44 +1,44 @@
 {
   "id": "wilde-de-profundis",
-  "title": "De Profundis（自深深处）",
+  "title": "De Profundis",
   "authorId": "wilde",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "essay",
+  "subform": "书信",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九世纪",
   "country": "爱尔兰",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "逆境",
+    "创作"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Oscar Wilde在《De Profundis（自深深处）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《De Profundis（自深深处）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《De Profundis（自深深处）》的叙述视角、结构节奏和具体意象入手，可以看见Oscar Wilde写作中不同于代表作的另一条线索。",
+  "summary": "王尔德在狱中写信，回看与道格拉斯的交往及自己的跌落。",
+  "idea": "痛苦迫使写信人重新理解艺术与自我。",
+  "reason": "留意责问对方的语气何时转为审视自己。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "旧交",
+    "牢狱",
+    "谦卑"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · De Profundis（自深深处）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22De%20Profundis%EF%BC%88%E8%87%AA%E6%B7%B1%E6%B7%B1%E5%A4%84%EF%BC%89%22+au%3A%22Oscar%20Wilde%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · De Profundis",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22De+Profundis%22+au%3A%22Oscar+Wilde%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "自深深处"
 }

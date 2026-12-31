@@ -1,6 +1,6 @@
 {
   "id": "dickens-little-dorrit",
-  "title": "Little Dorrit（小杜丽）",
+  "title": "Little Dorrit",
   "authorId": "dickens",
   "form": "novel",
   "subform": "长篇小说",
@@ -10,35 +10,34 @@
   "country": "United Kingdom",
   "yearLabel": "维多利亚时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "贫困",
+    "家庭"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Charles Dickens在《Little Dorrit（小杜丽）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Little Dorrit（小杜丽）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Little Dorrit（小杜丽）》的叙述视角、结构节奏和具体意象入手，可以看见Charles Dickens写作中不同于代表作的另一条线索。",
+  "summary": "艾米在债务人监狱照顾父亲，一笔遗产改变全家境遇。",
+  "idea": "走出牢门仍可能活在等级的束缚里。",
+  "reason": "比较父亲在监狱和欧洲旅途中的排场。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "监狱",
+    "遗产",
+    "旅居"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Little Dorrit（小杜丽）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Little%20Dorrit%EF%BC%88%E5%B0%8F%E6%9D%9C%E4%B8%BD%EF%BC%89%22+au%3A%22Charles%20Dickens%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Little Dorrit",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Little+Dorrit%22+au%3A%22Charles+Dickens%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "小杜丽"
 }

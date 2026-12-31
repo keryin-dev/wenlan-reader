@@ -1,44 +1,43 @@
 {
   "id": "shakespeare-henry-v",
-  "title": "Henry V（亨利五世）",
+  "title": "Henry V",
   "authorId": "shakespeare",
-  "form": "poetry",
-  "subform": "诗集",
+  "form": "drama",
+  "subform": "历史剧",
   "language": "en",
   "originalLanguage": "en",
   "era": "文艺复兴时期",
   "country": "United Kingdom",
   "yearLabel": "文艺复兴时期",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "战争",
+    "王权"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Shakespeare在《Henry V（亨利五世）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Henry V（亨利五世）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Henry V（亨利五世）》的叙述视角、结构节奏和具体意象入手，可以看见William Shakespeare写作中不同于代表作的另一条线索。",
+  "summary": "新王远征法国，在阿金库尔以少胜多。",
+  "idea": "战前动员与普通士兵的疑问共同构成战争叙事。",
+  "reason": "王夜访营地时听到了白天听不到的什么？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "远征",
+    "夜访",
+    "会战"
   ],
-  "catalogReason": "collection",
   "sources": [
     {
-      "label": "WorldCat · Henry V（亨利五世）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Henry%20V%EF%BC%88%E4%BA%A8%E5%88%A9%E4%BA%94%E4%B8%96%EF%BC%89%22+au%3A%22William%20Shakespeare%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Henry V",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Henry+V%22+au%3A%22William+Shakespeare%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "亨利五世"
 }

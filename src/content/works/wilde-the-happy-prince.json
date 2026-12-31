@@ -1,44 +1,44 @@
 {
   "id": "wilde-the-happy-prince",
-  "title": "The Happy Prince（快乐王子）",
+  "title": "The Happy Prince",
   "authorId": "wilde",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "童话",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九世纪",
   "country": "爱尔兰",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "贫困",
+    "友情"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Oscar Wilde在《The Happy Prince（快乐王子）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Happy Prince（快乐王子）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Happy Prince（快乐王子）》的叙述视角、结构节奏和具体意象入手，可以看见Oscar Wilde写作中不同于代表作的另一条线索。",
+  "summary": "王子雕像请燕子把宝石与金叶分送给穷人。",
+  "idea": "城市看重的外表随一次次善举剥落。",
+  "reason": "追踪每件装饰最终到了谁手里。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "宝剑",
+    "双眼",
+    "铅心"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Happy Prince（快乐王子）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Happy%20Prince%EF%BC%88%E5%BF%AB%E4%B9%90%E7%8E%8B%E5%AD%90%EF%BC%89%22+au%3A%22Oscar%20Wilde%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Happy Prince and Other Tales",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Happy+Prince+and+Other+Tales%22+au%3A%22Oscar+Wilde%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "快乐王子"
 }

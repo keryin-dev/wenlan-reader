@@ -3,37 +3,36 @@
   "title": "涉江采芙蓉",
   "authorId": "gu-shi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "五言古诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "东汉",
   "country": "中国",
   "yearLabel": "东汉",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "荷花",
+    "思乡"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "古诗十九首·佚名在《涉江采芙蓉》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《涉江采芙蓉》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《涉江采芙蓉》的叙述视角、结构节奏和具体意象入手，可以看见古诗十九首·佚名写作中不同于代表作的另一条线索。",
+  "summary": "涉江采花，想赠之人却远在旧乡。",
+  "idea": "同心者因远隔而共同忧伤。",
+  "reason": "试从两岸分别想象回望的人。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "芙蓉",
+    "旧乡",
+    "长路"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · 涉江采芙蓉",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B6%89%E6%B1%9F%E9%87%87%E8%8A%99%E8%93%89%22+au%3A%22%E5%8F%A4%E8%AF%97%E5%8D%81%E4%B9%9D%E9%A6%96%C2%B7%E4%BD%9A%E5%90%8D%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 古诗十九首",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E5%8F%A4%E8%AF%97%E5%8D%81%E4%B9%9D%E9%A6%96%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

@@ -1,44 +1,44 @@
 {
   "id": "shakespeare-sonnet-94-94",
-  "title": "Sonnet 94（十四行诗第94首）",
+  "title": "Sonnet 94",
   "authorId": "shakespeare",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "十四行诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "文艺复兴时期",
   "country": "United Kingdom",
   "yearLabel": "文艺复兴时期",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "品格",
+    "权力"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Shakespeare在《Sonnet 94（十四行诗第94首）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Sonnet 94（十四行诗第94首）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Sonnet 94（十四行诗第94首）》的叙述视角、结构节奏和具体意象入手，可以看见William Shakespeare写作中不同于代表作的另一条线索。",
+  "summary": "诗人称赞有力伤人却能自持者，转而写腐坏的花。",
+  "idea": "天赋越好，败坏时的反差越强。",
+  "reason": "注意杂草何时胜过百合。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "克制",
+    "夏花",
+    "腐败"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Sonnet 94（十四行诗第94首）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Sonnet%2094%EF%BC%88%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97%E7%AC%AC94%E9%A6%96%EF%BC%89%22+au%3A%22William%20Shakespeare%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Sonnets",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sonnets%22+au%3A%22William+Shakespeare%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "十四行诗第94首"
 }

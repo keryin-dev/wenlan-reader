@@ -1,44 +1,43 @@
 {
   "id": "carroll-sylvie-and-bruno",
-  "title": "Sylvie and Bruno（西尔维与布鲁诺）",
+  "title": "Sylvie and Bruno",
   "authorId": "carroll",
   "form": "novel",
-  "subform": "长篇小说",
+  "subform": "幻想小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "维多利亚时期",
   "country": "United Kingdom",
   "yearLabel": "维多利亚时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "童真",
+    "想象"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Lewis Carroll在《Sylvie and Bruno（西尔维与布鲁诺）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Sylvie and Bruno（西尔维与布鲁诺）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Sylvie and Bruno（西尔维与布鲁诺）》的叙述视角、结构节奏和具体意象入手，可以看见Lewis Carroll写作中不同于代表作的另一条线索。",
+  "summary": "叙述者往返于成人社交圈和精灵兄妹的世界。",
+  "idea": "儿童游戏映照成人的道德难题。",
+  "reason": "寻找两条故事悄悄交接的瞬间。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "兄妹",
+    "梦游",
+    "求爱"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Sylvie and Bruno（西尔维与布鲁诺）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Sylvie%20and%20Bruno%EF%BC%88%E8%A5%BF%E5%B0%94%E7%BB%B4%E4%B8%8E%E5%B8%83%E9%B2%81%E8%AF%BA%EF%BC%89%22+au%3A%22Lewis%20Carroll%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Sylvie and Bruno",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sylvie+and+Bruno%22+au%3A%22Lewis+Carroll%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "西尔维与布鲁诺"
 }

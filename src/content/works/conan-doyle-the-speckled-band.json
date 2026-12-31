@@ -1,44 +1,44 @@
 {
   "id": "conan-doyle-the-speckled-band",
-  "title": "The Speckled Band（斑点带子案）",
+  "title": "The Speckled Band",
   "authorId": "conan-doyle",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "短篇小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九至二十世纪",
   "country": "United Kingdom",
   "yearLabel": "十九至二十世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "家庭",
+    "悬疑"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Arthur Conan Doyle在《The Speckled Band（斑点带子案）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Speckled Band（斑点带子案）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Speckled Band（斑点带子案）》的叙述视角、结构节奏和具体意象入手，可以看见Arthur Conan Doyle写作中不同于代表作的另一条线索。",
+  "summary": "姐姐死前的怪话与夜间哨声让妹妹求助侦探。",
+  "idea": "家宅的布置藏着继承利益带来的危险。",
+  "reason": "检查铃绳、床和通风口之间的位置。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "哨音",
+    "密室",
+    "守夜"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Speckled Band（斑点带子案）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Speckled%20Band%EF%BC%88%E6%96%91%E7%82%B9%E5%B8%A6%E5%AD%90%E6%A1%88%EF%BC%89%22+au%3A%22Arthur%20Conan%20Doyle%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Adventures of Sherlock Holmes",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Adventures+of+Sherlock+Holmes%22+au%3A%22Arthur+Conan+Doyle%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "斑点带子案"
 }

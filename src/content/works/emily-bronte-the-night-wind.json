@@ -1,44 +1,44 @@
 {
   "id": "emily-bronte-the-night-wind",
-  "title": "The Night-Wind（夜风）",
+  "title": "The Night-Wind",
   "authorId": "emily-bronte",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "poetry",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "维多利亚时期",
   "country": "United Kingdom",
   "yearLabel": "维多利亚时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "夜",
+    "回忆"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Emily Brontë在《The Night-Wind（夜风）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Night-Wind（夜风）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Night-Wind（夜风）》的叙述视角、结构节奏和具体意象入手，可以看见Emily Brontë写作中不同于代表作的另一条线索。",
+  "summary": "夜风透过窗户，以旧友口吻召唤屋中人。",
+  "idea": "久违的自然之声唤醒童年的亲密。",
+  "reason": "分清风声与回答在哪一节交换位置。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "窗口",
+    "召唤",
+    "童年"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Night-Wind（夜风）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Night-Wind%EF%BC%88%E5%A4%9C%E9%A3%8E%EF%BC%89%22+au%3A%22Emily%20Bront%C3%AB%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Emily Brontë · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22Emily+Bront%C3%AB%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "夜风"
 }

@@ -2,43 +2,43 @@
   "id": "mary-shelley-the-mortal-immortal",
   "title": "The Mortal Immortal",
   "authorId": "mary-shelley",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "短篇小说",
   "language": "en",
   "originalLanguage": "en",
   "era": "浪漫主义时期",
   "country": "United Kingdom",
   "yearLabel": "浪漫主义时期",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "永恒",
+    "爱情"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Mary Shelley在《The Mortal Immortal》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Mortal Immortal》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Mortal Immortal》的叙述视角、结构节奏和具体意象入手，可以看见Mary Shelley写作中不同于代表作的另一条线索。",
+  "summary": "炼金师的助手误饮药剂，目睹爱人逐年衰老。",
+  "idea": "一个人的长生让两个人的时间失去同步。",
+  "reason": "叙述者究竟能否证明自己永生？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "药瓶",
+    "白发",
+    "试验"
   ],
   "catalogReason": "reference",
   "sources": [
     {
       "label": "WorldCat · The Mortal Immortal",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Mortal%20Immortal%22+au%3A%22Mary%20Shelley%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Mortal+Immortal%22+au%3A%22Mary+Shelley%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "凡人的永生"
 }

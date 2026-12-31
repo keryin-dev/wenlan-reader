@@ -3,37 +3,36 @@
   "title": "池上二绝",
   "authorId": "bai-ju-yi",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "组诗",
   "language": "zh",
   "originalLanguage": "zh",
   "era": "唐",
   "country": "中国",
   "yearLabel": "唐",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "童真",
+    "闲适"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "白居易在《池上二绝》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《池上二绝》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《池上二绝》的叙述视角、结构节奏和具体意象入手，可以看见白居易写作中不同于代表作的另一条线索。",
+  "summary": "山僧对弈，小娃撑船偷采白莲。",
+  "idea": "池上动静各有无心留下的痕迹。",
+  "reason": "竹间棋声与水面浮萍都泄露了行踪。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "棋子",
+    "白莲",
+    "浮萍"
   ],
   "catalogReason": "collection",
   "sources": [
     {
-      "label": "WorldCat · 池上二绝",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22%E6%B1%A0%E4%B8%8A%E4%BA%8C%E7%BB%9D%22+au%3A%22%E7%99%BD%E5%B1%85%E6%98%93%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · 白居易集",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22%E7%99%BD%E5%B1%85%E6%98%93%E9%9B%86%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],

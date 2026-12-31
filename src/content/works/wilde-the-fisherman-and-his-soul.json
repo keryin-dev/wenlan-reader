@@ -1,44 +1,44 @@
 {
   "id": "wilde-the-fisherman-and-his-soul",
-  "title": "The Fisherman and His Soul（渔夫和他的灵魂）",
+  "title": "The Fisherman and His Soul",
   "authorId": "wilde",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "story",
+  "subform": "童话",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九世纪",
   "country": "爱尔兰",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "爱情",
+    "伦理"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Oscar Wilde在《The Fisherman and His Soul（渔夫和他的灵魂）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Fisherman and His Soul（渔夫和他的灵魂）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Fisherman and His Soul（渔夫和他的灵魂）》的叙述视角、结构节奏和具体意象入手，可以看见Oscar Wilde写作中不同于代表作的另一条线索。",
+  "summary": "渔夫为追随人鱼舍弃灵魂，灵魂每年回来引诱他。",
+  "idea": "身心分离使爱与道德判断都面临考验。",
+  "reason": "三次归来的灵魂各拿什么交换重聚？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "人鱼",
+    "影子",
+    "归来"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Fisherman and His Soul（渔夫和他的灵魂）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Fisherman%20and%20His%20Soul%EF%BC%88%E6%B8%94%E5%A4%AB%E5%92%8C%E4%BB%96%E7%9A%84%E7%81%B5%E9%AD%82%EF%BC%89%22+au%3A%22Oscar%20Wilde%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · A House of Pomegranates",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22A+House+of+Pomegranates%22+au%3A%22Oscar+Wilde%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "渔夫和他的灵魂"
 }

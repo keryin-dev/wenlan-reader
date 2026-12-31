@@ -1,44 +1,44 @@
 {
   "id": "walt-whitman-a-noiseless-patient-spider",
-  "title": "A Noiseless Patient Spider（一只沉默而耐心的蜘蛛）",
+  "title": "A Noiseless Patient Spider",
   "authorId": "walt-whitman",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "抒情诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "19th century",
   "country": "United States",
   "yearLabel": "19th century",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "孤独",
+    "自然"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Walt Whitman在《A Noiseless Patient Spider（一只沉默而耐心的蜘蛛）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《A Noiseless Patient Spider（一只沉默而耐心的蜘蛛）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《A Noiseless Patient Spider（一只沉默而耐心的蜘蛛）》的叙述视角、结构节奏和具体意象入手，可以看见Walt Whitman写作中不同于代表作的另一条线索。",
+  "summary": "蜘蛛从小小立足处向空中放丝，诗人转向自己的灵魂。",
+  "idea": "孤独者不断尝试与外界建立联系。",
+  "reason": "两节中反复伸出去的动作各在寻找什么？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "蛛丝",
+    "空间",
+    "灵魂"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · A Noiseless Patient Spider（一只沉默而耐心的蜘蛛）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22A%20Noiseless%20Patient%20Spider%EF%BC%88%E4%B8%80%E5%8F%AA%E6%B2%89%E9%BB%98%E8%80%8C%E8%80%90%E5%BF%83%E7%9A%84%E8%9C%98%E8%9B%9B%EF%BC%89%22+au%3A%22Walt%20Whitman%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Leaves of Grass",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Leaves+of+Grass%22+au%3A%22Walt+Whitman%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "一只沉默而耐心的蜘蛛"
 }

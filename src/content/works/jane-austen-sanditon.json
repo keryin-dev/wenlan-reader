@@ -1,6 +1,6 @@
 {
   "id": "jane-austen-sanditon",
-  "title": "Sanditon（桑迪顿，未完）",
+  "title": "Sanditon",
   "authorId": "jane-austen",
   "form": "novel",
   "subform": "长篇小说",
@@ -10,35 +10,34 @@
   "country": "United Kingdom",
   "yearLabel": "Regency era",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "市场",
+    "讽刺"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Jane Austen在《Sanditon（桑迪顿，未完）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Sanditon（桑迪顿，未完）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Sanditon（桑迪顿，未完）》的叙述视角、结构节奏和具体意象入手，可以看见Jane Austen写作中不同于代表作的另一条线索。",
+  "summary": "夏洛特来到正在招揽游客的海滨小镇，观察开发者和疗养客。",
+  "idea": "关于健康的谈论不断替地产生意造势。",
+  "reason": "从未完稿中辨认哪些风景还只是计划。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "海滨",
+    "投机",
+    "疗养"
   ],
-  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Sanditon（桑迪顿，未完）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Sanditon%EF%BC%88%E6%A1%91%E8%BF%AA%E9%A1%BF%EF%BC%8C%E6%9C%AA%E5%AE%8C%EF%BC%89%22+au%3A%22Jane%20Austen%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · Sanditon",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Sanditon%22+au%3A%22Jane+Austen%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "桑迪顿（未完）"
 }

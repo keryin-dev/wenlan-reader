@@ -1,44 +1,44 @@
 {
   "id": "twain-the-innocents-abroad",
-  "title": "The Innocents Abroad（傻子出国记）",
+  "title": "The Innocents Abroad",
   "authorId": "twain",
-  "form": "novel",
-  "subform": "长篇小说",
+  "form": "essay",
+  "subform": "游记",
   "language": "en",
   "originalLanguage": "en",
   "era": "十九世纪",
   "country": "United States",
   "yearLabel": "十九世纪",
   "topics": [
-    "社会",
-    "人生",
-    "文学"
+    "讽刺",
+    "行旅"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "Mark Twain在《The Innocents Abroad（傻子出国记）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《The Innocents Abroad（傻子出国记）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《The Innocents Abroad（傻子出国记）》的叙述视角、结构节奏和具体意象入手，可以看见Mark Twain写作中不同于代表作的另一条线索。",
+  "summary": "美国游客结伴乘船游欧洲和圣地，沿途对照旅行书。",
+  "idea": "游客自己的偏见也成了讽刺对象。",
+  "reason": "导游词与眼前景象在哪些地方对不上？",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "游船",
+    "古迹",
+    "圣地"
   ],
   "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · The Innocents Abroad（傻子出国记）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Innocents%20Abroad%EF%BC%88%E5%82%BB%E5%AD%90%E5%87%BA%E5%9B%BD%E8%AE%B0%EF%BC%89%22+au%3A%22Mark%20Twain%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · The Innocents Abroad",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22The+Innocents+Abroad%22+au%3A%22Mark+Twain%22",
+      "detail": "检索版本和馆藏。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "傻子出国记"
 }

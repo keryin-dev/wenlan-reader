@@ -1,44 +1,44 @@
 {
   "id": "william-wordsworth-composed-upon-westminster-bridge",
-  "title": "Composed upon Westminster Bridge（西敏寺桥上）",
+  "title": "Composed upon Westminster Bridge",
   "authorId": "william-wordsworth",
   "form": "poetry",
-  "subform": "诗集",
+  "subform": "十四行诗",
   "language": "en",
   "originalLanguage": "en",
   "era": "Romantic period",
   "country": "United Kingdom",
   "yearLabel": "Romantic period",
   "topics": [
-    "文学",
-    "审美",
-    "时间"
+    "城市",
+    "寂静"
   ],
   "mood": "still",
   "mode": "catalog",
-  "summary": "William Wordsworth在《Composed upon Westminster Bridge（西敏寺桥上）》中继续发展其作品对人物经验、时代处境与语言形式的观察。",
-  "idea": "《Composed upon Westminster Bridge（西敏寺桥上）》把个人生活放入更大的社会与历史背景，呈现选择、记忆和关系之间的张力。",
-  "reason": "从《Composed upon Westminster Bridge（西敏寺桥上）》的叙述视角、结构节奏和具体意象入手，可以看见William Wordsworth写作中不同于代表作的另一条线索。",
+  "summary": "清晨桥上俯望伦敦，河流、穹顶与船只沐浴晨光。",
+  "idea": "城市在沉睡时显出山野般的宁静。",
+  "reason": "留到末句再听这座城被比作什么。",
   "lines": [],
   "translation": [],
   "notes": [],
   "tocLabel": "阅读线索（本站编写）",
   "contents": [
-    "作品背景与形式",
-    "人物、意象或论题",
-    "语言与叙事的回声"
+    "桥头",
+    "朝阳",
+    "心跳"
   ],
-  "catalogReason": "collection",
+  "catalogReason": "reference",
   "sources": [
     {
-      "label": "WorldCat · Composed upon Westminster Bridge（西敏寺桥上）",
-      "url": "https://search.worldcat.org/search?q=ti%3A%22Composed%20upon%20Westminster%20Bridge%EF%BC%88%E8%A5%BF%E6%95%8F%E5%AF%BA%E6%A1%A5%E4%B8%8A%EF%BC%89%22+au%3A%22William%20Wordsworth%22",
-      "detail": "按作品题名与作者检索版本和馆藏。",
+      "label": "WorldCat · William Wordsworth · Poems",
+      "url": "https://search.worldcat.org/search?q=ti%3A%22Poems%22+au%3A%22William+Wordsworth%22",
+      "detail": "查找收录本，按篇名核对具体版本的目录。",
       "type": "reference"
     }
   ],
   "rights": {
     "text": "本站提供独立撰写的导读、目录和书目资料，未发布第三方正文。",
     "pending": "original"
-  }
+  },
+  "chineseTitle": "西敏寺桥上"
 }
