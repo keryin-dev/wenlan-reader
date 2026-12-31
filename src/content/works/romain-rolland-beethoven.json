@@ -1,0 +1,56 @@
+{
+  "id": "romain-rolland-beethoven",
+  "title": "贝多芬传",
+  "authorId": "romain-rolland",
+  "form": "essay",
+  "subform": "人物传记",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "originalTitle": "Vie de Beethoven",
+  "aliases": [
+    "名人传·贝多芬传",
+    "Beethoven"
+  ],
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1903",
+  "topics": [
+    "音乐",
+    "创作",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "罗兰从波恩的童年写到维也纳的晚年。听力日渐衰退，贝多芬开始躲避交谈，旁人眼中的冷漠却在写给亲友的信里显出另一层缘由。传记之后还收有他在海利根施塔特写给兄弟的遗书。",
+  "idea": "一个越来越难听清别人说话的人，怎样借创作重新走向人群？",
+  "reason": "先读遗书中关于远处笛声的回忆，再回头看传记叙述《第九交响曲》首演的段落。两次都是别人听见了他听不见的声音，周围的人却有了不同的分量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "波恩的家与早年的责任",
+    "听力变化与朋友间的误会",
+    "海利根施塔特的遗书",
+    "首演之后的掌声"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "B. Constance Hull",
+  "englishEdition": "Beethoven / Henry Holt and Company, 1917",
+  "sources": [
+    {
+      "label": "Project Gutenberg #66878 · 法文原著",
+      "url": "https://www.gutenberg.org/ebooks/66878",
+      "detail": "巴黎 Hachette 1914 年第七版，载明 1903 年 1 月初刊。含传记、遗书和往来信件等。"
+    },
+    {
+      "label": "Project Gutenberg #55941 · 英译本 Beethoven",
+      "url": "https://www.gutenberg.org/ebooks/55941",
+      "detail": "纽约 Henry Holt and Company 1917 年版，B. Constance Hull 译。含传记、遗书、书信及思想摘录，另附 A. Eaglefield Hull 所作的作品分析。"
+    }
+  ],
+  "rights": {
+    "text": "本站撰写导读，原作和英译本由外部文库提供，使用条件见各版本来源页。",
+    "pending": "both"
+  }
+}

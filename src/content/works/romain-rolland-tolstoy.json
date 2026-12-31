@@ -1,0 +1,58 @@
+{
+  "id": "romain-rolland-tolstoy",
+  "title": "托尔斯泰传",
+  "authorId": "romain-rolland",
+  "form": "essay",
+  "subform": "人物传记",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "originalTitle": "Vie de Tolstoï",
+  "aliases": [
+    "名人传·托尔斯泰传",
+    "列夫·托尔斯泰传",
+    "Tolstoy"
+  ],
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1911",
+  "topics": [
+    "文学",
+    "伦理",
+    "信仰"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "罗兰追随托尔斯泰从童年庄园走到高加索和塞瓦斯托波尔，再回到他的家庭与书桌。《战争与和平》《安娜·卡列尼娜》带来声誉之后，托尔斯泰却开始怀疑自己赖以成名的艺术能给普通人带来什么。",
+  "idea": "当作家的良心开始审问自己的作品，他还能用什么尺度判断一部小说的价值？",
+  "reason": "读完罗兰谈《安娜·卡列尼娜》的章节，先写下他最赞赏的一处，再拿它去对照后文托尔斯泰给艺术立下的标准。传记作者与传主的分歧就在这里显现。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "童年记忆与早期小说",
+    "战地见闻怎样进入写作",
+    "婚姻与小说中的家庭",
+    "成名后的信仰危机",
+    "从艺术观读到《复活》"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "Bernard Miall",
+  "englishEdition": "Tolstoy / T. Fisher Unwin, 1911",
+  "sources": [
+    {
+      "label": "Project Gutenberg #37951 · 法文增订本",
+      "url": "https://www.gutenberg.org/ebooks/37951",
+      "detail": "巴黎 Hachette 增订本，序言署 1928 年 8 月。作者利用后出的书信资料，增写托尔斯泰与亚洲思想家的交往。"
+    },
+    {
+      "label": "Project Gutenberg #49435 · 英译本 Tolstoy",
+      "url": "https://www.gutenberg.org/ebooks/49435",
+      "detail": "伦敦 T. Fisher Unwin 1911 年版，Bernard Miall 译。含序、正文十八章和索引，早于法文增订本，未含后来增写的亚洲思想家一章。"
+    }
+  ],
+  "rights": {
+    "text": "本站撰写导读，原作和英译本由外部文库提供，使用条件见各版本来源页。",
+    "pending": "both"
+  }
+}

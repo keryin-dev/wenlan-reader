@@ -1,0 +1,46 @@
+{
+  "id": "fan-jinshi-wo-xin-gui-chu-shi-dunhuang",
+  "title": "我心归处是敦煌",
+  "authorId": "fan-jinshi",
+  "form": "essay",
+  "subform": "口述自传",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "2019 年版",
+  "topics": [
+    "历史",
+    "坚守",
+    "技术"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "樊锦诗口述，顾春芳撰写。从北大学考古、到敦煌实习，写到夫妻两地分居的岁月。风沙、壁画病害和日益增多的游客，让石窟保护一次次面对新的难题。",
+  "idea": "一座洞窟向更多人开放，可能缩短壁画的寿命。今天的人如何替后来的参观者留一席之地？",
+  "reason": "把壁画修复和数字展示两节放在一起看。想象你要安排一批游客参观，哪些细节可以在屏幕上看得更清楚，哪些感受必须走进洞窟才有？",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "在莫高窟的毕业实习",
+    "我其实想过离开敦煌",
+    "壁画修复的缓慢节奏",
+    "“数字敦煌”的实现",
+    "考证与分期"
+  ],
+  "tocLabel": "原书选目（译林出版社 2019 年版）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 译林出版社 2019 年版",
+      "url": "https://book.douban.com/subject/34799573/",
+      "detail": "樊锦诗口述、顾春芳撰写。樊锦诗口述，顾春芳撰写。《我心归处是敦煌》，译林出版社 2019 年版，ISBN 9787544779548。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "hu-shi-si-shi-zi-shu",
+  "title": "四十自述",
+  "authorId": "hu-shi",
+  "form": "essay",
+  "subform": "自传",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现代",
+  "yearLabel": "2016 年版",
+  "topics": [
+    "成长",
+    "教育",
+    "家庭"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "胡适四十岁左右回望少年时代，从母亲的婚事写到故乡的私塾，又跟随一个初到上海的少年，在新式学校、报刊和朋友之间寻找自己的路。",
+  "idea": "家里教给他的规矩和书里学来的怀疑，怎样在同一个孩子身上生根？",
+  "reason": "先读母亲怎样待人，再看他如何转变对神灵的看法。试着分清哪些是孩子当时的感受，哪些是成年后才找到的解释。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "九年的家乡教育",
+    "从拜神到无神",
+    "在上海（一）",
+    "在上海（二）"
+  ],
+  "tocLabel": "原书选目（江西人民出版社 2016 年版）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 江西人民出版社 2016 年版",
+      "url": "https://book.douban.com/subject/26782758/",
+      "detail": "《四十自述》，江西人民出版社 2016 年版，ISBN 9787210082859。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

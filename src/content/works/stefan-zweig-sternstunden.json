@@ -1,0 +1,65 @@
+{
+  "id": "stefan-zweig-sternstunden",
+  "title": "人类群星闪耀时",
+  "authorId": "stefan-zweig",
+  "form": "essay",
+  "subform": "历史特写集",
+  "language": "zh",
+  "originalLanguage": "de",
+  "originalTitle": "Sternstunden der Menschheit",
+  "aliases": [
+    "The Tide of Fortune: Twelve Historical Miniatures",
+    "Decisive Moments in History",
+    "Shooting Stars"
+  ],
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1927 年初版",
+  "topics": [
+    "历史",
+    "人物",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "滑铁卢战场外传来了炮声，一位将领还在权衡命令。南极点就在眼前，探险队却看见了别人留下的旗帜。茨威格把战争、远征、发明和创作压缩进人物命运转折的几小时或几天。",
+  "idea": "后人眼中决定历史的一刻，身处其中的人能看清多少？",
+  "reason": "读滑铁卢一篇时，试着在格鲁希听见炮声处停下，只按他已经收到的消息做一次决定。再看茨威格如何借读者已知的结局，给每一分钟加上重量。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "滑铁卢远处的炮声",
+    "歌德与马里昂巴德的挽歌",
+    "加利福尼亚的黄金与失去的家园",
+    "横跨大西洋的电报",
+    "斯科特在南极点看见的旗帜"
+  ],
+  "tocLabel": "德、英十二篇本共有篇目选读（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "Eden Paul、Cedar Paul",
+  "englishEdition": "The Tide of Fortune: Twelve Historical Miniatures / Viking Press, 1940",
+  "sources": [
+    {
+      "label": "Faded Page · 德文十二篇本",
+      "url": "https://www.fadedpage.com/showbook.php?pid=20180420",
+      "detail": "1927 年初版收五篇。此处为 S. Fischer 1982 年重印的 1943 年德文十二篇本，含陀思妥耶夫斯基与托尔斯泰两篇。"
+    },
+    {
+      "label": "Open Library · 德文十二篇目录",
+      "url": "https://openlibrary.org/books/OL6520626M",
+      "detail": "斯德哥尔摩 Bermann-Fischer 1945 年版，收十二篇，包括 Heroischer Augenblick 与 Die Flucht zu Gott。",
+      "type": "reference"
+    },
+    {
+      "label": "Open Library · 英译十二篇目录",
+      "url": "https://openlibrary.org/books/OL6408061M",
+      "detail": "纽约 Viking Press 1940 年版，Eden Paul 与 Cedar Paul 合译。与所列德文十二篇本共有十篇，另收西塞罗与威尔逊两篇，未收陀思妥耶夫斯基与托尔斯泰两篇。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站撰写导读，另列德文原著的外部阅读入口及英译书目，使用条件见来源页。",
+    "pending": "both"
+  }
+}

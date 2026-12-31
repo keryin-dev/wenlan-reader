@@ -1,0 +1,59 @@
+{
+  "id": "stefan-zweig-magellan",
+  "title": "麦哲伦传",
+  "authorId": "stefan-zweig",
+  "form": "essay",
+  "subform": "人物传记",
+  "language": "zh",
+  "originalLanguage": "de",
+  "originalTitle": "Magellan. Der Mann und seine Tat",
+  "aliases": [
+    "Conqueror of the Seas: The Story of Magellan",
+    "Magellan: Pioneer of the Pacific"
+  ],
+  "era": "二十世纪",
+  "country": "奥地利",
+  "yearLabel": "1938",
+  "topics": [
+    "航海",
+    "贸易",
+    "权力"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "为从西面抵达香料群岛，葡萄牙航海家麦哲伦争取到西班牙王室的支持，率五艘船出发。船队越过南美洲南端的海峡，横渡太平洋。麦哲伦在麦克坦岛战死后，埃尔卡诺率“维多利亚”号完成了环球航行。",
+  "idea": "一条航路需要众人冒险才能走通，谁有权决定船上的人还应当冒多大的险？",
+  "reason": "将圣胡利安港的叛乱与麦克坦岛的冲突并读。前一场危机中帮助麦哲伦保住指挥权的果断，到了陌生岛屿上又带来了什么后果？",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "香料贸易与向西航行的设想",
+    "五艘船与分裂的指挥权",
+    "圣胡利安港的越冬危机",
+    "海峡尽头的漫长航程",
+    "麦克坦岛上的冲突",
+    "“维多利亚”号的归航"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "Eden Paul、Cedar Paul",
+  "englishEdition": "Conqueror of the Seas: The Story of Magellan / Viking Press, 1938",
+  "sources": [
+    {
+      "label": "Literaturdownload.at · 德文原著（PDF）",
+      "url": "https://www.literaturdownload.at/pdf/Stefan%20Zweig%20-%20Magellan.pdf",
+      "detail": "原作于 1938 年在维也纳出版。奥地利 Literaturdownload.at 德文电子版，叙事延伸至幸存者返航，附航行年表。"
+    },
+    {
+      "label": "Open Library · 英译本 Conqueror of the Seas",
+      "url": "https://openlibrary.org/books/OL6375667M",
+      "detail": "纽约 Viking Press 1938 年版，Eden Paul 与 Cedar Paul 合译。单卷传记，正文页码至 335 页，馆藏号 LCCN 38027109。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站撰写导读，另列德文原著的外部阅读入口及英译书目，使用条件见来源页。",
+    "pending": "both"
+  }
+}

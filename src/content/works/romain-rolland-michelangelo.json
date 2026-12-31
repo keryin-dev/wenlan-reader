@@ -1,0 +1,58 @@
+{
+  "id": "romain-rolland-michelangelo",
+  "title": "米开朗琪罗传",
+  "authorId": "romain-rolland",
+  "form": "essay",
+  "subform": "人物传记",
+  "language": "zh",
+  "originalLanguage": "fr",
+  "originalTitle": "Vie de Michel-Ange",
+  "aliases": [
+    "名人传·米开朗琪罗传",
+    "米开朗基罗传",
+    "The Life of Michael Angelo"
+  ],
+  "era": "二十世纪",
+  "country": "法国",
+  "yearLabel": "1907",
+  "topics": [
+    "创作",
+    "信仰",
+    "孤独"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "罗兰从一尊迟疑的胜利者雕像写起。为教皇设计的陵墓一再缩减，西斯廷礼拜堂的穹顶又耗去多年心力。书信和诗歌把读者带到这些巨大工程背后，听见艺术家对家庭、友谊和信仰的牵挂。",
+  "idea": "人们从石像中看见力量，雕刻者自己却总惦记着未能完成的部分。这两种眼光相距多远？",
+  "reason": "沿着尤利乌斯二世陵墓的几次改动往下读。每次停工，记一笔原因，看看哪些来自委托人的要求，哪些来自米开朗琪罗对自己的要求。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "胜利者停下的手",
+    "陵墓的构想与反复停工",
+    "穹顶上的岁月",
+    "与维多利亚·科隆纳往来",
+    "晚年的信仰与独处"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "englishTranslator": "Frederic Lees",
+  "englishEdition": "The Life of Michael Angelo / E. P. Dutton and Company, 1912",
+  "sources": [
+    {
+      "label": "法语维基文库 · Vie de Michel-Ange",
+      "url": "https://fr.wikisource.org/wiki/Vie_de_Michel-Ange",
+      "detail": "巴黎 Hachette 1908 年修订第二版。正文分 La Lutte、L’Abdication 两部，另有序言、尾声、附录及书目。"
+    },
+    {
+      "label": "英语维基文库 · The Life of Michael Angelo",
+      "url": "https://en.wikisource.org/wiki/The_Life_of_Michael_Angelo",
+      "detail": "纽约 E. P. Dutton and Company 1912 年版，Frederic Lees 译。两部各三章，另有前言、引言、尾声及诗选、书目、索引。"
+    }
+  ],
+  "rights": {
+    "text": "本站撰写导读，原作和英译本由外部文库提供，使用条件见各版本来源页。",
+    "pending": "both"
+  }
+}

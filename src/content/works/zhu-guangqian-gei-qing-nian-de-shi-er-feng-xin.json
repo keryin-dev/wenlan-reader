@@ -1,0 +1,46 @@
+{
+  "id": "zhu-guangqian-gei-qing-nian-de-shi-er-feng-xin",
+  "title": "给青年的十二封信",
+  "authorId": "zh-e66d74f72c",
+  "form": "essay",
+  "subform": "书信集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "2016 年版",
+  "topics": [
+    "阅读",
+    "学习",
+    "选择"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "朱光潜在欧洲求学时，给国内青年写了十二封信。他谈如何选课、怎样把文章写明白，也谈心思烦乱时该去运动，还是静下来看看眼前的景物。",
+  "idea": "一个人的兴味和判断，往往是在每天怎样读、怎样玩、怎样分配时间中养成的。",
+  "reason": "《谈动》和《谈静》紧挨在一起。带着最近一次坐不住的读书经历去读，辨一辨当时缺的是身体舒展，还是专心看一件小事的耐性。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "谈读书",
+    "谈动",
+    "谈静",
+    "谈升学与选课",
+    "谈作文"
+  ],
+  "tocLabel": "原书选目（东方出版中心 2016 年版）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 东方出版中心 2016 年版",
+      "url": "https://book.douban.com/subject/26838444/",
+      "detail": "《给青年的十二封信》，东方出版中心 2016 年版，ISBN 9787547309834。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ji-xianlin-liu-de-shi-nian",
+  "title": "留德十年",
+  "authorId": "ji-xianlin",
+  "form": "essay",
+  "subform": "回忆录",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "2020 年版",
+  "topics": [
+    "学习",
+    "战争",
+    "羁旅"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "季羡林赴德国求学，在哥廷根找到研究古代语言的方向。学位已经到手，战事却阻断了归路。回忆中，跟老师读吐火罗文的日子和为一餐饭发愁的日子交叠在一起。",
+  "idea": "一门学问能在战火中延续，靠着师生间的传授，也靠着异乡人彼此接济的日常。",
+  "reason": "把《我的老师们》和《我的女房东》放在一起读。一个留学生得以安心坐在书桌前，课室内外各有哪些人在帮忙？",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "道路终于找到了",
+    "完成学业尝试回国",
+    "在饥饿地狱中",
+    "学习吐火罗文",
+    "我的女房东"
+  ],
+  "tocLabel": "原书选目（北京十月文艺出版社 2020 年版）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 北京十月文艺出版社 2020 年版",
+      "url": "https://book.douban.com/subject/35170830/",
+      "detail": "《留德十年》，北京十月文艺出版社 2020 年版，ISBN 9787530219829。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

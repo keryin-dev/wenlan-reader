@@ -1,0 +1,47 @@
+{
+  "id": "fei-xiaotong-sheng-yu-zhi-du",
+  "title": "生育制度",
+  "authorId": "zh-720d91b794",
+  "form": "essay",
+  "subform": "社会学论著",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "2018 年版",
+  "topics": [
+    "家庭",
+    "社会",
+    "教育"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "费孝通从一个婴儿需要长年照料讲起，逐步讨论夫妇的分工、父母的权力和孩子长大后离开家庭的过程，最后把视野推到整个社会怎样完成代际交接。",
+  "idea": "抚育关系中产生的权威，在孩子有能力独立生活之后，如何逐步交还给下一代？",
+  "reason": "拿祖辈接送孩子上学这件小事，与书中的家庭三角对照。谁承担时间成本，谁能决定孩子的去向？这个例子可以帮你检验作者的理论在今天能解释多少。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "双系抚育",
+    "社会结构中的基本三角",
+    "父母的权力",
+    "世代间的隔膜",
+    "社会性的断乳",
+    "社会继替"
+  ],
+  "tocLabel": "原书选目（北京联合出版公司 2018 年版）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 北京联合出版公司 2018 年版",
+      "url": "https://book.douban.com/subject/30258045/",
+      "detail": "《生育制度》，北京联合出版公司 2018 年版，ISBN 9787559619006。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

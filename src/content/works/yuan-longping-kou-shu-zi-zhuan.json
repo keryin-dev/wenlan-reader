@@ -1,0 +1,45 @@
+{
+  "id": "yuan-longping-kou-shu-zi-zhuan",
+  "title": "袁隆平口述自传",
+  "authorId": "yuan-longping",
+  "form": "essay",
+  "subform": "口述自传",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "2010 年版",
+  "topics": [
+    "科学",
+    "劳动",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "袁隆平口述，辛业芸访问整理。袁隆平回忆从学生到农校教师的经历，讲述他和同行怎样把目光投向稻田里的异常植株，又怎样一起把杂交水稻带到更广的田野。",
+  "idea": "从一个人的发现到许多农户都能受益的成果，中间需要哪些人的判断和协作？",
+  "reason": "留意他在回忆中一一感谢的人。把每个人提供的帮助写在相应的研究阶段旁边，便能读出一张藏在个人自传里的协作图。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "少年时代与学农的选择",
+    "安江农校的讲台和稻田",
+    "杂交水稻背后的协作",
+    "超级稻研究与晚年心愿"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 湖南教育出版社 2010 年版",
+      "url": "https://book.douban.com/subject/5329597/",
+      "detail": "袁隆平口述、辛业芸访谈整理。袁隆平口述，辛业芸访问整理。《袁隆平口述自传》，湖南教育出版社 2010 年版，ISBN 9787535570703。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "qi-baishi-bai-shi-lao-ren-zi-shu",
+  "title": "白石老人自述",
+  "authorId": "qi-baishi",
+  "form": "essay",
+  "subform": "口述自传",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "近现代",
+  "yearLabel": "2010 年版",
+  "topics": [
+    "创作",
+    "劳动",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "齐白石口述，张次溪笔录。一个湘潭农家孩子先学木工，靠雕花谋生，后来拜师学画、刻印，几度出游，终于在北京靠笔墨立足。",
+  "idea": "从顾客指定的花样到自己愿意画的题材，一个手艺人怎样逐渐获得创作的自由？",
+  "reason": "这版书后附木雕和书画图版。挑一种花叶，对照木料上的刀路和宣纸上的笔势，看换了工具后，他把哪些经验带了过来。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "湘潭乡间的木工学徒",
+    "雕花与画像的两种生计",
+    "远游中的师友与眼界",
+    "到北京卖画、刻印"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 生活·读书·新知三联书店 2010 年版",
+      "url": "https://book.douban.com/subject/4238148/",
+      "detail": "齐白石口述，张次溪笔录。《白石老人自述》，生活·读书·新知三联书店 2010 年版，ISBN 9787108033581。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

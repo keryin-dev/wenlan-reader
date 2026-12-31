@@ -1,0 +1,46 @@
+{
+  "id": "ye-jiaying-hong-qu-liu-meng",
+  "title": "红蕖留梦",
+  "authorId": "zh-5082f1549e",
+  "form": "essay",
+  "subform": "口述自传",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "现当代",
+  "yearLabel": "2019 年版",
+  "topics": [
+    "文学",
+    "教育",
+    "回忆"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "叶嘉莹口述，张候萍撰写。从北京家中的诗词启蒙、在辅仁大学听顾随讲课，到远赴北美教书、回南开讲学，往事之间穿插着她自己的诗词和解说。",
+  "idea": "一句诗从老师口中传到学生心里，再由学生讲给下一代听，个人的遭际会给它添上怎样的意味？",
+  "reason": "碰到她为往事写下的诗，先停一停，读出声来，再看她多年后的解释。留意那些在讲述中一句带过、在诗里却久久盘旋的情绪。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "少年读书",
+    "恩师顾随",
+    "漂泊北美",
+    "结缘南开",
+    "研读治学"
+  ],
+  "tocLabel": "原书选目（生活·读书·新知三联书店 2019 年版）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 生活·读书·新知三联书店 2019 年版",
+      "url": "https://book.douban.com/subject/33387438/",
+      "detail": "叶嘉莹口述、张候萍撰写。叶嘉莹口述，张候萍撰写。《红蕖留梦》，生活·读书·新知三联书店 2019 年版，ISBN 9787108065469。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

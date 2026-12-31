@@ -1,0 +1,46 @@
+{
+  "id": "wang-xiaobo-chen-mo-de-da-duo-shu",
+  "title": "沉默的大多数",
+  "authorId": "wang-xiaobo",
+  "form": "essay",
+  "subform": "杂文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "当代",
+  "yearLabel": "1997 年版",
+  "topics": [
+    "自由",
+    "判断",
+    "社会"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "王小波写自己何时愿意发言、何时选择沉默，也谈求知的快乐、争论中的道德指责和写小说的经验。他常把一桩日常小事推演到荒唐的地步，让习惯的说法露出破绽。",
+  "idea": "假如传递坏消息的人会受罚，众人最后听到的好消息还有几分可信？",
+  "reason": "读《花刺子模信使问题》时，不妨想想一次没人愿意报错的会议。顺着信使的处境往下想，沉默者、发言者和听众会各自失去什么？",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "沉默的大多数",
+    "思维的乐趣",
+    "花刺子模信使问题",
+    "积极的结论",
+    "论战与道德"
+  ],
+  "tocLabel": "原书选目（中国青年出版社 1997 年版）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 中国青年出版社 1997 年版",
+      "url": "https://book.douban.com/subject/1054685/",
+      "detail": "《沉默的大多数》，中国青年出版社 1997 年版，ISBN 9787500627098。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}

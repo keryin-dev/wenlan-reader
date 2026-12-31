@@ -1,0 +1,46 @@
+{
+  "id": "liang-qichao-li-hong-zhang-zhuan",
+  "title": "李鸿章传",
+  "authorId": "liang-qichao",
+  "form": "essay",
+  "subform": "历史传记",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "country": "中国",
+  "era": "清末民初",
+  "yearLabel": "2012 年版",
+  "topics": [
+    "历史",
+    "政治",
+    "外交"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "梁启超把李鸿章放回晚清的军政格局中，追述他组建淮军、兴办洋务、经历甲午战争和参与外交谈判的起落。传主每换一个位置，作者就重新衡量他的功过。",
+  "idea": "一场败局中，哪些后果来自个人的判断，哪些早已埋在朝廷与地方的权力关系里？",
+  "reason": "读到甲午战争时，先回翻洋务一章，列出李鸿章手中可以调度的资源。再读梁启超的评语，看看传记作者期待他做到的事，在当时有多少余地。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "李鸿章之位置",
+    "洋务时代之李鸿章",
+    "中日战争时代之李鸿章",
+    "外交家之李鸿章（上）",
+    "外交家之李鸿章（下）"
+  ],
+  "tocLabel": "原书选目（中华书局 2012 年版）",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 中华书局 2012 年版",
+      "url": "https://book.douban.com/subject/11629131/",
+      "detail": "《李鸿章传》，中华书局 2012 年版，ISBN 9787101086614。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供独立撰写的导读和书目资料。",
+    "pending": "original"
+  }
+}
