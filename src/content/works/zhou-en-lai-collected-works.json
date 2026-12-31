@@ -1,0 +1,43 @@
+{
+  "id": "zhou-en-lai-collected-works",
+  "title": "周恩来选集",
+  "authorId": "zhou-en-lai",
+  "form": "essay",
+  "subform": "思想文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "近现代",
+  "country": "中国",
+  "yearLabel": "人民出版社上下卷",
+  "topics": [
+    "历史",
+    "政治",
+    "外交"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "上下两卷按写作时间收入报告、讲话、谈话等，覆盖中华人民共和国成立前及成立后的多个历史阶段。",
+  "idea": "不同场合的文本记录了政治协商、行政事务与国际交往使用何种语言表达分歧与共识。",
+  "reason": "选一篇会议发言与同一时期的书信或谈话对读，再看接收者和传播渠道怎样改变文体。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "上卷 · 中华人民共和国成立前",
+    "下卷 · 中华人民共和国成立后"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 周恩来选集版本书目",
+      "url": "https://search.worldcat.org/search?q=ti%3A%E5%91%A8%E6%81%A9%E6%9D%A5%E9%80%89%E9%9B%86",
+      "detail": "人民出版社上下卷",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

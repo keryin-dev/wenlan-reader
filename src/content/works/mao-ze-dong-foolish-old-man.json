@@ -1,0 +1,48 @@
+{
+  "id": "mao-ze-dong-foolish-old-man",
+  "title": "愚公移山",
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "政论与讲话",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1945 年 6 月",
+  "topics": [
+    "寓言",
+    "历史",
+    "坚持"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者在中共七大闭幕词中改述愚公移山的寓言，把长期任务和参与者的信心联系起来。",
+  "idea": "旧故事在不同的讲述场合，能够承担新的政治和修辞功能。",
+  "reason": "对照《列子·汤问》里愚公与智叟的争论，看看演讲怎样重新解释故事中的众人与神力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "七大闭幕词的历史情境",
+    "《列子》寓言的改述",
+    "长时段承诺与参与者"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中文马克思主义文库 · 愚公移山",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19450611.htm"
+    },
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

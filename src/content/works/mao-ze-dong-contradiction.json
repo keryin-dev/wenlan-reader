@@ -1,0 +1,48 @@
+{
+  "id": "mao-ze-dong-contradiction",
+  "title": "矛盾论",
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "政论与讲话",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1937 年 8 月",
+  "topics": [
+    "哲思",
+    "判断",
+    "政治"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者在哲学讲稿中讨论矛盾的普遍性和特殊性，进而辨析多个矛盾以及同一矛盾的两个方面。",
+  "idea": "不同情境有不同的主要矛盾，事物内部起主导作用的一面也会随条件改变。",
+  "reason": "阅读时分别标出“主要矛盾”和“矛盾的主要方面”各在比较什么，再检查文中例子是否支撑区分。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "普遍性与特殊性",
+    "主要矛盾与主要方面",
+    "条件变化与角色转换"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中文马克思主义文库 · 矛盾论",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm"
+    },
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

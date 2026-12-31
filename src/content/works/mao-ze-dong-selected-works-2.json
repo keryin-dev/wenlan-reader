@@ -1,0 +1,49 @@
+{
+  "id": "mao-ze-dong-selected-works-2",
+  "title": "毛泽东选集·第二卷",
+  "aliases": [
+    "毛泽东选集第2卷"
+  ],
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "思想文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1937–1941",
+  "topics": [
+    "历史",
+    "政治",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "本卷以抗日战争前期为主，包含对战争走向、统一战线与战时社会问题的讨论，并收入《新民主主义论》。",
+  "idea": "文章立足于战时政治和社会条件，讨论不同阶段的判断怎样随力量变化而修正。",
+  "reason": "先从《论持久战》的两种预测读起，再检视作者赖以判断的历史条件和资料。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "抗日战争时期（上）"
+  ],
+  "tocLabel": "分卷编排",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    },
+    {
+      "label": "中文马克思主义文库 · 第二卷篇目",
+      "url": "https://www.marxists.org/chinese/maozedong/index.htm#2"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

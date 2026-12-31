@@ -1,0 +1,50 @@
+{
+  "id": "mao-ze-dong-selected-works-1",
+  "title": "毛泽东选集·第一卷",
+  "aliases": [
+    "毛泽东选集第1卷"
+  ],
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "思想文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1925–1937",
+  "topics": [
+    "历史",
+    "政治",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "这一卷从中国社会各阶级与湖南农民运动写起，也收入古田会议相关文字，以及讨论认识和矛盾的两篇哲学文章。",
+  "idea": "卷中反复追问对具体地方、人物和条件的认识从何而来。早期调查与后来的哲学讨论可以彼此照看。",
+  "reason": "把《湖南农民运动考察报告》与《实践论》连读，画出亲历、转述和推论各出现在哪里。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "第一次国内革命战争时期",
+    "第二次国内革命战争时期"
+  ],
+  "tocLabel": "分卷编排",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    },
+    {
+      "label": "中文马克思主义文库 · 第一卷篇目",
+      "url": "https://www.marxists.org/chinese/maozedong/index.htm#0"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

@@ -41,8 +41,8 @@ test('deferred titles stay out of works and references while the namesake essay 
     assert.ok(!titles.includes(title), title)
     assert.deepEqual(search(title), [], title)
   }
-  assert.deepEqual(search('为人民服务').map(match => [match.id, match.section]), [['mao-ze-dong', 'readingList']])
-  assert.ok(!titles.includes('为人民服务'))
+  assert.deepEqual(search('为人民服务'), [])
+  assert.deepEqual(works.filter(work => work.title === '为人民服务').map(work => [work.authorId, work.mode]), [['mao-ze-dong', 'catalog']])
 })
 
 function setupCatalog(context, fetchResource) {
@@ -106,7 +106,7 @@ test('metadata search survives index failure and can expand mixed and recommenda
   state.filters.value.query = '毛泽东'
   await setImmediate()
   assert.ok(state.filteredWorks.value.some(work => work.id === 'qin-yuan-chun-xue'))
-  assert.equal(state.expandedMatches.value, 0)
+  assert.ok(state.expandedMatches.value > state.filteredWorks.value.length)
   state.filters.value.query = '余华'
   assert.equal(state.filteredWorks.value.length, 0)
   const count = state.expandedMatches.value

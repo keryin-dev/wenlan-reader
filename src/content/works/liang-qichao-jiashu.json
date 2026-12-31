@@ -1,0 +1,44 @@
+{
+  "id": "liang-qichao-jiashu",
+  "title": "梁启超家书",
+  "authorId": "liang-qichao",
+  "form": "essay",
+  "subform": "书信集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "清末民初",
+  "country": "中国",
+  "yearLabel": "近代书信",
+  "topics": [
+    "家庭",
+    "教育",
+    "成长"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "选编梁启超与子女往来的书信，涉及求学、职业、家庭消息和时局，经常在一封信里并陈。",
+  "idea": "信中的教育观出现在选择学校、分派家事、理解亲人的具体争执中，也保留了父亲意见变化的痕迹。",
+  "reason": "挑同一个子女的几封信按日期读，从称呼、叮嘱和后续回应辨认听劝与自主决定之间的空间。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "父亲写给海外留学的子女",
+    "专业选择与家庭事务",
+    "子女的回信与决定"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 梁启超家书版本书目",
+      "url": "https://search.worldcat.org/search?q=ti%3A%E6%A2%81%E5%90%AF%E8%B6%85%E5%AE%B6%E4%B9%A6",
+      "detail": "同题选本不止一种，所列阅读线索为跨版本导览。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

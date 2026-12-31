@@ -1,0 +1,48 @@
+{
+  "id": "mao-ze-dong-protracted-war",
+  "title": "论持久战",
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "政论与讲话",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1938 年 5 月",
+  "topics": [
+    "战争",
+    "历史",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "这是全面抗战初期的讲演，回应对战局的悲观和速胜预期，讨论可能经历的历史阶段及其政治背景。",
+  "idea": "作者综合双方国情、国际环境和时间尺度解释整体局势，全文也是一份可用历史进程检验的当时预测。",
+  "reason": "把作者写作时知道的事实、据此提出的假设与事后的历史结果分别记下来，体会在信息不完整时如何论证。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "写作背景与两种预期",
+    "双方条件与时间尺度",
+    "预测与后来史实的对读"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中文马克思主义文库 · 论持久战",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193805b.htm"
+    },
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

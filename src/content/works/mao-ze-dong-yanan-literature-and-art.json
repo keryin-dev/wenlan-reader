@@ -1,0 +1,48 @@
+{
+  "id": "mao-ze-dong-yanan-literature-and-art",
+  "title": "在延安文艺座谈会上的讲话",
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "政论与讲话",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1942 年 5 月",
+  "topics": [
+    "文学",
+    "创作",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "座谈会开场与总结两部分围绕创作者、读者和抗战时期文艺的社会角色展开。",
+  "idea": "作者将文艺放在特定历史环境与政治任务中理解，讨论普及、提高和文艺评价。",
+  "reason": "与同一时代的文学文本合读，分别辨认讲话提出的期待和作家创作时面对的具体问题。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "文艺工作者与读者",
+    "普及和提高",
+    "文艺评价与历史语境"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中文马克思主义文库 · 在延安文艺座谈会上的讲话",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-194205.htm"
+    },
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

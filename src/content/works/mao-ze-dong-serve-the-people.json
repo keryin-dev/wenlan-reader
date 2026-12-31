@@ -1,0 +1,48 @@
+{
+  "id": "mao-ze-dong-serve-the-people",
+  "title": "为人民服务",
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "政论与讲话",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1944 年 9 月",
+  "topics": [
+    "伦理",
+    "历史",
+    "行动"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "文章源自张思德追悼会上的讲话，从个人牺牲谈到服务对象、互相帮助和接受批评。",
+  "idea": "短篇追悼词把讨论从一人的生平扩展到共同体的日常职责。",
+  "reason": "沿着张思德的名字、对死亡意义的评议和团体义务这三层读，观察讲话怎样从纪念转入伦理要求。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "追悼会背景",
+    "个人生命与团体责任",
+    "听取意见和互助"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中文马克思主义文库 · 为人民服务",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19440908.htm"
+    },
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

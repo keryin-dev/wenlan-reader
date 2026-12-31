@@ -1,0 +1,48 @@
+{
+  "id": "mao-ze-dong-spark-and-prairie-fire",
+  "title": "星星之火，可以燎原",
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "政论与讲话",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1930 年 1 月",
+  "topics": [
+    "历史",
+    "政治",
+    "修辞"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "这篇写于 1930 年初的信讨论中共早期农村根据地的前景，并以题名的火种意象表达对局势的判断。",
+  "idea": "文章把局部受挫与长期趋势放在两个尺度上讨论，也展示书信如何成为政论。",
+  "reason": "比照文中的事实陈列和结尾意象，体会论证与提振信心各由哪些句子承担。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "书信的历史缘起",
+    "局部事态与长期趋势",
+    "题名意象的说服力"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中文马克思主义文库 · 星星之火，可以燎原",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19300105.htm"
+    },
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

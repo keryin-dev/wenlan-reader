@@ -1,0 +1,48 @@
+{
+  "id": "mao-ze-dong-hunan-peasant-movement",
+  "title": "湖南农民运动考察报告",
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "政论与讲话",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1927 年 3 月",
+  "topics": [
+    "社会",
+    "土地",
+    "历史"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "作者记述在湖南数县考察所得，描写农民协会兴起以及当地权力和日常规则的变化。",
+  "idea": "报告用实地见闻回应城市舆论，也带有作者鲜明的政治立场和论辩目标。",
+  "reason": "看同一现象在农民、地方人士和作者眼中如何被命名，再区分可核查的细节和作者的价值判断。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "考察所涉地区",
+    "地方权力与农民协会",
+    "观察、引述和论辩"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中文马克思主义文库 · 湖南农民运动考察报告",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-192703.htm"
+    },
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

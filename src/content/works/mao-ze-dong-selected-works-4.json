@@ -1,0 +1,49 @@
+{
+  "id": "mao-ze-dong-selected-works-4",
+  "title": "毛泽东选集·第四卷",
+  "aliases": [
+    "毛泽东选集第4卷"
+  ],
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "思想文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1945–1949",
+  "topics": [
+    "历史",
+    "政治",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "本卷从抗日战争结束后的形势谈起，收入政治报告、时局评论以及新政权成立前后的制度讨论。",
+  "idea": "理解这一时期的文字，需要把即时的形势判断和对未来制度安排的主张分开读。",
+  "reason": "从《党委会的工作方法》入手，再与同一时期的形势报告对照，看组织内部会议和公开讲话如何处理不同问题。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "第三次国内革命战争时期"
+  ],
+  "tocLabel": "分卷编排",
+  "catalogReason": "book",
+  "sources": [
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    },
+    {
+      "label": "中文马克思主义文库 · 第四卷篇目",
+      "url": "https://www.marxists.org/chinese/maozedong/index.htm#4"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

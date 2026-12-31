@@ -1,0 +1,48 @@
+{
+  "id": "mao-ze-dong-book-worship",
+  "title": "反对本本主义",
+  "authorId": "mao-ze-dong",
+  "form": "essay",
+  "subform": "政论与讲话",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "现当代",
+  "country": "中国",
+  "yearLabel": "1930 年 5 月",
+  "topics": [
+    "学习",
+    "社会",
+    "判断"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "文章针对照搬书本与上级意见的倾向，把调查实际情况作为形成判断的起点。",
+  "idea": "在进入现场以前沿用已有结论，容易把问题理解成旧经验的翻版。",
+  "reason": "比较文章提出的问题和它要求接触的材料，看看哪些观点必须靠现场证据才有说服力。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "书本与现实的距离",
+    "调查之前怎样提出问题",
+    "用材料修正原有判断"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "edition",
+  "sources": [
+    {
+      "label": "中文马克思主义文库 · 反对本本主义",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193005.htm"
+    },
+    {
+      "label": "豆瓣读书 · 人民出版社 1991 年版分卷书目",
+      "url": "https://book.douban.com/series/7496",
+      "detail": "《毛泽东选集》第一至四卷，第 2 版。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

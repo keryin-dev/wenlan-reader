@@ -1,0 +1,44 @@
+{
+  "id": "deng-xiao-ping-collected-works",
+  "title": "邓小平文选",
+  "authorId": "deng-xiao-ping",
+  "form": "essay",
+  "subform": "思想文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "近现代",
+  "country": "中国",
+  "yearLabel": "人民出版社三卷本",
+  "topics": [
+    "历史",
+    "政治",
+    "经济思想"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "三卷按时期收入谈话、讲话、报告和书信，后两卷较集中记录改革开放前后的政策讨论。",
+  "idea": "联系当时的经济与社会条件，读者可以观察政策议题如何从提出、试验走向制度安排。",
+  "reason": "先读第三卷中关于农业和发展问题的谈话，再回看第二卷开篇阶段的文章，比较同一议题在不同时点的措辞。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "第一卷 · 1938 至 1965 年",
+    "第二卷 · 1975 至 1982 年",
+    "第三卷 · 1982 至 1992 年"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 邓小平文选版本书目",
+      "url": "https://search.worldcat.org/search?q=ti%3A%E9%82%93%E5%B0%8F%E5%B9%B3%E6%96%87%E9%80%89",
+      "detail": "人民出版社三卷本",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

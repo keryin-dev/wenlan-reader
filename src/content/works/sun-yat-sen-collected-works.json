@@ -1,0 +1,44 @@
+{
+  "id": "sun-yat-sen-collected-works",
+  "title": "孙中山全集",
+  "authorId": "sun-yat-sen",
+  "form": "essay",
+  "subform": "思想文集",
+  "language": "zh",
+  "originalLanguage": "zh",
+  "era": "近现代",
+  "country": "中国",
+  "yearLabel": "中华书局十一卷本",
+  "topics": [
+    "历史",
+    "政治",
+    "经济思想"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "按时间汇集孙中山的文章、演说、书信和其他文献，横跨早年建言、革命活动与民国建立后的阶段。",
+  "idea": "同一主张投向不同的政治场合，可能变成诊断时局的文字、制度草案或面向公众的演讲。",
+  "reason": "从《上李鸿章书》读起，再找《民报》发刊词和《三民主义》演讲，沿年代看体裁与问题如何改变。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "早期建言与革命团体",
+    "共和建立前后的文告",
+    "《三民主义》演讲"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "WorldCat · 孙中山全集版本书目",
+      "url": "https://search.worldcat.org/search?q=ti%3A%E5%AD%99%E4%B8%AD%E5%B1%B1%E5%85%A8%E9%9B%86",
+      "detail": "中华书局十一卷本",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}

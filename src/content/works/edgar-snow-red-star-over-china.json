@@ -1,0 +1,48 @@
+{
+  "id": "edgar-snow-red-star-over-china",
+  "title": "红星照耀中国",
+  "originalTitle": "Red Star Over China",
+  "aliases": [
+    "西行漫记"
+  ],
+  "authorId": "edgar-snow",
+  "form": "essay",
+  "subform": "纪实报道",
+  "language": "zh",
+  "originalLanguage": "en",
+  "era": "二十世纪",
+  "country": "United States",
+  "yearLabel": "1937",
+  "topics": [
+    "历史",
+    "社会",
+    "政治"
+  ],
+  "mood": "still",
+  "mode": "catalog",
+  "summary": "斯诺在 1936 年进入陕北，根据采访、观察和转述写下中国工农红军与当地社会的处境，穿插多位人物经历。",
+  "idea": "外来记者如何接近受访者、怎样选取叙述，以及当事人如何讲述自身，都影响了书中呈现的历史。",
+  "reason": "把斯诺亲眼看见的细节、采访对象的回忆和他自己的判断分别记下，再与其他历史材料对照。",
+  "lines": [],
+  "translation": [],
+  "notes": [],
+  "contents": [
+    "前往陕北的采访过程",
+    "人物自述与长征经历",
+    "学校、卫生与当地日常"
+  ],
+  "tocLabel": "阅读线索（本站编写）",
+  "catalogReason": "reference",
+  "sources": [
+    {
+      "label": "Grove Atlantic · Red Star Over China",
+      "url": "https://groveatlantic.com/book/red-star-over-china/",
+      "detail": "英文出版与作者资料。",
+      "type": "reference"
+    }
+  ],
+  "rights": {
+    "text": "本站提供原创导读与书目资料，所列版本的使用条件见来源页。",
+    "pending": "original"
+  }
+}
