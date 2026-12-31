@@ -1,4 +1,4 @@
-import { moodLabels } from './reading.js'
+import { mergedWorkIds, moodLabels } from './reading.js'
 
 export const fontSizes = [20, 24, 28, 32]
 export const lineHeights = [1.7, 2.05, 2.4]
@@ -15,6 +15,8 @@ export function normalisePreferences(stored = {}, { prefersDark = false } = {}) 
     atmosphere: Object.hasOwn(moodLabels, value.atmosphere) ? value.atmosphere : 'auto',
     scenery: sceneryModes.includes(value.scenery) ? value.scenery : 'flow',
     vertical: value.vertical === true,
-    bookmarks: Array.isArray(value.bookmarks) ? [...new Set(value.bookmarks.filter(id => typeof id === 'string'))] : [],
+    bookmarks: Array.isArray(value.bookmarks)
+      ? [...new Set(value.bookmarks.filter(id => typeof id === 'string').map(id => mergedWorkIds.get(id) ?? id))]
+      : [],
   }
 }

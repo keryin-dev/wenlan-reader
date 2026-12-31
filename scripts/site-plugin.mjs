@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { buildCatalog, buildSearchData } from '../src/lib/catalog.js'
-import { copyrightNotice, countText, guideSections, hasLocalText, readingMinutes, readingNotice, sourceHeading, sourceLabel } from '../src/lib/reading.js'
+import { copyrightNotice, countText, guideSections, hasLocalText, mergedWorkIds, readingMinutes, readingNotice, sourceHeading, sourceLabel } from '../src/lib/reading.js'
 import { escapeHtml as e, readContent } from './content.mjs'
 
 function staticReading(work, author) {
@@ -58,6 +58,12 @@ export function literaturePlugin() {
     },
     configureServer(server) {
       server.middlewares.use((request, response, next) => {
+        const oldId = request.url?.match(/^\/works\/([^/?]+)(?:\/index\.html|\/)?(?:\?|$)/)?.[1]
+        if (mergedWorkIds.has(oldId)) {
+          response.writeHead(301, { Location: `/works/${mergedWorkIds.get(oldId)}/` })
+          response.end()
+          return
+        }
         const key = decodeURIComponent((request.url || '').split('?')[0].replace(/^\/data\//, ''))
         if (!(request.url || '').startsWith('/data/') || !resources.has(key))
           return next()
@@ -79,6 +85,12 @@ export function literaturePlugin() {
         const outputDirectory = resolve(options.dir || 'dist')
         const template = readFileSync(resolve(outputDirectory, 'index.html'), 'utf8')
         writeFileSync(resolve(outputDirectory, 'index.html'), withInitialWork(template, home))
+        for (const [oldId, id] of mergedWorkIds) {
+          const directory = resolve(outputDirectory, 'works', oldId)
+          mkdirSync(directory, { recursive: true })
+          const target = `/works/${id}/`
+          writeFileSync(resolve(directory, 'index.html'), `<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${target}"><a href="${target}">继续阅读</a>`)
+        }
         for (const work of works) {
           const author = authorMap.get(work.authorId)
           const html = template.replace(/<title>.*?<\/title>/, () => `<title>${e(work.title)} · ${e(author.name)} — 文澜选读</title>`)

@@ -2,6 +2,7 @@ export const formLabels = { poetry: '诗词', essay: '散文', story: '短篇', 
 export const literaryForms = ['story', 'novel', 'drama']
 export const moodLabels = { auto: '随作品', still: '静景', moon: '月色', wind: '清风', rain: '疏雨', snow: '落雪', thunder: '远雷', off: '关闭' }
 export const fullTextLimit = 2000
+export const mergedWorkIds = new Map([['ding-ling-ri-guang', 'ding-ling-shafei']])
 export const countryLabels = { '中国': '中国', 'United States': '美国', 'United Kingdom': '英国', '古希腊': '古希腊' }
 export const languageLabels = {
   zh: '中文',

@@ -29,6 +29,11 @@ test('reader settings keep valid spacing and disabled atmosphere across reloads'
   assert.deepEqual(settings.bookmarks, ['jing-ye-si'])
 })
 
+test('merged reading guides retain a single bookmark for the work', () => {
+  const saved = normalisePreferences({ bookmarks: ['ding-ling-ri-guang', 'jing-ye-si', 'ding-ling-shafei'] })
+  assert.deepEqual(saved.bookmarks, ['ding-ling-shafei', 'jing-ye-si'])
+})
+
 test('invalid saved settings fall back without breaking reading', () => {
   const settings = normalisePreferences({ fontSize: 100, lineHeight: 0, atmosphere: 'storm', scenery: 'fireworks', vertical: 'yes', bookmarks: [null, 1, 'jiang-xue', 'jiang-xue'] })
   assert.equal(settings.fontSize, 24)
