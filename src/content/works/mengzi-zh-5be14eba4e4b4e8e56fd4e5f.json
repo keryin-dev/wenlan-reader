@@ -44,6 +44,37 @@
       "text": "战国时黄河以北的魏地。"
     },
     {
+      "id": "harvest",
+      "line": 0,
+      "quote": "凶",
+      "text": "指庄稼歉收，发生饥荒。"
+    },
+    {
+      "id": "more",
+      "line": 0,
+      "quote": "加",
+      "text": "更、更加。这里说邻国的人口没有进一步减少。"
+    },
+    {
+      "id": "flee",
+      "line": 1,
+      "quote": "弃甲曳兵而走",
+      "text": "丢下铠甲，拖着兵器逃跑。走，跑。"
+    },
+    {
+      "id": "merely",
+      "line": 2,
+      "quote": "直",
+      "text": "只，不过。"
+    },
+    {
+      "id": "enough-0",
+      "line": 3,
+      "quote": "胜食",
+      "text": "谷物多得吃不完。胜，尽。旧注读如“升”，今也读 shèng。",
+      "reading": "shēng shí"
+    },
+    {
       "id": "dense-net",
       "line": 3,
       "quote": "数罟",
@@ -58,6 +89,52 @@
       "reading": "wū chí"
     },
     {
+      "id": "enough-1",
+      "line": 3,
+      "quote": "胜食",
+      "text": "鱼鳖多得吃不尽，承接上文的“谷不可胜食”。",
+      "reading": "shēng shí",
+      "occurrence": 1
+    },
+    {
+      "id": "wood-0",
+      "line": 3,
+      "quote": "胜用",
+      "text": "用得尽。按时节取材，木材就能接续供应。",
+      "reading": "shēng yòng"
+    },
+    {
+      "id": "enough-2",
+      "line": 3,
+      "quote": "胜食",
+      "text": "总括上文，指粮食与鱼鳖都吃不尽。",
+      "reading": "shēng shí",
+      "occurrence": 2
+    },
+    {
+      "id": "wood-1",
+      "line": 3,
+      "quote": "胜用",
+      "text": "承上文“材木不可胜用”，说明生活所需有了保障。",
+      "reading": "shēng yòng",
+      "occurrence": 1
+    },
+    {
+      "id": "bury",
+      "line": 3,
+      "quote": "丧死",
+      "text": "为去世的亲人办丧事。",
+      "reading": "sāng sǐ"
+    },
+    {
+      "id": "bury-again",
+      "line": 3,
+      "quote": "丧死",
+      "text": "承接上文，和“养生”并列，指安葬死者。",
+      "reading": "sāng sǐ",
+      "occurrence": 1
+    },
+    {
       "id": "silk",
       "line": 4,
       "quote": "衣帛",
@@ -65,11 +142,46 @@
       "reading": "yì bó"
     },
     {
+      "id": "animals",
+      "line": 4,
+      "quote": "鸡豚狗彘之畜",
+      "text": "鸡、猪、狗等家畜。豚是小猪，彘是猪。下句说饲养家畜要把握繁育的时节。",
+      "reading": "jī tún gǒu zhì zhī chù"
+    },
+    {
       "id": "village-school",
       "line": 4,
       "quote": "庠序",
       "text": "古代地方学校。",
       "reading": "xiáng xù"
+    },
+    {
+      "id": "silver",
+      "line": 4,
+      "quote": "颁白",
+      "text": "头发花白。颁，同“斑”。",
+      "reading": "bān bái"
+    },
+    {
+      "id": "silk-again",
+      "line": 4,
+      "quote": "衣帛",
+      "text": "承前文种桑养蚕，指穿上丝织的衣服。",
+      "reading": "yì bó",
+      "occurrence": 1
+    },
+    {
+      "id": "rule",
+      "line": 4,
+      "quote": "不王",
+      "text": "未能以王道使天下归服。王，用作动词。",
+      "reading": "bù wàng"
+    },
+    {
+      "id": "road",
+      "line": 5,
+      "quote": "涂",
+      "text": "同“途”，道路。"
     },
     {
       "id": "dead",
@@ -83,13 +195,25 @@
       "line": 5,
       "quote": "发",
       "text": "开仓发粮。"
+    },
+    {
+      "id": "blame",
+      "line": 5,
+      "quote": "无罪岁",
+      "text": "不要归罪于年成。罪，归罪。岁，年成。"
     }
   ],
   "sources": [
     {
       "label": "维基文库 · 孟子/梁惠王上",
       "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A#3",
-      "detail": "《孟子·梁惠王上》第三章，保留梁惠王与孟子问答全章。"
+      "detail": "《孟子·梁惠王上》第三章，维基文库修订版 2642991。保留“数口之家”“七十者衣帛食肉”“颁白”“涂”等字句，按问答分六段。"
+    },
+    {
+      "label": "维基文库 · 朱熹《孟子集注卷一》",
+      "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%AD%9F%E5%AD%90%E9%9B%86%E6%B3%A8%E5%8D%B7%E4%B8%80",
+      "detail": "参校“不可胜食”“鸡豚狗彘之畜”“然而不王者”等处，修订版 14099882。",
+      "type": "reference"
     }
   ],
   "rights": {

@@ -40,10 +40,35 @@
       "text": "外城墙。"
     },
     {
+      "id": "surround",
+      "line": 1,
+      "quote": "夫环而攻之",
+      "text": "说到四面包围一座城来进攻。夫，用在句首引出议论。",
+      "reading": "fú huán ér gōng zhī"
+    },
+    {
       "id": "ditch",
       "line": 2,
       "quote": "池",
       "text": "护城河。"
+    },
+    {
+      "id": "leave",
+      "line": 2,
+      "quote": "委而去之",
+      "text": "放弃这些守城的条件，离城而去。委，放弃。"
+    },
+    {
+      "id": "settle",
+      "line": 3,
+      "quote": "域民",
+      "text": "使百姓安居于境内。域，限制在一定范围内。"
+    },
+    {
+      "id": "family",
+      "line": 3,
+      "quote": "亲戚",
+      "text": "内外亲属。亲，指同族亲人。戚，指外亲。"
     },
     {
       "id": "turn-away",
@@ -56,7 +81,7 @@
     {
       "label": "维基文库 · 孟子/公孫丑下",
       "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8B#1",
-      "detail": "《孟子·公孙丑下》第一章，保留全章。"
+      "detail": "《孟子·公孙丑下》第一章，维基文库修订版 8750853。自“孟子曰”至“战必胜矣”，按论证层次分四段。"
     }
   ],
   "rights": {
