@@ -75,9 +75,14 @@
   "translationCredit": "文澜选读译写",
   "sources": [
     {
-      "label": "维基文库 · 七哀诗",
-      "url": "https://zh.wikisource.org/zh-hans/%E4%B8%83%E5%93%80%E8%A9%A9_(%E6%9B%B9%E6%A4%8D)",
-      "detail": "《文选》卷二十三曹植《七哀诗》，首句“明月照高楼”。"
+      "label": "维基文库 · 曹子建集卷五",
+      "url": "https://zh.wikisource.org/wiki/%E6%9B%B9%E5%AD%90%E5%BB%BA%E9%9B%86/%E5%8D%B7%E4%BA%94#%E4%B8%83%E5%93%80",
+      "detail": "修订版 1929403，取“言是宕子妻”本，“浮沈”写作“浮沉”。"
+    },
+    {
+      "label": "维基文库 · 昭明文选卷二十三",
+      "url": "https://zh.wikisource.org/wiki/%E6%98%AD%E6%98%8E%E6%96%87%E9%81%B8/%E5%8D%B723",
+      "detail": "修订版 2032315 作“言是客子妻”，供对校。"
     }
   ],
   "rights": {

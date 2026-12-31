@@ -32,13 +32,13 @@
   "sources": [
     {
       "label": "维基文库 · 沉沦",
-      "url": "https://zh.wikisource.org/zh-hans/%E6%B2%89%E6%B7%AA",
-      "detail": "查阅同名小说集中的《沉沦》一篇。"
+      "url": "https://zh.wikisource.org/wiki/%E6%B2%89%E6%B7%AA_(%E9%83%81%E9%81%94%E5%A4%AB)",
+      "detail": "查阅同名小说集中的《沉沦》一篇。维基文库修订版 14197693。"
     }
   ],
   "edition": {
     "type": "partial",
-    "scope": "查阅同名小说集中的《沉沦》一篇。"
+    "scope": "外链为同名小说集中的单篇《沉沦》，正文分八节。"
   },
   "rights": {
     "text": "本站提供自编导读，所列外部版本按来源页的使用条件阅读。"
